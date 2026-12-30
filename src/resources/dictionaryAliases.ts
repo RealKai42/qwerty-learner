@@ -376,7 +376,10 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['云原生', 'Kubernetes', 'K8s', '分布式', '全栈'], ids: ['modern-fullstack-cloud'] },
   { words: ['Git', 'Docker', '命令行'], ids: ['modern-dev-cli'] },
   { words: ['TS', 'React', 'Hooks'], ids: ['typescript-react-api'] },
-  { words: ['四级翻译', '六级翻译', '四六级翻译', '段落翻译', '中国文化', '传统文化', '二十四节气', '节气'], ids: ['cet-translation-china'] },
+  {
+    words: ['四级翻译', '六级翻译', '四六级翻译', '段落翻译', '中国文化', '传统文化', '二十四节气', '节气'],
+    ids: ['cet-translation-china'],
+  },
   { words: ['不规则动词', '过去式', '过去分词', '动词变化', '动词三态', '动词过去式'], ids: ['irregular-verbs'] },
   { words: ['动词短语', '短语动词', '固定搭配'], ids: ['phrasal-verbs-core', 'golden-collocations'] },
   { words: ['形近词', '易混词', '近形词'], ids: ['confusable-words-pairs'] },
@@ -390,6 +393,11 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['拟声词', '拟态词', '拟声拟态词', 'オノマトペ'], ids: ['ja-onomatopoeia-300'] },
   { words: ['旅行英语', '出国旅游', '机场', '点餐', '自由行'], ids: ['travel-survival-english'] },
   { words: ['留学生活', '校园英语', '海外租房', '实习求职'], ids: ['study-abroad-campus-life'] },
+  { words: ['数学英语', '中学数学'], ids: ['intl-mathematics'] },
+  {
+    words: ['国际课程', '国际学校', '国际高中', 'A Level', 'Alevel', 'IGCSE', 'IB', 'AP', '学科英语'],
+    ids: ['intl-mathematics'],
+  },
   { words: ['看病英语', '就医', '健身英语', '诊所', '医保'], ids: ['health-clinic-fitness'] },
   { words: ['机械英语', '机械制造', '机加工', '数控', '机床', '汽车英语', '汽车维修', '汽修', 'CNC'], ids: ['mechanical-automotive'] },
   { words: ['育儿', '带娃', '母婴', '宝宝', '怀孕', '亲子'], ids: ['parenting-childcare'] },

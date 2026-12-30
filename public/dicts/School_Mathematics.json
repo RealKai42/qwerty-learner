@@ -1,0 +1,2566 @@
+[
+  {
+    "name": "natural number",
+    "trans": [
+      "自然数"
+    ],
+    "usphone": "ˈnætʃrəl ˈnʌmbər",
+    "ukphone": "ˈnætʃrəl ˈnʌmbə"
+  },
+  {
+    "name": "integer",
+    "trans": [
+      "n. 整数"
+    ],
+    "usphone": "ˈɪntɪdʒər",
+    "ukphone": "ˈɪntɪdʒə"
+  },
+  {
+    "name": "rational number",
+    "trans": [
+      "有理数"
+    ],
+    "usphone": "ˈræʃnl ˈnʌmbər",
+    "ukphone": "ˈræʃnl ˈnʌmbə"
+  },
+  {
+    "name": "irrational number",
+    "trans": [
+      "无理数"
+    ],
+    "usphone": "ɪˈræʃənl ˈnʌmbər",
+    "ukphone": "ɪˈræʃənl ˈnʌmbə"
+  },
+  {
+    "name": "real number",
+    "trans": [
+      "实数"
+    ],
+    "usphone": "ˈriːəl ˈnʌmbər",
+    "ukphone": "ˈriːəl ˈnʌmbə"
+  },
+  {
+    "name": "prime number",
+    "trans": [
+      "质数，素数"
+    ],
+    "usphone": "ˈpraɪm ˈnʌmbər",
+    "ukphone": "ˈpraɪm ˈnʌmbə"
+  },
+  {
+    "name": "square number",
+    "trans": [
+      "平方数"
+    ],
+    "usphone": "ˈskwer ˈnʌmbər",
+    "ukphone": "ˈskweə ˈnʌmbə"
+  },
+  {
+    "name": "cube number",
+    "trans": [
+      "立方数"
+    ],
+    "usphone": "ˈkjuːb ˈnʌmbər",
+    "ukphone": "ˈkjuːb ˈnʌmbə"
+  },
+  {
+    "name": "reciprocal",
+    "trans": [
+      "n. 倒数"
+    ],
+    "usphone": "rɪˈsɪprəkl",
+    "ukphone": "rɪˈsɪprəkl"
+  },
+  {
+    "name": "factor",
+    "trans": [
+      "n. 因数，因式；因素"
+    ],
+    "usphone": "ˈfæktər",
+    "ukphone": "ˈfæktə"
+  },
+  {
+    "name": "multiple",
+    "trans": [
+      "n. 倍数",
+      "adj. 多个的"
+    ],
+    "usphone": "ˈmʌltɪpl",
+    "ukphone": "ˈmʌltɪpl"
+  },
+  {
+    "name": "highest common factor",
+    "trans": [
+      "最大公因数（缩写 HCF，美式 greatest common factor）"
+    ],
+    "usphone": "ˈhaɪɪst ˈkɑːmən ˈfæktər",
+    "ukphone": "ˈhaɪɪst ˈkɒmən ˈfæktə"
+  },
+  {
+    "name": "lowest common multiple",
+    "trans": [
+      "最小公倍数（缩写 LCM，美式 least common multiple）"
+    ],
+    "usphone": "ˈloʊɪst ˈkɑːmən ˈmʌltɪpl",
+    "ukphone": "ˈləʊɪst ˈkɒmən ˈmʌltɪpl"
+  },
+  {
+    "name": "square root",
+    "trans": [
+      "平方根"
+    ],
+    "usphone": "ˈskwer ˈruːt",
+    "ukphone": "ˈskweə ˈruːt"
+  },
+  {
+    "name": "cube root",
+    "trans": [
+      "立方根"
+    ],
+    "usphone": "ˈkjuːb ˈruːt",
+    "ukphone": "ˈkjuːb ˈruːt"
+  },
+  {
+    "name": "set",
+    "trans": [
+      "n. 集合；一套",
+      "v. 设置"
+    ],
+    "usphone": "set",
+    "ukphone": "set"
+  },
+  {
+    "name": "element",
+    "trans": [
+      "n. （集合的）元素"
+    ],
+    "usphone": "ˈelɪmənt",
+    "ukphone": "ˈelɪmənt"
+  },
+  {
+    "name": "subset",
+    "trans": [
+      "n. 子集"
+    ],
+    "usphone": "ˈsʌbset",
+    "ukphone": "ˈsʌbset"
+  },
+  {
+    "name": "universal set",
+    "trans": [
+      "全集"
+    ],
+    "usphone": "ˌjuːnɪˈvɜːrsl ˈset",
+    "ukphone": "ˌjuːnɪˈvɜːsl ˈset"
+  },
+  {
+    "name": "empty set",
+    "trans": [
+      "空集"
+    ],
+    "usphone": "ˈempti ˈset",
+    "ukphone": "ˈempti ˈset"
+  },
+  {
+    "name": "union",
+    "trans": [
+      "n. 并集；工会"
+    ],
+    "usphone": "ˈjuːniən",
+    "ukphone": "ˈjuːniən"
+  },
+  {
+    "name": "intersection",
+    "trans": [
+      "n. 交集；交点；十字路口"
+    ],
+    "usphone": "ˌɪntərˈsekʃn",
+    "ukphone": "ˌɪntəˈsekʃn"
+  },
+  {
+    "name": "Venn diagram",
+    "trans": [
+      "维恩图，文氏图"
+    ],
+    "usphone": "ˈven ˈdaɪəɡræm",
+    "ukphone": "ˈven ˈdaɪəɡræm"
+  },
+  {
+    "name": "numerator",
+    "trans": [
+      "n. 分子（分数线上面的数）"
+    ],
+    "usphone": "ˈnuːməreɪtər",
+    "ukphone": "ˈnjuːməreɪtə"
+  },
+  {
+    "name": "denominator",
+    "trans": [
+      "n. 分母"
+    ],
+    "usphone": "dɪˈnɑːmɪneɪtər",
+    "ukphone": "dɪˈnɒmɪneɪtə"
+  },
+  {
+    "name": "improper fraction",
+    "trans": [
+      "假分数"
+    ],
+    "usphone": "ɪmˈprɑːpər ˈfrækʃn",
+    "ukphone": "ɪmˈprɒpə ˈfrækʃn"
+  },
+  {
+    "name": "mixed number",
+    "trans": [
+      "带分数"
+    ],
+    "usphone": "ˈmɪkst ˈnʌmbər",
+    "ukphone": "ˈmɪkst ˈnʌmbə"
+  },
+  {
+    "name": "decimal",
+    "trans": [
+      "n. 小数",
+      "adj. 十进位的"
+    ],
+    "usphone": "ˈdesɪml",
+    "ukphone": "ˈdesɪml"
+  },
+  {
+    "name": "decimal place",
+    "trans": [
+      "小数位"
+    ],
+    "usphone": "ˈdesɪml ˈpleɪs",
+    "ukphone": "ˈdesɪml ˈpleɪs"
+  },
+  {
+    "name": "recurring decimal",
+    "trans": [
+      "循环小数（美式 repeating decimal）"
+    ],
+    "usphone": "rɪˈkɜːrɪŋ ˈdesɪml",
+    "ukphone": "rɪˈkɜːrɪŋ ˈdesɪml"
+  },
+  {
+    "name": "significant figure",
+    "trans": [
+      "有效数字"
+    ],
+    "usphone": "sɪɡˈnɪfɪkənt ˈfɪɡjər",
+    "ukphone": "sɪɡˈnɪfɪkənt ˈfɪɡə"
+  },
+  {
+    "name": "standard form",
+    "trans": [
+      "标准形式，科学记数法（美式 scientific notation）"
+    ],
+    "usphone": "ˈstændərd ˈfɔːrm",
+    "ukphone": "ˈstændəd ˈfɔːm"
+  },
+  {
+    "name": "round",
+    "trans": [
+      "v. 四舍五入",
+      "adj. 圆的"
+    ],
+    "usphone": "raʊnd",
+    "ukphone": "raʊnd"
+  },
+  {
+    "name": "estimate",
+    "trans": [
+      "v. 估算",
+      "n. 估计值"
+    ],
+    "usphone": "ˈestɪmeɪt",
+    "ukphone": "ˈestɪmeɪt"
+  },
+  {
+    "name": "upper bound",
+    "trans": [
+      "上界，上限"
+    ],
+    "usphone": "ˈʌpər ˈbaʊnd",
+    "ukphone": "ˈʌpə ˈbaʊnd"
+  },
+  {
+    "name": "lower bound",
+    "trans": [
+      "下界，下限"
+    ],
+    "usphone": "ˈloʊər ˈbaʊnd",
+    "ukphone": "ˈləʊə ˈbaʊnd"
+  },
+  {
+    "name": "ratio",
+    "trans": [
+      "n. 比，比率"
+    ],
+    "usphone": "ˈreɪʃioʊ",
+    "ukphone": "ˈreɪʃiəʊ"
+  },
+  {
+    "name": "proportion",
+    "trans": [
+      "n. 比例（两个比相等）"
+    ],
+    "usphone": "prəˈpɔːrʃn",
+    "ukphone": "prəˈpɔːʃn"
+  },
+  {
+    "name": "direct proportion",
+    "trans": [
+      "正比，正比例"
+    ],
+    "usphone": "dəˈrekt prəˈpɔːrʃn",
+    "ukphone": "dəˈrekt prəˈpɔːʃn"
+  },
+  {
+    "name": "inverse proportion",
+    "trans": [
+      "反比，反比例"
+    ],
+    "usphone": "ˌɪnˈvɜːrs prəˈpɔːrʃn",
+    "ukphone": "ˌɪnˈvɜːs prəˈpɔːʃn"
+  },
+  {
+    "name": "percentage",
+    "trans": [
+      "n. 百分比，百分率"
+    ],
+    "usphone": "pərˈsentɪdʒ",
+    "ukphone": "pəˈsentɪdʒ"
+  },
+  {
+    "name": "simple interest",
+    "trans": [
+      "单利"
+    ],
+    "usphone": "ˈsɪmpl ˈɪntrəst",
+    "ukphone": "ˈsɪmpl ˈɪntrəst"
+  },
+  {
+    "name": "compound interest",
+    "trans": [
+      "复利"
+    ],
+    "usphone": "ˈkɑːmpaʊnd ˈɪntrəst",
+    "ukphone": "ˈkɒmpaʊnd ˈɪntrəst"
+  },
+  {
+    "name": "order of operations",
+    "trans": [
+      "运算顺序"
+    ],
+    "usphone": "ˈɔːrdər əv ˌɑːpəˈreɪʃnz",
+    "ukphone": "ˈɔːdə əv ˌɒpəˈreɪʃnz"
+  },
+  {
+    "name": "bracket",
+    "trans": [
+      "n. 括号（算式中先算的部分）"
+    ],
+    "usphone": "ˈbrækɪt",
+    "ukphone": "ˈbrækɪt"
+  },
+  {
+    "name": "algebra",
+    "trans": [
+      "n. 代数"
+    ],
+    "usphone": "ˈældʒɪbrə",
+    "ukphone": "ˈældʒɪbrə"
+  },
+  {
+    "name": "variable",
+    "trans": [
+      "n. 变量（可取不同值的量）"
+    ],
+    "usphone": "ˈveriəbl",
+    "ukphone": "ˈveəriəbl"
+  },
+  {
+    "name": "constant",
+    "trans": [
+      "n. 常数",
+      "adj. 不变的"
+    ],
+    "usphone": "ˈkɑːnstənt",
+    "ukphone": "ˈkɒnstənt"
+  },
+  {
+    "name": "coefficient",
+    "trans": [
+      "n. 系数"
+    ],
+    "usphone": "ˌkoʊɪˈfɪʃnt",
+    "ukphone": "ˌkəʊɪˈfɪʃənt"
+  },
+  {
+    "name": "term",
+    "trans": [
+      "n. 项；学期；术语"
+    ],
+    "usphone": "tɜːrm",
+    "ukphone": "tɜːm"
+  },
+  {
+    "name": "like terms",
+    "trans": [
+      "同类项"
+    ],
+    "usphone": "ˈlaɪk ˈtɜːrmz",
+    "ukphone": "ˈlaɪk ˈtɜːmz"
+  },
+  {
+    "name": "expression",
+    "trans": [
+      "n. 式子，表达式；表情"
+    ],
+    "usphone": "ɪkˈspreʃn",
+    "ukphone": "ɪkˈspreʃn"
+  },
+  {
+    "name": "expand",
+    "trans": [
+      "v. 展开；扩大"
+    ],
+    "usphone": "ɪkˈspænd",
+    "ukphone": "ɪkˈspænd"
+  },
+  {
+    "name": "factorise",
+    "trans": [
+      "v. 因式分解（美式 factor）"
+    ],
+    "usphone": "ˈfæktəraɪz",
+    "ukphone": "ˈfæktəraɪz"
+  },
+  {
+    "name": "simplify",
+    "trans": [
+      "v. 化简；简化"
+    ],
+    "usphone": "ˈsɪmplɪfaɪ",
+    "ukphone": "ˈsɪmplɪfaɪ"
+  },
+  {
+    "name": "substitute",
+    "trans": [
+      "v. 代入；代替",
+      "n. 替代品"
+    ],
+    "usphone": "ˈsʌbstɪtuːt",
+    "ukphone": "ˈsʌbstɪtjuːt"
+  },
+  {
+    "name": "polynomial",
+    "trans": [
+      "n. 多项式"
+    ],
+    "usphone": "ˌpɑːliˈnoʊmiəl",
+    "ukphone": "ˌpɒliˈnəʊmiəl"
+  },
+  {
+    "name": "quadratic",
+    "trans": [
+      "adj. 二次的",
+      "n. 二次式"
+    ],
+    "usphone": "kwɑːˈdrætɪk",
+    "ukphone": "kwɒˈdrætɪk"
+  },
+  {
+    "name": "cubic",
+    "trans": [
+      "adj. 三次的；立方的"
+    ],
+    "usphone": "ˈkjuːbɪk",
+    "ukphone": "ˈkjuːbɪk"
+  },
+  {
+    "name": "quotient",
+    "trans": [
+      "n. 商"
+    ],
+    "usphone": "kwoʊʃnt",
+    "ukphone": "ˈkwəʊʃənt"
+  },
+  {
+    "name": "remainder",
+    "trans": [
+      "n. 余数（除不尽剩下的数）"
+    ],
+    "usphone": "rɪˈmeɪndər",
+    "ukphone": "rɪˈmeɪndə"
+  },
+  {
+    "name": "factor theorem",
+    "trans": [
+      "因式定理"
+    ],
+    "usphone": "ˈfæktər ˈθiːərəm",
+    "ukphone": "ˈfæktə ˈθɪərəm"
+  },
+  {
+    "name": "remainder theorem",
+    "trans": [
+      "余数定理"
+    ],
+    "usphone": "rɪˈmeɪndər ˈθiːərəm",
+    "ukphone": "rɪˈmeɪndə ˈθɪərəm"
+  },
+  {
+    "name": "partial fractions",
+    "trans": [
+      "部分分式"
+    ],
+    "usphone": "ˈpɑːrʃl ˈfrækʃnz",
+    "ukphone": "ˈpɑːʃl ˈfrækʃnz"
+  },
+  {
+    "name": "completing the square",
+    "trans": [
+      "配方法"
+    ],
+    "usphone": "kəmˈpliːtɪŋ ðə ˈskwer",
+    "ukphone": "kəmˈpliːtɪŋ ðə ˈskweə"
+  },
+  {
+    "name": "modulus",
+    "trans": [
+      "n. 绝对值；模（美式多说 absolute value）"
+    ],
+    "usphone": "ˈmɑːdʒələs",
+    "ukphone": "ˈmɒdjələs"
+  },
+  {
+    "name": "surd",
+    "trans": [
+      "n. 不尽根，根式"
+    ],
+    "usphone": "sɜːrd",
+    "ukphone": "sɜːd"
+  },
+  {
+    "name": "rationalise the denominator",
+    "trans": [
+      "分母有理化"
+    ],
+    "usphone": "ˈræʃnəlaɪz ðə dɪˈnɑːmɪneɪtər",
+    "ukphone": "ˈræʃnəlaɪz ðə dɪˈnɒmɪneɪtə"
+  },
+  {
+    "name": "equation",
+    "trans": [
+      "n. 方程，等式"
+    ],
+    "usphone": "ɪˈkweɪʒn",
+    "ukphone": "ɪˈkweɪʒn"
+  },
+  {
+    "name": "linear equation",
+    "trans": [
+      "一次方程，线性方程"
+    ],
+    "usphone": "ˈlɪniər ɪˈkweɪʒn",
+    "ukphone": "ˈlɪniə ɪˈkweɪʒn"
+  },
+  {
+    "name": "quadratic equation",
+    "trans": [
+      "二次方程"
+    ],
+    "usphone": "kwɑːˈdrætɪk ɪˈkweɪʒn",
+    "ukphone": "kwɒˈdrætɪk ɪˈkweɪʒn"
+  },
+  {
+    "name": "quadratic formula",
+    "trans": [
+      "二次方程求根公式"
+    ],
+    "usphone": "kwɑːˈdrætɪk ˈfɔːrmjələ",
+    "ukphone": "kwɒˈdrætɪk ˈfɔːmjələ"
+  },
+  {
+    "name": "simultaneous equations",
+    "trans": [
+      "联立方程，方程组"
+    ],
+    "usphone": "ˌsaɪmlˈteɪniəs ɪˈkweɪʒnz",
+    "ukphone": "ˌsɪməlˈteɪniəs ɪˈkweɪʒnz"
+  },
+  {
+    "name": "discriminant",
+    "trans": [
+      "n. 判别式"
+    ],
+    "usphone": "dɪˈskrɪmɪnənt",
+    "ukphone": "dɪˈskrɪmɪnənt"
+  },
+  {
+    "name": "root",
+    "trans": [
+      "n. 根；方根"
+    ],
+    "usphone": "ruːt",
+    "ukphone": "ruːt"
+  },
+  {
+    "name": "repeated root",
+    "trans": [
+      "重根"
+    ],
+    "usphone": "rɪˈpiːtɪd ˈruːt",
+    "ukphone": "rɪˈpiːtɪd ˈruːt"
+  },
+  {
+    "name": "solution",
+    "trans": [
+      "n. 解，解答；溶液"
+    ],
+    "usphone": "səˈluːʃn",
+    "ukphone": "səˈluːʃn"
+  },
+  {
+    "name": "identity",
+    "trans": [
+      "n. 恒等式；身份"
+    ],
+    "usphone": "aɪˈdentəti",
+    "ukphone": "aɪˈdentəti"
+  },
+  {
+    "name": "inequality",
+    "trans": [
+      "n. 不等式；不平等"
+    ],
+    "usphone": "ˌɪnɪˈkwɑːləti",
+    "ukphone": "ˌɪnɪˈkwɒləti"
+  },
+  {
+    "name": "number line",
+    "trans": [
+      "数轴"
+    ],
+    "usphone": "ˈnʌmbər ˈlaɪn",
+    "ukphone": "ˈnʌmbə ˈlaɪn"
+  },
+  {
+    "name": "subject of a formula",
+    "trans": [
+      "公式的主项（被单独表示的量）"
+    ],
+    "usphone": "ˈsʌbdʒɪkt əv ə ˈfɔːrmjələ",
+    "ukphone": "ˈsʌbdʒɪkt əv ə ˈfɔːmjələ"
+  },
+  {
+    "name": "formula",
+    "trans": [
+      "n. 公式"
+    ],
+    "usphone": "ˈfɔːrmjələ",
+    "ukphone": "ˈfɔːmjələ"
+  },
+  {
+    "name": "unknown",
+    "trans": [
+      "n. 未知数",
+      "adj. 未知的"
+    ],
+    "usphone": "ˌʌnˈnoʊn",
+    "ukphone": "ˌʌnˈnəʊn"
+  },
+  {
+    "name": "proof",
+    "trans": [
+      "n. 证明（一步步推出结论）"
+    ],
+    "usphone": "pruːf",
+    "ukphone": "pruːf"
+  },
+  {
+    "name": "proof by contradiction",
+    "trans": [
+      "反证法"
+    ],
+    "usphone": "ˈpruːf baɪ ˌkɑːntrəˈdɪkʃn",
+    "ukphone": "ˈpruːf baɪ ˌkɒntrəˈdɪkʃn"
+  },
+  {
+    "name": "counterexample",
+    "trans": [
+      "n. 反例"
+    ],
+    "usphone": "ˈkaʊntərɪɡzæmpl",
+    "ukphone": "ˈkaʊntərɪɡzɑːmpl"
+  },
+  {
+    "name": "function",
+    "trans": [
+      "n. 函数；功能"
+    ],
+    "usphone": "ˈfʌŋkʃn",
+    "ukphone": "ˈfʌŋkʃn"
+  },
+  {
+    "name": "domain",
+    "trans": [
+      "n. 定义域"
+    ],
+    "usphone": "doʊˈmeɪn",
+    "ukphone": "dəˈmeɪn"
+  },
+  {
+    "name": "range",
+    "trans": [
+      "n. 值域；极差；范围"
+    ],
+    "usphone": "reɪndʒ",
+    "ukphone": "reɪndʒ"
+  },
+  {
+    "name": "inverse function",
+    "trans": [
+      "反函数"
+    ],
+    "usphone": "ˌɪnˈvɜːrs ˈfʌŋkʃn",
+    "ukphone": "ˌɪnˈvɜːs ˈfʌŋkʃn"
+  },
+  {
+    "name": "composite function",
+    "trans": [
+      "复合函数"
+    ],
+    "usphone": "kəmˈpɑːzɪt ˈfʌŋkʃn",
+    "ukphone": "ˈkɒmpəzɪt ˈfʌŋkʃn"
+  },
+  {
+    "name": "one-one function",
+    "trans": [
+      "一一对应的函数，单射（美式 one-to-one function）"
+    ],
+    "usphone": "ˌwʌnˈwʌn ˈfʌŋkʃn",
+    "ukphone": "ˌwʌnˈwʌn ˈfʌŋkʃn"
+  },
+  {
+    "name": "piecewise function",
+    "trans": [
+      "分段函数"
+    ],
+    "usphone": "ˈpiːswaɪz ˈfʌŋkʃn",
+    "ukphone": "ˈpiːswaɪz ˈfʌŋkʃn"
+  },
+  {
+    "name": "asymptote",
+    "trans": [
+      "n. 渐近线"
+    ],
+    "usphone": "ˈæsɪmptoʊt",
+    "ukphone": "ˈæsɪmptəʊt"
+  },
+  {
+    "name": "intercept",
+    "trans": [
+      "n. 截距"
+    ],
+    "usphone": "ˈɪntərsept",
+    "ukphone": "ˈɪntəsept"
+  },
+  {
+    "name": "turning point",
+    "trans": [
+      "转折点，（曲线的）极值点"
+    ],
+    "usphone": "ˈtɜːrnɪŋ ˈpɔɪnt",
+    "ukphone": "ˈtɜːnɪŋ ˈpɔɪnt"
+  },
+  {
+    "name": "vertex",
+    "trans": [
+      "n. 顶点"
+    ],
+    "usphone": "ˈvɜːrteks",
+    "ukphone": "ˈvɜːteks"
+  },
+  {
+    "name": "parabola",
+    "trans": [
+      "n. 抛物线"
+    ],
+    "usphone": "pəˈræbələ",
+    "ukphone": "pəˈræbələ"
+  },
+  {
+    "name": "hyperbola",
+    "trans": [
+      "n. 双曲线"
+    ],
+    "usphone": "haɪˈpɜːrbələ",
+    "ukphone": "haɪˈpɜːbələ"
+  },
+  {
+    "name": "axis",
+    "trans": [
+      "n. 坐标轴；轴"
+    ],
+    "usphone": "ˈæksɪs",
+    "ukphone": "ˈæksɪs"
+  },
+  {
+    "name": "axis of symmetry",
+    "trans": [
+      "对称轴"
+    ],
+    "usphone": "ˈæksɪs əv ˈsɪmətri",
+    "ukphone": "ˈæksɪs əv ˈsɪmətri"
+  },
+  {
+    "name": "sketch",
+    "trans": [
+      "v. 画草图",
+      "n. 草图"
+    ],
+    "usphone": "sketʃ",
+    "ukphone": "sketʃ"
+  },
+  {
+    "name": "plot",
+    "trans": [
+      "v. 描点作图；绘制",
+      "n. 情节"
+    ],
+    "usphone": "plɑːt",
+    "ukphone": "plɒt"
+  },
+  {
+    "name": "continuous",
+    "trans": [
+      "adj. 连续的"
+    ],
+    "usphone": "kənˈtɪnjuəs",
+    "ukphone": "kənˈtɪnjuəs"
+  },
+  {
+    "name": "even function",
+    "trans": [
+      "偶函数"
+    ],
+    "usphone": "ˈiːvn ˈfʌŋkʃn",
+    "ukphone": "ˈiːvən ˈfʌŋkʃn"
+  },
+  {
+    "name": "odd function",
+    "trans": [
+      "奇函数"
+    ],
+    "usphone": "ˈɑːd ˈfʌŋkʃn",
+    "ukphone": "ˈɒd ˈfʌŋkʃn"
+  },
+  {
+    "name": "coordinate",
+    "trans": [
+      "n. 坐标"
+    ],
+    "usphone": "koʊˈɔːrdɪnət",
+    "ukphone": "kəʊˈɔːdɪnət"
+  },
+  {
+    "name": "origin",
+    "trans": [
+      "n. 原点；起源"
+    ],
+    "usphone": "ˈɔːrɪdʒɪn",
+    "ukphone": "ˈɒrɪdʒɪn"
+  },
+  {
+    "name": "gradient",
+    "trans": [
+      "n. 斜率，梯度（美式 slope）"
+    ],
+    "usphone": "ˈɡreɪdiənt",
+    "ukphone": "ˈɡreɪdiənt"
+  },
+  {
+    "name": "midpoint",
+    "trans": [
+      "n. 中点（线段正中的点）"
+    ],
+    "usphone": "ˈmɪdpɔɪnt",
+    "ukphone": "ˈmɪdpɔɪnt"
+  },
+  {
+    "name": "line segment",
+    "trans": [
+      "线段"
+    ],
+    "usphone": "ˈlaɪn ˈseɡmənt",
+    "ukphone": "ˈlaɪn ˈseɡmənt"
+  },
+  {
+    "name": "parallel",
+    "trans": [
+      "adj. 平行的"
+    ],
+    "usphone": "ˈpærəlel",
+    "ukphone": "ˈpærəlel"
+  },
+  {
+    "name": "perpendicular",
+    "trans": [
+      "adj. 垂直的",
+      "n. 垂线"
+    ],
+    "usphone": "ˌpɜːrpənˈdɪkjələr",
+    "ukphone": "ˌpɜːpənˈdɪkjələ"
+  },
+  {
+    "name": "perpendicular bisector",
+    "trans": [
+      "垂直平分线，中垂线"
+    ],
+    "usphone": "ˌpɜːrpənˈdɪkjələr baɪˈsektər",
+    "ukphone": "ˌpɜːpənˈdɪkjələ baɪˈsektə"
+  },
+  {
+    "name": "collinear",
+    "trans": [
+      "adj. 共线的"
+    ],
+    "usphone": "kəˈlɪniər",
+    "ukphone": "kəˈlɪniə"
+  },
+  {
+    "name": "quadrant",
+    "trans": [
+      "n. 象限"
+    ],
+    "usphone": "ˈkwɑːdrənt",
+    "ukphone": "ˈkwɒdrənt"
+  },
+  {
+    "name": "locus",
+    "trans": [
+      "n. 轨迹"
+    ],
+    "usphone": "ˈloʊkəs",
+    "ukphone": "ˈləʊkəs"
+  },
+  {
+    "name": "index",
+    "trans": [
+      "n. 指数（幂的次数）；索引"
+    ],
+    "usphone": "ˈɪndeks",
+    "ukphone": "ˈɪndeks"
+  },
+  {
+    "name": "exponent",
+    "trans": [
+      "n. 指数"
+    ],
+    "usphone": "ɪkˈspoʊnənt",
+    "ukphone": "ɪkˈspəʊnənt"
+  },
+  {
+    "name": "power",
+    "trans": [
+      "n. 幂，乘方；力量"
+    ],
+    "usphone": "ˈpaʊər",
+    "ukphone": "ˈpaʊə"
+  },
+  {
+    "name": "exponential",
+    "trans": [
+      "adj. 指数的"
+    ],
+    "usphone": "ˌekspəˈnenʃl",
+    "ukphone": "ˌekspəˈnenʃl"
+  },
+  {
+    "name": "logarithm",
+    "trans": [
+      "n. 对数"
+    ],
+    "usphone": "ˈlɔːɡərɪðəm",
+    "ukphone": "ˈlɒɡərɪðəm"
+  },
+  {
+    "name": "natural logarithm",
+    "trans": [
+      "自然对数（写作 ln）"
+    ],
+    "usphone": "ˈnætʃrəl ˈlɔːɡərɪðəm",
+    "ukphone": "ˈnætʃrəl ˈlɒɡərɪðəm"
+  },
+  {
+    "name": "base",
+    "trans": [
+      "n. （幂、对数的）底数；底边"
+    ],
+    "usphone": "beɪs",
+    "ukphone": "beɪs"
+  },
+  {
+    "name": "sequence",
+    "trans": [
+      "n. 数列，序列；顺序"
+    ],
+    "usphone": "ˈsiːkwəns",
+    "ukphone": "ˈsiːkwəns"
+  },
+  {
+    "name": "series",
+    "trans": [
+      "n. 级数，数列的和；系列"
+    ],
+    "usphone": "ˈsɪriːz",
+    "ukphone": "ˈsɪəriːz"
+  },
+  {
+    "name": "arithmetic progression",
+    "trans": [
+      "等差数列（美式多说 arithmetic sequence）"
+    ],
+    "usphone": "əˈrɪθmətɪk prəˈɡreʃən",
+    "ukphone": "əˈrɪθmətɪk prəˈɡreʃən"
+  },
+  {
+    "name": "geometric progression",
+    "trans": [
+      "等比数列（美式多说 geometric sequence）"
+    ],
+    "usphone": "ˌdʒiːəˈmetrɪk prəˈɡreʃən",
+    "ukphone": "ˌdʒiːəˈmetrɪk prəˈɡreʃən"
+  },
+  {
+    "name": "common difference",
+    "trans": [
+      "公差"
+    ],
+    "usphone": "ˈkɑːmən ˈdɪfrəns",
+    "ukphone": "ˈkɒmən ˈdɪfrəns"
+  },
+  {
+    "name": "common ratio",
+    "trans": [
+      "公比"
+    ],
+    "usphone": "ˈkɑːmən ˈreɪʃioʊ",
+    "ukphone": "ˈkɒmən ˈreɪʃiəʊ"
+  },
+  {
+    "name": "nth term",
+    "trans": [
+      "第 n 项，通项"
+    ],
+    "usphone": "ˈenθ ˈtɜːrm",
+    "ukphone": "ˈenθ ˈtɜːm"
+  },
+  {
+    "name": "sum to infinity",
+    "trans": [
+      "无穷项之和"
+    ],
+    "usphone": "ˈsʌm tə ɪnˈfɪnəti",
+    "ukphone": "ˈsʌm tə ɪnˈfɪnəti"
+  },
+  {
+    "name": "converge",
+    "trans": [
+      "v. 收敛"
+    ],
+    "usphone": "kənˈvɜːrdʒ",
+    "ukphone": "kənˈvɜːdʒ"
+  },
+  {
+    "name": "diverge",
+    "trans": [
+      "v. 发散"
+    ],
+    "usphone": "daɪˈvɜːrdʒ",
+    "ukphone": "daɪˈvɜːdʒ"
+  },
+  {
+    "name": "binomial expansion",
+    "trans": [
+      "二项式展开"
+    ],
+    "usphone": "baɪˈnoʊmiəl ɪkˈspænʃən",
+    "ukphone": "baɪˈnəʊmiəl ɪkˈspænʃən"
+  },
+  {
+    "name": "factorial",
+    "trans": [
+      "n. 阶乘"
+    ],
+    "usphone": "fækˈtɔːriəl",
+    "ukphone": "fækˈtɔːriəl"
+  },
+  {
+    "name": "iteration",
+    "trans": [
+      "n. 迭代"
+    ],
+    "usphone": "ˌɪtəˈreɪʃn",
+    "ukphone": "ˌɪtəˈreɪʃn"
+  },
+  {
+    "name": "mathematical induction",
+    "trans": [
+      "数学归纳法"
+    ],
+    "usphone": "ˌmæθəˈmætɪkl ɪnˈdʌkʃn",
+    "ukphone": "ˌmæθəˈmætɪkl ɪnˈdʌkʃn"
+  },
+  {
+    "name": "acute angle",
+    "trans": [
+      "锐角"
+    ],
+    "usphone": "əˈkjuːt ˈæŋɡl",
+    "ukphone": "əˈkjuːt ˈæŋɡl"
+  },
+  {
+    "name": "right angle",
+    "trans": [
+      "直角"
+    ],
+    "usphone": "ˈraɪt ˈæŋɡl",
+    "ukphone": "ˈraɪt ˈæŋɡl"
+  },
+  {
+    "name": "obtuse angle",
+    "trans": [
+      "钝角"
+    ],
+    "usphone": "əbˈtuːs ˈæŋɡl",
+    "ukphone": "əbˈtjuːs ˈæŋɡl"
+  },
+  {
+    "name": "reflex angle",
+    "trans": [
+      "优角（大于 180 度的角）"
+    ],
+    "usphone": "ˈriːfleks ˈæŋɡl",
+    "ukphone": "ˈriːfleks ˈæŋɡl"
+  },
+  {
+    "name": "interior angle",
+    "trans": [
+      "内角"
+    ],
+    "usphone": "ɪnˈtɪriər ˈæŋɡl",
+    "ukphone": "ɪnˈtɪəriə ˈæŋɡl"
+  },
+  {
+    "name": "exterior angle",
+    "trans": [
+      "外角"
+    ],
+    "usphone": "ɪkˈstɪriər ˈæŋɡl",
+    "ukphone": "ɪkˈstɪəriə ˈæŋɡl"
+  },
+  {
+    "name": "corresponding angles",
+    "trans": [
+      "同位角"
+    ],
+    "usphone": "ˌkɔːrəˈspɑːndɪŋ ˈæŋɡlz",
+    "ukphone": "ˌkɒrəˈspɒndɪŋ ˈæŋɡlz"
+  },
+  {
+    "name": "alternate angles",
+    "trans": [
+      "内错角"
+    ],
+    "usphone": "ˈɔːltərnət ˈæŋɡlz",
+    "ukphone": "ɔːlˈtɜːnət ˈæŋɡlz"
+  },
+  {
+    "name": "equilateral triangle",
+    "trans": [
+      "等边三角形"
+    ],
+    "usphone": "ˌiːkwɪˈlætərəl ˈtraɪæŋɡl",
+    "ukphone": "ˌiːkwɪˈlætərəl ˈtraɪæŋɡl"
+  },
+  {
+    "name": "isosceles triangle",
+    "trans": [
+      "等腰三角形"
+    ],
+    "usphone": "aɪˈsɑːsəliːz ˈtraɪæŋɡl",
+    "ukphone": "aɪˈsɒsəliːz ˈtraɪæŋɡl"
+  },
+  {
+    "name": "scalene triangle",
+    "trans": [
+      "不等边三角形"
+    ],
+    "usphone": "ˈskeɪliːn ˈtraɪæŋɡl",
+    "ukphone": "ˈskeɪliːn ˈtraɪæŋɡl"
+  },
+  {
+    "name": "right-angled triangle",
+    "trans": [
+      "直角三角形（美式 right triangle）"
+    ],
+    "usphone": "ˈraɪtæŋɡld ˈtraɪæŋɡl",
+    "ukphone": "ˈraɪtæŋɡld ˈtraɪæŋɡl"
+  },
+  {
+    "name": "quadrilateral",
+    "trans": [
+      "n. 四边形"
+    ],
+    "usphone": "ˌkwɑːdrɪˈlætərəl",
+    "ukphone": "ˌkwɒdrɪˈlætərəl"
+  },
+  {
+    "name": "parallelogram",
+    "trans": [
+      "n. 平行四边形"
+    ],
+    "usphone": "ˌpærəˈleləɡræm",
+    "ukphone": "ˌpærəˈleləɡræm"
+  },
+  {
+    "name": "rhombus",
+    "trans": [
+      "n. 菱形"
+    ],
+    "usphone": "ˈrɑːmbəs",
+    "ukphone": "ˈrɒmbəs"
+  },
+  {
+    "name": "trapezium",
+    "trans": [
+      "n. 梯形（美式 trapezoid）"
+    ],
+    "usphone": "trəˈpiːziəm",
+    "ukphone": "trəˈpiːziəm"
+  },
+  {
+    "name": "kite",
+    "trans": [
+      "n. 筝形；风筝"
+    ],
+    "usphone": "kaɪt",
+    "ukphone": "kaɪt"
+  },
+  {
+    "name": "polygon",
+    "trans": [
+      "n. 多边形"
+    ],
+    "usphone": "ˈpɑːliɡɑːn",
+    "ukphone": "ˈpɒlɪɡən"
+  },
+  {
+    "name": "pentagon",
+    "trans": [
+      "n. 五边形"
+    ],
+    "usphone": "ˈpentəɡɑːn",
+    "ukphone": "ˈpentəɡən"
+  },
+  {
+    "name": "hexagon",
+    "trans": [
+      "n. 六边形"
+    ],
+    "usphone": "ˈheksəɡɑːn",
+    "ukphone": "ˈheksəɡən"
+  },
+  {
+    "name": "octagon",
+    "trans": [
+      "n. 八边形"
+    ],
+    "usphone": "ˈɑːktəɡɑːn",
+    "ukphone": "ˈɒktəɡən"
+  },
+  {
+    "name": "diagonal",
+    "trans": [
+      "n. 对角线",
+      "adj. 对角线的"
+    ],
+    "usphone": "daɪˈæɡənl",
+    "ukphone": "daɪˈæɡənl"
+  },
+  {
+    "name": "congruent",
+    "trans": [
+      "adj. 全等的"
+    ],
+    "usphone": "ˈkɑːŋɡruənt",
+    "ukphone": "ˈkɒŋɡruənt"
+  },
+  {
+    "name": "similar",
+    "trans": [
+      "adj. 相似的（形状相同，大小可不同）"
+    ],
+    "usphone": "ˈsɪmələr",
+    "ukphone": "ˈsɪmələ"
+  },
+  {
+    "name": "bearing",
+    "trans": [
+      "n. 方位角；轴承"
+    ],
+    "usphone": "ˈberɪŋ",
+    "ukphone": "ˈbeərɪŋ"
+  },
+  {
+    "name": "circumference",
+    "trans": [
+      "n. 圆周，周长"
+    ],
+    "usphone": "sərˈkʌmfərəns",
+    "ukphone": "səˈkʌmfərəns"
+  },
+  {
+    "name": "radius",
+    "trans": [
+      "n. 半径"
+    ],
+    "usphone": "ˈreɪdiəs",
+    "ukphone": "ˈreɪdiəs"
+  },
+  {
+    "name": "diameter",
+    "trans": [
+      "n. 直径"
+    ],
+    "usphone": "daɪˈæmɪtər",
+    "ukphone": "daɪˈæmɪtə"
+  },
+  {
+    "name": "chord",
+    "trans": [
+      "n. 弦（圆上两点的连线）"
+    ],
+    "usphone": "kɔːrd",
+    "ukphone": "kɔːd"
+  },
+  {
+    "name": "arc",
+    "trans": [
+      "n. 弧（圆周上的一段）"
+    ],
+    "usphone": "ɑːrk",
+    "ukphone": "ɑːk"
+  },
+  {
+    "name": "sector",
+    "trans": [
+      "n. 扇形（圆的一块）"
+    ],
+    "usphone": "ˈsektər",
+    "ukphone": "ˈsektə"
+  },
+  {
+    "name": "segment",
+    "trans": [
+      "n. 弓形；线段；部分"
+    ],
+    "usphone": "ˈseɡmənt",
+    "ukphone": "ˈseɡmənt"
+  },
+  {
+    "name": "tangent",
+    "trans": [
+      "n. 切线；正切"
+    ],
+    "usphone": "ˈtændʒənt",
+    "ukphone": "ˈtændʒənt"
+  },
+  {
+    "name": "semicircle",
+    "trans": [
+      "n. 半圆"
+    ],
+    "usphone": "ˈsemɪsɜːrkl",
+    "ukphone": "ˈsemɪsɜːkl"
+  },
+  {
+    "name": "cyclic quadrilateral",
+    "trans": [
+      "圆内接四边形"
+    ],
+    "usphone": "ˈsaɪklɪk ˌkwɑːdrɪˈlætərəl",
+    "ukphone": "ˈsaɪklɪk ˌkwɒdrɪˈlætərəl"
+  },
+  {
+    "name": "circle theorem",
+    "trans": [
+      "圆的定理"
+    ],
+    "usphone": "ˈsɜːrkl ˈθiːərəm",
+    "ukphone": "ˈsɜːkl ˈθɪərəm"
+  },
+  {
+    "name": "radian",
+    "trans": [
+      "n. 弧度"
+    ],
+    "usphone": "ˈreɪdiən",
+    "ukphone": "ˈreɪdiən"
+  },
+  {
+    "name": "perimeter",
+    "trans": [
+      "n. 周长"
+    ],
+    "usphone": "pəˈrɪmɪtər",
+    "ukphone": "pəˈrɪmɪtə"
+  },
+  {
+    "name": "area",
+    "trans": [
+      "n. 面积；地区"
+    ],
+    "usphone": "ˈeriə",
+    "ukphone": "ˈeəriə"
+  },
+  {
+    "name": "surface area",
+    "trans": [
+      "表面积"
+    ],
+    "usphone": "ˈsɜːrfɪs ˈeriə",
+    "ukphone": "ˈsɜːfɪs ˈeəriə"
+  },
+  {
+    "name": "volume",
+    "trans": [
+      "n. 体积；音量"
+    ],
+    "usphone": "ˈvɑːljuːm",
+    "ukphone": "ˈvɒljuːm"
+  },
+  {
+    "name": "capacity",
+    "trans": [
+      "n. 容积，容量"
+    ],
+    "usphone": "kəˈpæsəti",
+    "ukphone": "kəˈpæsəti"
+  },
+  {
+    "name": "cube",
+    "trans": [
+      "n. 立方体；三次方"
+    ],
+    "usphone": "kjuːb",
+    "ukphone": "kjuːb"
+  },
+  {
+    "name": "cuboid",
+    "trans": [
+      "n. 长方体"
+    ],
+    "usphone": "ˈkjuːbɔɪd",
+    "ukphone": "ˈkjuːbɔɪd"
+  },
+  {
+    "name": "prism",
+    "trans": [
+      "n. 棱柱；棱镜"
+    ],
+    "usphone": "ˈprɪzəm",
+    "ukphone": "ˈprɪzəm"
+  },
+  {
+    "name": "pyramid",
+    "trans": [
+      "n. 棱锥；金字塔"
+    ],
+    "usphone": "ˈpɪrəmɪd",
+    "ukphone": "ˈpɪrəmɪd"
+  },
+  {
+    "name": "cylinder",
+    "trans": [
+      "n. 圆柱"
+    ],
+    "usphone": "ˈsɪlɪndər",
+    "ukphone": "ˈsɪlɪndə"
+  },
+  {
+    "name": "cone",
+    "trans": [
+      "n. 圆锥"
+    ],
+    "usphone": "koʊn",
+    "ukphone": "kəʊn"
+  },
+  {
+    "name": "sphere",
+    "trans": [
+      "n. 球，球体"
+    ],
+    "usphone": "sfɪr",
+    "ukphone": "sfɪə"
+  },
+  {
+    "name": "hemisphere",
+    "trans": [
+      "n. 半球（球的一半）"
+    ],
+    "usphone": "ˈhemɪsfɪr",
+    "ukphone": "ˈhemɪsfɪə"
+  },
+  {
+    "name": "frustum",
+    "trans": [
+      "n. 截头锥体，台体"
+    ],
+    "usphone": "ˈfrʌstəm",
+    "ukphone": "ˈfrʌstəm"
+  },
+  {
+    "name": "cross-section",
+    "trans": [
+      "横截面"
+    ],
+    "usphone": "ˈkrɔːssekʃn",
+    "ukphone": "ˈkrɒssekʃn"
+  },
+  {
+    "name": "net",
+    "trans": [
+      "n. （立体图形的）展开图；网"
+    ],
+    "usphone": "net",
+    "ukphone": "net"
+  },
+  {
+    "name": "edge",
+    "trans": [
+      "n. 棱；边缘"
+    ],
+    "usphone": "edʒ",
+    "ukphone": "edʒ"
+  },
+  {
+    "name": "face",
+    "trans": [
+      "n. （立体图形的）面；脸"
+    ],
+    "usphone": "feɪs",
+    "ukphone": "feɪs"
+  },
+  {
+    "name": "trigonometry",
+    "trans": [
+      "n. 三角学"
+    ],
+    "usphone": "ˌtrɪɡəˈnɑːmɪtri",
+    "ukphone": "ˌtrɪɡəˈnɒmɪtri"
+  },
+  {
+    "name": "sine",
+    "trans": [
+      "n. 正弦"
+    ],
+    "usphone": "saɪn",
+    "ukphone": "saɪn"
+  },
+  {
+    "name": "cosine",
+    "trans": [
+      "n. 余弦"
+    ],
+    "usphone": "ˈkoʊsaɪn",
+    "ukphone": "ˈkəʊsaɪn"
+  },
+  {
+    "name": "hypotenuse",
+    "trans": [
+      "n. 斜边"
+    ],
+    "usphone": "haɪˈpɑːtənuːs",
+    "ukphone": "haɪˈpɒtənjuːz"
+  },
+  {
+    "name": "Pythagoras' theorem",
+    "trans": [
+      "勾股定理（美式 Pythagorean theorem）"
+    ],
+    "usphone": "pəˈθæɡərəs ˈθiːərəm",
+    "ukphone": "paɪˈθæɡərəs ˈθɪərəm"
+  },
+  {
+    "name": "sine rule",
+    "trans": [
+      "正弦定理（美式 law of sines）"
+    ],
+    "usphone": "ˈsaɪn ˈruːl",
+    "ukphone": "ˈsaɪn ˈruːl"
+  },
+  {
+    "name": "cosine rule",
+    "trans": [
+      "余弦定理（美式 law of cosines）"
+    ],
+    "usphone": "ˈkoʊsaɪn ˈruːl",
+    "ukphone": "ˈkəʊsaɪn ˈruːl"
+  },
+  {
+    "name": "angle of elevation",
+    "trans": [
+      "仰角"
+    ],
+    "usphone": "ˈæŋɡl əv ˌelɪˈveɪʃn",
+    "ukphone": "ˈæŋɡl əv ˌelɪˈveɪʃn"
+  },
+  {
+    "name": "angle of depression",
+    "trans": [
+      "俯角"
+    ],
+    "usphone": "ˈæŋɡl əv dɪˈpreʃn",
+    "ukphone": "ˈæŋɡl əv dɪˈpreʃn"
+  },
+  {
+    "name": "secant",
+    "trans": [
+      "n. 正割；割线"
+    ],
+    "usphone": "ˈsiːkənt",
+    "ukphone": "ˈsiːkənt"
+  },
+  {
+    "name": "cosecant",
+    "trans": [
+      "n. 余割"
+    ],
+    "usphone": "koʊˈsiːkænt",
+    "ukphone": "kəʊˈsiːkænt"
+  },
+  {
+    "name": "cotangent",
+    "trans": [
+      "n. 余切"
+    ],
+    "usphone": "koʊˈtændʒənt",
+    "ukphone": "kəʊˈtændʒənt"
+  },
+  {
+    "name": "double angle formula",
+    "trans": [
+      "二倍角公式"
+    ],
+    "usphone": "ˈdʌbl ˈæŋɡl ˈfɔːrmjələ",
+    "ukphone": "ˈdʌbl ˈæŋɡl ˈfɔːmjələ"
+  },
+  {
+    "name": "principal value",
+    "trans": [
+      "主值"
+    ],
+    "usphone": "ˈprɪnsəpl ˈvæljuː",
+    "ukphone": "ˈprɪnsəpl ˈvæljuː"
+  },
+  {
+    "name": "transformation",
+    "trans": [
+      "n. （图形的）变换；转变"
+    ],
+    "usphone": "ˌtrænsfərˈmeɪʃn",
+    "ukphone": "ˌtrænsfəˈmeɪʃn"
+  },
+  {
+    "name": "translation",
+    "trans": [
+      "n. 平移；翻译"
+    ],
+    "usphone": "trænzˈleɪʃn",
+    "ukphone": "trænzˈleɪʃn"
+  },
+  {
+    "name": "reflection",
+    "trans": [
+      "n. （图形的）反射，对称；倒影"
+    ],
+    "usphone": "rɪˈflekʃn",
+    "ukphone": "rɪˈflekʃn"
+  },
+  {
+    "name": "rotation",
+    "trans": [
+      "n. 旋转"
+    ],
+    "usphone": "roʊˈteɪʃn",
+    "ukphone": "rəʊˈteɪʃn"
+  },
+  {
+    "name": "enlargement",
+    "trans": [
+      "n. （图形的）放大，位似"
+    ],
+    "usphone": "ɪnˈlɑːrdʒmənt",
+    "ukphone": "ɪnˈlɑːdʒmənt"
+  },
+  {
+    "name": "scale factor",
+    "trans": [
+      "比例因子，缩放倍数"
+    ],
+    "usphone": "ˈskeɪl ˈfæktər",
+    "ukphone": "ˈskeɪl ˈfæktə"
+  },
+  {
+    "name": "stretch",
+    "trans": [
+      "n. （图像的）伸缩变换",
+      "v. 拉伸"
+    ],
+    "usphone": "stretʃ",
+    "ukphone": "stretʃ"
+  },
+  {
+    "name": "vector",
+    "trans": [
+      "n. 向量，矢量"
+    ],
+    "usphone": "ˈvektər",
+    "ukphone": "ˈvektə"
+  },
+  {
+    "name": "scalar",
+    "trans": [
+      "n. 标量，数量"
+    ],
+    "usphone": "ˈskeɪlər",
+    "ukphone": "ˈskeɪlə"
+  },
+  {
+    "name": "magnitude",
+    "trans": [
+      "n. 大小，模"
+    ],
+    "usphone": "ˈmæɡnɪtuːd",
+    "ukphone": "ˈmæɡnɪtjuːd"
+  },
+  {
+    "name": "position vector",
+    "trans": [
+      "位置向量"
+    ],
+    "usphone": "pəˈzɪʃn ˈvektər",
+    "ukphone": "pəˈzɪʃn ˈvektə"
+  },
+  {
+    "name": "unit vector",
+    "trans": [
+      "单位向量"
+    ],
+    "usphone": "ˈjuːnɪt ˈvektər",
+    "ukphone": "ˈjuːnɪt ˈvektə"
+  },
+  {
+    "name": "scalar product",
+    "trans": [
+      "数量积，点积（也叫 dot product）"
+    ],
+    "usphone": "ˈskeɪlər ˈprɑːdʌkt",
+    "ukphone": "ˈskeɪlə ˈprɒdʌkt"
+  },
+  {
+    "name": "skew lines",
+    "trans": [
+      "异面直线"
+    ],
+    "usphone": "ˈskjuː ˈlaɪnz",
+    "ukphone": "ˈskjuː ˈlaɪnz"
+  },
+  {
+    "name": "matrix",
+    "trans": [
+      "n. 矩阵"
+    ],
+    "usphone": "ˈmeɪtrɪks",
+    "ukphone": "ˈmeɪtrɪks"
+  },
+  {
+    "name": "determinant",
+    "trans": [
+      "n. 行列式"
+    ],
+    "usphone": "dɪˈtɜːrmɪnənt",
+    "ukphone": "dɪˈtɜːmɪnənt"
+  },
+  {
+    "name": "calculus",
+    "trans": [
+      "n. 微积分"
+    ],
+    "usphone": "ˈkælkjələs",
+    "ukphone": "ˈkælkjələs"
+  },
+  {
+    "name": "limit",
+    "trans": [
+      "n. 极限；限制"
+    ],
+    "usphone": "ˈlɪmɪt",
+    "ukphone": "ˈlɪmɪt"
+  },
+  {
+    "name": "differentiation",
+    "trans": [
+      "n. 微分，求导"
+    ],
+    "usphone": "ˌdɪfəˌrenʃiˈeɪʃn",
+    "ukphone": "ˌdɪfəˌrenʃiˈeɪʃn"
+  },
+  {
+    "name": "differentiate",
+    "trans": [
+      "v. 求导，求微分；区分"
+    ],
+    "usphone": "ˌdɪfəˈrenʃieɪt",
+    "ukphone": "ˌdɪfəˈrenʃieɪt"
+  },
+  {
+    "name": "derivative",
+    "trans": [
+      "n. 导数"
+    ],
+    "usphone": "dɪˈrɪvətɪv",
+    "ukphone": "dɪˈrɪvətɪv"
+  },
+  {
+    "name": "second derivative",
+    "trans": [
+      "二阶导数"
+    ],
+    "usphone": "ˈsekənd dɪˈrɪvətɪv",
+    "ukphone": "ˈsekənd dɪˈrɪvətɪv"
+  },
+  {
+    "name": "chain rule",
+    "trans": [
+      "链式法则"
+    ],
+    "usphone": "ˈtʃeɪn ˈruːl",
+    "ukphone": "ˈtʃeɪn ˈruːl"
+  },
+  {
+    "name": "product rule",
+    "trans": [
+      "乘积法则"
+    ],
+    "usphone": "ˈprɑːdʌkt ˈruːl",
+    "ukphone": "ˈprɒdʌkt ˈruːl"
+  },
+  {
+    "name": "quotient rule",
+    "trans": [
+      "商的求导法则"
+    ],
+    "usphone": "ˈkwoʊʃnt ˈruːl",
+    "ukphone": "ˈkwəʊʃənt ˈruːl"
+  },
+  {
+    "name": "implicit differentiation",
+    "trans": [
+      "隐函数求导"
+    ],
+    "usphone": "ɪmˈplɪsɪt ˌdɪfəˌrenʃiˈeɪʃn",
+    "ukphone": "ɪmˈplɪsɪt ˌdɪfəˌrenʃiˈeɪʃn"
+  },
+  {
+    "name": "rate of change",
+    "trans": [
+      "变化率"
+    ],
+    "usphone": "ˈreɪt əv ˈtʃeɪndʒ",
+    "ukphone": "ˈreɪt əv ˈtʃeɪndʒ"
+  },
+  {
+    "name": "stationary point",
+    "trans": [
+      "驻点"
+    ],
+    "usphone": "ˈsteɪʃəneri ˈpɔɪnt",
+    "ukphone": "ˈsteɪʃənri ˈpɔɪnt"
+  },
+  {
+    "name": "point of inflexion",
+    "trans": [
+      "拐点（美式 point of inflection）"
+    ],
+    "usphone": "ˈpɔɪnt əv ɪnˈflekʃn",
+    "ukphone": "ˈpɔɪnt əv ɪnˈflekʃn"
+  },
+  {
+    "name": "maximum",
+    "trans": [
+      "n. 最大值，极大值",
+      "adj. 最大的"
+    ],
+    "usphone": "ˈmæksɪməm",
+    "ukphone": "ˈmæksɪməm"
+  },
+  {
+    "name": "minimum",
+    "trans": [
+      "n. 最小值，极小值",
+      "adj. 最小的"
+    ],
+    "usphone": "ˈmɪnɪməm",
+    "ukphone": "ˈmɪnɪməm"
+  },
+  {
+    "name": "normal",
+    "trans": [
+      "n. 法线",
+      "adj. 正常的"
+    ],
+    "usphone": "ˈnɔːrml",
+    "ukphone": "ˈnɔːml"
+  },
+  {
+    "name": "increasing function",
+    "trans": [
+      "增函数"
+    ],
+    "usphone": "ɪnˈkriːsɪŋ ˈfʌŋkʃn",
+    "ukphone": "ɪnˈkriːsɪŋ ˈfʌŋkʃn"
+  },
+  {
+    "name": "optimisation",
+    "trans": [
+      "n. 最优化（美式 optimization）"
+    ],
+    "usphone": "ˌɑːptɪməˈzeɪʃn",
+    "ukphone": "ˌɒptɪmaɪˈzeɪʃn"
+  },
+  {
+    "name": "squeeze theorem",
+    "trans": [
+      "夹逼定理"
+    ],
+    "usphone": "ˈskwiːz ˈθiːərəm",
+    "ukphone": "ˈskwiːz ˈθɪərəm"
+  },
+  {
+    "name": "mean value theorem",
+    "trans": [
+      "中值定理"
+    ],
+    "usphone": "ˈmiːn ˈvæljuː ˈθiːərəm",
+    "ukphone": "ˈmiːn ˈvæljuː ˈθɪərəm"
+  },
+  {
+    "name": "integration",
+    "trans": [
+      "n. 积分；融合"
+    ],
+    "usphone": "ˌɪntɪˈɡreɪʃn",
+    "ukphone": "ˌɪntɪˈɡreɪʃn"
+  },
+  {
+    "name": "integrate",
+    "trans": [
+      "v. 求积分；使融合"
+    ],
+    "usphone": "ˈɪntɪɡreɪt",
+    "ukphone": "ˈɪntɪɡreɪt"
+  },
+  {
+    "name": "integral",
+    "trans": [
+      "n. 积分",
+      "adj. 必需的"
+    ],
+    "usphone": "ˈɪntɪɡrəl",
+    "ukphone": "ˈɪntɪɡrəl"
+  },
+  {
+    "name": "definite integral",
+    "trans": [
+      "定积分"
+    ],
+    "usphone": "ˈdefɪnət ˈɪntɪɡrəl",
+    "ukphone": "ˈdefɪnət ˈɪntɪɡrəl"
+  },
+  {
+    "name": "indefinite integral",
+    "trans": [
+      "不定积分"
+    ],
+    "usphone": "ɪnˈdefɪnət ˈɪntɪɡrəl",
+    "ukphone": "ɪnˈdefɪnət ˈɪntɪɡrəl"
+  },
+  {
+    "name": "constant of integration",
+    "trans": [
+      "积分常数"
+    ],
+    "usphone": "ˈkɑːnstənt əv ˌɪntɪˈɡreɪʃn",
+    "ukphone": "ˈkɒnstənt əv ˌɪntɪˈɡreɪʃn"
+  },
+  {
+    "name": "integration by parts",
+    "trans": [
+      "分部积分法"
+    ],
+    "usphone": "ˌɪntɪˈɡreɪʃn baɪ ˈpɑːrts",
+    "ukphone": "ˌɪntɪˈɡreɪʃn baɪ ˈpɑːts"
+  },
+  {
+    "name": "integration by substitution",
+    "trans": [
+      "换元积分法"
+    ],
+    "usphone": "ˌɪntɪˈɡreɪʃn baɪ ˌsʌbstɪˈtuːʃn",
+    "ukphone": "ˌɪntɪˈɡreɪʃn baɪ ˌsʌbstɪˈtjuːʃn"
+  },
+  {
+    "name": "volume of revolution",
+    "trans": [
+      "旋转体体积"
+    ],
+    "usphone": "ˈvɑːljuːm əv ˌrevəˈluːʃn",
+    "ukphone": "ˈvɒljuːm əv ˌrevəˈluːʃn"
+  },
+  {
+    "name": "trapezium rule",
+    "trans": [
+      "梯形法则（美式 trapezoidal rule）"
+    ],
+    "usphone": "trəˈpiːziəm ˈruːl",
+    "ukphone": "trəˈpiːziəm ˈruːl"
+  },
+  {
+    "name": "differential equation",
+    "trans": [
+      "微分方程"
+    ],
+    "usphone": "ˌdɪfəˈrenʃl ɪˈkweɪʒn",
+    "ukphone": "ˌdɪfəˈrenʃl ɪˈkweɪʒn"
+  },
+  {
+    "name": "separation of variables",
+    "trans": [
+      "分离变量法"
+    ],
+    "usphone": "ˌsepəˈreɪʃn əv ˈveriəblz",
+    "ukphone": "ˌsepəˈreɪʃn əv ˈveəriəblz"
+  },
+  {
+    "name": "general solution",
+    "trans": [
+      "通解"
+    ],
+    "usphone": "ˈdʒenrəl səˈluːʃn",
+    "ukphone": "ˈdʒenərəl səˈluːʃn"
+  },
+  {
+    "name": "particular solution",
+    "trans": [
+      "特解"
+    ],
+    "usphone": "pərˈtɪkjələr səˈluːʃn",
+    "ukphone": "pəˈtɪkjələ səˈluːʃn"
+  },
+  {
+    "name": "initial condition",
+    "trans": [
+      "初始条件"
+    ],
+    "usphone": "ɪˈnɪʃl kənˈdɪʃn",
+    "ukphone": "ɪˈnɪʃl kənˈdɪʃn"
+  },
+  {
+    "name": "parametric equation",
+    "trans": [
+      "参数方程"
+    ],
+    "usphone": "ˌpærəˈmetrɪk ɪˈkweɪʒn",
+    "ukphone": "ˌpærəˈmetrɪk ɪˈkweɪʒn"
+  },
+  {
+    "name": "polar coordinates",
+    "trans": [
+      "极坐标"
+    ],
+    "usphone": "ˈpoʊlər koʊˈɔːrdɪnəts",
+    "ukphone": "ˈpəʊlə kəʊˈɔːdɪnəts"
+  },
+  {
+    "name": "complex number",
+    "trans": [
+      "复数"
+    ],
+    "usphone": "ˈkɑːmpleks ˈnʌmbər",
+    "ukphone": "ˈkɒmpleks ˈnʌmbə"
+  },
+  {
+    "name": "imaginary number",
+    "trans": [
+      "虚数"
+    ],
+    "usphone": "ɪˈmædʒɪneri ˈnʌmbər",
+    "ukphone": "ɪˈmædʒɪnəri ˈnʌmbə"
+  },
+  {
+    "name": "real part",
+    "trans": [
+      "实部"
+    ],
+    "usphone": "ˈriːəl ˈpɑːrt",
+    "ukphone": "ˈriːəl ˈpɑːt"
+  },
+  {
+    "name": "imaginary part",
+    "trans": [
+      "虚部"
+    ],
+    "usphone": "ɪˈmædʒɪneri ˈpɑːrt",
+    "ukphone": "ɪˈmædʒɪnəri ˈpɑːt"
+  },
+  {
+    "name": "conjugate",
+    "trans": [
+      "n. 共轭，共轭复数"
+    ],
+    "usphone": "ˈkɑːndʒəɡət",
+    "ukphone": "ˈkɒndʒəɡət"
+  },
+  {
+    "name": "argument",
+    "trans": [
+      "n. （复数的）辐角；争论"
+    ],
+    "usphone": "ˈɑːrɡjʊmənt",
+    "ukphone": "ˈɑːɡjumənt"
+  },
+  {
+    "name": "Argand diagram",
+    "trans": [
+      "阿根图，复平面图"
+    ],
+    "usphone": "ˈɑːrɡænd ˈdaɪəɡræm",
+    "ukphone": "ˈɑːɡænd ˈdaɪəɡræm"
+  },
+  {
+    "name": "statistics",
+    "trans": [
+      "n. 统计学；统计数据"
+    ],
+    "usphone": "stəˈtɪstɪks",
+    "ukphone": "stəˈtɪstɪks"
+  },
+  {
+    "name": "frequency",
+    "trans": [
+      "n. 频数；频率"
+    ],
+    "usphone": "ˈfriːkwənsi",
+    "ukphone": "ˈfriːkwənsi"
+  },
+  {
+    "name": "cumulative frequency",
+    "trans": [
+      "累积频数"
+    ],
+    "usphone": "ˈkjuːmjəleɪtɪv ˈfriːkwənsi",
+    "ukphone": "ˈkjuːmjələtɪv ˈfriːkwənsi"
+  },
+  {
+    "name": "histogram",
+    "trans": [
+      "n. 直方图"
+    ],
+    "usphone": "ˈhɪstəɡræm",
+    "ukphone": "ˈhɪstəɡræm"
+  },
+  {
+    "name": "bar chart",
+    "trans": [
+      "条形图"
+    ],
+    "usphone": "ˈbɑːr ˈtʃɑːrt",
+    "ukphone": "ˈbɑː ˈtʃɑːt"
+  },
+  {
+    "name": "pie chart",
+    "trans": [
+      "饼图，扇形统计图"
+    ],
+    "usphone": "ˈpaɪ ˈtʃɑːrt",
+    "ukphone": "ˈpaɪ ˈtʃɑːt"
+  },
+  {
+    "name": "scatter diagram",
+    "trans": [
+      "散点图"
+    ],
+    "usphone": "ˈskætər ˈdaɪəɡræm",
+    "ukphone": "ˈskætə ˈdaɪəɡræm"
+  },
+  {
+    "name": "line of best fit",
+    "trans": [
+      "最佳拟合线"
+    ],
+    "usphone": "ˈlaɪn əv ˈbest ˈfɪt",
+    "ukphone": "ˈlaɪn əv ˈbest ˈfɪt"
+  },
+  {
+    "name": "stem-and-leaf diagram",
+    "trans": [
+      "茎叶图"
+    ],
+    "usphone": "ˌstemənˈliːf ˈdaɪəɡræm",
+    "ukphone": "ˌstemənˈliːf ˈdaɪəɡræm"
+  },
+  {
+    "name": "box-and-whisker plot",
+    "trans": [
+      "箱线图"
+    ],
+    "usphone": "ˌbɑːksənˈwɪskər ˈplɑːt",
+    "ukphone": "ˌbɒksənˈwɪskə ˈplɒt"
+  },
+  {
+    "name": "correlation",
+    "trans": [
+      "n. 相关，相关性"
+    ],
+    "usphone": "ˌkɔːrəˈleɪʃn",
+    "ukphone": "ˌkɒrəˈleɪʃn"
+  },
+  {
+    "name": "outlier",
+    "trans": [
+      "n. 离群值，异常值"
+    ],
+    "usphone": "ˈaʊtlaɪər",
+    "ukphone": "ˈaʊtlaɪə"
+  },
+  {
+    "name": "discrete data",
+    "trans": [
+      "离散数据"
+    ],
+    "usphone": "dɪˈskriːt ˈdeɪtə",
+    "ukphone": "dɪˈskriːt ˈdeɪtə"
+  },
+  {
+    "name": "class width",
+    "trans": [
+      "组距"
+    ],
+    "usphone": "ˈklæs ˈwɪdθ",
+    "ukphone": "ˈklɑːs ˈwɪdθ"
+  },
+  {
+    "name": "frequency density",
+    "trans": [
+      "频数密度"
+    ],
+    "usphone": "ˈfriːkwənsi ˈdensəti",
+    "ukphone": "ˈfriːkwənsi ˈdensəti"
+  },
+  {
+    "name": "sample",
+    "trans": [
+      "n. 样本"
+    ],
+    "usphone": "ˈsæmpl",
+    "ukphone": "ˈsɑːmpl"
+  },
+  {
+    "name": "population",
+    "trans": [
+      "n. 总体；人口"
+    ],
+    "usphone": "ˌpɑːpjuˈleɪʃn",
+    "ukphone": "ˌpɒpjuˈleɪʃn"
+  },
+  {
+    "name": "mean",
+    "trans": [
+      "n. 平均数",
+      "v. 意思是",
+      "adj. 刻薄的"
+    ],
+    "usphone": "miːn",
+    "ukphone": "miːn"
+  },
+  {
+    "name": "median",
+    "trans": [
+      "n. 中位数"
+    ],
+    "usphone": "ˈmiːdiən",
+    "ukphone": "ˈmiːdiən"
+  },
+  {
+    "name": "mode",
+    "trans": [
+      "n. 众数；方式"
+    ],
+    "usphone": "moʊd",
+    "ukphone": "məʊd"
+  },
+  {
+    "name": "quartile",
+    "trans": [
+      "n. 四分位数"
+    ],
+    "usphone": "ˈkwɔːrtaɪl",
+    "ukphone": "ˈkwɔːtaɪl"
+  },
+  {
+    "name": "interquartile range",
+    "trans": [
+      "四分位距"
+    ],
+    "usphone": "ˌɪntərˈkwɔːrtaɪl ˈreɪndʒ",
+    "ukphone": "ˌɪntəˈkwɔːtaɪl ˈreɪndʒ"
+  },
+  {
+    "name": "percentile",
+    "trans": [
+      "n. 百分位数"
+    ],
+    "usphone": "pərˈsentaɪl",
+    "ukphone": "pəˈsentaɪl"
+  },
+  {
+    "name": "standard deviation",
+    "trans": [
+      "标准差"
+    ],
+    "usphone": "ˈstændərd ˌdiːviˈeɪʃn",
+    "ukphone": "ˈstændəd ˌdiːviˈeɪʃn"
+  },
+  {
+    "name": "variance",
+    "trans": [
+      "n. 方差（标准差的平方）"
+    ],
+    "usphone": "ˈveriəns",
+    "ukphone": "ˈveəriəns"
+  },
+  {
+    "name": "permutation",
+    "trans": [
+      "n. 排列"
+    ],
+    "usphone": "ˌpɜːrmjuˈteɪʃn",
+    "ukphone": "ˌpɜːmjuˈteɪʃn"
+  },
+  {
+    "name": "combination",
+    "trans": [
+      "n. 组合"
+    ],
+    "usphone": "ˌkɑːmbɪˈneɪʃn",
+    "ukphone": "ˌkɒmbɪˈneɪʃn"
+  },
+  {
+    "name": "probability",
+    "trans": [
+      "n. 概率（0 到 1 之间的数）"
+    ],
+    "usphone": "ˌprɑːbəˈbɪləti",
+    "ukphone": "ˌprɒbəˈbɪləti"
+  },
+  {
+    "name": "outcome",
+    "trans": [
+      "n. （试验的）结果"
+    ],
+    "usphone": "ˈaʊtkʌm",
+    "ukphone": "ˈaʊtkʌm"
+  },
+  {
+    "name": "event",
+    "trans": [
+      "n. 事件（试验中可能出现的结果）"
+    ],
+    "usphone": "ɪˈvent",
+    "ukphone": "ɪˈvent"
+  },
+  {
+    "name": "sample space",
+    "trans": [
+      "样本空间"
+    ],
+    "usphone": "ˈsæmpl ˈspeɪs",
+    "ukphone": "ˈsɑːmpl ˈspeɪs"
+  },
+  {
+    "name": "tree diagram",
+    "trans": [
+      "树状图"
+    ],
+    "usphone": "ˈtriː ˈdaɪəɡræm",
+    "ukphone": "ˈtriː ˈdaɪəɡræm"
+  },
+  {
+    "name": "independent events",
+    "trans": [
+      "独立事件"
+    ],
+    "usphone": "ˌɪndɪˈpendənt ɪˈvents",
+    "ukphone": "ˌɪndɪˈpendənt ɪˈvents"
+  },
+  {
+    "name": "mutually exclusive",
+    "trans": [
+      "互斥的，不能同时发生的"
+    ],
+    "usphone": "ˈmjuːtʃuəli ɪkˈskluːsɪv",
+    "ukphone": "ˈmjuːtʃuəli ɪkˈskluːsɪv"
+  },
+  {
+    "name": "conditional probability",
+    "trans": [
+      "条件概率"
+    ],
+    "usphone": "kənˈdɪʃənl ˌprɑːbəˈbɪləti",
+    "ukphone": "kənˈdɪʃənl ˌprɒbəˈbɪləti"
+  },
+  {
+    "name": "random variable",
+    "trans": [
+      "随机变量"
+    ],
+    "usphone": "ˈrændəm ˈveriəbl",
+    "ukphone": "ˈrændəm ˈveəriəbl"
+  },
+  {
+    "name": "expected value",
+    "trans": [
+      "期望值，数学期望"
+    ],
+    "usphone": "ɪkˈspektɪd ˈvæljuː",
+    "ukphone": "ɪkˈspektɪd ˈvæljuː"
+  },
+  {
+    "name": "probability distribution",
+    "trans": [
+      "概率分布"
+    ],
+    "usphone": "ˌprɑːbəˈbɪləti ˌdɪstrɪˈbjuːʃn",
+    "ukphone": "ˌprɒbəˈbɪləti ˌdɪstrɪˈbjuːʃn"
+  },
+  {
+    "name": "binomial distribution",
+    "trans": [
+      "二项分布"
+    ],
+    "usphone": "baɪˈnoʊmiəl ˌdɪstrɪˈbjuːʃn",
+    "ukphone": "baɪˈnəʊmiəl ˌdɪstrɪˈbjuːʃn"
+  },
+  {
+    "name": "geometric distribution",
+    "trans": [
+      "几何分布"
+    ],
+    "usphone": "ˌdʒiːəˈmetrɪk ˌdɪstrɪˈbjuːʃn",
+    "ukphone": "ˌdʒiːəˈmetrɪk ˌdɪstrɪˈbjuːʃn"
+  },
+  {
+    "name": "Poisson distribution",
+    "trans": [
+      "泊松分布"
+    ],
+    "usphone": "pwɑːˈsoʊn ˌdɪstrɪˈbjuːʃn",
+    "ukphone": "ˈpwæsɒn ˌdɪstrɪˈbjuːʃn"
+  },
+  {
+    "name": "normal distribution",
+    "trans": [
+      "正态分布"
+    ],
+    "usphone": "ˈnɔːrml ˌdɪstrɪˈbjuːʃn",
+    "ukphone": "ˈnɔːml ˌdɪstrɪˈbjuːʃn"
+  },
+  {
+    "name": "probability density function",
+    "trans": [
+      "概率密度函数"
+    ],
+    "usphone": "ˌprɑːbəˈbɪləti ˈdensəti ˈfʌŋkʃn",
+    "ukphone": "ˌprɒbəˈbɪləti ˈdensəti ˈfʌŋkʃn"
+  },
+  {
+    "name": "central limit theorem",
+    "trans": [
+      "中心极限定理"
+    ],
+    "usphone": "ˈsentrəl ˈlɪmɪt ˈθiːərəm",
+    "ukphone": "ˈsentrəl ˈlɪmɪt ˈθɪərəm"
+  },
+  {
+    "name": "hypothesis test",
+    "trans": [
+      "假设检验"
+    ],
+    "usphone": "haɪˈpɑːθəsɪs ˈtest",
+    "ukphone": "haɪˈpɒθəsɪs ˈtest"
+  },
+  {
+    "name": "null hypothesis",
+    "trans": [
+      "零假设，原假设"
+    ],
+    "usphone": "ˈnʌl haɪˈpɑːθəsɪs",
+    "ukphone": "ˈnʌl haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "alternative hypothesis",
+    "trans": [
+      "备择假设"
+    ],
+    "usphone": "ɔːlˈtɜːrnətɪv haɪˈpɑːθəsɪs",
+    "ukphone": "ɔːlˈtɜːnətɪv haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "significance level",
+    "trans": [
+      "显著性水平"
+    ],
+    "usphone": "sɪɡˈnɪfɪkəns ˈlevl",
+    "ukphone": "sɪɡˈnɪfɪkəns ˈlevl"
+  },
+  {
+    "name": "critical region",
+    "trans": [
+      "拒绝域，临界区域"
+    ],
+    "usphone": "ˈkrɪtɪkl ˈriːdʒən",
+    "ukphone": "ˈkrɪtɪkl ˈriːdʒən"
+  },
+  {
+    "name": "confidence interval",
+    "trans": [
+      "置信区间"
+    ],
+    "usphone": "ˈkɑːnfɪdəns ˈɪntərvl",
+    "ukphone": "ˈkɒnfɪdəns ˈɪntəvl"
+  },
+  {
+    "name": "unbiased estimate",
+    "trans": [
+      "无偏估计值"
+    ],
+    "usphone": "ʌnˈbaɪəst ˈestɪmət",
+    "ukphone": "ʌnˈbaɪəst ˈestɪmət"
+  }
+]

@@ -2954,7 +2954,17 @@
   },
   "bar chart": {
     "en": "The bar chart shows monthly sales for each region.",
-    "zh": "这张柱状图显示了各地区的月度销售额。"
+    "zh": "这张柱状图显示了各地区的月度销售额。",
+    "other": [
+      {
+        "for": [
+          "条形图"
+        ],
+        "en": "The bar chart compares the sales of five shops.",
+        "zh": "这张条形图比较了五家店的销量。",
+        "none": "直观短语"
+      }
+    ]
   },
   "bar graph": {
     "en": "The bar graph shows changes in student numbers since 2010.",
@@ -25368,7 +25378,17 @@
   },
   "mutually exclusive": {
     "en": "Economic growth and green policies are not mutually exclusive.",
-    "zh": "经济增长与环保政策并不是相互排斥的。"
+    "zh": "经济增长与环保政策并不是相互排斥的。",
+    "other": [
+      {
+        "for": [
+          "互斥的，不能同时发生的"
+        ],
+        "en": "A win and a loss are mutually exclusive.",
+        "zh": "赢和输是互斥的。",
+        "none": "直观短语"
+      }
+    ]
   },
   "nail down": {
     "en": "We still need to nail down the date of the meeting.",
@@ -28661,7 +28681,17 @@
   },
   "pie chart": {
     "en": "The pie chart shows how the budget is divided among departments.",
-    "zh": "这张饼图显示了预算在各部门间的分配情况。"
+    "zh": "这张饼图显示了预算在各部门间的分配情况。",
+    "other": [
+      {
+        "for": [
+          "饼图，扇形统计图"
+        ],
+        "en": "The pie chart shows how students get to school.",
+        "zh": "这张饼图显示学生怎么上学。",
+        "none": "直观短语"
+      }
+    ]
   },
   "pie in the sky": {
     "en": "His plan to get rich overnight is just pie in the sky.",
@@ -40294,7 +40324,17 @@
   },
   "turning point": {
     "en": "Winning that contract was a turning point for our company.",
-    "zh": "赢得那份合同是我们公司的一个转折点。"
+    "zh": "赢得那份合同是我们公司的一个转折点。",
+    "other": [
+      {
+        "for": [
+          "转折点，（曲线的）极值点"
+        ],
+        "en": "Find the turning point of the curve.",
+        "zh": "求这条曲线的极值点。",
+        "none": "直观短语"
+      }
+    ]
   },
   "tutorial paper": {
     "en": "She spent the weekend writing a tutorial paper on modern poetry.",
@@ -74780,7 +74820,17 @@
   },
   "expected value": {
     "en": "The expected value of one fair die roll is 3.5.",
-    "zh": "掷一次均匀骰子的期望值是3.5。"
+    "zh": "掷一次均匀骰子的期望值是3.5。",
+    "other": [
+      {
+        "for": [
+          "期望值，数学期望"
+        ],
+        "en": "The expected value of the game is zero.",
+        "zh": "这个游戏的期望值是零。",
+        "none": "直观短语"
+      }
+    ]
   },
   "computational geometry": {
     "en": "Robot navigation often uses techniques from computational geometry.",
@@ -75060,11 +75110,31 @@
   },
   "lower bound": {
     "en": "The lower bound returns the first position not below target.",
-    "zh": "下界查找返回首个不小于目标值的位置。"
+    "zh": "下界查找返回首个不小于目标值的位置。",
+    "other": [
+      {
+        "for": [
+          "下界，下限"
+        ],
+        "en": "Find the lower bound of the mass.",
+        "zh": "求这个质量的下界。",
+        "none": "直观短语"
+      }
+    ]
   },
   "upper bound": {
     "en": "Here, upper bound finds the first value greater than five.",
-    "zh": "这里的上界查找会找到首个大于五的值。"
+    "zh": "这里的上界查找会找到首个大于五的值。",
+    "other": [
+      {
+        "for": [
+          "上界，上限"
+        ],
+        "en": "Find the upper bound of the length.",
+        "zh": "求这个长度的上界。",
+        "none": "直观短语"
+      }
+    ]
   },
   "sentinel value": {
     "en": "Adding a sentinel value simplifies the boundary checks.",
@@ -78554,7 +78624,17 @@
   },
   "product rule": {
     "en": "The product rule handles the derivative of two multiplied functions.",
-    "zh": "乘积法则用于求两个相乘函数的导数。"
+    "zh": "乘积法则用于求两个相乘函数的导数。",
+    "other": [
+      {
+        "for": [
+          "乘积法则"
+        ],
+        "en": "Use the product rule to differentiate xy.",
+        "zh": "用乘积法则对 xy 求导。",
+        "none": "直观短语"
+      }
+    ]
   },
   "integration by parts": {
     "en": "Use integration by parts to evaluate x times e^x.",
@@ -78630,7 +78710,17 @@
   },
   "implicit differentiation": {
     "en": "Use implicit differentiation to find the slope of a circle.",
-    "zh": "用隐函数求导法求圆的切线斜率。"
+    "zh": "用隐函数求导法求圆的切线斜率。",
+    "other": [
+      {
+        "for": [
+          "隐函数求导"
+        ],
+        "en": "Find dy/dx by implicit differentiation.",
+        "zh": "用隐函数求导求出 dy/dx。",
+        "none": "直观短语"
+      }
+    ]
   },
   "local maximum": {
     "en": "The curve reaches a local maximum where its slope changes downward.",
@@ -103871,7 +103961,17 @@
   },
   "right angle": {
     "en": "The two walls meet at a right angle in the corner.",
-    "zh": "两面墙在角落处成直角相交。"
+    "zh": "两面墙在角落处成直角相交。",
+    "other": [
+      {
+        "for": [
+          "直角"
+        ],
+        "en": "The two walls meet at a right angle.",
+        "zh": "这两面墙成直角。",
+        "none": "直观短语"
+      }
+    ]
   },
   "zip fastener": {
     "en": "The zip fastener on my jacket is stuck again.",
@@ -123657,5 +123757,482 @@
   "digital economy": {
     "en": "The digital economy has created many new jobs.",
     "zh": "数字经济创造了许多新的就业岗位。"
+  },
+  "natural number": {
+    "en": "One is the smallest natural number in this course.",
+    "zh": "在这门课里，一是最小的自然数。"
+  },
+  "rational number": {
+    "en": "Every rational number can be written as a fraction.",
+    "zh": "每个有理数都能写成分数。"
+  },
+  "irrational number": {
+    "en": "The square root of two is an irrational number.",
+    "zh": "二的平方根是无理数。"
+  },
+  "real number": {
+    "en": "The square of a real number is never negative.",
+    "zh": "实数的平方不会是负数。"
+  },
+  "prime number": {
+    "en": "Seven is a prime number.",
+    "zh": "七是质数。"
+  },
+  "square number": {
+    "en": "Nine is a square number.",
+    "zh": "九是平方数。"
+  },
+  "cube number": {
+    "en": "Eight is a cube number.",
+    "zh": "八是立方数。"
+  },
+  "highest common factor": {
+    "en": "The highest common factor of 12 and 18 is 6.",
+    "zh": "12 和 18 的最大公因数是 6。"
+  },
+  "lowest common multiple": {
+    "en": "The lowest common multiple of 4 and 6 is 12.",
+    "zh": "4 和 6 的最小公倍数是 12。"
+  },
+  "cube root": {
+    "en": "The cube root of 27 is 3.",
+    "zh": "27 的立方根是 3。"
+  },
+  "universal set": {
+    "en": "Draw a rectangle for the universal set.",
+    "zh": "画一个长方形表示全集。"
+  },
+  "empty set": {
+    "en": "The empty set has no members.",
+    "zh": "空集里没有元素。"
+  },
+  "Venn diagram": {
+    "en": "Use a Venn diagram to show the two sets.",
+    "zh": "用维恩图表示这两个集合。"
+  },
+  "improper fraction": {
+    "en": "Change the mixed number to an improper fraction.",
+    "zh": "把带分数化成假分数。"
+  },
+  "mixed number": {
+    "en": "Write your answer as a mixed number.",
+    "zh": "把答案写成带分数。"
+  },
+  "decimal place": {
+    "en": "Give your answer to two decimal places.",
+    "zh": "答案保留两位小数。",
+    "form": "decimal places"
+  },
+  "recurring decimal": {
+    "en": "One third is a recurring decimal.",
+    "zh": "三分之一是循环小数。"
+  },
+  "significant figure": {
+    "en": "Give your answer to three significant figures.",
+    "zh": "答案保留三位有效数字。",
+    "form": "significant figures"
+  },
+  "standard form": {
+    "en": "Write this large number in standard form.",
+    "zh": "把这个很大的数写成科学记数法。"
+  },
+  "direct proportion": {
+    "en": "The two quantities are in direct proportion.",
+    "zh": "这两个量成正比。"
+  },
+  "inverse proportion": {
+    "en": "Speed and time are in inverse proportion.",
+    "zh": "速度和时间成反比。"
+  },
+  "simple interest": {
+    "en": "The bank pays simple interest on this account.",
+    "zh": "银行对这个账户按单利付息。"
+  },
+  "compound interest": {
+    "en": "With compound interest, the money grows faster.",
+    "zh": "按复利计算，钱增长得更快。"
+  },
+  "order of operations": {
+    "en": "Follow the order of operations and do the brackets first.",
+    "zh": "按运算顺序，先算括号里的。"
+  },
+  "like terms": {
+    "en": "Collect the like terms to simplify it.",
+    "zh": "合并同类项来化简。"
+  },
+  "factor theorem": {
+    "en": "Use the factor theorem to find one root.",
+    "zh": "用因式定理求出一个根。"
+  },
+  "remainder theorem": {
+    "en": "The remainder theorem saves you from long division.",
+    "zh": "用余数定理就不必做长除法了。"
+  },
+  "partial fractions": {
+    "en": "Write the expression in partial fractions.",
+    "zh": "把这个式子写成部分分式。"
+  },
+  "completing the square": {
+    "en": "You can find the vertex by completing the square.",
+    "zh": "用配方法可以求出顶点。"
+  },
+  "rationalise the denominator": {
+    "en": "Multiply by the root to rationalise the denominator.",
+    "zh": "乘以这个根式，使分母有理化。"
+  },
+  "linear equation": {
+    "en": "A linear equation has only one solution here.",
+    "zh": "这里的一次方程只有一个解。"
+  },
+  "quadratic equation": {
+    "en": "This quadratic equation has two roots.",
+    "zh": "这个二次方程有两个根。"
+  },
+  "quadratic formula": {
+    "en": "Use the quadratic formula if you cannot factorise.",
+    "zh": "不能因式分解时，就用求根公式。"
+  },
+  "simultaneous equations": {
+    "en": "Solve the simultaneous equations.",
+    "zh": "解这个方程组。"
+  },
+  "repeated root": {
+    "en": "The equation has a repeated root at x = 3.",
+    "zh": "这个方程在 x = 3 处有重根。"
+  },
+  "number line": {
+    "en": "Mark the points on a number line.",
+    "zh": "在数轴上标出这些点。"
+  },
+  "subject of a formula": {
+    "en": "Make x the subject of the formula.",
+    "zh": "把公式变形，用其他量表示 x。",
+    "form": "subject of the formula"
+  },
+  "proof by contradiction": {
+    "en": "We use proof by contradiction here.",
+    "zh": "这里我们用反证法。"
+  },
+  "inverse function": {
+    "en": "Find the inverse function of f.",
+    "zh": "求 f 的反函数。"
+  },
+  "composite function": {
+    "en": "Write down the composite function fg(x).",
+    "zh": "写出复合函数 fg(x)。"
+  },
+  "one-one function": {
+    "en": "Only a one-one function has an inverse.",
+    "zh": "只有一一对应的函数才有反函数。"
+  },
+  "piecewise function": {
+    "en": "The tax rule is a piecewise function.",
+    "zh": "这个计税规则是一个分段函数。"
+  },
+  "axis of symmetry": {
+    "en": "The parabola has one axis of symmetry.",
+    "zh": "抛物线有一条对称轴。"
+  },
+  "even function": {
+    "en": "The graph of an even function is symmetric about the y-axis.",
+    "zh": "偶函数的图像关于 y 轴对称。"
+  },
+  "odd function": {
+    "en": "The sine function is an odd function.",
+    "zh": "正弦函数是奇函数。"
+  },
+  "line segment": {
+    "en": "Find the length of the line segment AB.",
+    "zh": "求线段 AB 的长度。"
+  },
+  "perpendicular bisector": {
+    "en": "Draw the perpendicular bisector of AB.",
+    "zh": "画出 AB 的垂直平分线。"
+  },
+  "natural logarithm": {
+    "en": "The natural logarithm of e is 1.",
+    "zh": "e 的自然对数是 1。"
+  },
+  "arithmetic progression": {
+    "en": "The first term of the arithmetic progression is 5.",
+    "zh": "这个等差数列的首项是 5。"
+  },
+  "geometric progression": {
+    "en": "Each term in the geometric progression doubles.",
+    "zh": "这个等比数列每一项都翻倍。"
+  },
+  "common difference": {
+    "en": "The common difference of the sequence is 4.",
+    "zh": "这个数列的公差是 4。"
+  },
+  "common ratio": {
+    "en": "The common ratio must be less than 1.",
+    "zh": "公比必须小于 1。"
+  },
+  "nth term": {
+    "en": "Find the nth term of the sequence.",
+    "zh": "求这个数列的通项。"
+  },
+  "sum to infinity": {
+    "en": "The sum to infinity of this series is 10.",
+    "zh": "这个级数的无穷项之和是 10。"
+  },
+  "binomial expansion": {
+    "en": "Find the first three terms of the binomial expansion.",
+    "zh": "求二项式展开的前三项。"
+  },
+  "mathematical induction": {
+    "en": "Prove the result by mathematical induction.",
+    "zh": "用数学归纳法证明这个结论。"
+  },
+  "acute angle": {
+    "en": "An acute angle is less than 90 degrees.",
+    "zh": "锐角小于 90 度。"
+  },
+  "obtuse angle": {
+    "en": "An obtuse angle is between 90 and 180 degrees.",
+    "zh": "钝角在 90 度和 180 度之间。"
+  },
+  "reflex angle": {
+    "en": "A reflex angle is greater than 180 degrees.",
+    "zh": "优角大于 180 度。"
+  },
+  "interior angle": {
+    "en": "Each interior angle of a square is 90 degrees.",
+    "zh": "正方形的每个内角都是 90 度。"
+  },
+  "exterior angle": {
+    "en": "The exterior angles of a polygon add up to 360 degrees.",
+    "zh": "多边形的外角和是 360 度。",
+    "form": "exterior angles"
+  },
+  "corresponding angles": {
+    "en": "Corresponding angles between parallel lines are equal.",
+    "zh": "两直线平行，同位角相等。"
+  },
+  "alternate angles": {
+    "en": "Alternate angles between parallel lines are equal.",
+    "zh": "两直线平行，内错角相等。"
+  },
+  "equilateral triangle": {
+    "en": "All sides of an equilateral triangle are equal.",
+    "zh": "等边三角形的三条边都相等。"
+  },
+  "isosceles triangle": {
+    "en": "An isosceles triangle has two equal sides.",
+    "zh": "等腰三角形有两条边相等。"
+  },
+  "scalene triangle": {
+    "en": "A scalene triangle has no equal sides.",
+    "zh": "不等边三角形没有相等的边。"
+  },
+  "right-angled triangle": {
+    "en": "Draw a right-angled triangle.",
+    "zh": "画一个直角三角形。"
+  },
+  "cyclic quadrilateral": {
+    "en": "Opposite angles of a cyclic quadrilateral add up to 180 degrees.",
+    "zh": "圆内接四边形的对角之和是 180 度。"
+  },
+  "circle theorem": {
+    "en": "Which circle theorem did you use?",
+    "zh": "你用了哪条圆的定理？"
+  },
+  "surface area": {
+    "en": "Find the total surface area of the cube.",
+    "zh": "求这个立方体的总表面积。"
+  },
+  "Pythagoras' theorem": {
+    "en": "Use Pythagoras' theorem to find the third side.",
+    "zh": "用勾股定理求第三条边。"
+  },
+  "sine rule": {
+    "en": "Use the sine rule to find the angle.",
+    "zh": "用正弦定理求这个角。"
+  },
+  "cosine rule": {
+    "en": "Use the cosine rule when you know all three sides.",
+    "zh": "已知三边时，用余弦定理。"
+  },
+  "angle of elevation": {
+    "en": "The angle of elevation of the tower is 35 degrees.",
+    "zh": "塔的仰角是 35 度。"
+  },
+  "angle of depression": {
+    "en": "Find the angle of depression of the boat.",
+    "zh": "求看这条船时的俯角。"
+  },
+  "double angle formula": {
+    "en": "Use the double angle formula to simplify it.",
+    "zh": "用二倍角公式化简。"
+  },
+  "principal value": {
+    "en": "The calculator gives the principal value.",
+    "zh": "计算器给出的是主值。"
+  },
+  "scale factor": {
+    "en": "The scale factor of the enlargement is 3.",
+    "zh": "这个放大的比例因子是 3。"
+  },
+  "position vector": {
+    "en": "Write down the position vector of A.",
+    "zh": "写出 A 点的位置向量。"
+  },
+  "unit vector": {
+    "en": "A unit vector has a length of one.",
+    "zh": "单位向量的长度是一。"
+  },
+  "scalar product": {
+    "en": "If the scalar product is zero, the vectors are perpendicular.",
+    "zh": "数量积为零时，两个向量垂直。"
+  },
+  "skew lines": {
+    "en": "Skew lines never meet and are not parallel.",
+    "zh": "异面直线既不相交也不平行。"
+  },
+  "second derivative": {
+    "en": "Use the second derivative to test the point.",
+    "zh": "用二阶导数检验这个点。"
+  },
+  "quotient rule": {
+    "en": "Use the quotient rule for this fraction.",
+    "zh": "对这个分式用商的求导法则。"
+  },
+  "rate of change": {
+    "en": "The derivative is the rate of change of the function.",
+    "zh": "导数就是函数的变化率。"
+  },
+  "stationary point": {
+    "en": "At a stationary point, the gradient is zero.",
+    "zh": "驻点处的斜率为零。"
+  },
+  "point of inflexion": {
+    "en": "The curve changes its bend at a point of inflexion.",
+    "zh": "曲线在拐点处改变弯曲方向。"
+  },
+  "increasing function": {
+    "en": "Show that f is an increasing function.",
+    "zh": "证明 f 是增函数。"
+  },
+  "squeeze theorem": {
+    "en": "Use the squeeze theorem to find the limit.",
+    "zh": "用夹逼定理求这个极限。"
+  },
+  "mean value theorem": {
+    "en": "The mean value theorem needs a smooth curve.",
+    "zh": "中值定理要求曲线是光滑的。"
+  },
+  "indefinite integral": {
+    "en": "Add a constant to every indefinite integral.",
+    "zh": "每个不定积分都要加上一个常数。"
+  },
+  "constant of integration": {
+    "en": "Don't forget the constant of integration.",
+    "zh": "别忘了积分常数。"
+  },
+  "integration by substitution": {
+    "en": "Try integration by substitution first.",
+    "zh": "先试试换元积分法。"
+  },
+  "volume of revolution": {
+    "en": "Find the volume of revolution about the x-axis.",
+    "zh": "求绕 x 轴旋转所得的旋转体体积。"
+  },
+  "trapezium rule": {
+    "en": "Use the trapezium rule to estimate the area.",
+    "zh": "用梯形法则估算这个面积。"
+  },
+  "separation of variables": {
+    "en": "We solved it by separation of variables.",
+    "zh": "我们用分离变量法解出来了。"
+  },
+  "general solution": {
+    "en": "Find the general solution of the equation.",
+    "zh": "求这个方程的通解。"
+  },
+  "particular solution": {
+    "en": "Use the starting value to find the particular solution.",
+    "zh": "用初始值求出特解。"
+  },
+  "initial condition": {
+    "en": "The initial condition is y = 1 when x = 0.",
+    "zh": "初始条件是 x = 0 时 y = 1。"
+  },
+  "parametric equation": {
+    "en": "Write the curve as two parametric equations.",
+    "zh": "把这条曲线写成两个参数方程。",
+    "form": "parametric equations"
+  },
+  "imaginary number": {
+    "en": "The square of an imaginary number is negative.",
+    "zh": "虚数的平方是负数。"
+  },
+  "real part": {
+    "en": "The real part of 3 + 2i is 3.",
+    "zh": "3 + 2i 的实部是 3。"
+  },
+  "imaginary part": {
+    "en": "The imaginary part of 3 + 2i is 2.",
+    "zh": "3 + 2i 的虚部是 2。"
+  },
+  "Argand diagram": {
+    "en": "Show the two roots on an Argand diagram.",
+    "zh": "在复平面图上标出这两个根。"
+  },
+  "cumulative frequency": {
+    "en": "Draw a cumulative frequency graph.",
+    "zh": "画出累积频数图。"
+  },
+  "scatter diagram": {
+    "en": "Plot the results on a scatter diagram.",
+    "zh": "把结果画成散点图。"
+  },
+  "line of best fit": {
+    "en": "Draw a line of best fit through the points.",
+    "zh": "画一条穿过这些点的最佳拟合线。"
+  },
+  "stem-and-leaf diagram": {
+    "en": "Show the ages on a stem-and-leaf diagram.",
+    "zh": "用茎叶图表示这些年龄。"
+  },
+  "box-and-whisker plot": {
+    "en": "A box-and-whisker plot shows the median clearly.",
+    "zh": "箱线图能清楚地显示中位数。"
+  },
+  "discrete data": {
+    "en": "The number of students is discrete data.",
+    "zh": "学生人数是离散数据。"
+  },
+  "class width": {
+    "en": "Divide the frequency by the class width.",
+    "zh": "用频数除以组距。"
+  },
+  "frequency density": {
+    "en": "The height of each bar is the frequency density.",
+    "zh": "每个矩形的高就是频数密度。"
+  },
+  "tree diagram": {
+    "en": "Draw a tree diagram for the two throws.",
+    "zh": "画出两次投掷的树状图。"
+  },
+  "independent events": {
+    "en": "Two coin tosses are independent events.",
+    "zh": "抛两次硬币是独立事件。"
+  },
+  "geometric distribution": {
+    "en": "Use the geometric distribution for the first success.",
+    "zh": "第一次成功的问题用几何分布。"
+  },
+  "probability density function": {
+    "en": "The area under a probability density function is 1.",
+    "zh": "概率密度函数下方的面积是 1。"
+  },
+  "critical region": {
+    "en": "The result lies in the critical region.",
+    "zh": "结果落在拒绝域里。"
+  },
+  "unbiased estimate": {
+    "en": "Find an unbiased estimate of the variance.",
+    "zh": "求方差的无偏估计值。"
   }
 }

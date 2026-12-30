@@ -895,6 +895,11 @@ export const dictionaryTabs: DictionaryTab[] = [
         ],
       },
       {
+        name: '国际课程',
+        accepts: hasTag('国际课程'),
+        items: ['intl-mathematics'],
+      },
+      {
         name: '商务 · 托业',
         accepts: hasTag('BEC', 'TOEIC'),
         items: ['bec3', 'bec2', 'bec-preliminary', 'bec-vantage', 'bec-higher', 'TOEIC', 'toeic-3500'],

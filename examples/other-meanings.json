@@ -5924,6 +5924,19 @@
           "表面积"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 面积；地区"
+      ],
+      "en": "Find the area of the triangle.",
+      "zh": "求这个三角形的面积。",
+      "c": [
+        [
+          "surface area",
+          "表面积"
+        ]
+      ]
     }
   ],
   "argument": [
@@ -6008,6 +6021,14 @@
       ],
       "k": "diff",
       "m": "argument是实参，parameter是形参"
+    },
+    {
+      "for": [
+        "n. （复数的）辐角；争论"
+      ],
+      "en": "Find the argument of the complex number.",
+      "zh": "求这个复数的辐角。",
+      "none": "沿用默认的不合适"
     }
   ],
   "arm": [
@@ -9598,6 +9619,19 @@
           "……的底部"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. （幂、对数的）底数；底边"
+      ],
+      "en": "Change the base of the logarithm to 10.",
+      "zh": "把这个对数的底数换成 10。",
+      "c": [
+        [
+          "change of base",
+          "换底"
+        ]
+      ]
     }
   ],
   "baseline": [
@@ -10136,6 +10170,19 @@
         [
           "a worn bearing",
           "磨损的轴承"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 方位角；轴承"
+      ],
+      "en": "The bearing of B from A is 120 degrees.",
+      "zh": "从 A 看 B 的方位角是 120 度。",
+      "c": [
+        [
+          "a three-figure bearing",
+          "三位数方位角"
         ]
       ]
     }
@@ -17020,6 +17067,14 @@
       ],
       "k": "diff",
       "m": "capacity 指最多能装多少，volume 指体积"
+    },
+    {
+      "for": [
+        "n. 容积，容量"
+      ],
+      "en": "The capacity of the tank is 50 litres.",
+      "zh": "这个水箱的容积是 50 升。",
+      "none": "沿用默认的不合适"
     }
   ],
   "capital": [
@@ -20668,6 +20723,14 @@
         "与…和谐一致；符合"
       ],
       "none": "原释义异常或与词条不匹配"
+    },
+    {
+      "for": [
+        "n. 弦（圆上两点的连线）"
+      ],
+      "en": "The longest chord of a circle is its diameter.",
+      "zh": "圆中最长的弦是直径。",
+      "none": "沿用默认的不合适"
     }
   ],
   "choreography": [
@@ -26783,6 +26846,19 @@
       ],
       "k": "diff",
       "m": "constant 定义后不可改，variable 可变。"
+    },
+    {
+      "for": [
+        "n. 常数 adj. 不变的"
+      ],
+      "en": "Add a constant to each side.",
+      "zh": "在两边各加上一个常数。",
+      "c": [
+        [
+          "a constant term",
+          "常数项"
+        ]
+      ]
     }
   ],
   "constituent": [
@@ -28292,6 +28368,20 @@
       ],
       "k": "use",
       "m": "名词表“坐标”时常用复数 coordinates。"
+    },
+    {
+      "for": [
+        "n. 坐标"
+      ],
+      "en": "Write down the coordinates of the point.",
+      "zh": "写出这个点的坐标。",
+      "form": "coordinates",
+      "c": [
+        [
+          "polar coordinates",
+          "极坐标"
+        ]
+      ]
     }
   ],
   "copy": [
@@ -40717,6 +40807,15 @@
       ],
       "k": "diff",
       "m": "图论中edge是边，node/vertex是节点"
+    },
+    {
+      "for": [
+        "n. 棱；边缘"
+      ],
+      "en": "A cube has twelve edges.",
+      "zh": "立方体有十二条棱。",
+      "form": "edges",
+      "none": "沿用默认的不合适"
     }
   ],
   "editor": [
@@ -41094,6 +41193,20 @@
         [
           "a key element",
           "关键要素"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. （集合的）元素"
+      ],
+      "en": "This set has five elements.",
+      "zh": "这个集合有五个元素。",
+      "form": "elements",
+      "c": [
+        [
+          "an element of a set",
+          "集合的元素"
         ]
       ]
     }
@@ -44280,6 +44393,19 @@
           "放大窗口"
         ]
       ]
+    },
+    {
+      "for": [
+        "v. 展开；扩大"
+      ],
+      "en": "Expand the brackets and simplify.",
+      "zh": "去掉括号并化简。",
+      "c": [
+        [
+          "expand the brackets",
+          "去括号"
+        ]
+      ]
     }
   ],
   "expanding": [
@@ -44843,6 +44969,19 @@
         [
           "regular expression",
           "正则表达式"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 式子，表达式；表情"
+      ],
+      "en": "Simplify this expression.",
+      "zh": "化简这个式子。",
+      "c": [
+        [
+          "an algebraic expression",
+          "代数式"
         ]
       ]
     }
@@ -45470,6 +45609,15 @@
       ],
       "k": "diff",
       "m": "几何体的面用face，棱是edge"
+    },
+    {
+      "for": [
+        "n. （立体图形的）面；脸"
+      ],
+      "en": "Count the faces of the solid.",
+      "zh": "数一数这个立体图形有几个面。",
+      "form": "faces",
+      "none": "沿用默认的不合适"
     }
   ],
   "facility": [
@@ -52554,6 +52702,23 @@
         [
           "function key",
           "功能键"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 函数；功能"
+      ],
+      "en": "The function is defined for all real numbers.",
+      "zh": "这个函数对所有实数都有定义。",
+      "c": [
+        [
+          "a composite function",
+          "复合函数"
+        ],
+        [
+          "an inverse function",
+          "反函数"
         ]
       ]
     }
@@ -62681,6 +62846,22 @@
           "下标越界"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 指数（幂的次数）；索引"
+      ],
+      "en": "Use the rules of indices to simplify it.",
+      "zh": "用指数运算法则化简。",
+      "form": "indices",
+      "c": [
+        [
+          "the laws of indices",
+          "指数运算法则"
+        ]
+      ],
+      "k": "use",
+      "m": "复数是 indices，美式多说 exponent"
     }
   ],
   "indexing": [
@@ -62965,6 +63146,19 @@
       ],
       "k": "diff",
       "m": "inequality 不等式；equation 方程。"
+    },
+    {
+      "for": [
+        "n. 不等式；不平等"
+      ],
+      "en": "Solve the inequality and show it on a number line.",
+      "zh": "解这个不等式，并在数轴上表示出来。",
+      "c": [
+        [
+          "a linear inequality",
+          "一次不等式"
+        ]
+      ]
     }
   ],
   "infiltrate": [
@@ -70305,6 +70499,19 @@
       ],
       "k": "use",
       "m": "数学中“x趋于a时”说as x approaches a。"
+    },
+    {
+      "for": [
+        "n. 极限；限制"
+      ],
+      "en": "Find the limit as x approaches 0.",
+      "zh": "求 x 趋近于 0 时的极限。",
+      "c": [
+        [
+          "take the limit",
+          "取极限"
+        ]
+      ]
     }
   ],
   "limp": [
@@ -71784,6 +71991,15 @@
           "基因上的位点"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 轨迹"
+      ],
+      "en": "Draw the locus of points 3 cm from P.",
+      "zh": "画出到 P 点距离为 3 厘米的点的轨迹。",
+      "k": "use",
+      "m": "复数是 loci"
     }
   ],
   "lodge": [
@@ -73208,6 +73424,14 @@
       ],
       "k": "use",
       "m": "“7级地震”可说a magnitude-7 quake。"
+    },
+    {
+      "for": [
+        "n. 大小，模"
+      ],
+      "en": "Find the magnitude of the vector.",
+      "zh": "求这个向量的模。",
+      "none": "沿用默认的不合适"
     }
   ],
   "magpie": [
@@ -75429,6 +75653,15 @@
       ],
       "k": "use",
       "m": "地质上指包裹化石或晶体的基质"
+    },
+    {
+      "for": [
+        "n. 矩阵"
+      ],
+      "en": "Find the inverse of the matrix.",
+      "zh": "求这个矩阵的逆矩阵。",
+      "k": "use",
+      "m": "复数是 matrices"
     }
   ],
   "matter": [
@@ -75629,6 +75862,19 @@
       ],
       "k": "spell",
       "m": "复数可写maxima或maximums"
+    },
+    {
+      "for": [
+        "n. 最大值，极大值 adj. 最大的"
+      ],
+      "en": "The function has a maximum at x = 1.",
+      "zh": "函数在 x = 1 处取得极大值。",
+      "c": [
+        [
+          "a maximum point",
+          "极大值点"
+        ]
+      ]
     }
   ],
   "meagre": [
@@ -75770,6 +76016,19 @@
         [
           "mean doing sth",
           "意味着做某事"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 平均数 v. 意思是 adj. 刻薄的"
+      ],
+      "en": "The mean of 2, 4 and 6 is 4.",
+      "zh": "2、4、6 的平均数是 4。",
+      "c": [
+        [
+          "find the mean",
+          "求平均数"
         ]
       ]
     }
@@ -77926,6 +78185,14 @@
           "安全模式"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 众数；方式"
+      ],
+      "en": "The mode is the value that appears most often.",
+      "zh": "众数是出现次数最多的值。",
+      "none": "沿用默认的不合适"
     }
   ],
   "model": [
@@ -79210,6 +79477,19 @@
       ],
       "k": "use",
       "m": "修饰可数名词时，名词用复数。"
+    },
+    {
+      "for": [
+        "n. 倍数 adj. 多个的"
+      ],
+      "en": "Twelve is a multiple of three.",
+      "zh": "十二是三的倍数。",
+      "c": [
+        [
+          "a common multiple",
+          "公倍数"
+        ]
+      ]
     }
   ],
   "multitude": [
@@ -80473,6 +80753,14 @@
       ],
       "k": "diff",
       "m": "net是扣除后的净额，gross是毛额"
+    },
+    {
+      "for": [
+        "n. （立体图形的）展开图；网"
+      ],
+      "en": "Draw the net of a cube.",
+      "zh": "画出立方体的展开图。",
+      "none": "沿用默认的不合适"
     }
   ],
   "nettle": [
@@ -84508,6 +84796,15 @@
       ],
       "k": "diff",
       "m": "outcome 指最终结果，output 指输出内容"
+    },
+    {
+      "for": [
+        "n. （试验的）结果"
+      ],
+      "en": "A coin toss has two possible outcomes.",
+      "zh": "抛一次硬币有两种可能的结果。",
+      "form": "outcomes",
+      "none": "沿用默认的不合适"
     }
   ],
   "outfit": [
@@ -91449,6 +91746,19 @@
       ],
       "k": "use",
       "m": "“密谋做某事”用plot to do sth。"
+    },
+    {
+      "for": [
+        "v. 描点作图；绘制 n. 情节"
+      ],
+      "en": "Plot the points on the graph.",
+      "zh": "在图上描出这些点。",
+      "c": [
+        [
+          "plot a graph",
+          "描点画图"
+        ]
+      ]
     }
   ],
   "pluck": [
@@ -92545,6 +92855,19 @@
       ],
       "k": "diff",
       "m": "生态学中指某地同种生物总体，不只指人口"
+    },
+    {
+      "for": [
+        "n. 总体；人口"
+      ],
+      "en": "The sample should represent the whole population.",
+      "zh": "样本应该能代表整个总体。",
+      "c": [
+        [
+          "the population mean",
+          "总体均值"
+        ]
+      ]
     }
   ],
   "pore": [
@@ -93459,6 +93782,19 @@
         [
           "electric power",
           "电力"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 幂，乘方；力量"
+      ],
+      "en": "Two to the power of three is eight.",
+      "zh": "二的三次方是八。",
+      "c": [
+        [
+          "to the power of",
+          "…的几次方"
         ]
       ]
     }
@@ -96594,6 +96930,23 @@
       ],
       "k": "diff",
       "m": "校样常用复数proofs；校对是proofread"
+    },
+    {
+      "for": [
+        "n. 证明（一步步推出结论）"
+      ],
+      "en": "Write out the proof step by step.",
+      "zh": "一步一步写出证明过程。",
+      "c": [
+        [
+          "proof by contradiction",
+          "反证法"
+        ],
+        [
+          "proof by induction",
+          "归纳法证明"
+        ]
+      ]
     }
   ],
   "prop": [
@@ -99401,6 +99754,21 @@
           "各种各样的"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 值域；极差；范围"
+      ],
+      "en": "Find the range of the function.",
+      "zh": "求这个函数的值域。",
+      "c": [
+        [
+          "domain and range",
+          "定义域和值域"
+        ]
+      ],
+      "k": "use",
+      "m": "在统计里指极差，即最大值减最小值"
     }
   ],
   "rant": [
@@ -100706,6 +101074,19 @@
       ],
       "k": "use",
       "m": "数学中作名词：the reciprocal of 即倒数"
+    },
+    {
+      "for": [
+        "n. 倒数"
+      ],
+      "en": "The reciprocal of 4 is 0.25.",
+      "zh": "4 的倒数是 0.25。",
+      "c": [
+        [
+          "the reciprocal of 5",
+          "5 的倒数"
+        ]
+      ]
     }
   ],
   "recital": [
@@ -102994,6 +103375,14 @@
       ],
       "k": "diff",
       "m": "remainder 是余数；reminder 是提醒。"
+    },
+    {
+      "for": [
+        "n. 余数（除不尽剩下的数）"
+      ],
+      "en": "The remainder is 3.",
+      "zh": "余数是 3。",
+      "none": "沿用默认的不合适"
     }
   ],
   "remains": [
@@ -107068,6 +107457,24 @@
           "树的根"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 根；方根"
+      ],
+      "en": "Find the roots of the equation.",
+      "zh": "求这个方程的根。",
+      "form": "roots",
+      "c": [
+        [
+          "a real root",
+          "实数根"
+        ],
+        [
+          "a repeated root",
+          "重根"
+        ]
+      ]
     }
   ],
   "rotation": [
@@ -107321,6 +107728,23 @@
       ],
       "k": "use",
       "m": "作“围绕”讲时，英式常用 round 代 around。"
+    },
+    {
+      "for": [
+        "v. 四舍五入 adj. 圆的"
+      ],
+      "en": "Round the answer to the nearest whole number.",
+      "zh": "把答案四舍五入到最接近的整数。",
+      "c": [
+        [
+          "round up",
+          "向上取整"
+        ],
+        [
+          "round down",
+          "向下取整"
+        ]
+      ]
     }
   ],
   "roundabout": [
@@ -108791,6 +109215,23 @@
       ],
       "k": "diff",
       "m": "sample 是样本、示例；example 重在例证"
+    },
+    {
+      "for": [
+        "n. 样本"
+      ],
+      "en": "We took a random sample of 50 students.",
+      "zh": "我们随机抽取了 50 名学生作为样本。",
+      "c": [
+        [
+          "a random sample",
+          "随机样本"
+        ],
+        [
+          "the sample size",
+          "样本容量"
+        ]
+      ]
     }
   ],
   "sanction": [
@@ -111032,6 +111473,14 @@
       ],
       "k": "diff",
       "m": "sector 磁盘扇区；cluster 簇"
+    },
+    {
+      "for": [
+        "n. 扇形（圆的一块）"
+      ],
+      "en": "Find the area of the sector.",
+      "zh": "求这个扇形的面积。",
+      "none": "沿用默认的不合适"
     }
   ],
   "secular": [
@@ -111305,6 +111754,21 @@
       ],
       "k": "spell",
       "m": "名词重音在前，动词重音常在后"
+    },
+    {
+      "for": [
+        "n. 弓形；线段；部分"
+      ],
+      "en": "Shade the smaller segment of the circle.",
+      "zh": "把圆中较小的弓形涂上阴影。",
+      "c": [
+        [
+          "a line segment",
+          "线段"
+        ]
+      ],
+      "k": "diff",
+      "m": "sector 是扇形，segment 由弦和弧围成"
     }
   ],
   "seizure": [
@@ -112050,6 +112514,19 @@
       ],
       "k": "diff",
       "m": "sequence 先后顺序；serial 产品序列号"
+    },
+    {
+      "for": [
+        "n. 数列，序列；顺序"
+      ],
+      "en": "Find the next term in the sequence.",
+      "zh": "求这个数列的下一项。",
+      "c": [
+        [
+          "an arithmetic sequence",
+          "等差数列"
+        ]
+      ]
     }
   ],
   "sequential": [
@@ -112578,6 +113055,23 @@
         [
           "the sun sets",
           "太阳落山"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 集合；一套 v. 设置"
+      ],
+      "en": "List the members of the set.",
+      "zh": "列出这个集合里的元素。",
+      "c": [
+        [
+          "an empty set",
+          "空集"
+        ],
+        [
+          "a universal set",
+          "全集"
         ]
       ]
     }
@@ -115305,6 +115799,19 @@
       ],
       "k": "use",
       "m": "“与…相似”用similar to，不用with。"
+    },
+    {
+      "for": [
+        "adj. 相似的（形状相同，大小可不同）"
+      ],
+      "en": "The two triangles are similar.",
+      "zh": "这两个三角形相似。",
+      "c": [
+        [
+          "similar triangles",
+          "相似三角形"
+        ]
+      ]
     }
   ],
   "simply": [
@@ -115945,6 +116452,21 @@
       ],
       "k": "use",
       "m": "sketch还可指喜剧小品"
+    },
+    {
+      "for": [
+        "v. 画草图 n. 草图"
+      ],
+      "en": "Sketch the graph and label the roots.",
+      "zh": "画出图像的草图并标出根。",
+      "c": [
+        [
+          "sketch a curve",
+          "画曲线草图"
+        ]
+      ],
+      "k": "diff",
+      "m": "sketch 只求形状对，plot 要逐点描出"
     }
   ],
   "skew": [
@@ -117710,6 +118232,19 @@
       ],
       "k": "diff",
       "m": "solution 溶液；solute 溶质"
+    },
+    {
+      "for": [
+        "n. 解，解答；溶液"
+      ],
+      "en": "Check your solution.",
+      "zh": "检验你的解。",
+      "c": [
+        [
+          "a general solution",
+          "通解"
+        ]
+      ]
     }
   ],
   "solve": [
@@ -123829,6 +124364,14 @@
       ],
       "k": "use",
       "m": "常用a stretch of表示连绵的一片或一段"
+    },
+    {
+      "for": [
+        "n. （图像的）伸缩变换 v. 拉伸"
+      ],
+      "en": "The graph shows a stretch in the y-direction.",
+      "zh": "这幅图显示的是 y 方向上的伸缩变换。",
+      "none": "沿用默认的不合适"
     }
   ],
   "stride": [
@@ -125247,6 +125790,19 @@
       ],
       "k": "use",
       "m": "substitute 新 for 旧"
+    },
+    {
+      "for": [
+        "v. 代入；代替 n. 替代品"
+      ],
+      "en": "Substitute x = 2 into the formula.",
+      "zh": "把 x = 2 代入公式。",
+      "c": [
+        [
+          "substitute into",
+          "代入"
+        ]
+      ]
     }
   ],
   "substitution": [
@@ -129851,6 +130407,24 @@
           "学期末"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 项；学期；术语"
+      ],
+      "en": "Collect the terms with x on one side.",
+      "zh": "把含 x 的项移到一边。",
+      "form": "terms",
+      "c": [
+        [
+          "like terms",
+          "同类项"
+        ],
+        [
+          "the first term",
+          "首项"
+        ]
+      ]
     }
   ],
   "terminal": [
@@ -133245,6 +133819,14 @@
       ],
       "k": "diff",
       "m": "此处指地址或代码的映射转换，非语言翻译"
+    },
+    {
+      "for": [
+        "n. 平移；翻译"
+      ],
+      "en": "The translation moves the shape 3 units right.",
+      "zh": "这个平移把图形向右移动 3 个单位。",
+      "none": "沿用默认的不合适"
     }
   ],
   "translator": [
@@ -135609,6 +136191,19 @@
       ],
       "k": "diff",
       "m": "union成员共享内存，struct成员各占内存。"
+    },
+    {
+      "for": [
+        "n. 并集；工会"
+      ],
+      "en": "Shade the union of the two sets.",
+      "zh": "把两个集合的并集涂上阴影。",
+      "c": [
+        [
+          "the union of A and B",
+          "A 和 B 的并集"
+        ]
+      ]
     }
   ],
   "unit": [
@@ -135655,6 +136250,15 @@
       ],
       "k": "spell",
       "m": "known中k不发音。"
+    },
+    {
+      "for": [
+        "n. 未知数 adj. 未知的"
+      ],
+      "en": "There are two unknowns in the equation.",
+      "zh": "这个方程里有两个未知数。",
+      "form": "unknowns",
+      "none": "沿用默认的不合适"
     }
   ],
   "unlock": [
@@ -136905,6 +137509,23 @@
           "全局变量"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 变量（可取不同值的量）"
+      ],
+      "en": "The variable x can take any value.",
+      "zh": "变量 x 可以取任何值。",
+      "c": [
+        [
+          "an independent variable",
+          "自变量"
+        ],
+        [
+          "a dependent variable",
+          "因变量"
+        ]
+      ]
     }
   ],
   "variance": [
@@ -136949,6 +137570,14 @@
       ],
       "k": "diff",
       "m": "variance 方差；标准差是其平方根"
+    },
+    {
+      "for": [
+        "n. 方差（标准差的平方）"
+      ],
+      "en": "The variance is the square of the standard deviation.",
+      "zh": "方差是标准差的平方。",
+      "none": "沿用默认的不合适"
     }
   ],
   "variant": [
@@ -138144,6 +138773,14 @@
       ],
       "k": "use",
       "m": "挂载的数据卷在容器删除后仍可保留"
+    },
+    {
+      "for": [
+        "n. 体积；音量"
+      ],
+      "en": "Find the volume of the box.",
+      "zh": "求这个盒子的体积。",
+      "none": "沿用默认的不合适"
     }
   ],
   "volunteer": [
@@ -143199,6 +143836,14 @@
       ],
       "k": "diff",
       "m": "percentile排位值；percentage百分比"
+    },
+    {
+      "for": [
+        "n. 百分位数"
+      ],
+      "en": "Her score is at the 90th percentile.",
+      "zh": "她的分数处在第 90 百分位数。",
+      "none": "沿用默认的不合适"
     }
   ],
   "saturation": [
@@ -144113,6 +144758,19 @@
       ],
       "k": "diff",
       "m": "correlation相关≠causation因果"
+    },
+    {
+      "for": [
+        "n. 相关，相关性"
+      ],
+      "en": "There is a positive correlation between height and weight.",
+      "zh": "身高和体重呈正相关。",
+      "c": [
+        [
+          "a negative correlation",
+          "负相关"
+        ]
+      ]
     }
   ],
   "benchmark": [
@@ -147908,6 +148566,14 @@
           "放风筝"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 筝形；风筝"
+      ],
+      "en": "The diagonals of a kite cross at right angles.",
+      "zh": "筝形的两条对角线互相垂直。",
+      "none": "沿用默认的不合适"
     }
   ],
   "reassessment": [
@@ -149442,6 +150108,23 @@
       ],
       "k": "diff",
       "m": "quadratic指二次方，不是四次方。"
+    },
+    {
+      "for": [
+        "adj. 二次的 n. 二次式"
+      ],
+      "en": "Solve the quadratic equation.",
+      "zh": "解这个二次方程。",
+      "c": [
+        [
+          "a quadratic equation",
+          "二次方程"
+        ],
+        [
+          "the quadratic formula",
+          "求根公式"
+        ]
+      ]
     }
   ],
   "qualification": [
@@ -152397,6 +153080,19 @@
       ],
       "k": "diff",
       "m": "名词指积分；形容词义是“不可或缺的”。"
+    },
+    {
+      "for": [
+        "n. 积分 adj. 必需的"
+      ],
+      "en": "Find the value of the integral.",
+      "zh": "求这个积分的值。",
+      "c": [
+        [
+          "a definite integral",
+          "定积分"
+        ]
+      ]
     }
   ],
   "gradient": [
@@ -152418,6 +153114,19 @@
       ],
       "k": "diff",
       "m": "gradient梯度是向量；divergence散度是标量"
+    },
+    {
+      "for": [
+        "n. 斜率，梯度（美式 slope）"
+      ],
+      "en": "Find the gradient of the line.",
+      "zh": "求这条直线的斜率。",
+      "c": [
+        [
+          "a positive gradient",
+          "正斜率"
+        ]
+      ]
     }
   ],
   "divergence": [
@@ -153991,6 +154700,19 @@
         [
           "arc welding",
           "电弧焊"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 弧（圆周上的一段）"
+      ],
+      "en": "Find the length of the arc.",
+      "zh": "求这段弧的长度。",
+      "c": [
+        [
+          "the arc length",
+          "弧长"
         ]
       ]
     }
@@ -156160,6 +156882,14 @@
           "地球是球体"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 球，球体"
+      ],
+      "en": "Every point on a sphere is the same distance from the centre.",
+      "zh": "球面上每个点到球心的距离都相等。",
+      "none": "沿用默认的不合适"
     }
   ],
   "spined": [
@@ -158333,6 +159063,20 @@
           "在括号里"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 括号（算式中先算的部分）"
+      ],
+      "en": "Work out the part in brackets first.",
+      "zh": "先算括号里的部分。",
+      "form": "brackets",
+      "c": [
+        [
+          "expand the brackets",
+          "去括号"
+        ]
+      ]
     }
   ],
   "buffer": [
@@ -158897,6 +159641,14 @@
           "融入；并入"
         ]
       ]
+    },
+    {
+      "for": [
+        "v. 求积分；使融合"
+      ],
+      "en": "Integrate the function between 0 and 2.",
+      "zh": "对这个函数从 0 到 2 求积分。",
+      "none": "沿用默认的不合适"
     }
   ],
   "random": [
@@ -159817,6 +160569,26 @@
           "绕自身轴线"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 坐标轴；轴"
+      ],
+      "en": "Label both axes on the graph.",
+      "zh": "给图上两条坐标轴标上名称。",
+      "form": "axes",
+      "c": [
+        [
+          "the x-axis",
+          "x 轴"
+        ],
+        [
+          "an axis of symmetry",
+          "对称轴"
+        ]
+      ],
+      "k": "use",
+      "m": "复数是 axes"
     }
   ],
   "hierarchy": [
@@ -159913,6 +160685,14 @@
       ],
       "k": "diff",
       "m": "square 是正方形/平方，cube 是立方。"
+    },
+    {
+      "for": [
+        "n. 立方体；三次方"
+      ],
+      "en": "A cube has six faces.",
+      "zh": "立方体有六个面。",
+      "none": "沿用默认的不合适"
     }
   ],
   "morphology": [
@@ -165738,6 +166518,629 @@
       ],
       "k": "use",
       "m": "own 前须用所有格，不说 an own room。"
+    }
+  ],
+  "factor": [
+    {
+      "for": [
+        "n. 因数，因式；因素"
+      ],
+      "en": "Three is a factor of twelve.",
+      "zh": "三是十二的因数。",
+      "c": [
+        [
+          "a common factor",
+          "公因数"
+        ],
+        [
+          "factor out",
+          "提取公因式"
+        ]
+      ],
+      "k": "diff",
+      "m": "factor 因数，multiple 倍数"
+    }
+  ],
+  "intersection": [
+    {
+      "for": [
+        "n. 交集；交点；十字路口"
+      ],
+      "en": "Shade the intersection of the two sets.",
+      "zh": "把两个集合的交集涂上阴影。",
+      "c": [
+        [
+          "a point of intersection",
+          "交点"
+        ]
+      ]
+    }
+  ],
+  "numerator": [
+    {
+      "for": [
+        "n. 分子（分数线上面的数）"
+      ],
+      "en": "Multiply the numerator by two.",
+      "zh": "把分子乘以二。",
+      "k": "diff",
+      "m": "分子 numerator，分母 denominator"
+    }
+  ],
+  "decimal": [
+    {
+      "for": [
+        "n. 小数 adj. 十进位的"
+      ],
+      "en": "Write the fraction as a decimal.",
+      "zh": "把这个分数写成小数。",
+      "c": [
+        [
+          "a decimal point",
+          "小数点"
+        ],
+        [
+          "a decimal place",
+          "小数位"
+        ]
+      ]
+    }
+  ],
+  "estimate": [
+    {
+      "for": [
+        "v. 估算 n. 估计值"
+      ],
+      "en": "Estimate the area of the circle.",
+      "zh": "估算这个圆的面积。",
+      "c": [
+        [
+          "a rough estimate",
+          "粗略估计"
+        ]
+      ]
+    }
+  ],
+  "proportion": [
+    {
+      "for": [
+        "n. 比例（两个比相等）"
+      ],
+      "en": "The cost is in direct proportion to the weight.",
+      "zh": "费用和重量成正比。",
+      "c": [
+        [
+          "direct proportion",
+          "正比例"
+        ],
+        [
+          "in proportion",
+          "成比例"
+        ]
+      ]
+    }
+  ],
+  "simplify": [
+    {
+      "for": [
+        "v. 化简；简化"
+      ],
+      "en": "Simplify the fraction as far as possible.",
+      "zh": "把这个分数化到最简。",
+      "c": [
+        [
+          "simplify an expression",
+          "化简式子"
+        ]
+      ]
+    }
+  ],
+  "cubic": [
+    {
+      "for": [
+        "adj. 三次的；立方的"
+      ],
+      "en": "Sketch the cubic curve.",
+      "zh": "画出这条三次曲线的草图。",
+      "c": [
+        [
+          "a cubic equation",
+          "三次方程"
+        ],
+        [
+          "a cubic metre",
+          "立方米"
+        ]
+      ]
+    }
+  ],
+  "identity": [
+    {
+      "for": [
+        "n. 恒等式；身份"
+      ],
+      "en": "Prove the identity.",
+      "zh": "证明这个恒等式。",
+      "c": [
+        [
+          "a trigonometric identity",
+          "三角恒等式"
+        ]
+      ],
+      "k": "diff",
+      "m": "恒等式对所有值成立，方程只对部分值成立"
+    }
+  ],
+  "domain": [
+    {
+      "for": [
+        "n. 定义域"
+      ],
+      "en": "State the domain of the function.",
+      "zh": "写出这个函数的定义域。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "continuous": [
+    {
+      "for": [
+        "adj. 连续的"
+      ],
+      "en": "The function is continuous at x = 2.",
+      "zh": "这个函数在 x = 2 处连续。",
+      "c": [
+        [
+          "continuous data",
+          "连续数据"
+        ]
+      ]
+    }
+  ],
+  "origin": [
+    {
+      "for": [
+        "n. 原点；起源"
+      ],
+      "en": "The line passes through the origin.",
+      "zh": "这条直线经过原点。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "midpoint": [
+    {
+      "for": [
+        "n. 中点（线段正中的点）"
+      ],
+      "en": "M is the midpoint of AB.",
+      "zh": "M 是 AB 的中点。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "collinear": [
+    {
+      "for": [
+        "adj. 共线的"
+      ],
+      "en": "Show that A, B and C are collinear.",
+      "zh": "证明 A、B、C 三点共线。",
+      "c": [
+        [
+          "collinear points",
+          "共线的点"
+        ]
+      ]
+    }
+  ],
+  "exponential": [
+    {
+      "for": [
+        "adj. 指数的"
+      ],
+      "en": "The graph shows exponential growth.",
+      "zh": "这幅图显示的是指数增长。",
+      "c": [
+        [
+          "an exponential function",
+          "指数函数"
+        ],
+        [
+          "exponential decay",
+          "指数衰减"
+        ]
+      ]
+    }
+  ],
+  "series": [
+    {
+      "for": [
+        "n. 级数，数列的和；系列"
+      ],
+      "en": "Find the sum of the series.",
+      "zh": "求这个级数的和。",
+      "c": [
+        [
+          "an infinite series",
+          "无穷级数"
+        ]
+      ]
+    }
+  ],
+  "converge": [
+    {
+      "for": [
+        "v. 收敛"
+      ],
+      "en": "Does the series converge?",
+      "zh": "这个级数收敛吗？",
+      "c": [
+        [
+          "converge to a limit",
+          "收敛到极限"
+        ]
+      ],
+      "k": "diff",
+      "m": "converge 收敛，diverge 发散"
+    }
+  ],
+  "diverge": [
+    {
+      "for": [
+        "v. 发散"
+      ],
+      "en": "If the ratio is greater than 1, the series will diverge.",
+      "zh": "如果公比大于 1，级数就会发散。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "factorial": [
+    {
+      "for": [
+        "n. 阶乘"
+      ],
+      "en": "Five factorial is 120.",
+      "zh": "五的阶乘是 120。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "iteration": [
+    {
+      "for": [
+        "n. 迭代"
+      ],
+      "en": "Repeat the iteration until the answer stops changing.",
+      "zh": "重复迭代，直到结果不再变化。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "polygon": [
+    {
+      "for": [
+        "n. 多边形"
+      ],
+      "en": "A pentagon is a polygon with five sides.",
+      "zh": "五边形是有五条边的多边形。",
+      "c": [
+        [
+          "a regular polygon",
+          "正多边形"
+        ]
+      ]
+    }
+  ],
+  "diagonal": [
+    {
+      "for": [
+        "n. 对角线 adj. 对角线的"
+      ],
+      "en": "Draw a diagonal of the rectangle.",
+      "zh": "画出这个长方形的一条对角线。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "circumference": [
+    {
+      "for": [
+        "n. 圆周，周长"
+      ],
+      "en": "Find the circumference of the circle.",
+      "zh": "求这个圆的周长。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "tangent": [
+    {
+      "for": [
+        "n. 切线；正切"
+      ],
+      "en": "Draw a tangent to the circle at P.",
+      "zh": "过 P 点作圆的切线。",
+      "c": [
+        [
+          "a tangent to a circle",
+          "圆的切线"
+        ]
+      ]
+    }
+  ],
+  "perimeter": [
+    {
+      "for": [
+        "n. 周长"
+      ],
+      "en": "Find the perimeter of the field.",
+      "zh": "求这块地的周长。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "prism": [
+    {
+      "for": [
+        "n. 棱柱；棱镜"
+      ],
+      "en": "This prism has two triangular ends.",
+      "zh": "这个棱柱的两端是三角形。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "pyramid": [
+    {
+      "for": [
+        "n. 棱锥；金字塔"
+      ],
+      "en": "The pyramid has a square base.",
+      "zh": "这个棱锥的底面是正方形。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "cylinder": [
+    {
+      "for": [
+        "n. 圆柱"
+      ],
+      "en": "Find the volume of the cylinder.",
+      "zh": "求这个圆柱的体积。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "cone": [
+    {
+      "for": [
+        "n. 圆锥"
+      ],
+      "en": "The cone is 12 cm high.",
+      "zh": "这个圆锥高 12 厘米。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "hemisphere": [
+    {
+      "for": [
+        "n. 半球（球的一半）"
+      ],
+      "en": "The bowl is the shape of a hemisphere.",
+      "zh": "这个碗是半球形的。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "cross-section": [
+    {
+      "for": [
+        "横截面"
+      ],
+      "en": "The cross-section of the pipe is a circle.",
+      "zh": "这根管子的横截面是圆形。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "hypotenuse": [
+    {
+      "for": [
+        "n. 斜边"
+      ],
+      "en": "The hypotenuse is the longest side.",
+      "zh": "斜边是最长的边。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "secant": [
+    {
+      "for": [
+        "n. 正割；割线"
+      ],
+      "en": "The secant is one over the cosine.",
+      "zh": "正割等于余弦分之一。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "transformation": [
+    {
+      "for": [
+        "n. （图形的）变换；转变"
+      ],
+      "en": "Describe the transformation fully.",
+      "zh": "完整描述这个变换。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "reflection": [
+    {
+      "for": [
+        "n. （图形的）反射，对称；倒影"
+      ],
+      "en": "The image is a reflection of the shape in the y-axis.",
+      "zh": "这个像是原图形关于 y 轴的对称图形。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "enlargement": [
+    {
+      "for": [
+        "n. （图形的）放大，位似"
+      ],
+      "en": "The enlargement has a scale factor of 2.",
+      "zh": "这个放大的比例因子是 2。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "scalar": [
+    {
+      "for": [
+        "n. 标量，数量"
+      ],
+      "en": "Multiply the vector by a scalar.",
+      "zh": "用一个标量乘这个向量。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "calculus": [
+    {
+      "for": [
+        "n. 微积分"
+      ],
+      "en": "Calculus deals with change.",
+      "zh": "微积分研究变化。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "differentiation": [
+    {
+      "for": [
+        "n. 微分，求导"
+      ],
+      "en": "Differentiation gives the gradient of a curve.",
+      "zh": "求导可以得到曲线的斜率。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "differentiate": [
+    {
+      "for": [
+        "v. 求导，求微分；区分"
+      ],
+      "en": "Differentiate the function with respect to x.",
+      "zh": "对这个函数关于 x 求导。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "minimum": [
+    {
+      "for": [
+        "n. 最小值，极小值 adj. 最小的"
+      ],
+      "en": "Find the minimum value of y.",
+      "zh": "求 y 的最小值。",
+      "c": [
+        [
+          "a minimum point",
+          "极小值点"
+        ]
+      ]
+    }
+  ],
+  "normal": [
+    {
+      "for": [
+        "n. 法线 adj. 正常的"
+      ],
+      "en": "The normal is at right angles to the tangent.",
+      "zh": "法线与切线垂直。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "optimisation": [
+    {
+      "for": [
+        "n. 最优化（美式 optimization）"
+      ],
+      "en": "This is an optimisation problem about area.",
+      "zh": "这是一道关于面积的最优化问题。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "integration": [
+    {
+      "for": [
+        "n. 积分；融合"
+      ],
+      "en": "Integration is the reverse of differentiation.",
+      "zh": "积分是求导的逆运算。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "conjugate": [
+    {
+      "for": [
+        "n. 共轭，共轭复数"
+      ],
+      "en": "Multiply by the conjugate of the denominator.",
+      "zh": "乘以分母的共轭复数。",
+      "c": [
+        [
+          "a complex conjugate",
+          "共轭复数"
+        ]
+      ]
+    }
+  ],
+  "statistics": [
+    {
+      "for": [
+        "n. 统计学；统计数据"
+      ],
+      "en": "We use statistics to make sense of data.",
+      "zh": "我们用统计学来弄懂数据。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "frequency": [
+    {
+      "for": [
+        "n. 频数；频率"
+      ],
+      "en": "Write the frequency of each score in the table.",
+      "zh": "在表里写出每个分数的频数。",
+      "c": [
+        [
+          "relative frequency",
+          "相对频率"
+        ]
+      ]
+    }
+  ],
+  "combination": [
+    {
+      "for": [
+        "n. 组合"
+      ],
+      "en": "Find the number of combinations of 3 from 10.",
+      "zh": "求从 10 个中取 3 个的组合数。",
+      "form": "combinations",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "probability": [
+    {
+      "for": [
+        "n. 概率（0 到 1 之间的数）"
+      ],
+      "en": "The probability of getting a six is one sixth.",
+      "zh": "掷出六点的概率是六分之一。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "event": [
+    {
+      "for": [
+        "n. 事件（试验中可能出现的结果）"
+      ],
+      "en": "Find the probability of each event.",
+      "zh": "求每个事件的概率。",
+      "c": [
+        [
+          "independent events",
+          "独立事件"
+        ]
+      ]
     }
   ]
 }

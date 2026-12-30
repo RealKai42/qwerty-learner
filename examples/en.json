@@ -187263,5 +187263,53 @@
   "e-hailing": {
     "en": "We called an e-hailing car to the airport.",
     "zh": "我们叫了一辆网约车去机场。"
+  },
+  "factorise": {
+    "en": "Factorise the quadratic expression.",
+    "zh": "把这个二次式因式分解。"
+  },
+  "polynomial": {
+    "en": "Divide the polynomial by x - 1.",
+    "zh": "用 x - 1 除这个多项式。"
+  },
+  "modulus": {
+    "en": "The modulus of -5 is 5.",
+    "zh": "-5 的绝对值是 5。"
+  },
+  "surd": {
+    "en": "Leave your answer as a surd.",
+    "zh": "答案保留根式。"
+  },
+  "counterexample": {
+    "en": "One counterexample is enough to show it is false.",
+    "zh": "一个反例就足以说明它不成立。"
+  },
+  "trapezium": {
+    "en": "A trapezium has one pair of parallel sides.",
+    "zh": "梯形有一组平行的边。"
+  },
+  "cuboid": {
+    "en": "A brick is a cuboid.",
+    "zh": "砖头是长方体。"
+  },
+  "frustum": {
+    "en": "A bucket is the shape of a frustum.",
+    "zh": "水桶的形状是一个圆台。"
+  },
+  "sine": {
+    "en": "The sine of 30 degrees is 0.5.",
+    "zh": "30 度的正弦值是 0.5。"
+  },
+  "cosine": {
+    "en": "The cosine of 60 degrees is 0.5.",
+    "zh": "60 度的余弦值是 0.5。"
+  },
+  "cosecant": {
+    "en": "The cosecant is one over the sine.",
+    "zh": "余割等于正弦分之一。"
+  },
+  "cotangent": {
+    "en": "The cotangent is one over the tangent.",
+    "zh": "余切等于正切分之一。"
   }
 }

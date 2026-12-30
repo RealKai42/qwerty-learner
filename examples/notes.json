@@ -663013,5 +663013,394 @@
   },
   "digital economy": {
     "none": "意思直白"
+  },
+  "natural number": {
+    "none": "直观短语"
+  },
+  "rational number": {
+    "none": "直观短语"
+  },
+  "irrational number": {
+    "none": "直观短语"
+  },
+  "real number": {
+    "none": "直观短语"
+  },
+  "prime number": {
+    "none": "直观短语"
+  },
+  "square number": {
+    "none": "直观短语"
+  },
+  "cube number": {
+    "none": "直观短语"
+  },
+  "highest common factor": {
+    "none": "直观短语"
+  },
+  "lowest common multiple": {
+    "none": "直观短语"
+  },
+  "cube root": {
+    "none": "直观短语"
+  },
+  "universal set": {
+    "none": "直观短语"
+  },
+  "empty set": {
+    "none": "直观短语"
+  },
+  "Venn diagram": {
+    "none": "直观短语"
+  },
+  "improper fraction": {
+    "none": "直观短语"
+  },
+  "mixed number": {
+    "none": "直观短语"
+  },
+  "decimal place": {
+    "none": "直观短语"
+  },
+  "recurring decimal": {
+    "none": "直观短语"
+  },
+  "significant figure": {
+    "none": "直观短语"
+  },
+  "standard form": {
+    "none": "直观短语"
+  },
+  "direct proportion": {
+    "none": "直观短语"
+  },
+  "inverse proportion": {
+    "none": "直观短语"
+  },
+  "simple interest": {
+    "none": "直观短语"
+  },
+  "compound interest": {
+    "none": "直观短语"
+  },
+  "order of operations": {
+    "none": "直观短语"
+  },
+  "like terms": {
+    "none": "直观短语"
+  },
+  "factorise": {
+    "k": "use",
+    "m": "也拼作 factorize"
+  },
+  "polynomial": {
+    "c": [
+      [
+        "a cubic polynomial",
+        "三次多项式"
+      ]
+    ],
+    "k": "split",
+    "m": "poly-（多）+ nomial（项）"
+  },
+  "factor theorem": {
+    "none": "直观短语"
+  },
+  "remainder theorem": {
+    "none": "直观短语"
+  },
+  "partial fractions": {
+    "none": "直观短语"
+  },
+  "completing the square": {
+    "none": "直观短语"
+  },
+  "modulus": {
+    "k": "use",
+    "m": "复数是 moduli，向量的模也用它"
+  },
+  "surd": {
+    "c": [
+      [
+        "simplify a surd",
+        "化简根式"
+      ]
+    ]
+  },
+  "rationalise the denominator": {
+    "none": "直观短语"
+  },
+  "linear equation": {
+    "none": "直观短语"
+  },
+  "quadratic equation": {
+    "none": "直观短语"
+  },
+  "quadratic formula": {
+    "none": "直观短语"
+  },
+  "simultaneous equations": {
+    "k": "use",
+    "m": "美式多说 a system of equations"
+  },
+  "repeated root": {
+    "none": "直观短语"
+  },
+  "number line": {
+    "none": "直观短语"
+  },
+  "subject of a formula": {
+    "none": "直观短语"
+  },
+  "proof by contradiction": {
+    "none": "直观短语"
+  },
+  "counterexample": {
+    "c": [
+      [
+        "find a counterexample",
+        "找反例"
+      ]
+    ]
+  },
+  "inverse function": {
+    "none": "直观短语"
+  },
+  "composite function": {
+    "none": "直观短语"
+  },
+  "one-one function": {
+    "none": "直观短语"
+  },
+  "piecewise function": {
+    "none": "直观短语"
+  },
+  "axis of symmetry": {
+    "none": "直观短语"
+  },
+  "even function": {
+    "none": "直观短语"
+  },
+  "odd function": {
+    "none": "直观短语"
+  },
+  "line segment": {
+    "none": "直观短语"
+  },
+  "perpendicular bisector": {
+    "none": "直观短语"
+  },
+  "natural logarithm": {
+    "none": "直观短语"
+  },
+  "arithmetic progression": {
+    "none": "直观短语"
+  },
+  "geometric progression": {
+    "none": "直观短语"
+  },
+  "common difference": {
+    "none": "直观短语"
+  },
+  "common ratio": {
+    "none": "直观短语"
+  },
+  "nth term": {
+    "none": "直观短语"
+  },
+  "sum to infinity": {
+    "none": "直观短语"
+  },
+  "binomial expansion": {
+    "none": "直观短语"
+  },
+  "mathematical induction": {
+    "none": "直观短语"
+  },
+  "acute angle": {
+    "none": "直观短语"
+  },
+  "obtuse angle": {
+    "none": "直观短语"
+  },
+  "reflex angle": {
+    "none": "直观短语"
+  },
+  "interior angle": {
+    "none": "直观短语"
+  },
+  "exterior angle": {
+    "none": "直观短语"
+  },
+  "corresponding angles": {
+    "none": "直观短语"
+  },
+  "alternate angles": {
+    "none": "直观短语"
+  },
+  "equilateral triangle": {
+    "none": "直观短语"
+  },
+  "isosceles triangle": {
+    "none": "直观短语"
+  },
+  "scalene triangle": {
+    "none": "直观短语"
+  },
+  "right-angled triangle": {
+    "none": "直观短语"
+  },
+  "cyclic quadrilateral": {
+    "none": "直观短语"
+  },
+  "circle theorem": {
+    "none": "直观短语"
+  },
+  "surface area": {
+    "none": "直观短语"
+  },
+  "Pythagoras' theorem": {
+    "none": "直观短语"
+  },
+  "sine rule": {
+    "none": "直观短语"
+  },
+  "cosine rule": {
+    "none": "直观短语"
+  },
+  "angle of elevation": {
+    "none": "直观短语"
+  },
+  "angle of depression": {
+    "none": "直观短语"
+  },
+  "double angle formula": {
+    "none": "直观短语"
+  },
+  "principal value": {
+    "none": "直观短语"
+  },
+  "scale factor": {
+    "none": "直观短语"
+  },
+  "position vector": {
+    "none": "直观短语"
+  },
+  "unit vector": {
+    "none": "直观短语"
+  },
+  "scalar product": {
+    "none": "直观短语"
+  },
+  "skew lines": {
+    "none": "直观短语"
+  },
+  "second derivative": {
+    "none": "直观短语"
+  },
+  "quotient rule": {
+    "none": "直观短语"
+  },
+  "rate of change": {
+    "none": "直观短语"
+  },
+  "stationary point": {
+    "none": "直观短语"
+  },
+  "point of inflexion": {
+    "none": "直观短语"
+  },
+  "increasing function": {
+    "none": "直观短语"
+  },
+  "squeeze theorem": {
+    "none": "直观短语"
+  },
+  "mean value theorem": {
+    "none": "直观短语"
+  },
+  "indefinite integral": {
+    "none": "直观短语"
+  },
+  "constant of integration": {
+    "none": "直观短语"
+  },
+  "integration by substitution": {
+    "none": "直观短语"
+  },
+  "volume of revolution": {
+    "none": "直观短语"
+  },
+  "trapezium rule": {
+    "none": "直观短语"
+  },
+  "separation of variables": {
+    "none": "直观短语"
+  },
+  "general solution": {
+    "none": "直观短语"
+  },
+  "particular solution": {
+    "none": "直观短语"
+  },
+  "initial condition": {
+    "none": "直观短语"
+  },
+  "parametric equation": {
+    "none": "直观短语"
+  },
+  "imaginary number": {
+    "none": "直观短语"
+  },
+  "real part": {
+    "none": "直观短语"
+  },
+  "imaginary part": {
+    "none": "直观短语"
+  },
+  "Argand diagram": {
+    "none": "直观短语"
+  },
+  "cumulative frequency": {
+    "none": "直观短语"
+  },
+  "scatter diagram": {
+    "none": "直观短语"
+  },
+  "line of best fit": {
+    "none": "直观短语"
+  },
+  "stem-and-leaf diagram": {
+    "none": "直观短语"
+  },
+  "box-and-whisker plot": {
+    "none": "直观短语"
+  },
+  "discrete data": {
+    "none": "直观短语"
+  },
+  "class width": {
+    "none": "直观短语"
+  },
+  "frequency density": {
+    "none": "直观短语"
+  },
+  "tree diagram": {
+    "none": "直观短语"
+  },
+  "independent events": {
+    "none": "直观短语"
+  },
+  "geometric distribution": {
+    "none": "直观短语"
+  },
+  "probability density function": {
+    "none": "直观短语"
+  },
+  "critical region": {
+    "none": "直观短语"
+  },
+  "unbiased estimate": {
+    "none": "直观短语"
   }
 }
