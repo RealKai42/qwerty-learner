@@ -370,10 +370,10 @@ export default function WordComponent({
     wordState.letterStates.includes('wrong')
 
   /** What a key means for the letter before, when that one was wrong and has more keys. */
-  const readRestOfWrong = (text: string) => {
+  const readRestOfWrong = useStableCallback((text: string) => {
     const { displayWord, inputWord, keysToPass } = wordState
     return keysToPass > 0 ? readRestKey(displayWord[inputWord.length - 1], text, keysToPass) : 'other'
-  }
+  })
 
   /** Whether the text is right as the next letter, by the same rules as a typed letter. */
   const isNextLetter = (text: string) => {
@@ -533,10 +533,10 @@ export default function WordComponent({
       isListening,
       isWaitingForCorrection,
       playBeepSound,
+      readRestOfWrong,
       wordState.hasWrong,
       wordState.isFinished,
       wordState.inputWord.length,
-      wordState.keysToPass,
       wordState.displayWord,
       setWordState,
     ],
