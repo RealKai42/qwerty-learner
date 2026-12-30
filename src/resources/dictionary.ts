@@ -8663,6 +8663,28 @@ const japaneseExam: DictionaryResource[] = [
 // 德语词典
 const germanExam: DictionaryResource[] = [
   {
+    id: 'goethe-a1',
+    name: '歌德 A1',
+    description: '德语 A1 考试要求的词，中文释义，按主题排列',
+    category: '德语学习',
+    tags: ['歌德考试'],
+    url: '/dicts/GoetheA1.json',
+    length: 731,
+    language: 'de',
+    languageCategory: 'de',
+  },
+  {
+    id: 'goethe-a2',
+    name: '歌德 A2',
+    description: '德语 A2 考试比 A1 多要求的词，中文释义，按主题排列',
+    category: '德语学习',
+    tags: ['歌德考试'],
+    url: '/dicts/GoetheA2.json',
+    length: 595,
+    language: 'de',
+    languageCategory: 'de',
+  },
+  {
     id: 'german2en',
     name: '德语常用词（英文释义）',
     description: '德语常用词，英文释义，按字母排列',
@@ -8710,6 +8732,17 @@ const germanExam: DictionaryResource[] = [
 
 // 韩语词典
 const koreanDicts: DictionaryResource[] = [
+  {
+    id: 'topik-1',
+    name: 'TOPIK 初级（1–2 级）',
+    description: '韩国语能力考试初级的词，中文释义，按主题排列',
+    category: '韩语学习',
+    tags: ['TOPIK'],
+    url: '/dicts/Topik1.json',
+    length: 1777,
+    language: 'ko',
+    languageCategory: 'ko',
+  },
   {
     id: 'yonsei-korean-1',
     name: '延世韩国语 1',

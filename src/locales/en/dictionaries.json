@@ -2382,6 +2382,18 @@
       "name": "English to German",
       "description": "English words with German translations"
     },
+    "goethe-a1": {
+      "name": "Goethe A1",
+      "description": "Words for the German A1 exam by topic, with Chinese translations"
+    },
+    "goethe-a2": {
+      "name": "Goethe A2",
+      "description": "Words that the German A2 exam adds to A1, by topic, with Chinese translations"
+    },
+    "topik-1": {
+      "name": "TOPIK Beginner (levels 1–2)",
+      "description": "Words for the beginner level of the Korean proficiency test by topic, with Chinese translations"
+    },
     "NewGenerationCollegeGerman1": {
       "name": "New College German 1",
       "description": "New Generation College German 1, with Chinese translations"

@@ -15,6 +15,10 @@ const textOf = (sentence: string, form: string | string[]) =>
 test.describe('the word of an example sentence', () => {
   const sentences: [string, string, string | string[], string[]][] = [
     ['a whole word', 'The cat sat on the mat.', 'cat', ['cat']],
+    ['a German word with an umlaut', 'Mein Zimmer ist größer als er denkt.', 'er', ['er']],
+    ['a German verb that comes apart', 'Bitte tragen Sie Ihren Namen in die Liste ein.', ['tragen', 'ein'], ['tragen', 'ein']],
+    ['a Korean word with its particle', '제 이름은 왕리예요.', '이름은', ['이름은']],
+    ['not a part of a Korean word', '제 이름은 왕리예요.', '이름', []],
     ['not part of a longer word', 'She put the cat in the category.', 'cat', ['cat']],
     ['whatever its case', 'Cats like fish, and cats sleep a lot.', 'cats', ['Cats', 'cats']],
     ['a word with a hyphen', 'He is a well-known writer.', 'well-known', ['well-known']],

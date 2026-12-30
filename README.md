@@ -346,6 +346,8 @@ CEFR C1、C2 词汇选自 Octanove Learning Inc. 的 [Octanove Vocabulary Profil
 
 「延世韩国语」六本词典的单词和词性来自 Open Yonsei Korean Vocabulary contributors 的 [Open Yonsei Korean Vocabulary dataset 0.1.0](https://github.com/Amulopapa67/open-yonsei-korean-vocabulary)，按 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 使用：去掉了单词里的标记，合并了同一册里重复的词，拆开了写在一起的词，改了一些错字和词性。原数据的词性参考过韩国国立国语院《韩国语基础词典》。中文释义是我们自己写的，没有照搬原数据的释义，写完后只和它比对过，用来找错误。这些词典与延世大学无关。这六本词典也按同样的协议提供。
 
+「TOPIK 初级」词典的单词和标了《韩国语基础词典》的韩语例句，来自韩国国立国语院的[《韩国语基础词典》](https://krdict.korean.go.kr)，按 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 使用，改动过的例句标了「有改动」。中文由 AI 翻译，标了出处的例句和它们的中文按同样的协议提供。「歌德 A1」「歌德 A2」和「TOPIK 初级」词典与歌德学院、TOPIK 主办方无关。
+
 部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。
 
 「每日五词」的题目由 AI 编写、另由 AI 审过，单词的难度级别来自 CEFR-J Wordlist 1.5（东京外国语大学投野由纪夫研究室编制，可免费用于研究和商业用途，需注明出处），说明见 [src/resources/clueGuess](./src/resources/clueGuess/README.md)。

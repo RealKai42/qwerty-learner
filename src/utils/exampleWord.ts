@@ -1,7 +1,7 @@
 export type SentencePart = { text: string; isWord: boolean }
 
-const isLetter = (character: string | undefined) => character !== undefined && /[A-Za-z]/.test(character)
-const isWordChar = (character: string | undefined) => character !== undefined && /[A-Za-z-]/.test(character)
+const isLetter = (character: string | undefined) => character !== undefined && /\p{L}/u.test(character)
+const isWordChar = (character: string | undefined) => character !== undefined && /[\p{L}-]/u.test(character)
 
 /**
  * A sentence in parts, to show its word or phrase apart.
@@ -34,8 +34,8 @@ export function splitAtWord(sentence: string, form: string | string[]): Sentence
     if (from < sentence.length) parts.push({ text: sentence.slice(from), isWord: false })
     return parts
   }
-  if (/^[a-z]+(?:-[a-z]+)*$/.test(form)) {
-    return sentence.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).map((text) => ({ text, isWord: text.toLowerCase() === form }))
+  if (/^\p{L}+(?:-\p{L}+)*$/u.test(form)) {
+    return sentence.split(/(\p{L}+(?:-\p{L}+)*)/u).map((text) => ({ text, isWord: text.toLowerCase() === form }))
   }
   const isBoundary = /\s/.test(form) ? isWordChar : isLetter
   const lower = sentence.toLowerCase()
@@ -55,6 +55,9 @@ export function splitAtWord(sentence: string, form: string | string[]): Sentence
   parts.push({ text: sentence.slice(from), isWord: false })
   return parts
 }
+
+/** How a word is looked for in its sentence when the example has no `form`: a German noun without its article, which changes. */
+export const toForm = (word: string, lang?: string) => (lang === 'de' ? word.replace(/^(?:der|die|das) /, '') : word).toLowerCase()
 
 /**
  * The words to type that have the word of a sentence in them, in lower case. They go from space to space, without the

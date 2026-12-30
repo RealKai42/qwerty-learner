@@ -38,7 +38,7 @@ export type WordExample = {
   ja?: string
   /** Non-English or code example text (when set, `en` is empty). */
   text?: string
-  /** Language tag for `text` (e.g. 'de', 'id', 'kk', 'code'). */
+  /** Language tag for `text` (e.g. 'de', 'ko', 'id', 'kk', 'code'). */
   lang?: string
   zh: string
   /** How the word or phrase is written in the sentence (lowercase), or ordered parts when split. */
@@ -52,6 +52,8 @@ export type WordExample = {
     /** Whether the sentence or its translation was changed here. */
     edited?: boolean
   }
+  /** The entry of the Basic Korean Dictionary that the sentence comes from. Its Chinese is a translation by AI. */
+  krdict?: { id: number; edited?: boolean }
 }
 
 /** Category of a memory/usage tip, chosen in priority order: spell > diff > split > use. */
