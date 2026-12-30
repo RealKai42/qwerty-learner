@@ -1,4 +1,4 @@
-import { findKey, getCharToPress, needsAllRows } from '../../src/utils/fingers'
+import { ALL_ROWS, findKey, getCharToPress, needsAllRows } from '../../src/utils/fingers'
 import { expect, test } from '@playwright/test'
 
 test('every key has its finger, as in the picture of the hands', () => {
@@ -15,6 +15,13 @@ test('a sign above another one takes Shift', () => {
   expect(findKey('E')).toMatchObject({ key: 'e', isShifted: true })
   expect(findKey('中')).toBeUndefined()
   expect(findKey(undefined)).toBeUndefined()
+})
+
+test('every key that a character asks for is on the keyboard', () => {
+  for (let code = 33; code < 127; code++) {
+    const char = String.fromCharCode(code)
+    expect(ALL_ROWS.join(''), char).toContain(findKey(char)?.key ?? 'no key')
+  }
 })
 
 test('letters without a key of their own are typed with the plain one', () => {

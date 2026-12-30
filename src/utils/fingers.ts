@@ -13,7 +13,7 @@ const SIGNS = '~!@#$%^&*()_+{}|:"<>?'
 const SIGN_KEYS = "`1234567890-=[]\\;',./"
 
 export const LETTER_ROWS = ['qwertyuiop', 'asdfghjkl;', 'zxcvbnm,./']
-export const ALL_ROWS = ['1234567890-=', 'qwertyuiop[]\\', "asdfghjkl;'", 'zxcvbnm,./']
+export const ALL_ROWS = ['`1234567890-=', 'qwertyuiop[]\\', "asdfghjkl;'", 'zxcvbnm,./']
 
 export type KeyPlace = {
   key: string

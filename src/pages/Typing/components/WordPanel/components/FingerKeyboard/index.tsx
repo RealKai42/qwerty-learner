@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next'
 const OTHER_KEY = 'key-cap text-muted-foreground'
 const HOME_KEY = 'bg-brand-soft text-brand shadow-[inset_0_0_0_1px_var(--brand-line)]'
 /** How far a row starts from the one with Q, in keys. */
-const INDENTS = { number: -0.5, top: 0, home: 0.25, bottom: 0.75 }
+const INDENTS = { number: -1.5, top: 0, home: 0.25, bottom: 0.75 }
 
 /** A width in keys, without the gap after the last one. */
 const keys = (count: number) => ({ width: `calc(var(--key) * ${count} - 6px)` })
@@ -57,7 +57,7 @@ function FingerKeyboard({ nextChar, note, isFull }: FingerKeyboardProps) {
       data-below-word
       // It does not fit in a window as narrow as that of a phone.
       className={`flex flex-col gap-1.5 text-[13px] select-none [--key:42px] max-[560px]:hidden [@media(max-height:740px)]:gap-1 [@media(max-height:740px)]:[--key:36px] ${
-        isFull ? 'max-[720px]:[--key:36px]' : ''
+        isFull ? 'max-[720px]:[--key:36px] max-[640px]:[--key:34px]!' : ''
       }`}
       style={keys(isFull ? 14.5 : 10.75)}
     >

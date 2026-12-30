@@ -224,3 +224,31 @@ test('the notes of a word take the place of the keyboard while the key is held',
   await page.keyboard.up('Tab')
   await expect(keyboard(page)).toBeVisible()
 })
+
+for (const width of [1280, 641, 601]) {
+  test(`the wave has its key at the start of the numbers, inside a window ${width} wide`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 })
+    await open(page, ['~hiki', 'be'])
+    await expect(nextKeys(page)).toHaveText(['` ~', 'Shift'])
+    await expect(finger(page)).toHaveText('左手小指，右手小指按住 Shift')
+    // Every key lies inside the keyboard, and the keyboard between the sidebar and the edge of the window.
+    const { left, right, first, last } = await keyboard(page).evaluate((element) => {
+      const keys = Array.from(element.querySelectorAll('span'), (key) => key.getBoundingClientRect())
+      const box = element.getBoundingClientRect()
+      return {
+        left: box.left,
+        right: box.right,
+        first: Math.min(...keys.map((key) => key.left)),
+        last: Math.max(...keys.map((key) => key.right)),
+      }
+    })
+    const sidebar = (await page.getByRole('link', { name: '错题本' }).boundingBox()) as { x: number; width: number }
+    expect(left).toBeGreaterThanOrEqual(sidebar.x + sidebar.width)
+    expect(right).toBeLessThanOrEqual(width - 16)
+    expect(first).toBeGreaterThanOrEqual(left - 0.5)
+    // The name of the finger may reach a little further than the keys.
+    expect(last).toBeLessThanOrEqual(width - 16)
+    await page.keyboard.type('~')
+    await expect(nextKeys(page)).toHaveText(['H'])
+  })
+}
