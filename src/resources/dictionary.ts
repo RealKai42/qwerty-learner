@@ -9953,6 +9953,17 @@ const koreanDicts: DictionaryResource[] = [
     languageCategory: 'ko',
   },
   {
+    id: 'topik-2',
+    name: 'TOPIK 中级（3–4 级）',
+    description: '韩国语能力考试中级的词，中文释义，按主题排列',
+    category: '韩语学习',
+    tags: ['TOPIK'],
+    url: '/dicts/Topik2.json',
+    length: 3671,
+    language: 'ko',
+    languageCategory: 'ko',
+  },
+  {
     id: 'yonsei-korean-1',
     name: '延世韩国语 1',
     description: '《延世韩国语》第 1 册的词，中文释义',

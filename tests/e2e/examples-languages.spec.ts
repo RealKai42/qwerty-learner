@@ -36,6 +36,15 @@ test('a Korean sentence names the dictionary it comes from, and says when it was
   await expect(example(page).getByRole('link')).toHaveCount(0)
 })
 
+test('a Korean word with another meaning in another dictionary has the sentence of that meaning', async ({ page }) => {
+  await open(page, 'topik-1', 'Topik1', '밤')
+  await expect(example(page)).toContainText('밤에는 커피를 안 마셔요.')
+
+  await open(page, 'topik-2', 'Topik2', '밤')
+  await expect(example(page)).toContainText('가을에는 밤이 정말 맛있어요.')
+  await expect(example(page).locator('strong')).toHaveText('밤이')
+})
+
 test('dictation takes the word out of Korean and German sentences', async ({ page }) => {
   await open(page, 'topik-1', 'Topik1', '국적', true)
   await expect(example(page)).toContainText('말씀해 주시겠어요?')
@@ -51,6 +60,12 @@ test('the same German word has an easier sentence in the easier dictionary', asy
   await open(page, 'goethe-a2', 'GoetheA2', 'die Tür')
   await expect(example(page)).toContainText('Mach bitte die Tür zu!')
   await expect(example(page).locator('strong')).toHaveText('Tür')
+})
+
+test('the German dictionary for high schools has a sentence for each word', async ({ page }) => {
+  await open(page, 'german-gaozhong', 'German_Gaozhong', 'einmalig')
+  await expect(example(page)).toContainText('So eine einmalige Chance bekommst du nie wieder.')
+  await expect(example(page).locator('strong')).toHaveText('einmalige')
 })
 
 test('French and Spanish sentences show their word without its article, and dictation takes it out', async ({ page }) => {

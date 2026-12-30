@@ -1599,7 +1599,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           },
         ],
       },
-      { name: '考试', items: ['topik-1'] },
+      { name: '考试', items: ['topik-1', 'topik-2'] },
     ],
   },
   {
