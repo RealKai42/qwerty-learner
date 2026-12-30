@@ -1,0 +1,973 @@
+[
+  {
+    "name": "time",
+    "trans": [
+      "n. 时间"
+    ],
+    "usphone": "taɪm",
+    "ukphone": "taɪm"
+  },
+  {
+    "name": "first",
+    "trans": [
+      "num. 第一",
+      "adv. 首先"
+    ],
+    "usphone": "fɜːrst",
+    "ukphone": "fɜːst"
+  },
+  {
+    "name": "must",
+    "trans": [
+      "v. 必须；一定"
+    ],
+    "usphone": "mʌst",
+    "ukphone": "mʌst"
+  },
+  {
+    "name": "early",
+    "trans": [
+      "adj. 早的",
+      "adv. 提早"
+    ],
+    "usphone": "ˈɜːrli",
+    "ukphone": "ˈɜːli"
+  },
+  {
+    "name": "late",
+    "trans": [
+      "adj. 迟到的；晚的"
+    ],
+    "usphone": "leɪt",
+    "ukphone": "leɪt"
+  },
+  {
+    "name": "a.m.",
+    "trans": [
+      "abbr. 上午"
+    ],
+    "usphone": "ˌeɪ ˈem",
+    "ukphone": "ˌeɪ ˈem"
+  },
+  {
+    "name": "p.m.",
+    "trans": [
+      "abbr. 下午"
+    ],
+    "usphone": "ˌpiː ˈem",
+    "ukphone": "ˌpiː ˈem"
+  },
+  {
+    "name": "o'clock",
+    "trans": [
+      "adv. （整点）……点钟"
+    ],
+    "usphone": "əˈklɑːk",
+    "ukphone": "əˈklɒk"
+  },
+  {
+    "name": "wake up",
+    "trans": [
+      "醒来；叫醒"
+    ],
+    "usphone": "ˌweɪk ˈʌp",
+    "ukphone": "ˌweɪk ˈʌp"
+  },
+  {
+    "name": "school day",
+    "trans": [
+      "上学日"
+    ],
+    "usphone": "ˌskuːl ˈdeɪ",
+    "ukphone": "ˌskuːl ˈdeɪ"
+  },
+  {
+    "name": "in pairs",
+    "trans": [
+      "两人一组"
+    ],
+    "usphone": "ˌɪn ˈperz",
+    "ukphone": "ˌɪn ˈpeəz"
+  },
+  {
+    "name": "get up",
+    "trans": [
+      "起床"
+    ],
+    "usphone": "ˌɡet ˈʌp",
+    "ukphone": "ˌɡet ˈʌp"
+  },
+  {
+    "name": "go to school",
+    "trans": [
+      "去上学"
+    ],
+    "usphone": "ˌɡoʊ tə ˈskuːl",
+    "ukphone": "ˌɡəʊ tə ˈskuːl"
+  },
+  {
+    "name": "hurry up",
+    "trans": [
+      "快点；赶快"
+    ],
+    "usphone": "ˌhɜːri ˈʌp",
+    "ukphone": "ˌhʌri ˈʌp"
+  },
+  {
+    "name": "go to bed",
+    "trans": [
+      "上床睡觉"
+    ],
+    "usphone": "ˌɡoʊ tə ˈbed",
+    "ukphone": "ˌɡəʊ tə ˈbed"
+  },
+  {
+    "name": "sixteen",
+    "trans": [
+      "num. 十六"
+    ],
+    "usphone": "ˌsɪksˈtiːn",
+    "ukphone": "ˌsɪksˈtiːn"
+  },
+  {
+    "name": "fourteen",
+    "trans": [
+      "num. 十四"
+    ],
+    "usphone": "ˌfɔːrˈtiːn",
+    "ukphone": "ˌfɔːˈtiːn"
+  },
+  {
+    "name": "eleven",
+    "trans": [
+      "num. 十一"
+    ],
+    "usphone": "ɪˈlevn",
+    "ukphone": "ɪˈlevn"
+  },
+  {
+    "name": "twelve",
+    "trans": [
+      "num. 十二"
+    ],
+    "usphone": "twelv",
+    "ukphone": "twelv"
+  },
+  {
+    "name": "thirteen",
+    "trans": [
+      "num. 十三"
+    ],
+    "usphone": "ˌθɜːrˈtiːn",
+    "ukphone": "ˌθɜːˈtiːn"
+  },
+  {
+    "name": "fifteen",
+    "trans": [
+      "num. 十五"
+    ],
+    "usphone": "ˌfɪfˈtiːn",
+    "ukphone": "ˌfɪfˈtiːn"
+  },
+  {
+    "name": "twenty",
+    "trans": [
+      "num. 二十"
+    ],
+    "usphone": "ˈtwenti",
+    "ukphone": "ˈtwenti"
+  },
+  {
+    "name": "twenty-one",
+    "trans": [
+      "num. 二十一"
+    ],
+    "usphone": "ˌtwenti ˈwʌn",
+    "ukphone": "ˌtwenti ˈwʌn"
+  },
+  {
+    "name": "missing",
+    "trans": [
+      "adj. 缺少的；丢失的"
+    ],
+    "usphone": "ˈmɪsɪŋ",
+    "ukphone": "ˈmɪsɪŋ"
+  },
+  {
+    "name": "number",
+    "trans": [
+      "n. 数字；号码；数量"
+    ],
+    "usphone": "ˈnʌmbər",
+    "ukphone": "ˈnʌmbə(r)"
+  },
+  {
+    "name": "do maths",
+    "trans": [
+      "做算术题"
+    ],
+    "usphone": "ˌduː ˈmæθs",
+    "ukphone": "ˌduː ˈmæθs"
+  },
+  {
+    "name": "sports meet",
+    "trans": [
+      "运动会"
+    ],
+    "usphone": "ˌspɔːrts ˈmiːt",
+    "ukphone": "ˌspɔːts ˈmiːt"
+  },
+  {
+    "name": "long jump",
+    "trans": [
+      "跳远"
+    ],
+    "usphone": "ˌlɔːŋ ˈdʒʌmp",
+    "ukphone": "ˌlɒŋ ˈdʒʌmp"
+  },
+  {
+    "name": "high jump",
+    "trans": [
+      "跳高"
+    ],
+    "usphone": "ˌhaɪ ˈdʒʌmp",
+    "ukphone": "ˌhaɪ ˈdʒʌmp"
+  },
+  {
+    "name": "wait",
+    "trans": [
+      "v. 等待；等候"
+    ],
+    "usphone": "weɪt",
+    "ukphone": "weɪt"
+  },
+  {
+    "name": "run fast",
+    "trans": [
+      "跑得快"
+    ],
+    "usphone": "ˌrʌn ˈfæst",
+    "ukphone": "ˌrʌn ˈfɑːst"
+  },
+  {
+    "name": "jump far",
+    "trans": [
+      "跳得远"
+    ],
+    "usphone": "ˌdʒʌmp ˈfɑːr",
+    "ukphone": "ˌdʒʌmp ˈfɑː(r)"
+  },
+  {
+    "name": "jump high",
+    "trans": [
+      "跳得高"
+    ],
+    "usphone": "ˌdʒʌmp ˈhaɪ",
+    "ukphone": "ˌdʒʌmp ˈhaɪ"
+  },
+  {
+    "name": "run a relay race",
+    "trans": [
+      "跑接力赛"
+    ],
+    "usphone": "ˌrʌn ə riːleɪ ˈreɪs",
+    "ukphone": "ˌrʌn ə riːleɪ ˈreɪs"
+  },
+  {
+    "name": "be excited about",
+    "trans": [
+      "对……感到兴奋"
+    ],
+    "usphone": "ˌbiː ɪksaɪtɪd əˈbaʊt",
+    "ukphone": "ˌbiː ɪksaɪtɪd əˈbaʊt"
+  },
+  {
+    "name": "cool",
+    "trans": [
+      "adj. 很酷的；凉爽的"
+    ],
+    "usphone": "kuːl",
+    "ukphone": "kuːl"
+  },
+  {
+    "name": "hare",
+    "trans": [
+      "n. 野兔"
+    ],
+    "usphone": "her",
+    "ukphone": "heə(r)"
+  },
+  {
+    "name": "have a race",
+    "trans": [
+      "赛跑；举行比赛"
+    ],
+    "usphone": "ˌhæv ə ˈreɪs",
+    "ukphone": "ˌhæv ə ˈreɪs"
+  },
+  {
+    "name": "tiger",
+    "trans": [
+      "n. 老虎"
+    ],
+    "usphone": "ˈtaɪɡər",
+    "ukphone": "ˈtaɪɡə(r)"
+  },
+  {
+    "name": "move",
+    "trans": [
+      "n. & v. 移动；动"
+    ],
+    "usphone": "muːv",
+    "ukphone": "muːv"
+  },
+  {
+    "name": "come on",
+    "trans": [
+      "快点；加油"
+    ],
+    "usphone": "ˌkʌm ˈɑːn",
+    "ukphone": "ˌkʌm ˈɒn"
+  },
+  {
+    "name": "tired",
+    "trans": [
+      "adj. 疲倦的；累的"
+    ],
+    "usphone": "ˈtaɪərd",
+    "ukphone": "ˈtaɪəd"
+  },
+  {
+    "name": "home",
+    "trans": [
+      "n. 家；住所",
+      "adv. 在家；到家"
+    ],
+    "usphone": "hoʊm",
+    "ukphone": "həʊm"
+  },
+  {
+    "name": "table",
+    "trans": [
+      "n. 桌子"
+    ],
+    "usphone": "ˈteɪbl",
+    "ukphone": "ˈteɪbl"
+  },
+  {
+    "name": "kitchen",
+    "trans": [
+      "n. 厨房"
+    ],
+    "usphone": "ˈkɪtʃɪn",
+    "ukphone": "ˈkɪtʃɪn"
+  },
+  {
+    "name": "bedroom",
+    "trans": [
+      "n. 卧室"
+    ],
+    "usphone": "ˈbedruːm",
+    "ukphone": "ˈbedruːm"
+  },
+  {
+    "name": "desk",
+    "trans": [
+      "n. 书桌；课桌"
+    ],
+    "usphone": "desk",
+    "ukphone": "desk"
+  },
+  {
+    "name": "study",
+    "trans": [
+      "n. 书房",
+      "v. 学习；研究"
+    ],
+    "usphone": "ˈstʌdi",
+    "ukphone": "ˈstʌdi"
+  },
+  {
+    "name": "chair",
+    "trans": [
+      "n. 椅子"
+    ],
+    "usphone": "tʃer",
+    "ukphone": "tʃeə(r)"
+  },
+  {
+    "name": "computer",
+    "trans": [
+      "n. 计算机；电脑"
+    ],
+    "usphone": "kəmˈpjuːtər",
+    "ukphone": "kəmˈpjuːtə(r)"
+  },
+  {
+    "name": "water bottle",
+    "trans": [
+      "水瓶"
+    ],
+    "usphone": "ˌwɔːtər ˈbɑːtl",
+    "ukphone": "ˌwɔːtə(r) ˈbɒtl"
+  },
+  {
+    "name": "under",
+    "trans": [
+      "prep. 在……下面"
+    ],
+    "usphone": "ˈʌndər",
+    "ukphone": "ˈʌndə(r)"
+  },
+  {
+    "name": "glasses",
+    "trans": [
+      "n. 眼镜"
+    ],
+    "usphone": "ˈɡlæsɪz",
+    "ukphone": "ˈɡlɑːsɪz"
+  },
+  {
+    "name": "beside",
+    "trans": [
+      "prep. 在……旁边"
+    ],
+    "usphone": "bɪˈsaɪd",
+    "ukphone": "bɪˈsaɪd"
+  },
+  {
+    "name": "tea table",
+    "trans": [
+      "茶几"
+    ],
+    "usphone": "ˌtiː ˈteɪbl",
+    "ukphone": "ˌtiː ˈteɪbl"
+  },
+  {
+    "name": "sofa",
+    "trans": [
+      "n. 沙发"
+    ],
+    "usphone": "ˈsoʊfə",
+    "ukphone": "ˈsəʊfə"
+  },
+  {
+    "name": "look for",
+    "trans": [
+      "寻找"
+    ],
+    "usphone": "ˈlʊk fɔːr",
+    "ukphone": "ˈlʊk fɔː(r)"
+  },
+  {
+    "name": "clean",
+    "trans": [
+      "v. 打扫；弄干净",
+      "adj. 干净的"
+    ],
+    "usphone": "kliːn",
+    "ukphone": "kliːn"
+  },
+  {
+    "name": "do chores",
+    "trans": [
+      "做家务，干杂活"
+    ],
+    "usphone": "ˌduː ˈtʃɔːrz",
+    "ukphone": "ˌduː ˈtʃɔːz"
+  },
+  {
+    "name": "make the bed",
+    "trans": [
+      "铺床"
+    ],
+    "usphone": "ˌmeɪk ðə ˈbed",
+    "ukphone": "ˌmeɪk ðə ˈbed"
+  },
+  {
+    "name": "sweep the floor",
+    "trans": [
+      "扫地"
+    ],
+    "usphone": "ˌswiːp ðə ˈflɔːr",
+    "ukphone": "ˌswiːp ðə ˈflɔː(r)"
+  },
+  {
+    "name": "walk the dog",
+    "trans": [
+      "遛狗"
+    ],
+    "usphone": "ˌwɔːk ðə ˈdɔːɡ",
+    "ukphone": "ˌwɔːk ðə ˈdɒɡ"
+  },
+  {
+    "name": "fold the clothes",
+    "trans": [
+      "叠衣服"
+    ],
+    "usphone": "ˌfoʊld ðə ˈkloʊðz",
+    "ukphone": "ˌfəʊld ðə ˈkləʊðz"
+  },
+  {
+    "name": "water the flowers",
+    "trans": [
+      "浇花"
+    ],
+    "usphone": "ˌwɔːtər ðə ˈflaʊərz",
+    "ukphone": "ˌwɔːtə(r) ðə ˈflaʊəz"
+  },
+  {
+    "name": "honey",
+    "trans": [
+      "n. 亲爱的，宝贝；蜂蜜"
+    ],
+    "usphone": "ˈhʌni",
+    "ukphone": "ˈhʌni"
+  },
+  {
+    "name": "have a rest",
+    "trans": [
+      "休息一下"
+    ],
+    "usphone": "ˌhæv ə ˈrest",
+    "ukphone": "ˌhæv ə ˈrest"
+  },
+  {
+    "name": "blow down",
+    "trans": [
+      "吹倒"
+    ],
+    "usphone": "ˌbloʊ ˈdaʊn",
+    "ukphone": "ˌbləʊ ˈdaʊn"
+  },
+  {
+    "name": "be afraid of",
+    "trans": [
+      "害怕"
+    ],
+    "usphone": "ˌbiː əˈfreɪd əv",
+    "ukphone": "ˌbiː əˈfreɪd əv"
+  },
+  {
+    "name": "name",
+    "trans": [
+      "n. 名字；名声"
+    ],
+    "usphone": "neɪm",
+    "ukphone": "neɪm"
+  },
+  {
+    "name": "miss",
+    "trans": [
+      "v. 想念；错过"
+    ],
+    "usphone": "mɪs",
+    "ukphone": "mɪs"
+  },
+  {
+    "name": "meet",
+    "trans": [
+      "v. 遇见；见面；认识"
+    ],
+    "usphone": "miːt",
+    "ukphone": "miːt"
+  },
+  {
+    "name": "new",
+    "trans": [
+      "adj. 新的"
+    ],
+    "usphone": "nuː",
+    "ukphone": "njuː"
+  },
+  {
+    "name": "old",
+    "trans": [
+      "adj. 老的；年老的；旧的；（多少）岁"
+    ],
+    "usphone": "oʊld",
+    "ukphone": "əʊld"
+  },
+  {
+    "name": "China",
+    "trans": [
+      "n. 中国"
+    ],
+    "usphone": "ˈtʃaɪnə",
+    "ukphone": "ˈtʃaɪnə"
+  },
+  {
+    "name": "the USA",
+    "trans": [
+      "美国"
+    ],
+    "usphone": "ðə ˌjuːesˈeɪ",
+    "ukphone": "ðə ˌjuːesˈeɪ"
+  },
+  {
+    "name": "summer camp",
+    "trans": [
+      "夏令营"
+    ],
+    "usphone": "ˌsʌmər ˈkæmp",
+    "ukphone": "ˌsʌmə(r) ˈkæmp"
+  },
+  {
+    "name": "different countries",
+    "trans": [
+      "不同的国家"
+    ],
+    "usphone": "ˌdɪfrənt ˈkʌntriz",
+    "ukphone": "ˌdɪfrənt ˈkʌntriz"
+  },
+  {
+    "name": "sky",
+    "trans": [
+      "n. 天空"
+    ],
+    "usphone": "skaɪ",
+    "ukphone": "skaɪ"
+  },
+  {
+    "name": "cloud",
+    "trans": [
+      "n. 云"
+    ],
+    "usphone": "klaʊd",
+    "ukphone": "klaʊd"
+  },
+  {
+    "name": "moon",
+    "trans": [
+      "n. 月亮；月球"
+    ],
+    "usphone": "muːn",
+    "ukphone": "muːn"
+  },
+  {
+    "name": "star",
+    "trans": [
+      "n. 星星；明星"
+    ],
+    "usphone": "stɑːr",
+    "ukphone": "stɑː(r)"
+  },
+  {
+    "name": "interesting",
+    "trans": [
+      "adj. 有趣的"
+    ],
+    "usphone": "ˈɪntrəstɪŋ",
+    "ukphone": "ˈɪntrəstɪŋ"
+  },
+  {
+    "name": "great",
+    "trans": [
+      "adj. 极好的；很棒的；非常的"
+    ],
+    "usphone": "ɡreɪt",
+    "ukphone": "ɡreɪt"
+  },
+  {
+    "name": "hill",
+    "trans": [
+      "n. 小山"
+    ],
+    "usphone": "hɪl",
+    "ukphone": "hɪl"
+  },
+  {
+    "name": "rain",
+    "trans": [
+      "v. 下雨",
+      "n. 雨"
+    ],
+    "usphone": "reɪn",
+    "ukphone": "reɪn"
+  },
+  {
+    "name": "sun",
+    "trans": [
+      "n. 太阳；阳光"
+    ],
+    "usphone": "sʌn",
+    "ukphone": "sʌn"
+  },
+  {
+    "name": "Chinese painting",
+    "trans": [
+      "中国画"
+    ],
+    "usphone": "tʃaɪˌniːz ˈpeɪntɪŋ",
+    "ukphone": "tʃaɪˌniːz ˈpeɪntɪŋ"
+  },
+  {
+    "name": "stop",
+    "trans": [
+      "v. 停止；停下"
+    ],
+    "usphone": "stɑːp",
+    "ukphone": "stɒp"
+  },
+  {
+    "name": "rainbow",
+    "trans": [
+      "n. 彩虹"
+    ],
+    "usphone": "ˈreɪnboʊ",
+    "ukphone": "ˈreɪnbəʊ"
+  },
+  {
+    "name": "take a walk",
+    "trans": [
+      "散步"
+    ],
+    "usphone": "ˌteɪk ə ˈwɔːk",
+    "ukphone": "ˌteɪk ə ˈwɔːk"
+  },
+  {
+    "name": "in the park",
+    "trans": [
+      "在公园里"
+    ],
+    "usphone": "ˌɪn ðə ˈpɑːrk",
+    "ukphone": "ˌɪn ðə ˈpɑːk"
+  },
+  {
+    "name": "take a photo",
+    "trans": [
+      "拍照"
+    ],
+    "usphone": "ˌteɪk ə ˈfoʊtoʊ",
+    "ukphone": "ˌteɪk ə ˈfəʊtəʊ"
+  },
+  {
+    "name": "look like",
+    "trans": [
+      "看起来像"
+    ],
+    "usphone": "ˈlʊk laɪk",
+    "ukphone": "ˈlʊk laɪk"
+  },
+  {
+    "name": "turn dark",
+    "trans": [
+      "变暗"
+    ],
+    "usphone": "ˌtɜːrn ˈdɑːrk",
+    "ukphone": "ˌtɜːn ˈdɑːk"
+  },
+  {
+    "name": "come out",
+    "trans": [
+      "出来，出现；开花"
+    ],
+    "usphone": "ˌkʌm ˈaʊt",
+    "ukphone": "ˌkʌm ˈaʊt"
+  },
+  {
+    "name": "city",
+    "trans": [
+      "n. 城市"
+    ],
+    "usphone": "ˈsɪti",
+    "ukphone": "ˈsɪti"
+  },
+  {
+    "name": "visit",
+    "trans": [
+      "v. 参观；拜访；看望",
+      "n. 参观；拜访"
+    ],
+    "usphone": "ˈvɪzɪt",
+    "ukphone": "ˈvɪzɪt"
+  },
+  {
+    "name": "boat",
+    "trans": [
+      "n. 小船"
+    ],
+    "usphone": "boʊt",
+    "ukphone": "bəʊt"
+  },
+  {
+    "name": "lake",
+    "trans": [
+      "n. 湖"
+    ],
+    "usphone": "leɪk",
+    "ukphone": "leɪk"
+  },
+  {
+    "name": "drink",
+    "trans": [
+      "v. 喝",
+      "n. 饮料"
+    ],
+    "usphone": "drɪŋk",
+    "ukphone": "drɪŋk"
+  },
+  {
+    "name": "famous",
+    "trans": [
+      "adj. 著名的；出名的"
+    ],
+    "usphone": "ˈfeɪməs",
+    "ukphone": "ˈfeɪməs"
+  },
+  {
+    "name": "zoo",
+    "trans": [
+      "n. 动物园"
+    ],
+    "usphone": "zuː",
+    "ukphone": "zuː"
+  },
+  {
+    "name": "about",
+    "trans": [
+      "prep. 关于",
+      "adv. 大约"
+    ],
+    "usphone": "əˈbaʊt",
+    "ukphone": "əˈbaʊt"
+  },
+  {
+    "name": "London",
+    "trans": [
+      "n. 伦敦（英国首都）"
+    ],
+    "usphone": "ˈlʌndn",
+    "ukphone": "ˈlʌndn"
+  },
+  {
+    "name": "the West Lake",
+    "trans": [
+      "西湖"
+    ],
+    "usphone": "ðə ˌwest ˈleɪk",
+    "ukphone": "ðə ˌwest ˈleɪk"
+  },
+  {
+    "name": "village",
+    "trans": [
+      "n. 村庄，村子"
+    ],
+    "usphone": "ˈvɪlɪdʒ",
+    "ukphone": "ˈvɪlɪdʒ"
+  },
+  {
+    "name": "tea",
+    "trans": [
+      "n. 茶；茶叶"
+    ],
+    "usphone": "tiː",
+    "ukphone": "tiː"
+  },
+  {
+    "name": "see pandas",
+    "trans": [
+      "看熊猫"
+    ],
+    "usphone": "siː ˈpændəz",
+    "ukphone": "siː ˈpændəz"
+  },
+  {
+    "name": "look for something",
+    "trans": [
+      "找东西"
+    ],
+    "usphone": "ˌlʊk fər ˈsʌmθɪŋ",
+    "ukphone": "ˌlʊk fə(r) ˈsʌmθɪŋ"
+  },
+  {
+    "name": "pretty",
+    "trans": [
+      "adj. 漂亮的",
+      "adv. 相当，非常"
+    ],
+    "usphone": "ˈprɪti",
+    "ukphone": "ˈprɪti"
+  },
+  {
+    "name": "pick up",
+    "trans": [
+      "捡起，拾起"
+    ],
+    "usphone": "ˌpɪk ˈʌp",
+    "ukphone": "ˌpɪk ˈʌp"
+  },
+  {
+    "name": "be careful",
+    "trans": [
+      "小心；当心"
+    ],
+    "usphone": "ˌbiː ˈkerfl",
+    "ukphone": "ˌbiː ˈkeəfl"
+  },
+  {
+    "name": "fly away",
+    "trans": [
+      "飞走"
+    ],
+    "usphone": "ˌflaɪ əˈweɪ",
+    "ukphone": "ˌflaɪ əˈweɪ"
+  },
+  {
+    "name": "some more",
+    "trans": [
+      "再来一些；更多的"
+    ],
+    "usphone": "ˌsʌm ˈmɔːr",
+    "ukphone": "ˌsʌm ˈmɔː(r)"
+  },
+  {
+    "name": "promise",
+    "trans": [
+      "v. 承诺；许诺",
+      "n. 诺言；保证"
+    ],
+    "usphone": "ˈprɑːmɪs",
+    "ukphone": "ˈprɒmɪs"
+  },
+  {
+    "name": "look after",
+    "trans": [
+      "照顾"
+    ],
+    "usphone": "ˌlʊk ˈæftər",
+    "ukphone": "ˌlʊk ˈɑːftə(r)"
+  },
+  {
+    "name": "at once",
+    "trans": [
+      "立刻，马上；同时"
+    ],
+    "usphone": "ət ˈwʌns",
+    "ukphone": "ət ˈwʌns"
+  },
+  {
+    "name": "hear",
+    "trans": [
+      "v. 听见"
+    ],
+    "usphone": "hɪr",
+    "ukphone": "hɪə(r)"
+  },
+  {
+    "name": "have to",
+    "trans": [
+      "不得不；必须"
+    ],
+    "usphone": "ˈhæf tə",
+    "ukphone": "ˈhæf tə"
+  },
+  {
+    "name": "will",
+    "trans": [
+      "v. 将，将要"
+    ],
+    "usphone": "wɪl",
+    "ukphone": "wɪl"
+  }
+]

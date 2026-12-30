@@ -41,6 +41,10 @@
     "人教精通版": "PEP Jingtong",
     "北京版": "Beijing edition",
     "教科版（广州）": "Guangzhou edition",
+    "陕旅版": "Shaanxi edition",
+    "川教版": "Sichuan edition",
+    "科普版": "Popular Science edition",
+    "湘鲁版": "Hunan–Shandong edition",
     "AI": "AI",
     "云原生": "Cloud-native",
     "职场实战": "Workplace",
@@ -1878,6 +1882,102 @@
       "name": "Guangzhou Grade 6 Vol. 1 (new)",
       "description": "Guangzhou edition Grade 6 Volume 1, new edition from autumn 2026"
     },
+    "shanlv-2024-san1": {
+      "name": "Shaanxi Grade 3 Vol. 1 (new)",
+      "description": "Shaanxi edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "shanlv-2024-san2": {
+      "name": "Shaanxi Grade 3 Vol. 2 (new)",
+      "description": "Shaanxi edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "shanlv-2024-si1": {
+      "name": "Shaanxi Grade 4 Vol. 1 (new)",
+      "description": "Shaanxi edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "shanlv-2024-si2": {
+      "name": "Shaanxi Grade 4 Vol. 2 (new)",
+      "description": "Shaanxi edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "shanlv-2024-wu1": {
+      "name": "Shaanxi Grade 5 Vol. 1 (new)",
+      "description": "Shaanxi edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "shanlv-2024-liu1": {
+      "name": "Shaanxi Grade 6 Vol. 1 (new)",
+      "description": "Shaanxi edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
+    "chuanjiao-2024-san1": {
+      "name": "Sichuan Grade 3 Vol. 1 (new)",
+      "description": "Sichuan edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "chuanjiao-2024-san2": {
+      "name": "Sichuan Grade 3 Vol. 2 (new)",
+      "description": "Sichuan edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "chuanjiao-2024-si1": {
+      "name": "Sichuan Grade 4 Vol. 1 (new)",
+      "description": "Sichuan edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "chuanjiao-2024-si2": {
+      "name": "Sichuan Grade 4 Vol. 2 (new)",
+      "description": "Sichuan edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "chuanjiao-2024-wu1": {
+      "name": "Sichuan Grade 5 Vol. 1 (new)",
+      "description": "Sichuan edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "chuanjiao-2024-liu1": {
+      "name": "Sichuan Grade 6 Vol. 1 (new)",
+      "description": "Sichuan edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
+    "kepu-2024-san1": {
+      "name": "Popular Science Grade 3 Vol. 1 (new)",
+      "description": "Popular Science edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "kepu-2024-san2": {
+      "name": "Popular Science Grade 3 Vol. 2 (new)",
+      "description": "Popular Science edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "kepu-2024-si1": {
+      "name": "Popular Science Grade 4 Vol. 1 (new)",
+      "description": "Popular Science edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "kepu-2024-si2": {
+      "name": "Popular Science Grade 4 Vol. 2 (new)",
+      "description": "Popular Science edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "kepu-2024-wu1": {
+      "name": "Popular Science Grade 5 Vol. 1 (new)",
+      "description": "Popular Science edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "kepu-2024-liu1": {
+      "name": "Popular Science Grade 6 Vol. 1 (new)",
+      "description": "Popular Science edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
+    "xianglu-2024-san1": {
+      "name": "Hunan–Shandong Grade 3 Vol. 1 (new)",
+      "description": "Hunan–Shandong edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "xianglu-2024-san2": {
+      "name": "Hunan–Shandong Grade 3 Vol. 2 (new)",
+      "description": "Hunan–Shandong edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "xianglu-2024-si1": {
+      "name": "Hunan–Shandong Grade 4 Vol. 1 (new)",
+      "description": "Hunan–Shandong edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "xianglu-2024-si2": {
+      "name": "Hunan–Shandong Grade 4 Vol. 2 (new)",
+      "description": "Hunan–Shandong edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "xianglu-2024-wu1": {
+      "name": "Hunan–Shandong Grade 5 Vol. 1 (new)",
+      "description": "Hunan–Shandong edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "xianglu-2024-liu1": {
+      "name": "Hunan–Shandong Grade 6 Vol. 1 (new)",
+      "description": "Hunan–Shandong edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
     "fltrp-2024-san1": {
       "name": "FLTRP Grade 3 Vol. 1 (new)",
       "description": "FLTRP (editor Sun Youzhong) Grade 3 Vol. 1, new edition from autumn 2024"
@@ -2924,6 +3024,10 @@
     "人教精通版 新教材": "PEP Jingtong, new edition",
     "北京版 新教材": "Beijing, new edition",
     "教科版（广州） 新教材": "Guangzhou, new edition",
+    "陕旅版 新教材": "Shaanxi, new edition",
+    "川教版 新教材": "Sichuan, new edition",
+    "科普版 新教材": "Popular Science, new edition",
+    "湘鲁版 新教材": "Hunan–Shandong, new edition",
     "动词变化 · 拼写 · 短语 · 句型": "Verb forms, spelling, phrases & sentences",
     "生活 · 场景": "Everyday scenes"
   }
