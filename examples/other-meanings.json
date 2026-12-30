@@ -15440,6 +15440,29 @@
       ],
       "k": "diff",
       "m": "board 木板、董事会；broad 宽阔的。"
+    },
+    {
+      "for": [
+        "n. 木板；板"
+      ],
+      "en": "The wooden board is about two meters long.",
+      "zh": "这块木板大约两米长。",
+      "c": [
+        [
+          "a wooden board",
+          "木板"
+        ],
+        [
+          "a chess board",
+          "棋盘"
+        ],
+        [
+          "on board",
+          "在船或飞机上"
+        ]
+      ],
+      "k": "diff",
+      "m": "board 木板、董事会；broad 宽阔的。"
     }
   ],
   "body": [
@@ -22801,6 +22824,29 @@
       ],
       "k": "use",
       "m": "过去式和过去分词均为 caught"
+    },
+    {
+      "for": [
+        "v. 抓住；接住；染上（疾病）"
+      ],
+      "en": "Our cat can catch mice.",
+      "zh": "我们家的猫会抓老鼠。",
+      "c": [
+        [
+          "catch a mouse",
+          "抓老鼠"
+        ],
+        [
+          "catch the ball",
+          "接住球"
+        ],
+        [
+          "catch a cold",
+          "患感冒"
+        ]
+      ],
+      "k": "use",
+      "m": "过去式和过去分词均为 caught"
     }
   ],
   "catching": [
@@ -24123,23 +24169,16 @@
       "for": [
         "v. & n. 改变；变化"
       ],
-      "en": "The change is too small to be observed.",
-      "zh": "这个变化太小，难以察觉。",
-      "tatoeba": {
-        "id": 1577399,
-        "author": "CM",
-        "zhId": 1577369,
-        "zhAuthor": "eastasiastudent",
-        "edited": true
-      },
+      "en": "The leaves change colour in autumn.",
+      "zh": "秋天树叶会变色。",
       "c": [
-        [
-          "make a change",
-          "做出改变"
-        ],
         [
           "change one's mind",
           "改变主意"
+        ],
+        [
+          "make a change",
+          "做出改变"
         ],
         [
           "climate change",
@@ -50268,33 +50307,24 @@
     },
     {
       "for": [
-        "n. 灰尘；v. 擦去灰尘"
+        "v. 擦去……的灰尘；n. 灰尘"
       ],
-      "en": "The table was covered with dust.",
-      "zh": "桌子上落满了灰尘。",
-      "tatoeba": {
-        "id": 39592,
-        "author": "rmccar1",
-        "zhId": 5613712,
-        "zhAuthor": "verdastelo9604",
-        "edited": true
-      },
+      "en": "I help Mum dust the desk.",
+      "zh": "我帮妈妈擦桌子上的灰。",
       "c": [
         [
-          "covered with dust",
-          "布满灰尘"
+          "dust the desk",
+          "擦掉桌上的灰"
         ],
         [
           "a layer of dust",
           "一层灰尘"
         ],
         [
-          "dust the table",
-          "擦掉桌上的灰"
+          "covered with dust",
+          "布满灰尘"
         ]
-      ],
-      "k": "use",
-      "m": "不可数名词；作动词常指除去灰尘。"
+      ]
     }
   ],
   "duty": [
@@ -52470,8 +52500,8 @@
           "最后；终于"
         ],
         [
-          "by the end of",
-          "到……末为止"
+          "end up",
+          "最终成为；最终处于"
         ]
       ],
       "k": "diff",
@@ -65358,6 +65388,29 @@
       ],
       "k": "use",
       "m": "后缀 -free 表示“不含、无”。"
+    },
+    {
+      "for": [
+        "adj. 空闲的；免费的"
+      ],
+      "en": "Are you free this afternoon?",
+      "zh": "你今天下午有空吗？",
+      "c": [
+        [
+          "free time",
+          "空闲时间"
+        ],
+        [
+          "be free",
+          "有空"
+        ],
+        [
+          "for free",
+          "免费"
+        ]
+      ],
+      "k": "use",
+      "m": "后缀 -free 表示“不含、无”。"
     }
   ],
   "freeze": [
@@ -70867,7 +70920,6 @@
     },
     {
       "for": [
-        "n. 地面；土地",
         "n. 地面"
       ],
       "en": "The ground is still wet.",
@@ -70882,11 +70934,7 @@
       "c": [
         [
           "on the ground",
-          "在地上"
-        ],
-        [
-          "fall to the ground",
-          "掉到地上"
+          "在地上；在现场"
         ],
         [
           "common ground",
@@ -70895,6 +70943,27 @@
       ],
       "k": "use",
       "m": "ground 也是 grind 的过去式和过去分词。"
+    },
+    {
+      "for": [
+        "n. 地；地面"
+      ],
+      "en": "The ground is still wet.",
+      "zh": "地面还是湿的。",
+      "c": [
+        [
+          "on the ground",
+          "在地上"
+        ],
+        [
+          "fall to the ground",
+          "掉到地上"
+        ],
+        [
+          "wet ground",
+          "湿地面"
+        ]
+      ]
     }
   ],
   "grounding": [
@@ -74176,8 +74245,8 @@
           "一座高山"
         ],
         [
-          "high in the sky",
-          "在高空"
+          "high quality",
+          "高质量"
         ],
         [
           "jump high",
@@ -81916,6 +81985,34 @@
           "列表项"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 一件物品；项目"
+      ],
+      "en": "The first item he bought was an alarm clock.",
+      "zh": "他买的第一件东西是闹钟。",
+      "tatoeba": {
+        "id": 284097,
+        "author": "CK",
+        "zhId": 2052492,
+        "zhAuthor": "sadhen",
+        "edited": true
+      },
+      "c": [
+        [
+          "a news item",
+          "一条新闻"
+        ],
+        [
+          "item by item",
+          "逐项地"
+        ],
+        [
+          "an item of clothing",
+          "一件衣服"
+        ]
+      ]
     }
   ],
   "jabber": [
@@ -85057,36 +85154,6 @@
     },
     {
       "for": [
-        "adj. 最后的；上一个的；v. 持续"
-      ],
-      "en": "When was the last time you watered the garden?",
-      "zh": "你上一次给花园浇水是什么时候？",
-      "tatoeba": {
-        "id": 5936534,
-        "author": "CK",
-        "zhId": 9971549,
-        "zhAuthor": "GlossaMatik",
-        "edited": true
-      },
-      "c": [
-        [
-          "at last",
-          "终于"
-        ],
-        [
-          "last week",
-          "上周"
-        ],
-        [
-          "last for hours",
-          "持续数小时"
-        ]
-      ],
-      "k": "diff",
-      "m": "latest 是最新的，last 是最后的、上一个。"
-    },
-    {
-      "for": [
         "v. 持续；adj. 最后的；上一个的"
       ],
       "en": "The rain lasted for three days.",
@@ -85104,6 +85171,29 @@
         [
           "at last",
           "终于"
+        ]
+      ],
+      "k": "diff",
+      "m": "latest 是最新的，last 是最后的、上一个。"
+    },
+    {
+      "for": [
+        "adj. 最后的；上一个的；v. 持续"
+      ],
+      "en": "Today is the last day of school.",
+      "zh": "今天是上学的最后一天。",
+      "c": [
+        [
+          "the last day",
+          "最后一天"
+        ],
+        [
+          "last week",
+          "上周"
+        ],
+        [
+          "last for two hours",
+          "持续两小时"
         ]
       ],
       "k": "diff",
@@ -86312,22 +86402,22 @@
     },
     {
       "for": [
-        "n. 假期，休假；v. 离开；留下"
+        "v. 离开；留下；n. 假期，休假"
       ],
-      "en": "My mum is on leave today.",
-      "zh": "我妈妈今天休假。",
+      "en": "We leave home at seven every morning.",
+      "zh": "我们每天早上七点离开家。",
       "c": [
         [
-          "on leave",
-          "在休假"
+          "leave home",
+          "离开家"
         ],
         [
           "sick leave",
           "病假"
         ],
         [
-          "leave home",
-          "离开家"
+          "on leave",
+          "在休假"
         ]
       ]
     }
@@ -91699,7 +91789,6 @@
     },
     {
       "for": [
-        "v. 喜爱；爱",
         "v. 喜爱，爱；n. 爱"
       ],
       "en": "I really love my family.",
@@ -91712,6 +91801,29 @@
         [
           "love music",
           "热爱音乐"
+        ],
+        [
+          "would love to",
+          "很想；很乐意"
+        ]
+      ],
+      "k": "use",
+      "m": "would love to 比 want to 热情客气。"
+    },
+    {
+      "for": [
+        "v. 喜爱；爱"
+      ],
+      "en": "I really love my family.",
+      "zh": "我真的很爱我的家人。",
+      "c": [
+        [
+          "love music",
+          "热爱音乐"
+        ],
+        [
+          "love reading",
+          "热爱阅读"
         ],
         [
           "would love to",
@@ -98289,6 +98401,27 @@
       ],
       "k": "spell",
       "m": "英式 modelling 双写 l；美式 modeling。"
+    },
+    {
+      "for": [
+        "n. 榜样，模范；模型"
+      ],
+      "en": "My big sister is my role model.",
+      "zh": "姐姐是我的榜样。",
+      "c": [
+        [
+          "role model",
+          "榜样"
+        ],
+        [
+          "a model student",
+          "模范学生"
+        ],
+        [
+          "a model plane",
+          "模型飞机"
+        ]
+      ]
     }
   ],
   "moderate": [
@@ -98417,6 +98550,35 @@
         [
           "be modest about",
           "对……谦虚"
+        ],
+        [
+          "a modest increase",
+          "小幅增长"
+        ]
+      ],
+      "k": "use",
+      "m": "除“谦虚”外，还常表示“不大的、适度的”"
+    },
+    {
+      "for": [
+        "adj. 谦虚的；适度的"
+      ],
+      "en": "You are much too modest.",
+      "zh": "你太谦虚了。",
+      "tatoeba": {
+        "id": 4763333,
+        "author": "garborg",
+        "zhId": 4760086,
+        "zhAuthor": "ryanwoo"
+      },
+      "c": [
+        [
+          "be modest about",
+          "对……谦虚"
+        ],
+        [
+          "a modest person",
+          "谦虚的人"
         ],
         [
           "a modest increase",
@@ -105863,8 +106025,8 @@
           "下订单"
         ],
         [
-          "in order",
-          "按顺序"
+          "in order to",
+          "为了"
         ]
       ],
       "k": "use",
@@ -105886,8 +106048,8 @@
           "下达命令"
         ],
         [
-          "in order",
-          "按顺序"
+          "in order to",
+          "为了"
         ]
       ],
       "k": "use",
@@ -107156,6 +107318,27 @@
     },
     {
       "for": [
+        "adv. 结束；在（那边）；prep. 在……上方"
+      ],
+      "en": "Class is over. Let's go and play.",
+      "zh": "下课了，我们去玩吧。",
+      "c": [
+        [
+          "be over",
+          "结束"
+        ],
+        [
+          "over there",
+          "在那边"
+        ],
+        [
+          "over the river",
+          "在河的上方"
+        ]
+      ]
+    },
+    {
+      "for": [
         "adv. 在（那边）；结束；prep. 在……上方"
       ],
       "en": "Look over there! There's a rabbit.",
@@ -107173,9 +107356,7 @@
           "over the river",
           "在河的上方"
         ]
-      ],
-      "k": "diff",
-      "m": "over 常指正上方或越过，above 指高于。"
+      ]
     }
   ],
   "over-the-counter": [
@@ -123381,7 +123562,6 @@
     {
       "for": [
         "n. 谜",
-        "n. 拼图；谜题",
         "n. 难题；智力玩具；谜，迷惑",
         "n.谜，疑问，难题，智力游戏，拼图",
         "n. (游戏的) 猜谜，智力竞赛；谜，难以理解之事，难题",
@@ -123464,6 +123644,30 @@
       ],
       "k": "use",
       "m": "be puzzled by：对…感到困惑"
+    },
+    {
+      "for": [
+        "n. 拼图；谜题"
+      ],
+      "en": "I like doing puzzles with Dad.",
+      "zh": "我喜欢和爸爸一起玩拼图。",
+      "form": "puzzles",
+      "c": [
+        [
+          "jigsaw puzzle",
+          "拼图游戏"
+        ],
+        [
+          "do a puzzle",
+          "玩拼图"
+        ],
+        [
+          "solve a puzzle",
+          "解谜"
+        ]
+      ],
+      "k": "spell",
+      "m": "双写 z，u 读 /ʌ/。"
     }
   ],
   "quack": [
@@ -124219,6 +124423,27 @@
       ],
       "k": "use",
       "m": "兼有“种族”和“赛跑”两义。"
+    },
+    {
+      "for": [
+        "n. 比赛；赛跑"
+      ],
+      "en": "Our team won the dragon boat race.",
+      "zh": "我们队赢得了龙舟赛。",
+      "c": [
+        [
+          "win a race",
+          "赢得比赛"
+        ],
+        [
+          "a boat race",
+          "划船比赛"
+        ],
+        [
+          "run a race",
+          "赛跑"
+        ]
+      ]
     }
   ],
   "rack": [
@@ -131896,12 +132121,12 @@
           "休息一下"
         ],
         [
-          "take a rest",
-          "休息一下"
-        ],
-        [
           "rest for a while",
           "休息一会儿"
+        ],
+        [
+          "the rest of",
+          "其余的"
         ]
       ]
     },
@@ -131923,37 +132148,16 @@
           "休息一下"
         ],
         [
-          "have a rest",
-          "休息一下"
-        ],
-        [
           "the rest of",
           "其余的"
+        ],
+        [
+          "rest for a while",
+          "休息一会儿"
         ]
       ],
       "k": "use",
       "m": "the rest of 后的名词决定谓语单复数。"
-    },
-    {
-      "for": [
-        "n. 其余的部分；休息；v. 休息"
-      ],
-      "en": "Sam ate two cakes, and I ate the rest.",
-      "zh": "萨姆吃了两块蛋糕，剩下的我吃了。",
-      "c": [
-        [
-          "the rest of",
-          "其余的"
-        ],
-        [
-          "the rest of the day",
-          "这天余下的时间"
-        ],
-        [
-          "take a rest",
-          "休息一下"
-        ]
-      ]
     }
   ],
   "restatement": [
@@ -136945,6 +137149,27 @@
         [
           "save money",
           "省钱；存钱"
+        ],
+        [
+          "save water",
+          "节约用水"
+        ],
+        [
+          "save sb's life",
+          "救某人的命"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "v. 节约；救；储蓄"
+      ],
+      "en": "We should save food and eat everything on our plates.",
+      "zh": "我们应该节约粮食，把盘子里的饭菜吃光。",
+      "c": [
+        [
+          "save food",
+          "节约粮食"
         ],
         [
           "save water",
@@ -143443,7 +143668,7 @@
     },
     {
       "for": [
-        "v. 投篮；射门；射击；拍摄"
+        "v. 投篮，射门；射击；拍摄"
       ],
       "en": "He shot from the corner and scored.",
       "zh": "他从底角投篮得分。",
@@ -143454,8 +143679,8 @@
           "投篮"
         ],
         [
-          "shoot a gun",
-          "开枪"
+          "shoot a goal",
+          "射门"
         ],
         [
           "shoot a film",
@@ -146086,8 +146311,8 @@
           "蹦蹦跳跳地走"
         ],
         [
-          "skip class",
-          "逃课"
+          "skip for ten minutes",
+          "跳绳十分钟"
         ]
       ],
       "k": "spell",
@@ -152216,6 +152441,27 @@
         [
           "the stars in the sky",
           "天上的星星"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 明星；星星"
+      ],
+      "en": "She is a table tennis star.",
+      "zh": "她是乒乓球明星。",
+      "c": [
+        [
+          "a film star",
+          "电影明星"
+        ],
+        [
+          "a sports star",
+          "体育明星"
+        ],
+        [
+          "a bright star",
+          "一颗亮星"
         ]
       ]
     }
@@ -162568,6 +162814,23 @@
       ],
       "k": "diff",
       "m": "temple多指佛寺神庙，基督教堂用church"
+    },
+    {
+      "for": [
+        "n. 寺庙"
+      ],
+      "en": "We visited a temple in the city.",
+      "zh": "我们参观了城里的一座寺庙。",
+      "c": [
+        [
+          "a Buddhist temple",
+          "佛寺"
+        ],
+        [
+          "the Temple of Heaven",
+          "天坛"
+        ]
+      ]
     }
   ],
   "temporal": [
@@ -164938,22 +165201,11 @@
     },
     {
       "for": [
-        "n. 领带；v. 系；绑"
+        "v. 系；绑；n. 领带"
       ],
-      "en": "This shirt doesn't go with that tie at all.",
-      "zh": "这件衬衫和那条领带根本不搭。",
-      "tatoeba": {
-        "id": 61037,
-        "author": "CK",
-        "zhId": 1261425,
-        "zhAuthor": "tsayng",
-        "edited": true
-      },
+      "en": "I can tie my shoes by myself.",
+      "zh": "我会自己系鞋带。",
       "c": [
-        [
-          "wear a tie",
-          "打领带"
-        ],
         [
           "tie one's shoes",
           "系鞋带"
@@ -164961,10 +165213,12 @@
         [
           "tie up",
           "捆绑"
+        ],
+        [
+          "wear a tie",
+          "打领带"
         ]
-      ],
-      "k": "spell",
-      "m": "现在分词是 tying，不是 tieing"
+      ]
     }
   ],
   "tight": [
@@ -176798,6 +177052,27 @@
     },
     {
       "for": [
+        "aux. 将，会；n. 意志"
+      ],
+      "en": "I will be ten next year.",
+      "zh": "我明年就十岁了。",
+      "c": [
+        [
+          "will be back",
+          "会回来的"
+        ],
+        [
+          "won't be late",
+          "不会迟到"
+        ],
+        [
+          "a strong will",
+          "坚强的意志"
+        ]
+      ]
+    },
+    {
+      "for": [
         "v. 将，将要"
       ],
       "en": "I will call you tomorrow.",
@@ -176815,9 +177090,7 @@
           "it will rain",
           "会下雨"
         ]
-      ],
-      "k": "use",
-      "m": "除表将来外，名词可指“意志”和“遗嘱”"
+      ]
     }
   ],
   "wind": [
@@ -177173,9 +177446,7 @@
           "chicken wings",
           "鸡翅"
         ]
-      ],
-      "k": "use",
-      "m": "建筑语境中指“侧楼；翼楼”"
+      ]
     }
   ],
   "wish": [
@@ -199490,7 +199761,30 @@
     },
     {
       "for": [
-        "adv. 在里面；prep. 在……里面"
+        "prep. 在……里面；adv. 在里面"
+      ],
+      "en": "The cat is inside the box.",
+      "zh": "猫在盒子里面。",
+      "c": [
+        [
+          "inside the house",
+          "在屋里"
+        ],
+        [
+          "come inside",
+          "进来"
+        ],
+        [
+          "inside an hour",
+          "一小时内"
+        ]
+      ],
+      "k": "use",
+      "m": "know sth inside out 指了如指掌"
+    },
+    {
+      "for": [
+        "adv. 在里面；往里面；prep. 在……里面"
       ],
       "en": "It's raining. Let's go inside.",
       "zh": "下雨了，我们进屋去吧。",
@@ -217492,10 +217786,10 @@
     },
     {
       "for": [
-        "n. 针；针头"
+        "n. 针"
       ],
-      "en": "The nurse used a new needle.",
-      "zh": "护士用了一根新针头。",
+      "en": "Grandma needs a needle and thread.",
+      "zh": "奶奶需要针线。",
       "c": [
         [
           "needle and thread",
@@ -229184,15 +229478,11 @@
     },
     {
       "for": [
-        "n. （动物的）幼崽；adj. 年轻的；年幼的"
+        "adj. 年轻的；年幼的；n. （动物的）幼崽"
       ],
-      "en": "A mother bird feeds its young.",
-      "zh": "鸟妈妈给幼鸟喂食。",
+      "en": "He is too young to go to school.",
+      "zh": "他年纪太小，还不能上学。",
       "c": [
-        [
-          "feed its young",
-          "喂幼崽"
-        ],
         [
           "young people",
           "年轻人"
@@ -229200,6 +229490,10 @@
         [
           "a young tree",
           "小树"
+        ],
+        [
+          "feed its young",
+          "喂幼崽"
         ]
       ]
     }
@@ -230594,7 +230888,8 @@
   "pride": [
     {
       "for": [
-        "n. 自豪，骄傲"
+        "n. 自豪，骄傲",
+        "n. 骄傲，自豪"
       ],
       "en": "Do you take pride in your work?",
       "zh": "你为自己的工作感到自豪吗？",
@@ -230613,6 +230908,10 @@
         [
           "a sense of pride",
           "自豪感"
+        ],
+        [
+          "with pride",
+          "自豪地"
         ]
       ],
       "k": "use",
@@ -236076,31 +236375,6 @@
       "m": "美式“序数词 + grader”指某年级学生。"
     }
   ],
-  "shot": [
-    {
-      "for": [
-        "n. 投篮，射门；射击"
-      ],
-      "en": "His first shot went into the basket.",
-      "zh": "他第一次投篮就进了。",
-      "c": [
-        [
-          "a good shot",
-          "好球"
-        ],
-        [
-          "take a shot",
-          "投篮；射门"
-        ],
-        [
-          "fire a shot",
-          "开一枪"
-        ]
-      ],
-      "k": "use",
-      "m": "一词多义：射击、投篮、照片、注射、尝试"
-    }
-  ],
   "herb": [
     {
       "for": [
@@ -236844,38 +237118,6 @@
       "m": "try to do 是尽力做；try doing 是试着做"
     }
   ],
-  "built": [
-    {
-      "for": [
-        "v. 建造（build 的过去式）"
-      ],
-      "en": "The pyramids were built in ancient times.",
-      "zh": "金字塔是在古代建造的。",
-      "tatoeba": {
-        "id": 34600,
-        "author": "CM",
-        "zhId": 845935,
-        "zhAuthor": "U2FS",
-        "edited": true
-      },
-      "c": [
-        [
-          "built a house",
-          "建了一座房子"
-        ],
-        [
-          "built in 1990",
-          "建于1990年"
-        ],
-        [
-          "built a bridge",
-          "建了一座桥"
-        ]
-      ],
-      "k": "spell",
-      "m": "u 不发音；过去式和过去分词都是 built。"
-    }
-  ],
   "itself": [
     {
       "for": [
@@ -236949,31 +237191,6 @@
       "m": "fewer修饰可数名词；less修饰不可数。"
     }
   ],
-  "cleaner": [
-    {
-      "for": [
-        "adj. 更干净的（clean 的比较级）；n. 清洁工"
-      ],
-      "en": "The river is cleaner than before.",
-      "zh": "这条河比以前干净了。",
-      "c": [
-        [
-          "cleaner than",
-          "比……干净"
-        ],
-        [
-          "cleaner air",
-          "更干净的空气"
-        ],
-        [
-          "vacuum cleaner",
-          "吸尘器"
-        ]
-      ],
-      "k": "use",
-      "m": "the cleaner's 指干洗店。"
-    }
-  ],
   "greater": [
     {
       "for": [
@@ -237021,6 +237238,207 @@
       ],
       "k": "use",
       "m": "既指“打火机”，也是 light 的比较级。"
+    }
+  ],
+  "shot": [
+    {
+      "for": [
+        "n. 投篮，射门；射击"
+      ],
+      "en": "His first shot went into the basket.",
+      "zh": "他第一次投篮就进了。",
+      "c": [
+        [
+          "a good shot",
+          "好球"
+        ],
+        [
+          "take a shot",
+          "投篮；射门"
+        ],
+        [
+          "miss a shot",
+          "没投中"
+        ]
+      ],
+      "k": "use",
+      "m": "一词多义：射击、投篮、照片、注射、尝试"
+    }
+  ],
+  "cleaner": [
+    {
+      "for": [
+        "n. 清洁工；adj. 更干净的（clean 的比较级）"
+      ],
+      "en": "Her mother works as a cleaner in a hospital.",
+      "zh": "她妈妈在一家医院当清洁工。",
+      "c": [
+        [
+          "a street cleaner",
+          "街道清洁工"
+        ],
+        [
+          "cleaner air",
+          "更干净的空气"
+        ],
+        [
+          "cleaner than",
+          "比……干净"
+        ]
+      ]
+    }
+  ],
+  "built": [
+    {
+      "for": [
+        "v. 建造（build 的过去式）"
+      ],
+      "en": "They built a new school last year.",
+      "zh": "他们去年建了一所新学校。",
+      "c": [
+        [
+          "built a house",
+          "建了一座房子"
+        ],
+        [
+          "built a bridge",
+          "建了一座桥"
+        ],
+        [
+          "built in 1990",
+          "建于1990年"
+        ]
+      ],
+      "k": "spell",
+      "m": "u 不发音；过去式和过去分词都是 built。"
+    }
+  ],
+  "dew": [
+    {
+      "for": [
+        "n. 露水，露珠"
+      ],
+      "en": "The grass was wet with dew.",
+      "zh": "草上沾满了露水。",
+      "c": [
+        [
+          "morning dew",
+          "晨露"
+        ],
+        [
+          "dew drops",
+          "露珠"
+        ]
+      ],
+      "k": "diff",
+      "m": "dew 露水，due 到期的；读音相同或相近。"
+    }
+  ],
+  "melt": [
+    {
+      "for": [
+        "v. （使）融化，熔化"
+      ],
+      "en": "The snow will melt when the sun comes out.",
+      "zh": "太阳一出来，雪就会融化。",
+      "tatoeba": {
+        "id": 2367582,
+        "author": "CM",
+        "zhId": 2367581,
+        "zhAuthor": "GlossaMatik"
+      },
+      "c": [
+        [
+          "melt in the sun",
+          "在阳光下融化"
+        ],
+        [
+          "melt away",
+          "融化掉；消失"
+        ],
+        [
+          "melting ice",
+          "正在融化的冰"
+        ]
+      ],
+      "k": "diff",
+      "m": "melt 指受热融化；dissolve 指溶于液体。"
+    }
+  ],
+  "oil": [
+    {
+      "for": [
+        "n. 油；石油"
+      ],
+      "en": "I bought a bottle of salad oil.",
+      "zh": "我买了一瓶沙拉油。",
+      "tatoeba": {
+        "id": 253864,
+        "author": "CK",
+        "zhId": 880279,
+        "zhAuthor": "Martha",
+        "edited": true
+      },
+      "c": [
+        [
+          "olive oil",
+          "橄榄油"
+        ],
+        [
+          "cooking oil",
+          "食用油"
+        ],
+        [
+          "an oil painting",
+          "油画"
+        ]
+      ]
+    }
+  ],
+  "safely": [
+    {
+      "for": [
+        "adv. 安全地"
+      ],
+      "en": "They arrived safely after a long and tiring journey.",
+      "zh": "经过漫长而疲惫的旅途，他们平安抵达了。",
+      "c": [
+        [
+          "arrive safely",
+          "平安抵达"
+        ],
+        [
+          "drive safely",
+          "安全驾驶"
+        ],
+        [
+          "get home safely",
+          "平安到家"
+        ]
+      ],
+      "k": "spell",
+      "m": "safe 加 -ly 时保留 e。"
+    }
+  ],
+  "businessman": [
+    {
+      "for": [
+        "n. 商人"
+      ],
+      "en": "He is a successful businessman.",
+      "zh": "他是一位成功的商人。",
+      "c": [
+        [
+          "a successful businessman",
+          "成功的商人"
+        ],
+        [
+          "a young businessman",
+          "年轻的商人"
+        ]
+      ],
+      "k": "use",
+      "m": "性别中立说法是 businessperson。"
     }
   ]
 }
