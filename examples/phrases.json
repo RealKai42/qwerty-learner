@@ -28328,7 +28328,18 @@
   },
   "persona non grata": {
     "en": "After the scandal, he became persona non grata in political circles.",
-    "zh": "丑闻曝光后，他在政界成了不受欢迎的人。"
+    "zh": "丑闻曝光后，他在政界成了不受欢迎的人。",
+    "other": [
+      {
+        "for": [
+          "不受欢迎的人（被驱逐的外交人员）"
+        ],
+        "en": "The country declared the diplomat persona non grata.",
+        "zh": "该国宣布这名外交官为不受欢迎的人。",
+        "k": "use",
+        "m": "拉丁语；宣布用 declare"
+      }
+    ]
   },
   "personal belongings": {
     "en": "Please take all your personal belongings when you leave the train.",
@@ -117355,7 +117366,18 @@
   },
   "keep watch": {
     "en": "Please keep watch for the bus while I tie my shoes.",
-    "zh": "我系鞋带的时候，请帮我留意公交车。"
+    "zh": "我系鞋带的时候，请帮我留意公交车。",
+    "other": [
+      {
+        "for": [
+          "放哨，守夜"
+        ],
+        "en": "One player kept watch while the others slept.",
+        "zh": "一名玩家放哨，其他人睡觉。",
+        "form": "kept watch",
+        "none": "直观短语"
+      }
+    ]
   },
   "ugly building": {
     "en": "They painted a bright mural on the ugly building near school.",
@@ -118828,7 +118850,17 @@
   },
   "armed forces": {
     "en": "Many young people choose to join the armed forces.",
-    "zh": "许多年轻人选择加入武装部队。"
+    "zh": "许多年轻人选择加入武装部队。",
+    "other": [
+      {
+        "for": [
+          "武装部队，军队"
+        ],
+        "en": "She served in the armed forces for ten years.",
+        "zh": "她在部队服役十年。",
+        "none": "直观短语"
+      }
+    ]
   },
   "civil war": {
     "en": "The country took many years to recover from the civil war.",
@@ -123657,5 +123689,2208 @@
   "digital economy": {
     "en": "The digital economy has created many new jobs.",
     "zh": "数字经济创造了许多新的就业岗位。"
+  },
+  "National People's Congress": {
+    "en": "The National People's Congress meets in Beijing every March.",
+    "zh": "全国人民代表大会每年三月在北京召开会议。"
+  },
+  "National Committee of the CPPCC": {
+    "en": "She is a member of the National Committee of the CPPCC.",
+    "zh": "她是全国政协委员。"
+  },
+  "two sessions": {
+    "en": "Reporters from many countries came to cover the two sessions.",
+    "zh": "许多国家的记者前来报道两会。"
+  },
+  "government work report": {
+    "en": "The premier delivered the government work report on the first morning.",
+    "zh": "总理在第一天上午作了政府工作报告。"
+  },
+  "Premier of the State Council": {
+    "en": "The Premier of the State Council answered questions from the press.",
+    "zh": "国务院总理回答了记者的提问。"
+  },
+  "State Council": {
+    "en": "The State Council issued a new guideline on elderly care.",
+    "zh": "国务院印发了关于养老服务的新指导意见。"
+  },
+  "Party Central Committee": {
+    "en": "The Party Central Committee held a meeting on rural work.",
+    "zh": "党中央召开了一次农村工作会议。"
+  },
+  "National Congress": {
+    "en": "The Party holds its National Congress once every five years.",
+    "zh": "党的全国代表大会每五年召开一次。"
+  },
+  "plenary session": {
+    "en": "The plan was approved at the plenary session last autumn.",
+    "zh": "这项规划在去年秋天的全会上获得通过。"
+  },
+  "Five-Year Plan": {
+    "en": "The new Five-Year Plan sets targets for clean energy.",
+    "zh": "新的五年规划提出了清洁能源的目标。"
+  },
+  "white paper": {
+    "en": "The government released a white paper on arms control.",
+    "zh": "政府发布了一份关于军备控制的白皮书。"
+  },
+  "keynote speech": {
+    "en": "The president gave a keynote speech at the opening ceremony.",
+    "zh": "主席在开幕式上发表了主旨演讲。"
+  },
+  "draft resolution": {
+    "en": "The Security Council voted on the draft resolution last night.",
+    "zh": "安理会昨晚对决议草案进行了表决。"
+  },
+  "Ministry of Foreign Affairs": {
+    "en": "A spokesperson for the Ministry of Foreign Affairs answered the question.",
+    "zh": "外交部发言人回答了这个问题。"
+  },
+  "Ministry of National Defense": {
+    "en": "The Ministry of National Defense holds a press conference every month.",
+    "zh": "国防部每个月举行一次记者会。"
+  },
+  "National Development and Reform Commission": {
+    "en": "The National Development and Reform Commission approved the railway project.",
+    "zh": "国家发改委批准了这个铁路项目。"
+  },
+  "Ministry of Education": {
+    "en": "The Ministry of Education published a new reading list for schools.",
+    "zh": "教育部公布了新的中小学阅读书目。"
+  },
+  "Ministry of Science and Technology": {
+    "en": "The project is funded by the Ministry of Science and Technology.",
+    "zh": "这个项目由科学技术部资助。"
+  },
+  "Ministry of Industry and Information Technology": {
+    "en": "The Ministry of Industry and Information Technology issued new battery standards.",
+    "zh": "工信部发布了新的电池标准。"
+  },
+  "Ministry of Public Security": {
+    "en": "The Ministry of Public Security warned people about fake police calls.",
+    "zh": "公安部提醒大家警惕冒充警察的电话。"
+  },
+  "Ministry of State Security": {
+    "en": "The Ministry of State Security runs a hotline for tips.",
+    "zh": "国家安全部开设了举报热线。"
+  },
+  "Ministry of Civil Affairs": {
+    "en": "The Ministry of Civil Affairs handles marriage registration and social assistance.",
+    "zh": "民政部负责婚姻登记和社会救助。"
+  },
+  "Ministry of Justice": {
+    "en": "The Ministry of Justice manages the national exam for lawyers.",
+    "zh": "司法部负责全国的律师资格考试。"
+  },
+  "Ministry of Finance": {
+    "en": "The Ministry of Finance will sell more bonds this year.",
+    "zh": "财政部今年将发行更多国债。"
+  },
+  "Ministry of Natural Resources": {
+    "en": "The Ministry of Natural Resources maps the country's land and seas.",
+    "zh": "自然资源部负责测绘全国的陆地和海洋。"
+  },
+  "Ministry of Ecology and Environment": {
+    "en": "The Ministry of Ecology and Environment checks air quality in every city.",
+    "zh": "生态环境部监测每座城市的空气质量。"
+  },
+  "Ministry of Transport": {
+    "en": "The Ministry of Transport expects busy roads during the holiday.",
+    "zh": "交通运输部预计假期道路会很繁忙。"
+  },
+  "Ministry of Water Resources": {
+    "en": "The Ministry of Water Resources sent experts to the flooded area.",
+    "zh": "水利部派专家前往洪涝灾区。"
+  },
+  "Ministry of Agriculture and Rural Affairs": {
+    "en": "The Ministry of Agriculture and Rural Affairs promised farmers better seeds.",
+    "zh": "农业农村部承诺为农民提供更好的种子。"
+  },
+  "Ministry of Commerce": {
+    "en": "The Ministry of Commerce opened talks on the new tariffs.",
+    "zh": "商务部就新关税展开了谈判。"
+  },
+  "Ministry of Culture and Tourism": {
+    "en": "The Ministry of Culture and Tourism named ten new scenic areas.",
+    "zh": "文化和旅游部公布了十个新景区。"
+  },
+  "Ministry of Veterans Affairs": {
+    "en": "The Ministry of Veterans Affairs helps former soldiers find jobs.",
+    "zh": "退役军人事务部帮助退伍士兵找工作。"
+  },
+  "Ministry of Emergency Management": {
+    "en": "The Ministry of Emergency Management sent rescue teams after the earthquake.",
+    "zh": "地震发生后，应急管理部派出了救援队。"
+  },
+  "Ministry of Human Resources and Social Security": {
+    "en": "The Ministry of Human Resources and Social Security released new job figures.",
+    "zh": "人社部公布了新的就业数据。"
+  },
+  "Ministry of Housing and Urban-Rural Development": {
+    "en": "The Ministry of Housing and Urban-Rural Development set new rules for elevators.",
+    "zh": "住建部对电梯制定了新规定。"
+  },
+  "National Ethnic Affairs Commission": {
+    "en": "The National Ethnic Affairs Commission supports schools that teach local languages.",
+    "zh": "国家民委支持教授当地语言的学校。"
+  },
+  "National Health Commission": {
+    "en": "The National Health Commission advised older people to get flu shots.",
+    "zh": "国家卫健委建议老年人接种流感疫苗。"
+  },
+  "People's Bank of China": {
+    "en": "The People's Bank of China is the country's central bank.",
+    "zh": "中国人民银行是中国的中央银行。"
+  },
+  "National Audit Office": {
+    "en": "The National Audit Office checks how public money is spent.",
+    "zh": "审计署检查公共资金的使用情况。"
+  },
+  "General Administration of Customs": {
+    "en": "Trade figures are released by the General Administration of Customs.",
+    "zh": "贸易数据由海关总署公布。"
+  },
+  "State Taxation Administration": {
+    "en": "The State Taxation Administration made online tax filing easier.",
+    "zh": "国家税务总局让网上报税更方便了。"
+  },
+  "State Administration for Market Regulation": {
+    "en": "The State Administration for Market Regulation fined two food companies.",
+    "zh": "国家市场监管总局对两家食品公司处以罚款。"
+  },
+  "National Bureau of Statistics": {
+    "en": "The National Bureau of Statistics publishes price data every month.",
+    "zh": "国家统计局每月公布物价数据。"
+  },
+  "Chinese Academy of Sciences": {
+    "en": "He studies birds at the Chinese Academy of Sciences.",
+    "zh": "他在中国科学院研究鸟类。"
+  },
+  "Supreme People's Court": {
+    "en": "The case was sent to the Supreme People's Court for review.",
+    "zh": "此案已送交最高人民法院复核。"
+  },
+  "Supreme People's Procuratorate": {
+    "en": "The Supreme People's Procuratorate published ten cases on school safety.",
+    "zh": "最高人民检察院公布了十起校园安全案例。"
+  },
+  "National Supervisory Commission": {
+    "en": "The National Supervisory Commission oversees everyone who holds public power.",
+    "zh": "国家监察委员会监督所有行使公权力的人员。"
+  },
+  "central government": {
+    "en": "The central government gave extra money to poor counties.",
+    "zh": "中央政府向贫困县增拨了资金。"
+  },
+  "functions of government": {
+    "en": "The reform will change the functions of government at the county level.",
+    "zh": "这项改革将转变县级政府职能。"
+  },
+  "public institution": {
+    "en": "Her school is a public institution funded by the city.",
+    "zh": "她的学校是由市里拨款的事业单位。"
+  },
+  "socialism with Chinese characteristics": {
+    "en": "The course explains the theory of socialism with Chinese characteristics.",
+    "zh": "这门课讲解中国特色社会主义理论。"
+  },
+  "Scientific Outlook on Development": {
+    "en": "The Scientific Outlook on Development puts people first.",
+    "zh": "科学发展观坚持以人为本。"
+  },
+  "Four Cardinal Principles": {
+    "en": "The Four Cardinal Principles were put forward in the spring of 1979.",
+    "zh": "四项基本原则是1979年春天提出的。"
+  },
+  "Four Confidences": {
+    "en": "The Four Confidences include confidence in our culture.",
+    "zh": "四个自信包括文化自信。"
+  },
+  "Four Consciousnesses": {
+    "en": "Members were asked to strengthen the Four Consciousnesses.",
+    "zh": "党员被要求增强四个意识。"
+  },
+  "core socialist values": {
+    "en": "Honesty and friendship are among the core socialist values.",
+    "zh": "诚信和友善都是社会主义核心价值观的内容。"
+  },
+  "Chinese Dream": {
+    "en": "He spoke about the Chinese Dream in his New Year speech.",
+    "zh": "他在新年讲话中谈到了中国梦。"
+  },
+  "Chinese modernization": {
+    "en": "Chinese modernization covers a huge population.",
+    "zh": "中国式现代化是人口规模巨大的现代化。"
+  },
+  "Second Centenary Goal": {
+    "en": "The plan is a big step toward the Second Centenary Goal.",
+    "zh": "这项规划是迈向第二个百年奋斗目标的重要一步。"
+  },
+  "principal contradiction": {
+    "en": "The report explained how the principal contradiction in society has changed.",
+    "zh": "报告阐述了社会主要矛盾的变化。"
+  },
+  "new development philosophy": {
+    "en": "Green growth is part of the new development philosophy.",
+    "zh": "绿色发展是新发展理念的一部分。"
+  },
+  "new pattern of development": {
+    "en": "A strong home market supports the new pattern of development.",
+    "zh": "强大的国内市场支撑着新发展格局。"
+  },
+  "five-sphere integrated plan": {
+    "en": "Protecting nature is one part of the five-sphere integrated plan.",
+    "zh": "保护自然是“五位一体”总体布局的一部分。"
+  },
+  "four-pronged comprehensive strategy": {
+    "en": "Deeper reform is part of the four-pronged comprehensive strategy.",
+    "zh": "深化改革是“四个全面”战略布局的一部分。"
+  },
+  "put the people first": {
+    "en": "Good leaders always put the people first.",
+    "zh": "好的领导者始终坚持人民至上。"
+  },
+  "uphold fundamental principles and break new ground": {
+    "en": "Artists should uphold fundamental principles and break new ground.",
+    "zh": "艺术工作者应当守正创新。"
+  },
+  "pursue progress while ensuring stability": {
+    "en": "The city will pursue progress while ensuring stability next year.",
+    "zh": "明年，这座城市将坚持稳中求进。"
+  },
+  "holistic approach to national security": {
+    "en": "A holistic approach to national security also covers food and energy.",
+    "zh": "总体国家安全观也涵盖粮食和能源。"
+  },
+  "reform and opening up": {
+    "en": "Shenzhen grew quickly after reform and opening up began.",
+    "zh": "改革开放后，深圳迅速发展起来。"
+  },
+  "top-level design": {
+    "en": "The reform needs both top-level design and local experiments.",
+    "zh": "改革既需要顶层设计，也需要地方试点。"
+  },
+  "economic growth rate": {
+    "en": "The country's economic growth rate was five percent last year.",
+    "zh": "该国去年的经济增长率为百分之五。"
+  },
+  "surveyed urban unemployment rate": {
+    "en": "The surveyed urban unemployment rate fell slightly in April.",
+    "zh": "四月份，城镇调查失业率略有下降。"
+  },
+  "proactive fiscal policy": {
+    "en": "A proactive fiscal policy means more spending on roads and schools.",
+    "zh": "积极的财政政策意味着在道路和学校上多花钱。"
+  },
+  "prudent monetary policy": {
+    "en": "The bank kept a prudent monetary policy to avoid rising prices.",
+    "zh": "为避免物价上涨，央行保持了稳健的货币政策。"
+  },
+  "appropriately accommodative monetary policy": {
+    "en": "An appropriately accommodative monetary policy makes borrowing cheaper.",
+    "zh": "适度宽松的货币政策能降低借款成本。"
+  },
+  "counter-cyclical adjustment": {
+    "en": "Counter-cyclical adjustment supports the economy when growth slows.",
+    "zh": "增长放缓时，逆周期调节能支撑经济。"
+  },
+  "required reserve ratio": {
+    "en": "The central bank cut the required reserve ratio for small banks.",
+    "zh": "央行下调了小银行的存款准备金率。"
+  },
+  "policy interest rate": {
+    "en": "The policy interest rate was lowered twice last year.",
+    "zh": "政策利率去年下调了两次。"
+  },
+  "deficit-to-GDP ratio": {
+    "en": "The deficit-to-GDP ratio will stay at four percent.",
+    "zh": "赤字率将保持在百分之四。"
+  },
+  "government bond": {
+    "en": "Many families bought government bonds as a safe investment.",
+    "zh": "许多家庭购买国债，作为安全的投资。",
+    "form": "government bonds"
+  },
+  "ultra-long special treasury bond": {
+    "en": "The bridge was paid for with an ultra-long special treasury bond.",
+    "zh": "这座桥是用超长期特别国债的资金建的。"
+  },
+  "special-purpose bond": {
+    "en": "The county issued a special-purpose bond to build a hospital.",
+    "zh": "这个县发行了专项债券来建医院。"
+  },
+  "hidden debt": {
+    "en": "The province has cut its hidden debt by half.",
+    "zh": "该省的隐性债务减少了一半。"
+  },
+  "financing platform": {
+    "en": "The local financing platform borrowed too much money.",
+    "zh": "这家地方融资平台借债过多。"
+  },
+  "transfer payment": {
+    "en": "Poor regions depend on transfer payments from the central budget.",
+    "zh": "贫困地区依靠中央财政的转移支付。",
+    "form": "transfer payments"
+  },
+  "tax and fee cuts": {
+    "en": "Tax and fee cuts saved the small factory a lot of money.",
+    "zh": "减税降费为这家小工厂省了不少钱。"
+  },
+  "macro regulation": {
+    "en": "Macro regulation helps keep prices stable.",
+    "zh": "宏观调控有助于保持物价稳定。"
+  },
+  "range-based regulation": {
+    "en": "Range-based regulation keeps growth between an upper and a lower limit.",
+    "zh": "区间调控让增速保持在上限和下限之间。"
+  },
+  "targeted regulation": {
+    "en": "Targeted regulation gives help only where it is needed.",
+    "zh": "定向调控只在需要的地方给予支持。"
+  },
+  "market expectations": {
+    "en": "Clear policies help stabilize market expectations.",
+    "zh": "明确的政策有助于稳定市场预期。"
+  },
+  "downward pressure": {
+    "en": "The economy faces downward pressure from weak exports.",
+    "zh": "出口疲软，经济面临下行压力。"
+  },
+  "leverage ratio": {
+    "en": "The company sold two buildings to lower its leverage ratio.",
+    "zh": "这家公司卖掉两栋楼，以降低杠杆率。"
+  },
+  "systemic risk": {
+    "en": "One failed bank could create a systemic risk.",
+    "zh": "一家银行倒闭就可能引发系统性风险。"
+  },
+  "shadow banking": {
+    "en": "New rules brought shadow banking under tighter control.",
+    "zh": "新规定加强了对影子银行的监管。"
+  },
+  "inclusive finance": {
+    "en": "Inclusive finance helps farmers get small loans.",
+    "zh": "普惠金融帮助农民获得小额贷款。"
+  },
+  "capital market": {
+    "en": "The firm raised money in the capital market.",
+    "zh": "这家公司在资本市场上筹集了资金。"
+  },
+  "black swan": {
+    "en": "The pandemic was a black swan that no one saw coming.",
+    "zh": "那场疫情是谁也没料到的“黑天鹅”。"
+  },
+  "gray rhino": {
+    "en": "Local debt was a gray rhino that everyone could see.",
+    "zh": "地方债务是人人都看得见的“灰犀牛”。"
+  },
+  "supply-side structural reform": {
+    "en": "Supply-side structural reform closed many old steel plants.",
+    "zh": "供给侧结构性改革关停了许多老旧钢厂。"
+  },
+  "streamline administration": {
+    "en": "The city streamlined administration by merging five offices.",
+    "zh": "该市合并了五个部门，精简行政。",
+    "form": "streamlined administration"
+  },
+  "delegate powers": {
+    "en": "The province will delegate powers to county governments.",
+    "zh": "省里将把权力下放给县政府。"
+  },
+  "unified national market": {
+    "en": "A unified national market lets goods move freely between provinces.",
+    "zh": "全国统一大市场让商品在各省之间自由流通。"
+  },
+  "negative list": {
+    "en": "Foreign firms can enter any industry not on the negative list.",
+    "zh": "只要不在负面清单上，外资企业都可以进入。"
+  },
+  "market access": {
+    "en": "The deal gives small countries better market access.",
+    "zh": "这项协议为小国改善了市场准入条件。"
+  },
+  "business environment": {
+    "en": "Lower fees improved the city's business environment.",
+    "zh": "收费降低，改善了这座城市的营商环境。"
+  },
+  "fair competition": {
+    "en": "The new law protects fair competition among online shops.",
+    "zh": "新法律保护网店之间的公平竞争。"
+  },
+  "unfair competition": {
+    "en": "The app was fined for unfair competition.",
+    "zh": "这款应用因不正当竞争被罚款。"
+  },
+  "involution-style competition": {
+    "en": "Involution-style competition has pushed the price of solar panels too low.",
+    "zh": "内卷式竞争把太阳能板的价格压得太低。"
+  },
+  "public bidding": {
+    "en": "The contract was awarded through public bidding.",
+    "zh": "这份合同是通过公开招标授予的。"
+  },
+  "government procurement": {
+    "en": "Government procurement must be open and fair.",
+    "zh": "政府采购必须公开、公平。"
+  },
+  "property rights": {
+    "en": "Clear property rights encourage people to invest.",
+    "zh": "明晰的产权鼓励人们投资。"
+  },
+  "private sector": {
+    "en": "The private sector creates most of the new jobs.",
+    "zh": "民营经济创造了大部分新岗位。"
+  },
+  "private investment": {
+    "en": "The city hopes to attract more private investment.",
+    "zh": "这座城市希望吸引更多民间投资。"
+  },
+  "mixed-ownership reform": {
+    "en": "The airline brought in new investors through mixed-ownership reform.",
+    "zh": "这家航空公司通过混合所有制改革引入了新股东。"
+  },
+  "small and medium-sized enterprises": {
+    "en": "The bank offers low-cost loans to small and medium-sized enterprises.",
+    "zh": "这家银行为中小企业提供低息贷款。"
+  },
+  "self-employed individual": {
+    "en": "A self-employed individual can now register a business online.",
+    "zh": "个体工商户现在可以在网上登记开业。"
+  },
+  "zombie enterprise": {
+    "en": "The zombie enterprise survived only on bank loans.",
+    "zh": "这家僵尸企业只靠银行贷款维持。"
+  },
+  "market entity": {
+    "en": "Every market entity should be treated equally.",
+    "zh": "应当平等对待每一个市场主体。"
+  },
+  "factors of production": {
+    "en": "Land and labor are traditional factors of production.",
+    "zh": "土地和劳动力是传统的生产要素。"
+  },
+  "cut red tape": {
+    "en": "The government promised to cut red tape for small firms.",
+    "zh": "政府承诺为小企业减少繁琐手续。"
+  },
+  "one-stop service": {
+    "en": "The center offers a one-stop service for new businesses.",
+    "zh": "该中心为新企业提供一站式服务。"
+  },
+  "zero-based budgeting": {
+    "en": "With zero-based budgeting, every expense must be explained each year.",
+    "zh": "实行零基预算后，每笔开支每年都要说明理由。"
+  },
+  "household registration system": {
+    "en": "The household registration system decides where children can go to school.",
+    "zh": "户籍制度决定孩子能在哪里上学。"
+  },
+  "residence permit": {
+    "en": "With a residence permit, she can use the city's health services.",
+    "zh": "有了居住证，她就能使用这座城市的医疗服务。"
+  },
+  "pilot program": {
+    "en": "The pilot program will start in three cities.",
+    "zh": "这个试点项目将在三座城市启动。"
+  },
+  "expand domestic demand": {
+    "en": "Raising incomes is the best way to expand domestic demand.",
+    "zh": "提高收入是扩大内需的最好办法。"
+  },
+  "boost consumption": {
+    "en": "The city gave out vouchers to boost consumption.",
+    "zh": "这座城市发放消费券来提振消费。"
+  },
+  "retail sales of consumer goods": {
+    "en": "Retail sales of consumer goods rose during the holiday.",
+    "zh": "假期期间，社会消费品零售额有所上升。"
+  },
+  "consumer goods trade-in program": {
+    "en": "He got a cheaper fridge through the consumer goods trade-in program.",
+    "zh": "他通过消费品以旧换新买到了更便宜的冰箱。"
+  },
+  "service consumption": {
+    "en": "Travel and films are driving service consumption.",
+    "zh": "旅游和电影正在带动服务消费。"
+  },
+  "disposable income": {
+    "en": "Families spend a third of their disposable income on food.",
+    "zh": "家庭把三分之一的可支配收入花在食物上。"
+  },
+  "nighttime economy": {
+    "en": "Food markets are the heart of the city's nighttime economy.",
+    "zh": "美食夜市是这座城市夜间经济的核心。"
+  },
+  "silver economy": {
+    "en": "More older people means a bigger silver economy.",
+    "zh": "老年人越多，银发经济的规模就越大。"
+  },
+  "sharing economy": {
+    "en": "Shared bikes are a good example of the sharing economy.",
+    "zh": "共享单车是共享经济的好例子。"
+  },
+  "low-altitude economy": {
+    "en": "Delivery drones are part of the low-altitude economy.",
+    "zh": "送货无人机是低空经济的一部分。"
+  },
+  "platform economy": {
+    "en": "Millions of drivers and couriers work in the platform economy.",
+    "zh": "数百万司机和快递员在平台经济中工作。"
+  },
+  "first-store economy": {
+    "en": "The mall relies on the first-store economy to draw young shoppers.",
+    "zh": "这家商场靠首店经济吸引年轻顾客。"
+  },
+  "emerging industry": {
+    "en": "Robotics is an emerging industry in this city.",
+    "zh": "机器人产业是这座城市的新兴产业。"
+  },
+  "industries of the future": {
+    "en": "Quantum computing is one of the industries of the future.",
+    "zh": "量子计算是未来产业之一。"
+  },
+  "infrastructure investment": {
+    "en": "Infrastructure investment brought a new railway to the region.",
+    "zh": "基础设施投资为该地区带来了一条新铁路。"
+  },
+  "major project": {
+    "en": "The dam is a major project for the whole province.",
+    "zh": "这座大坝是全省的重大项目。"
+  },
+  "investment attraction": {
+    "en": "The mayor went abroad to work on investment attraction.",
+    "zh": "市长赴国外开展招商引资。"
+  },
+  "consumer rights": {
+    "en": "The new law gives better protection to consumer rights.",
+    "zh": "新法律更好地保护了消费者权益。"
+  },
+  "housing provident fund": {
+    "en": "They used the housing provident fund to pay for their flat.",
+    "zh": "他们用住房公积金付了房款。"
+  },
+  "government-subsidized housing": {
+    "en": "The young teachers live in government-subsidized housing near the school.",
+    "zh": "年轻教师们住在学校附近的保障性住房里。"
+  },
+  "run-down urban area": {
+    "en": "The run-down urban area was rebuilt into a park.",
+    "zh": "这片棚户区被改建成了公园。"
+  },
+  "new quality productive forces": {
+    "en": "New quality productive forces depend on science and technology.",
+    "zh": "新质生产力靠的是科学技术。"
+  },
+  "innovation-driven development": {
+    "en": "The city chose innovation-driven development over cheap labor.",
+    "zh": "这座城市选择创新驱动发展，而不是依靠廉价劳动力。"
+  },
+  "technological innovation": {
+    "en": "Technological innovation has made solar power much cheaper.",
+    "zh": "科技创新让太阳能发电便宜了许多。"
+  },
+  "modernized industrial system": {
+    "en": "Good roads and power are the base of a modernized industrial system.",
+    "zh": "便利的交通和电力是现代化产业体系的基础。"
+  },
+  "core technology": {
+    "en": "The company developed its own core technology for batteries.",
+    "zh": "这家公司研发出了自己的电池核心技术。"
+  },
+  "R&D spending": {
+    "en": "R&D spending rose by eight percent last year.",
+    "zh": "去年研发经费投入增长了百分之八。"
+  },
+  "basic research": {
+    "en": "Basic research may take decades to pay off.",
+    "zh": "基础研究可能要几十年才能见效。"
+  },
+  "original innovation": {
+    "en": "The lab was set up to encourage original innovation.",
+    "zh": "建立这个实验室是为了鼓励原始创新。"
+  },
+  "country of innovators": {
+    "en": "Strong schools are the base of a country of innovators.",
+    "zh": "优质的学校是创新型国家的根基。"
+  },
+  "new-type think tank": {
+    "en": "The new-type think tank advises the government on trade.",
+    "zh": "这家新型智库就贸易问题为政府提供建议。"
+  },
+  "embodied AI": {
+    "en": "Embodied AI gives a robot a body that can learn.",
+    "zh": "具身智能让机器人拥有能学习的身体。"
+  },
+  "large language model": {
+    "en": "The large language model can write short stories in Chinese.",
+    "zh": "这个大语言模型能用中文写短篇故事。"
+  },
+  "AI Plus Initiative": {
+    "en": "The AI Plus Initiative brings smart tools into factories and hospitals.",
+    "zh": "“人工智能＋”行动把智能工具带进工厂和医院。"
+  },
+  "quantum technology": {
+    "en": "Quantum technology could make messages impossible to steal.",
+    "zh": "量子科技有望让信息无法被窃取。"
+  },
+  "integrated circuit": {
+    "en": "A single integrated circuit can hold billions of parts.",
+    "zh": "一块集成电路可以容纳数十亿个元件。"
+  },
+  "open-source ecosystem": {
+    "en": "An open-source ecosystem lets everyone improve the software.",
+    "zh": "开源生态让每个人都能改进软件。"
+  },
+  "computing power": {
+    "en": "Training this model takes huge computing power.",
+    "zh": "训练这个模型需要巨大的算力。"
+  },
+  "smart manufacturing": {
+    "en": "Smart manufacturing lets one worker run ten machines.",
+    "zh": "智能制造让一名工人就能管理十台机器。"
+  },
+  "advanced manufacturing": {
+    "en": "The region is known for advanced manufacturing.",
+    "zh": "该地区以先进制造业闻名。"
+  },
+  "high-tech industry": {
+    "en": "Many graduates want to work in the high-tech industry.",
+    "zh": "许多毕业生想进入高技术产业工作。"
+  },
+  "equipment manufacturing": {
+    "en": "Equipment manufacturing grew faster than other industries.",
+    "zh": "装备制造业比其他行业增长得更快。"
+  },
+  "value added": {
+    "en": "The value added of the service sector passed fifty percent of GDP.",
+    "zh": "服务业增加值占国内生产总值的比重超过了百分之五十。"
+  },
+  "new-energy vehicle": {
+    "en": "Her first car was a new-energy vehicle.",
+    "zh": "她的第一辆车就是新能源汽车。"
+  },
+  "commercial spaceflight": {
+    "en": "Commercial spaceflight has made it cheaper to launch satellites.",
+    "zh": "商业航天让发射卫星的成本更低。"
+  },
+  "unicorn company": {
+    "en": "A unicorn company is worth over a billion dollars before going public.",
+    "zh": "独角兽企业在上市前估值就超过十亿美元。"
+  },
+  "industrial chain": {
+    "en": "The city has a complete industrial chain for electric cars.",
+    "zh": "这座城市拥有完整的电动汽车产业链。"
+  },
+  "industrial upgrading": {
+    "en": "Robots are part of the factory's industrial upgrading.",
+    "zh": "机器人是这家工厂产业升级的一部分。"
+  },
+  "labor-intensive industry": {
+    "en": "Making clothes is a labor-intensive industry.",
+    "zh": "制衣业是劳动密集型产业。"
+  },
+  "Made in China": {
+    "en": "The label on the toy says \"Made in China\".",
+    "zh": "玩具的标签上写着“中国制造”。"
+  },
+  "opening up": {
+    "en": "Opening up has brought new ideas and technology to the region.",
+    "zh": "对外开放给该地区带来了新观念和新技术。"
+  },
+  "foreign investment": {
+    "en": "The new policy welcomes foreign investment in hospitals.",
+    "zh": "新政策欢迎外资投资医院。"
+  },
+  "foreign-invested enterprise": {
+    "en": "A foreign-invested enterprise enjoys the same treatment here.",
+    "zh": "外资企业在这里享有同等待遇。"
+  },
+  "pilot free trade zone": {
+    "en": "The company opened an office in the pilot free trade zone.",
+    "zh": "这家公司在自贸区开设了办事处。"
+  },
+  "Hainan Free Trade Port": {
+    "en": "Many goods enter the Hainan Free Trade Port without tariffs.",
+    "zh": "许多商品进入海南自由贸易港不用缴关税。"
+  },
+  "cross-border e-commerce": {
+    "en": "Cross-border e-commerce helps small shops sell overseas.",
+    "zh": "跨境电商帮助小商家把货卖到海外。"
+  },
+  "export control": {
+    "en": "The chips are under strict export control.",
+    "zh": "这些芯片受到严格的出口管制。"
+  },
+  "national treatment": {
+    "en": "Foreign firms will receive full national treatment.",
+    "zh": "外资企业将享受全面的国民待遇。"
+  },
+  "World Trade Organization": {
+    "en": "China joined the World Trade Organization in 2001.",
+    "zh": "中国于2001年加入世界贸易组织。"
+  },
+  "Asian Infrastructure Investment Bank": {
+    "en": "The Asian Infrastructure Investment Bank lent money for the subway.",
+    "zh": "亚投行为这条地铁提供了贷款。"
+  },
+  "Belt and Road Initiative": {
+    "en": "The port was built under the Belt and Road Initiative.",
+    "zh": "这个港口是在“一带一路”倡议下建设的。"
+  },
+  "Silk Road Economic Belt": {
+    "en": "The Silk Road Economic Belt links China with Central Asia.",
+    "zh": "丝绸之路经济带把中国和中亚连接起来。"
+  },
+  "Maritime Silk Road": {
+    "en": "Quanzhou was a major port on the ancient Maritime Silk Road.",
+    "zh": "泉州曾是古代海上丝绸之路的重要港口。"
+  },
+  "infrastructure connectivity": {
+    "en": "New railways improve infrastructure connectivity in the region.",
+    "zh": "新铁路改善了该地区基础设施互联互通。"
+  },
+  "China-Europe freight train": {
+    "en": "The China-Europe freight train carries toys and car parts to Germany.",
+    "zh": "中欧班列把玩具和汽车零件运往德国。"
+  },
+  "unilateral visa-free entry": {
+    "en": "China offers unilateral visa-free entry to many countries.",
+    "zh": "中国对许多国家实行单方面免签入境。"
+  },
+  "mutual visa exemption": {
+    "en": "The two countries signed a deal on mutual visa exemption.",
+    "zh": "两国签署了互免签证协定。"
+  },
+  "China International Import Expo": {
+    "en": "Farmers from Peru brought blueberries to the China International Import Expo.",
+    "zh": "秘鲁果农把蓝莓带到了进博会。"
+  },
+  "Canton Fair": {
+    "en": "Buyers from around the world visit the Canton Fair twice a year.",
+    "zh": "世界各地的采购商每年两次来到广交会。"
+  },
+  "win-win cooperation": {
+    "en": "Both sides called the deal an example of win-win cooperation.",
+    "zh": "双方都称这项协议是合作共赢的范例。"
+  },
+  "all-around rural revitalization": {
+    "en": "All-around rural revitalization needs good schools and clinics too.",
+    "zh": "乡村全面振兴也需要好的学校和诊所。"
+  },
+  "agriculture, rural areas, and rural residents": {
+    "en": "The document focuses on agriculture, rural areas, and rural residents.",
+    "zh": "这份文件聚焦三农问题。"
+  },
+  "grain output": {
+    "en": "The country's grain output reached a new high this year.",
+    "zh": "今年全国粮食产量创下新高。"
+  },
+  "grain reserve": {
+    "en": "The grain reserve is large enough for a whole year.",
+    "zh": "粮食储备足够用一整年。"
+  },
+  "high-standard cropland": {
+    "en": "High-standard cropland gives good harvests even in dry years.",
+    "zh": "高标准农田即使在旱年也能丰收。"
+  },
+  "arable land": {
+    "en": "Only a small part of the island is arable land.",
+    "zh": "岛上只有一小部分是耕地。"
+  },
+  "farmland red line": {
+    "en": "No one may build houses across the farmland red line.",
+    "zh": "谁也不能越过耕地红线盖房子。"
+  },
+  "seed industry": {
+    "en": "The seed industry is developing rice that needs less water.",
+    "zh": "种业正在培育更省水的水稻。"
+  },
+  "modern agriculture": {
+    "en": "Drones and sensors are common tools in modern agriculture.",
+    "zh": "无人机和传感器是现代农业的常用工具。"
+  },
+  "agricultural machinery": {
+    "en": "Agricultural machinery has replaced most hand work here.",
+    "zh": "这里的大部分手工农活已被农业机械取代。"
+  },
+  "rural living environment": {
+    "en": "New toilets and clean water improved the rural living environment.",
+    "zh": "新厕所和清洁用水改善了农村人居环境。"
+  },
+  "rural collective economy": {
+    "en": "The tea garden is part of the village's rural collective economy.",
+    "zh": "这片茶园属于村里的集体经济。"
+  },
+  "land contract": {
+    "en": "His family's land contract was extended for thirty years.",
+    "zh": "他家的土地承包合同延长了三十年。"
+  },
+  "targeted poverty alleviation": {
+    "en": "Under targeted poverty alleviation, each poor family got its own plan.",
+    "zh": "在精准扶贫中，每个贫困家庭都有自己的方案。"
+  },
+  "absolute poverty": {
+    "en": "The last villages left absolute poverty behind in 2020.",
+    "zh": "最后一批村庄在2020年告别了绝对贫困。"
+  },
+  "work-relief program": {
+    "en": "Villagers earned money by building roads in a work-relief program.",
+    "zh": "村民在以工代赈项目中修路挣钱。"
+  },
+  "east-west cooperation": {
+    "en": "Through east-west cooperation, doctors from Fujian work in Ningxia.",
+    "zh": "通过东西部协作，福建的医生到宁夏工作。"
+  },
+  "specialty product": {
+    "en": "Goji berries are a specialty product of this county.",
+    "zh": "枸杞是这个县的特产。"
+  },
+  "rural tourism": {
+    "en": "Rural tourism brings city families to the farm every weekend.",
+    "zh": "乡村旅游让城里的家庭每个周末都来农场。"
+  },
+  "Toilet Revolution": {
+    "en": "The Toilet Revolution gave the village clean public toilets.",
+    "zh": "厕所革命让这个村子有了干净的公厕。"
+  },
+  "terraced field": {
+    "en": "Farmers plant rice in the terraced field each spring.",
+    "zh": "农民每年春天在梯田里种水稻。"
+  },
+  "coordinated regional development": {
+    "en": "High-speed trains help coordinated regional development.",
+    "zh": "高铁有助于区域协调发展。"
+  },
+  "new urbanization": {
+    "en": "New urbanization is about people, not only about buildings.",
+    "zh": "新型城镇化关注的是人，而不只是楼房。"
+  },
+  "people-centered urbanization": {
+    "en": "People-centered urbanization means migrant families get equal services.",
+    "zh": "以人为本的城镇化意味着外来家庭享有同等服务。"
+  },
+  "permanent urban resident": {
+    "en": "A permanent urban resident can use local schools and hospitals.",
+    "zh": "城镇常住人口可以使用当地的学校和医院。"
+  },
+  "permanent urban residency": {
+    "en": "After five years of work, he gained permanent urban residency.",
+    "zh": "工作五年后，他在城里落了户。"
+  },
+  "city cluster": {
+    "en": "The city cluster is linked by fast trains.",
+    "zh": "这个城市群由高铁相连。"
+  },
+  "urban village": {
+    "en": "Many young workers rent small rooms in the urban village.",
+    "zh": "许多年轻的上班族在城中村租小房间。"
+  },
+  "Beijing-Tianjin-Hebei region": {
+    "en": "Air quality in the Beijing-Tianjin-Hebei region has improved.",
+    "zh": "京津冀地区的空气质量有所改善。"
+  },
+  "Yangtze River Delta": {
+    "en": "Shanghai is the biggest city in the Yangtze River Delta.",
+    "zh": "上海是长三角最大的城市。"
+  },
+  "Yangtze Economic Belt": {
+    "en": "Heavy factories were moved away from rivers in the Yangtze Economic Belt.",
+    "zh": "长江经济带的重工厂被迁离了江河沿岸。"
+  },
+  "Yellow River basin": {
+    "en": "Saving water is vital in the Yellow River basin.",
+    "zh": "节约用水对黄河流域至关重要。"
+  },
+  "Guangdong-Hong Kong-Macao Greater Bay Area": {
+    "en": "He works across the Guangdong-Hong Kong-Macao Greater Bay Area.",
+    "zh": "他的工作遍及粤港澳大湾区。"
+  },
+  "Xiongan New Area": {
+    "en": "Several Beijing universities are moving to the Xiongan New Area.",
+    "zh": "北京的几所大学正在迁往雄安新区。"
+  },
+  "old revolutionary base areas": {
+    "en": "New roads were built in the old revolutionary base areas.",
+    "zh": "革命老区修建了新公路。"
+  },
+  "border area": {
+    "en": "She teaches at a small school in a border area.",
+    "zh": "她在边疆地区的一所小学校教书。"
+  },
+  "western region": {
+    "en": "The western region has plenty of sun and wind.",
+    "zh": "西部地区阳光和风力资源丰富。"
+  },
+  "maritime economy": {
+    "en": "Fishing and shipping support the island's maritime economy.",
+    "zh": "渔业和航运支撑着这座岛的海洋经济。"
+  },
+  "high-speed rail network": {
+    "en": "The high-speed rail network now reaches small cities.",
+    "zh": "高铁网如今已通达小城市。"
+  },
+  "urban-rural integration": {
+    "en": "Shared bus lines are a step toward urban-rural integration.",
+    "zh": "共用公交线路是迈向城乡融合的一步。"
+  },
+  "urban-rural gap": {
+    "en": "Better schools can narrow the urban-rural gap.",
+    "zh": "更好的学校可以缩小城乡差距。"
+  },
+  "international consumption center": {
+    "en": "Shanghai wants to become an international consumption center.",
+    "zh": "上海希望成为国际消费中心。"
+  },
+  "high-quality full employment": {
+    "en": "High-quality full employment means good jobs, not just more jobs.",
+    "zh": "高质量充分就业不只是岗位多，更要岗位好。"
+  },
+  "new urban jobs": {
+    "en": "The country created twelve million new urban jobs last year.",
+    "zh": "去年全国城镇新增就业一千二百万人。"
+  },
+  "employment-first policy": {
+    "en": "The employment-first policy helps firms that hire new graduates.",
+    "zh": "就业优先政策帮助招收应届毕业生的企业。"
+  },
+  "flexible employment": {
+    "en": "Food delivery is a common form of flexible employment.",
+    "zh": "送外卖是灵活就业的常见形式。"
+  },
+  "new forms of employment": {
+    "en": "Couriers and streamers work in new forms of employment.",
+    "zh": "快递员和主播属于新就业形态。"
+  },
+  "start a business": {
+    "en": "She left her job to start a business in her hometown.",
+    "zh": "她辞掉工作，回家乡创业。"
+  },
+  "vocational skills training": {
+    "en": "The town offers free vocational skills training to farmers.",
+    "zh": "镇上为农民提供免费的职业技能培训。"
+  },
+  "college graduate": {
+    "en": "He is the first college graduate in his family.",
+    "zh": "他是家里第一个大学毕业生。"
+  },
+  "income distribution": {
+    "en": "Taxes can make income distribution fairer.",
+    "zh": "税收可以让收入分配更公平。"
+  },
+  "preschool education": {
+    "en": "The final year of preschool education is now free.",
+    "zh": "学前教育的最后一年现在免费了。"
+  },
+  "private education": {
+    "en": "The new law sets clear rules for private education.",
+    "zh": "新法律为民办教育制定了明确的规则。"
+  },
+  "special needs education": {
+    "en": "She trained for two years in special needs education.",
+    "zh": "她接受了两年的特殊教育培训。"
+  },
+  "education equity": {
+    "en": "Online classes can improve education equity.",
+    "zh": "网课可以促进教育公平。"
+  },
+  "double reduction policy": {
+    "en": "The double reduction policy limits homework and after-school classes.",
+    "zh": "“双减”政策限制了作业和校外补习。"
+  },
+  "well-rounded development": {
+    "en": "Sports and art are important for a child's well-rounded development.",
+    "zh": "体育和艺术对孩子的全面发展很重要。"
+  },
+  "moral education": {
+    "en": "Moral education begins at home.",
+    "zh": "德育从家庭开始。"
+  },
+  "academic burden": {
+    "en": "Less homework has eased students' academic burden.",
+    "zh": "作业减少，减轻了学生的学业负担。"
+  },
+  "rural teacher": {
+    "en": "The rural teacher walks an hour to school every day.",
+    "zh": "这位乡村教师每天步行一小时去学校。"
+  },
+  "talent pool": {
+    "en": "The university gives the city a deep talent pool.",
+    "zh": "这所大学为城市提供了充足的人才储备。"
+  },
+  "workforce development strategy": {
+    "en": "The workforce development strategy aims to train more engineers.",
+    "zh": "人才强国战略旨在培养更多工程师。"
+  },
+  "Healthy China": {
+    "en": "Free health checks are part of the Healthy China program.",
+    "zh": "免费体检是健康中国计划的一部分。"
+  },
+  "social security system": {
+    "en": "The social security system covers over a billion people.",
+    "zh": "社会保障体系覆盖了十多亿人。"
+  },
+  "basic medical insurance": {
+    "en": "Basic medical insurance paid for most of the operation.",
+    "zh": "基本医疗保险支付了大部分手术费。"
+  },
+  "critical illness insurance": {
+    "en": "Critical illness insurance saved the family from debt.",
+    "zh": "大病保险让这个家庭免于负债。"
+  },
+  "centralized drug procurement": {
+    "en": "Centralized drug procurement cut the price of the pills by half.",
+    "zh": "药品集中采购使这种药片的价格降了一半。"
+  },
+  "tiered diagnosis and treatment": {
+    "en": "With tiered diagnosis and treatment, people see a local doctor first.",
+    "zh": "实行分级诊疗后，人们先找当地医生看病。"
+  },
+  "public hospital": {
+    "en": "The public hospital opens at eight every morning.",
+    "zh": "这家公立医院每天早上八点开门。"
+  },
+  "public health emergency": {
+    "en": "The city declared a public health emergency after the outbreak.",
+    "zh": "疫情暴发后，该市宣布发生突发公共卫生事件。"
+  },
+  "infectious disease": {
+    "en": "Flu is an infectious disease that spreads easily in winter.",
+    "zh": "流感是一种冬季容易传播的传染病。"
+  },
+  "long-term care insurance": {
+    "en": "Long-term care insurance pays for a nurse to visit her at home.",
+    "zh": "长期护理保险支付护士上门照护她的费用。"
+  },
+  "home-based elderly care": {
+    "en": "Most families prefer home-based elderly care.",
+    "zh": "大多数家庭更愿意选择居家养老。"
+  },
+  "old-age pension": {
+    "en": "Grandpa uses his old-age pension to travel.",
+    "zh": "爷爷用养老金去旅游。"
+  },
+  "private pension": {
+    "en": "She puts some money into a private pension every year.",
+    "zh": "她每年往个人养老金账户里存一些钱。"
+  },
+  "raise the retirement age": {
+    "en": "Many countries have decided to raise the retirement age.",
+    "zh": "许多国家已决定延迟退休。"
+  },
+  "three-child policy": {
+    "en": "The three-child policy took effect in 2021.",
+    "zh": "三孩政策于2021年开始实施。"
+  },
+  "childcare subsidy": {
+    "en": "Parents can apply for the childcare subsidy on their phones.",
+    "zh": "父母可以用手机申请育儿补贴。"
+  },
+  "social assistance": {
+    "en": "Social assistance helped the family after the fire.",
+    "zh": "火灾之后，社会救助帮助了这个家庭。"
+  },
+  "subsistence allowance": {
+    "en": "The old couple lives on a subsistence allowance.",
+    "zh": "这对老夫妻靠低保生活。"
+  },
+  "work injury insurance": {
+    "en": "Work injury insurance covered his hospital bill.",
+    "zh": "工伤保险支付了他的住院费。"
+  },
+  "unemployment benefit": {
+    "en": "He received an unemployment benefit for six months.",
+    "zh": "他领了六个月的失业救济金。"
+  },
+  "people with disabilities": {
+    "en": "The new subway is easy to use for people with disabilities.",
+    "zh": "残疾人使用这条新地铁很方便。"
+  },
+  "vulnerable group": {
+    "en": "Children are a vulnerable group in any disaster.",
+    "zh": "在任何灾难中，儿童都是弱势群体。"
+  },
+  "basic public services": {
+    "en": "Migrant families should have equal access to basic public services.",
+    "zh": "外来务工家庭应当平等享有基本公共服务。"
+  },
+  "Beautiful China Initiative": {
+    "en": "Clean rivers are a goal of the Beautiful China Initiative.",
+    "zh": "清澈的河流是美丽中国建设的一个目标。"
+  },
+  "lucid waters and lush mountains are invaluable assets": {
+    "en": "The village proves that lucid waters and lush mountains are invaluable assets.",
+    "zh": "这个村子证明了绿水青山就是金山银山。"
+  },
+  "harmony between humanity and nature": {
+    "en": "The park shows harmony between humanity and nature.",
+    "zh": "这座公园体现了人与自然和谐共生。"
+  },
+  "green development": {
+    "en": "Green development means growth without dirty air.",
+    "zh": "绿色发展意味着增长不以污染空气为代价。"
+  },
+  "low-carbon lifestyle": {
+    "en": "Riding a bike to work is part of a low-carbon lifestyle.",
+    "zh": "骑车上班是低碳生活方式的一部分。"
+  },
+  "carbon peaking": {
+    "en": "The province has a clear timetable for carbon peaking.",
+    "zh": "该省有明确的碳达峰时间表。"
+  },
+  "carbon market": {
+    "en": "Power plants can buy and sell permits on the carbon market.",
+    "zh": "发电厂可以在碳市场上买卖排放额度。"
+  },
+  "greenhouse gas emissions": {
+    "en": "Planting trees can offset some greenhouse gas emissions.",
+    "zh": "植树可以抵消一部分温室气体排放。"
+  },
+  "nationally determined contributions": {
+    "en": "Each country updates its nationally determined contributions every five years.",
+    "zh": "各国每五年更新一次国家自主贡献目标。"
+  },
+  "non-fossil energy": {
+    "en": "Non-fossil energy now makes up a fifth of total use.",
+    "zh": "非化石能源现在占能源消费总量的五分之一。"
+  },
+  "new-type energy storage": {
+    "en": "New-type energy storage keeps solar power for the night.",
+    "zh": "新型储能把太阳能发的电留到夜间使用。"
+  },
+  "new electric power system": {
+    "en": "Wind and sun are central to the new electric power system.",
+    "zh": "风能和太阳能是新型电力系统的核心。"
+  },
+  "energy conservation": {
+    "en": "The school won a prize for energy conservation.",
+    "zh": "这所学校获得了节能奖。"
+  },
+  "fine particulate matter": {
+    "en": "Fine particulate matter can enter deep into the lungs.",
+    "zh": "细颗粒物能深入肺部。"
+  },
+  "sewage treatment": {
+    "en": "The new sewage treatment plant keeps the lake clean.",
+    "zh": "新建的污水处理厂让湖水保持清洁。"
+  },
+  "river chief system": {
+    "en": "Under the river chief system, a local leader looks after each river.",
+    "zh": "实行河长制后，每条河都有一位地方领导负责。"
+  },
+  "ecological conservation red line": {
+    "en": "No factory may be built inside the ecological conservation red line.",
+    "zh": "生态保护红线内不得建工厂。"
+  },
+  "ecological compensation": {
+    "en": "Cities downstream pay ecological compensation to the mountain villages.",
+    "zh": "下游城市向山区村庄支付生态补偿。"
+  },
+  "biodiversity conservation": {
+    "en": "Biodiversity conservation has brought wild elephants back.",
+    "zh": "生物多样性保护让野象回来了。"
+  },
+  "return farmland to forest": {
+    "en": "The government paid villagers to return farmland to forest.",
+    "zh": "政府出资让村民退耕还林。"
+  },
+  "fishing ban": {
+    "en": "The ten-year fishing ban helped fish return to the Yangtze.",
+    "zh": "十年禁渔让鱼群回到了长江。"
+  },
+  "whole-process people's democracy": {
+    "en": "The lecture was about whole-process people's democracy.",
+    "zh": "这场讲座讲的是全过程人民民主。"
+  },
+  "consultative democracy": {
+    "en": "Villagers settled the matter through consultative democracy.",
+    "zh": "村民通过协商民主解决了这件事。"
+  },
+  "political consultation": {
+    "en": "The parties held a political consultation on the new law.",
+    "zh": "各党派就新法律进行了政治协商。"
+  },
+  "united front": {
+    "en": "All the groups formed a united front against the enemy.",
+    "zh": "各个团体结成统一战线，共同抗敌。"
+  },
+  "community-level self-governance": {
+    "en": "Choosing a village head is part of community-level self-governance.",
+    "zh": "选举村主任是基层群众自治的一部分。"
+  },
+  "regional ethnic autonomy": {
+    "en": "Regional ethnic autonomy is written into the Constitution.",
+    "zh": "民族区域自治已写入宪法。"
+  },
+  "community of the Chinese nation": {
+    "en": "The museum tells the history of the community of the Chinese nation.",
+    "zh": "这座博物馆讲述中华民族共同体的历史。"
+  },
+  "law-based governance": {
+    "en": "Law-based governance requires fair courts.",
+    "zh": "依法治国需要公正的法院。"
+  },
+  "law-based government": {
+    "en": "A law-based government must explain its decisions.",
+    "zh": "法治政府必须对自己的决定作出说明。"
+  },
+  "the Constitution": {
+    "en": "New officials swear an oath to the Constitution.",
+    "zh": "新任官员要向宪法宣誓。"
+  },
+  "Civil Code": {
+    "en": "The Civil Code covers marriage, property, and contracts.",
+    "zh": "民法典涵盖婚姻、财产和合同。"
+  },
+  "law enforcement": {
+    "en": "Body cameras can make law enforcement more open.",
+    "zh": "执法记录仪可以让执法更公开透明。"
+  },
+  "judicial justice": {
+    "en": "Open trials help protect judicial justice.",
+    "zh": "公开审判有助于维护司法公正。"
+  },
+  "social fairness and justice": {
+    "en": "Good public schools promote social fairness and justice.",
+    "zh": "优质的公立学校促进社会公平正义。"
+  },
+  "administrative reconsideration": {
+    "en": "He asked for administrative reconsideration of the fine.",
+    "zh": "他就这笔罚款申请了行政复议。"
+  },
+  "public complaints and proposals": {
+    "en": "The office handles public complaints and proposals.",
+    "zh": "这个办公室负责信访工作。"
+  },
+  "lawful rights and interests": {
+    "en": "The union protects workers' lawful rights and interests.",
+    "zh": "工会维护工人的合法权益。"
+  },
+  "legal aid": {
+    "en": "She could not afford a lawyer, so she applied for legal aid.",
+    "zh": "她请不起律师，于是申请了法律援助。"
+  },
+  "public hearing": {
+    "en": "The city held a public hearing on subway fares.",
+    "zh": "市里就地铁票价举行了听证会。"
+  },
+  "public interest litigation": {
+    "en": "Public interest litigation forced the factory to clean the river.",
+    "zh": "公益诉讼迫使这家工厂清理了河道。"
+  },
+  "enter into force": {
+    "en": "The agreement will enter into force in January.",
+    "zh": "协定将于一月生效。"
+  },
+  "Communist Party of China": {
+    "en": "The Communist Party of China was founded in 1921.",
+    "zh": "中国共产党成立于1921年。"
+  },
+  "Party member": {
+    "en": "His grandmother has been a Party member for fifty years.",
+    "zh": "他的奶奶有五十年党龄。"
+  },
+  "Party leadership": {
+    "en": "The document stresses Party leadership in rural work.",
+    "zh": "文件强调了党对农村工作的领导。"
+  },
+  "primary-level Party organization": {
+    "en": "The primary-level Party organization helped deliver food during the flood.",
+    "zh": "洪灾期间，基层党组织帮忙运送食物。"
+  },
+  "full and rigorous Party self-governance": {
+    "en": "Inspections are a tool for full and rigorous Party self-governance.",
+    "zh": "巡视是全面从严治党的手段之一。"
+  },
+  "founding mission": {
+    "en": "Officials were told never to forget the founding mission.",
+    "zh": "干部们被告诫永远不要忘记初心使命。"
+  },
+  "eight-point decision": {
+    "en": "The eight-point decision cut the number of long meetings.",
+    "zh": "八项规定减少了冗长的会议。"
+  },
+  "Party discipline": {
+    "en": "He was punished for breaking Party discipline.",
+    "zh": "他因违反党纪受到处分。"
+  },
+  "disciplinary inspection": {
+    "en": "A disciplinary inspection team arrived at the company on Monday.",
+    "zh": "纪检组星期一进驻了这家公司。"
+  },
+  "anti-corruption campaign": {
+    "en": "The anti-corruption campaign brought down several bank heads.",
+    "zh": "反腐行动查处了几名银行行长。"
+  },
+  "abuse of power": {
+    "en": "The mayor was charged with abuse of power.",
+    "zh": "这位市长被控滥用职权。"
+  },
+  "take out tigers": {
+    "en": "The campaign aims to take out tigers at the very top.",
+    "zh": "这场行动旨在“打虎”，查处最高层的贪官。"
+  },
+  "swat flies": {
+    "en": "Inspectors also swat flies in small towns.",
+    "zh": "巡查人员也在小城镇“拍蝇”。"
+  },
+  "hunt down foxes": {
+    "en": "Police worked with other countries to hunt down foxes.",
+    "zh": "警方与其他国家合作“猎狐”。"
+  },
+  "pointless formalities": {
+    "en": "The new rules do away with pointless formalities.",
+    "zh": "新规定取消了繁文缛节。"
+  },
+  "zero tolerance": {
+    "en": "The school has zero tolerance for bullying.",
+    "zh": "学校对霸凌零容忍。"
+  },
+  "Peaceful China Initiative": {
+    "en": "Neighborhood patrols are part of the Peaceful China Initiative.",
+    "zh": "社区巡逻是平安中国建设的一部分。"
+  },
+  "social governance": {
+    "en": "Residents take an active part in social governance.",
+    "zh": "居民积极参与社会治理。"
+  },
+  "Fengqiao model": {
+    "en": "Following the Fengqiao model, neighbors settled the quarrel themselves.",
+    "zh": "按照“枫桥经验”，邻居们自己化解了争吵。"
+  },
+  "public security": {
+    "en": "Public security is good even late at night.",
+    "zh": "即使在深夜，治安也很好。"
+  },
+  "social stability": {
+    "en": "Steady jobs are important for social stability.",
+    "zh": "稳定的工作对社会稳定很重要。"
+  },
+  "organized crime": {
+    "en": "Police arrested twelve people in a fight against organized crime.",
+    "zh": "警方在打击有组织犯罪的行动中逮捕了十二人。"
+  },
+  "telecom and online fraud": {
+    "en": "The bank warned customers about telecom and online fraud.",
+    "zh": "银行提醒客户警惕电信网络诈骗。"
+  },
+  "drug trafficking": {
+    "en": "He was sent to prison for drug trafficking.",
+    "zh": "他因贩毒入狱。"
+  },
+  "human trafficking": {
+    "en": "The two countries work together to stop human trafficking.",
+    "zh": "两国合作打击人口贩卖。"
+  },
+  "workplace safety": {
+    "en": "The mine was closed for breaking workplace safety rules.",
+    "zh": "这座矿山因违反安全生产规定被关闭。"
+  },
+  "food safety": {
+    "en": "Inspectors check food safety in school kitchens.",
+    "zh": "检查人员检查学校厨房的食品安全。"
+  },
+  "drug safety": {
+    "en": "The agency is responsible for drug safety.",
+    "zh": "这个机构负责药品安全。"
+  },
+  "data security": {
+    "en": "The new law makes companies responsible for data security.",
+    "zh": "新法律要求企业对数据安全负责。"
+  },
+  "personal information protection": {
+    "en": "The app broke the rules on personal information protection.",
+    "zh": "这款应用违反了个人信息保护的规定。"
+  },
+  "disaster prevention and mitigation": {
+    "en": "Children learn about disaster prevention and mitigation at school.",
+    "zh": "孩子们在学校学习防灾减灾知识。"
+  },
+  "emergency response": {
+    "en": "The quick emergency response saved many lives.",
+    "zh": "快速的应急响应挽救了许多生命。"
+  },
+  "early warning system": {
+    "en": "The early warning system gave people ten seconds to run outside.",
+    "zh": "预警系统给了人们十秒钟跑到室外。"
+  },
+  "search and rescue": {
+    "en": "Dogs helped the search and rescue team find the boy.",
+    "zh": "搜救犬帮助搜救队找到了那个男孩。"
+  },
+  "relief supplies": {
+    "en": "Trucks carried relief supplies to the mountain villages.",
+    "zh": "卡车把救灾物资运往山村。"
+  },
+  "community worker": {
+    "en": "A community worker visits the old man every week.",
+    "zh": "社区工作者每周都去看望那位老人。"
+  },
+  "volunteer service": {
+    "en": "Students did volunteer service at the train station.",
+    "zh": "学生们在火车站做志愿服务。"
+  },
+  "combat terrorism": {
+    "en": "The two sides agreed to combat terrorism together.",
+    "zh": "双方同意共同打击恐怖主义。"
+  },
+  "cultural confidence": {
+    "en": "Young designers show cultural confidence in their clothes.",
+    "zh": "年轻设计师在服装中展现文化自信。"
+  },
+  "fine traditional Chinese culture": {
+    "en": "The show introduces fine traditional Chinese culture to children.",
+    "zh": "这个节目向孩子们介绍中华优秀传统文化。"
+  },
+  "revolutionary culture": {
+    "en": "The old bridge is a symbol of revolutionary culture.",
+    "zh": "这座老桥是革命文化的象征。"
+  },
+  "exchanges between civilizations": {
+    "en": "The Silk Road encouraged exchanges between civilizations.",
+    "zh": "丝绸之路促进了文明交流。"
+  },
+  "people-to-people exchanges": {
+    "en": "Student visits are an important part of people-to-people exchanges.",
+    "zh": "学生互访是人文交流的重要内容。"
+  },
+  "public cultural services": {
+    "en": "Free libraries are a key part of public cultural services.",
+    "zh": "免费图书馆是公共文化服务的重要部分。"
+  },
+  "cultural industry": {
+    "en": "Games and films drive the city's cultural industry.",
+    "zh": "游戏和电影带动了这座城市的文化产业。"
+  },
+  "creative product": {
+    "en": "The museum's best-selling creative product is a fridge magnet.",
+    "zh": "博物馆最畅销的文创产品是冰箱贴。"
+  },
+  "tell China's stories well": {
+    "en": "Good translators help tell China's stories well.",
+    "zh": "优秀的译者有助于讲好中国故事。"
+  },
+  "Chinese wisdom": {
+    "en": "The garden's design is full of Chinese wisdom.",
+    "zh": "这座园林的设计充满了中国智慧。"
+  },
+  "international communication": {
+    "en": "The channel focuses on international communication.",
+    "zh": "这个频道专注于国际传播。"
+  },
+  "nationwide reading": {
+    "en": "The city opened small book rooms to promote nationwide reading.",
+    "zh": "这座城市开设小书房，推广全民阅读。"
+  },
+  "nationwide fitness": {
+    "en": "New sports parks encourage nationwide fitness.",
+    "zh": "新建的体育公园推动全民健身。"
+  },
+  "leading sporting nation": {
+    "en": "Football in schools helps build a leading sporting nation.",
+    "zh": "校园足球有助于建设体育强国。"
+  },
+  "mainstream media": {
+    "en": "The story was reported by mainstream media the next day.",
+    "zh": "第二天，主流媒体报道了这件事。"
+  },
+  "integrated media": {
+    "en": "The county's integrated media center runs a popular video channel.",
+    "zh": "县里的融媒体中心运营着一个很受欢迎的视频号。"
+  },
+  "red tourism": {
+    "en": "Red tourism brings many visitors to Yan'an.",
+    "zh": "红色旅游为延安带来了许多游客。"
+  },
+  "time-honored brand": {
+    "en": "The time-honored brand has sold tea for two hundred years.",
+    "zh": "这家老字号卖茶已有两百年。"
+  },
+  "national defense": {
+    "en": "He gave his whole life to national defense.",
+    "zh": "他把一生献给了国防事业。"
+  },
+  "modernization of national defense": {
+    "en": "The report set a date for the modernization of national defense.",
+    "zh": "报告提出了实现国防现代化的时间。"
+  },
+  "combat readiness": {
+    "en": "The troops trained at night to improve combat readiness.",
+    "zh": "部队进行夜间训练，以提高战备水平。"
+  },
+  "military drill": {
+    "en": "The two navies held a joint military drill.",
+    "zh": "两国海军举行了联合军事演习。"
+  },
+  "ex-service member": {
+    "en": "The ex-service member now runs a small farm.",
+    "zh": "这位退役军人现在经营着一个小农场。"
+  },
+  "one country, two systems": {
+    "en": "Macao has prospered under one country, two systems.",
+    "zh": "在一国两制下，澳门繁荣发展。"
+  },
+  "one-China principle": {
+    "en": "The joint statement confirmed the one-China principle.",
+    "zh": "联合声明重申了一个中国原则。"
+  },
+  "1992 Consensus": {
+    "en": "He explained the 1992 Consensus to the reporters.",
+    "zh": "他向记者们解释了“九二共识”。"
+  },
+  "peaceful reunification": {
+    "en": "The speech repeated the hope for peaceful reunification.",
+    "zh": "讲话重申了对和平统一的期望。"
+  },
+  "cross-Strait relations": {
+    "en": "Business leaders hope for better cross-Strait relations.",
+    "zh": "商界人士希望两岸关系改善。"
+  },
+  "external interference": {
+    "en": "The statement opposed any form of external interference.",
+    "zh": "声明反对任何形式的外部干涉。"
+  },
+  "high degree of autonomy": {
+    "en": "Hong Kong enjoys a high degree of autonomy.",
+    "zh": "香港享有高度自治。"
+  },
+  "Basic Law": {
+    "en": "The Basic Law of Hong Kong took effect in 1997.",
+    "zh": "香港基本法于1997年生效。"
+  },
+  "territorial integrity": {
+    "en": "Every country has the right to defend its territorial integrity.",
+    "zh": "每个国家都有权捍卫自己的领土完整。"
+  },
+  "national interest": {
+    "en": "The minister said the deal was in the national interest.",
+    "zh": "部长说这项协议符合国家利益。"
+  },
+  "maritime rights and interests": {
+    "en": "The coast guard protects the country's maritime rights and interests.",
+    "zh": "海警维护国家的海洋权益。"
+  },
+  "overseas Chinese": {
+    "en": "Overseas Chinese raised money for the new school.",
+    "zh": "海外华侨为新学校筹集了资金。"
+  },
+  "major-country diplomacy": {
+    "en": "The book is about China's major-country diplomacy.",
+    "zh": "这本书讲的是中国的大国外交。"
+  },
+  "independent foreign policy of peace": {
+    "en": "China follows an independent foreign policy of peace.",
+    "zh": "中国奉行独立自主的和平外交政策。"
+  },
+  "Five Principles of Peaceful Coexistence": {
+    "en": "The Five Principles of Peaceful Coexistence were set out in the 1950s.",
+    "zh": "和平共处五项原则是在20世纪50年代提出的。"
+  },
+  "community with a shared future for humanity": {
+    "en": "He called on all nations to build a community with a shared future for humanity.",
+    "zh": "他呼吁各国共同构建人类命运共同体。"
+  },
+  "new type of international relations": {
+    "en": "A new type of international relations should be based on respect.",
+    "zh": "新型国际关系应当以尊重为基础。"
+  },
+  "Global Development Initiative": {
+    "en": "The Global Development Initiative focuses on food, health, and jobs.",
+    "zh": "全球发展倡议关注粮食、健康和就业。"
+  },
+  "Global Security Initiative": {
+    "en": "The Global Security Initiative was put forward in 2022.",
+    "zh": "全球安全倡议于2022年提出。"
+  },
+  "Global Civilization Initiative": {
+    "en": "The Global Civilization Initiative calls for respect among cultures.",
+    "zh": "全球文明倡议呼吁不同文化相互尊重。"
+  },
+  "Global Governance Initiative": {
+    "en": "The Global Governance Initiative was announced in Tianjin in 2025.",
+    "zh": "全球治理倡议于2025年在天津提出。"
+  },
+  "global governance": {
+    "en": "Poor countries want a bigger voice in global governance.",
+    "zh": "贫穷国家希望在全球治理中有更大的发言权。"
+  },
+  "peaceful development": {
+    "en": "Peaceful development benefits both neighbors.",
+    "zh": "和平发展对两个邻国都有利。"
+  },
+  "true multilateralism": {
+    "en": "True multilateralism means listening to small countries as well.",
+    "zh": "真正的多边主义意味着也要倾听小国的声音。"
+  },
+  "multipolar world": {
+    "en": "No single country can rule a multipolar world.",
+    "zh": "在多极世界里，没有哪个国家能一家独大。"
+  },
+  "power politics": {
+    "en": "Small states suffer most from power politics.",
+    "zh": "强权政治让小国受害最深。"
+  },
+  "Cold War mentality": {
+    "en": "He urged both sides to give up the Cold War mentality.",
+    "zh": "他敦促双方摒弃冷战思维。"
+  },
+  "common development": {
+    "en": "Good neighbors should seek common development.",
+    "zh": "好邻居应当谋求共同发展。"
+  },
+  "internal affairs": {
+    "en": "No country should interfere in another's internal affairs.",
+    "zh": "任何国家都不应干涉别国内政。"
+  },
+  "Global South": {
+    "en": "Leaders from the Global South met to discuss climate change.",
+    "zh": "全球南方国家的领导人开会讨论气候变化。"
+  },
+  "emerging economy": {
+    "en": "Vietnam is a fast-growing emerging economy.",
+    "zh": "越南是一个增长迅速的新兴经济体。"
+  },
+  "United Nations Charter": {
+    "en": "All members must follow the United Nations Charter.",
+    "zh": "所有会员国都必须遵守联合国宪章。"
+  },
+  "Security Council": {
+    "en": "The Security Council has fifteen members.",
+    "zh": "安理会有十五个理事国。"
+  },
+  "Shanghai Cooperation Organization": {
+    "en": "India joined the Shanghai Cooperation Organization in 2017.",
+    "zh": "印度于2017年加入上海合作组织。"
+  },
+  "international order": {
+    "en": "The two leaders talked about the future of the international order.",
+    "zh": "两位领导人谈到了国际秩序的未来。"
+  },
+  "double standard": {
+    "en": "It is a double standard to punish only one side.",
+    "zh": "只惩罚一方，这是双重标准。"
+  },
+  "consulate general": {
+    "en": "She renewed her passport at the consulate general in New York.",
+    "zh": "她在纽约总领事馆换了护照。"
+  },
+  "special envoy": {
+    "en": "A special envoy was sent to help end the war.",
+    "zh": "一名特使被派去协助结束战争。"
+  },
+  "state visit": {
+    "en": "The king will make a state visit to China in May.",
+    "zh": "国王将于五月对中国进行国事访问。"
+  },
+  "head of state": {
+    "en": "The head of state welcomed the guests at the palace.",
+    "zh": "国家元首在宫殿里迎接了客人。"
+  },
+  "foreign minister": {
+    "en": "The foreign minister will visit three African countries.",
+    "zh": "外交部长将访问三个非洲国家。"
+  },
+  "strategic partnership": {
+    "en": "The two countries announced a new strategic partnership.",
+    "zh": "两国宣布建立新的战略伙伴关系。"
+  },
+  "memorandum of understanding": {
+    "en": "The two universities signed a memorandum of understanding.",
+    "zh": "两所大学签署了谅解备忘录。"
+  },
+  "joint statement": {
+    "en": "The two leaders issued a joint statement after the talks.",
+    "zh": "会谈后，两位领导人发表了联合声明。"
+  },
+  "signing ceremony": {
+    "en": "The signing ceremony was held in the Great Hall of the People.",
+    "zh": "签字仪式在人民大会堂举行。"
+  },
+  "solemn representations": {
+    "en": "China made solemn representations to the embassy.",
+    "zh": "中国向该使馆提出了严正交涉。"
+  },
+  "strongly condemn": {
+    "en": "We strongly condemn the attack on the hospital.",
+    "zh": "我们强烈谴责对医院的袭击。"
+  },
+  "strong dissatisfaction": {
+    "en": "The ministry expressed strong dissatisfaction with the decision.",
+    "zh": "外交部对这一决定表示强烈不满。"
+  },
+  "firmly oppose": {
+    "en": "We firmly oppose any attempt to use force.",
+    "zh": "我们坚决反对任何使用武力的企图。"
+  },
+  "strong protest": {
+    "en": "The country lodged a strong protest over the incident.",
+    "zh": "该国就这一事件提出了强烈抗议。"
+  },
+  "deep concern": {
+    "en": "The secretary-general expressed deep concern about the fighting.",
+    "zh": "秘书长对战事表示深切关注。"
+  },
+  "exercise restraint": {
+    "en": "All sides should exercise restraint and stop firing.",
+    "zh": "各方应当保持克制，停止开火。"
+  },
+  "political settlement": {
+    "en": "A political settlement is the only way out of the crisis.",
+    "zh": "政治解决是走出危机的唯一出路。"
+  },
+  "dialogue and consultation": {
+    "en": "The dispute should be settled through dialogue and consultation.",
+    "zh": "这一争端应当通过对话协商解决。"
+  },
+  "exchange views": {
+    "en": "The two ministers exchanged views on trade.",
+    "zh": "两位部长就贸易问题交换了意见。",
+    "form": "exchanged views"
+  },
+  "humanitarian aid": {
+    "en": "Planes carried humanitarian aid to the earthquake zone.",
+    "zh": "飞机把人道主义援助物资运往地震灾区。"
+  },
+  "consular protection": {
+    "en": "Tourists can call this number for consular protection.",
+    "zh": "游客可以拨打这个号码寻求领事保护。"
+  },
+  "at the invitation of": {
+    "en": "She visited Beijing at the invitation of the foreign minister.",
+    "zh": "她应外交部长的邀请访问了北京。"
+  },
+  "deepen reform": {
+    "en": "The province plans to deepen reform in public hospitals.",
+    "zh": "该省计划深化公立医院改革。"
+  },
+  "tap the potential": {
+    "en": "New roads will tap the potential of the mountain region.",
+    "zh": "新公路将挖掘山区的潜力。"
+  },
+  "play a leading role": {
+    "en": "State firms play a leading role in the power industry.",
+    "zh": "国有企业在电力行业发挥主导作用。"
+  },
+  "lay a solid foundation": {
+    "en": "Good schools lay a solid foundation for growth.",
+    "zh": "优质的学校为发展打下坚实基础。"
+  },
+  "give full play to": {
+    "en": "The city will give full play to its long coastline.",
+    "zh": "这座城市将充分发挥海岸线长的优势。"
+  },
+  "take concrete steps": {
+    "en": "Leaders promised to take concrete steps on climate change.",
+    "zh": "领导人承诺就气候变化采取切实行动。"
+  },
+  "follow through on": {
+    "en": "The government must follow through on its promises.",
+    "zh": "政府必须兑现自己的承诺。"
+  },
+  "sense of fulfillment": {
+    "en": "Better services gave people a sense of fulfillment.",
+    "zh": "更好的服务让人们有了获得感。"
+  },
+  "living standards": {
+    "en": "Living standards have risen quickly in the past ten years.",
+    "zh": "过去十年，生活水平迅速提高。"
+  },
+  "shipping bin": {
+    "en": "Drop your crops in the shipping bin before you go to bed.",
+    "zh": "睡觉前，把庄稼放进出货箱。"
+  },
+  "watering can": {
+    "en": "Fill the watering can at the pond.",
+    "zh": "去池塘边把洒水壶装满水。"
+  },
+  "fishing rod": {
+    "en": "He bought a new fishing rod for the summer.",
+    "zh": "他为这个夏天买了一根新钓鱼竿。",
+    "other": [
+      {
+        "for": [
+          "钓竿"
+        ],
+        "en": "All you need for a fishing rod is sticks and string.",
+        "zh": "做一根钓竿，只要木棍和线就够了。",
+        "k": "use",
+        "m": "美式也说 fishing pole"
+      }
+    ]
+  },
+  "milk pail": {
+    "en": "She carried the milk pail back to the kitchen.",
+    "zh": "她提着挤奶桶回到厨房。"
+  },
+  "storage chest": {
+    "en": "Put the extra wood in the storage chest.",
+    "zh": "把多余的木头放进储物箱。"
+  },
+  "tool upgrade": {
+    "en": "The tool upgrade takes two days at the blacksmith's.",
+    "zh": "在铁匠铺升级工具需要两天。"
+  },
+  "chili pepper": {
+    "en": "One small chili pepper made the whole soup hot.",
+    "zh": "一个小小的辣椒就让整锅汤都辣了。"
+  },
+  "duck egg": {
+    "en": "A duck egg is bigger than a hen's egg.",
+    "zh": "鸭蛋比鸡蛋大。"
+  },
+  "goat cheese": {
+    "en": "She makes fresh goat cheese every week.",
+    "zh": "她每周都做新鲜的山羊奶酪。"
+  },
+  "reel in": {
+    "en": "It took him ten minutes to reel in the big fish.",
+    "zh": "他花了十分钟才把那条大鱼拉上来。"
+  },
+  "fishing spot": {
+    "en": "The old bridge is the best fishing spot in town.",
+    "zh": "那座老桥是镇上最好的钓点。"
+  },
+  "crab pot": {
+    "en": "He pulled up the crab pot and found three crabs.",
+    "zh": "他拉起捕蟹笼，发现里面有三只螃蟹。"
+  },
+  "tide pool": {
+    "en": "The children found a starfish in the tide pool.",
+    "zh": "孩子们在潮水潭里发现了一只海星。"
+  },
+  "legendary fish": {
+    "en": "Only one person in town has ever caught the legendary fish.",
+    "zh": "镇上只有一个人钓到过传说之鱼。"
+  },
+  "sea cucumber": {
+    "en": "The sea cucumber lay still on the sandy floor.",
+    "zh": "海参一动不动地躺在沙底上。"
+  },
+  "treasure chest": {
+    "en": "The fisherman pulled up a small treasure chest.",
+    "zh": "渔夫拉上来一个小宝箱。"
+  },
+  "display case": {
+    "en": "The old sword is kept in a glass display case.",
+    "zh": "那把古剑放在玻璃展示柜里。"
+  },
+  "fried egg": {
+    "en": "He put a fried egg on top of the noodles.",
+    "zh": "他在面条上放了一个煎蛋。"
+  },
+  "hash browns": {
+    "en": "I had hash browns and coffee for breakfast.",
+    "zh": "我早餐吃了薯饼，喝了咖啡。"
+  },
+  "cooking oil": {
+    "en": "Heat some cooking oil in the pan first.",
+    "zh": "先在锅里热一点食用油。"
+  },
+  "cheese press": {
+    "en": "Pour the milk into the cheese press and wait three hours.",
+    "zh": "把牛奶倒进奶酪压制机，等三个小时。"
+  },
+  "preserves jar": {
+    "en": "The blueberries in the preserves jar will soon turn into jam.",
+    "zh": "腌制罐里的蓝莓很快就会变成果酱。"
+  },
+  "spinning wheel": {
+    "en": "Grandma turned the wool into yarn on her spinning wheel.",
+    "zh": "奶奶用纺车把羊毛纺成线。"
+  },
+  "rocking chair": {
+    "en": "Grandpa fell asleep in his rocking chair on the porch.",
+    "zh": "爷爷在门廊的摇椅上睡着了。"
+  },
+  "stepping stone": {
+    "en": "He laid one stepping stone after another across the garden.",
+    "zh": "他在花园里铺了一块又一块踏脚石。"
+  },
+  "town square": {
+    "en": "The market is held in the town square every Friday.",
+    "zh": "每周五，集市都在小镇广场举行。"
+  },
+  "general store": {
+    "en": "You can buy seeds at the general store.",
+    "zh": "你可以在杂货店买到种子。"
+  },
+  "community center": {
+    "en": "The villagers worked together to repair the community center.",
+    "zh": "村民们一起动手修好了社区中心。"
+  },
+  "traveling cart": {
+    "en": "The traveling cart comes to the forest twice a week.",
+    "zh": "旅行货车每周来森林两次。"
+  },
+  "friendship level": {
+    "en": "Give her flowers to raise your friendship level.",
+    "zh": "送她花，可以提升好感度等级。"
+  },
+  "egg hunt": {
+    "en": "The children ran through the grass during the egg hunt.",
+    "zh": "找彩蛋时，孩子们在草地上跑来跑去。"
+  },
+  "flower dance": {
+    "en": "He was too shy to ask her to the flower dance.",
+    "zh": "他太害羞，不敢邀请她去跳花舞。"
+  },
+  "energy bar": {
+    "en": "Chopping trees quickly uses up your energy bar.",
+    "zh": "砍树很快就会用光能量条。"
+  },
+  "skip a day": {
+    "en": "You can skip a day by sleeping early.",
+    "zh": "早点睡觉就可以跳过一天。"
+  },
+  "farming skill": {
+    "en": "Your farming skill goes up when you pick crops.",
+    "zh": "收获庄稼时，种植技能会提升。"
+  },
+  "grass block": {
+    "en": "Dig up a grass block and place it on your roof.",
+    "zh": "挖起一个草方块，放到屋顶上。"
+  },
+  "packed ice": {
+    "en": "The boat slides quickly over packed ice.",
+    "zh": "小船在浮冰上滑得飞快。"
+  },
+  "snow layer": {
+    "en": "Each snow layer makes the ground a little higher.",
+    "zh": "每一层积雪都让地面高一点。"
+  },
+  "birch forest": {
+    "en": "The birch forest looks bright because the trees are white.",
+    "zh": "白桦林看起来很明亮，因为树干是白色的。"
+  },
+  "mountain peak": {
+    "en": "There is snow on the mountain peak all year.",
+    "zh": "山峰上终年积雪。"
+  },
+  "raw iron": {
+    "en": "Put the raw iron in the furnace with some coal.",
+    "zh": "把粗铁和一些煤放进熔炉。"
+  },
+  "gold nugget": {
+    "en": "He found a tiny gold nugget in the river.",
+    "zh": "他在河里找到一小粒金块。"
+  },
+  "lapis lazuli": {
+    "en": "Painters once made blue paint from lapis lazuli.",
+    "zh": "画家曾用青金石制作蓝色颜料。"
+  },
+  "strip mining": {
+    "en": "Strip mining is a slow but safe way to find diamonds.",
+    "zh": "条状挖矿虽然慢，但找钻石很稳妥。"
+  },
+  "dig down": {
+    "en": "Never dig down right under your feet.",
+    "zh": "千万不要在自己脚下直着往下挖。"
+  },
+  "light level": {
+    "en": "Monsters appear when the light level is too low.",
+    "zh": "亮度等级太低时，怪物就会出现。"
+  },
+  "flint and steel": {
+    "en": "He lit the campfire with flint and steel.",
+    "zh": "他用打火石点燃了营火。"
+  },
+  "bone meal": {
+    "en": "A little bone meal makes the flowers grow faster.",
+    "zh": "一点骨粉就能让花长得更快。"
+  },
+  "stone tool": {
+    "en": "A stone tool lasts longer than a wooden one.",
+    "zh": "石制工具比木制的更耐用。"
+  },
+  "crafting table": {
+    "en": "Place the crafting table next to your bed.",
+    "zh": "把工作台放在床边。"
+  },
+  "crafting grid": {
+    "en": "Put three sticks in the middle of the crafting grid.",
+    "zh": "把三根木棍放在合成格的中间。"
+  },
+  "cartography table": {
+    "en": "He made a larger map at the cartography table.",
+    "zh": "他在制图台上做了一张更大的地图。"
+  },
+  "storage room": {
+    "en": "The storage room is full of chests.",
+    "zh": "储藏室里堆满了箱子。"
+  },
+  "glass pane": {
+    "en": "He used a glass pane for the kitchen window.",
+    "zh": "他用玻璃板做了厨房的窗户。"
+  },
+  "concrete powder": {
+    "en": "Concrete powder turns hard when it touches water.",
+    "zh": "混凝土粉末碰到水就会变硬。"
+  },
+  "iron bars": {
+    "en": "The window of the prison has thick iron bars.",
+    "zh": "监狱的窗户装着粗粗的铁栏杆。"
+  },
+  "fence gate": {
+    "en": "Close the fence gate or the sheep will run away.",
+    "zh": "关上栅栏门，不然羊会跑掉。"
+  },
+  "item frame": {
+    "en": "She put a clock in the item frame on the wall.",
+    "zh": "她把时钟放进墙上的物品展示框里。"
+  },
+  "armor stand": {
+    "en": "His old helmet hangs on the armor stand.",
+    "zh": "他的旧头盔挂在盔甲架上。"
+  },
+  "flower pot": {
+    "en": "There is a small cactus in the flower pot.",
+    "zh": "花盆里有一株小仙人掌。"
+  },
+  "music disc": {
+    "en": "He found a rare music disc in the dungeon.",
+    "zh": "他在地牢里找到一张稀有的唱片。"
+  },
+  "light source": {
+    "en": "A torch is the cheapest light source.",
+    "zh": "火把是最便宜的光源。"
+  },
+  "power source": {
+    "en": "A lever can be a simple power source.",
+    "zh": "拉杆可以当作简单的电源。"
+  },
+  "pressure plate": {
+    "en": "The door opens when you step on the pressure plate.",
+    "zh": "踩上压力板，门就会打开。"
+  },
+  "logic gate": {
+    "en": "This logic gate needs two signals to work.",
+    "zh": "这个逻辑门需要两个信号才能工作。"
+  },
+  "wheat field": {
+    "en": "They built a fence around the wheat field.",
+    "zh": "他们在麦田四周围了一圈栅栏。"
+  },
+  "hay bale": {
+    "en": "Landing on a hay bale hurts less.",
+    "zh": "落在干草捆上没那么疼。"
+  },
+  "sugar cane": {
+    "en": "Sugar cane grows best next to water.",
+    "zh": "甘蔗在水边长得最好。"
+  },
+  "cocoa bean": {
+    "en": "A cocoa bean tastes bitter before it becomes chocolate.",
+    "zh": "可可豆在做成巧克力之前是苦的。"
+  },
+  "lily pad": {
+    "en": "The frog sat on a lily pad in the pond.",
+    "zh": "青蛙蹲在池塘的睡莲叶上。"
+  },
+  "tropical fish": {
+    "en": "He keeps bright tropical fish in a glass tank.",
+    "zh": "他在玻璃缸里养着鲜艳的热带鱼。"
+  },
+  "block an attack": {
+    "en": "Raise your shield to block an attack.",
+    "zh": "举起盾牌来格挡攻击。"
+  },
+  "ranged attack": {
+    "en": "A bow is good for a ranged attack.",
+    "zh": "弓适合远程攻击。"
+  },
+  "enchanting table": {
+    "en": "Put some books around the enchanting table.",
+    "zh": "在附魔台周围放一些书。"
+  },
+  "splash potion": {
+    "en": "She threw a splash potion at the zombie.",
+    "zh": "她朝僵尸扔了一瓶喷溅药水。"
+  },
+  "night vision": {
+    "en": "Cats have excellent night vision.",
+    "zh": "猫的夜视能力非常好。"
+  },
+  "slow falling": {
+    "en": "With slow falling, you can jump off the tower safely.",
+    "zh": "有了缓降效果，你可以安全地从塔上跳下。"
+  },
+  "fire resistance": {
+    "en": "Drink a potion of fire resistance before you cross the lava.",
+    "zh": "穿过岩浆之前，先喝一瓶抗火药水。"
+  },
+  "water breathing": {
+    "en": "Water breathing lets you explore the shipwreck for longer.",
+    "zh": "有了水下呼吸，你就能更久地探索沉船。"
+  },
+  "jump boost": {
+    "en": "The jump boost helped her reach the roof.",
+    "zh": "跳跃提升帮她跳上了屋顶。"
+  },
+  "experience orb": {
+    "en": "A green experience orb floated toward him.",
+    "zh": "一颗绿色的经验球朝他飘过来。"
+  },
+  "health bar": {
+    "en": "His health bar was nearly empty after the fight.",
+    "zh": "战斗过后，他的血条几乎见底了。"
+  },
+  "roast chicken": {
+    "en": "The roast chicken smells wonderful.",
+    "zh": "烤鸡闻起来真香。"
+  },
+  "pork chop": {
+    "en": "He cooked a pork chop over the fire.",
+    "zh": "他在火上烤了一块猪排。"
+  },
+  "fall damage": {
+    "en": "Water stops you from taking fall damage.",
+    "zh": "落在水里就不会受到摔落伤害。"
+  },
+  "set up camp": {
+    "en": "Let's set up camp before it gets dark.",
+    "zh": "我们趁天黑之前扎营吧。"
+  },
+  "go hungry": {
+    "en": "Plant enough wheat and you will never go hungry.",
+    "zh": "种够小麦，你就永远不会挨饿。"
+  },
+  "treasure map": {
+    "en": "The treasure map led them to a small island.",
+    "zh": "藏宝图把他们带到一座小岛上。"
+  },
+  "buried treasure": {
+    "en": "They dug all day but found no buried treasure.",
+    "zh": "他们挖了一整天，也没找到埋藏的宝藏。"
+  },
+  "creative mode": {
+    "en": "In creative mode, you can fly and use any block.",
+    "zh": "在创造模式下，你可以飞，也能使用任何方块。"
+  },
+  "survival mode": {
+    "en": "You must find your own food in survival mode.",
+    "zh": "在生存模式下，你必须自己找吃的。"
+  },
+  "adventure mode": {
+    "en": "You cannot break blocks freely in adventure mode.",
+    "zh": "在冒险模式下，不能随意破坏方块。"
+  },
+  "spectator mode": {
+    "en": "In spectator mode, he watched his friends finish the race.",
+    "zh": "他在旁观模式下看着朋友们跑完比赛。"
+  },
+  "difficulty level": {
+    "en": "Choose a lower difficulty level if you are new.",
+    "zh": "如果你是新手，就选低一点的难度等级。"
+  },
+  "resource pack": {
+    "en": "The new resource pack makes the stones look real.",
+    "zh": "新的资源包让石头看起来很逼真。"
+  },
+  "render distance": {
+    "en": "Lower the render distance if the game runs slowly.",
+    "zh": "如果游戏运行慢，就调低渲染距离。"
+  },
+  "first-person view": {
+    "en": "In first-person view, you see only your own hands.",
+    "zh": "在第一人称视角下，你只能看到自己的手。"
   }
 }

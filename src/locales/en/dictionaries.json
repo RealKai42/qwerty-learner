@@ -312,6 +312,10 @@
       "name": "CET translation: Chinese culture and society",
       "description": "Festivals, food, arts, history, places and social development for the CET translation task, by topic"
     },
+    "politics-news-translation": {
+      "name": "Chinese politics & news translation",
+      "description": "662 common terms from government work reports and diplomatic news, following official English versions, for CATTI, MTI, and postgraduate exams"
+    },
     "cet6-sub": {
       "description": "Vocabulary by Subtraction: CET-6, a short list with the most common words first"
     },
@@ -2379,6 +2383,10 @@
       "name": "Irregular verbs",
       "description": "Base form, past simple and past participle typed together, grouped by pattern"
     },
+    "commonly-misspelled-words": {
+      "name": "Commonly misspelled words",
+      "description": "403 words grouped by why they go wrong: double letters, silent letters, ie or ei, -able or -ible, each with a spelling tip"
+    },
     "phrasal-verbs-core": {
       "name": "Essential English phrasal verbs",
       "description": "High-frequency phrasal verbs organized by theme and core verb, with definitions and phonetics"
@@ -2534,6 +2542,14 @@
     "sports-outdoor-gaming-english": {
       "name": "Sports, outdoor adventures & gaming English",
       "description": "296 everyday interest terms covering basketball/football/F1 commentary, hiking, camping, skiing, esports, and console/PC gaming"
+    },
+    "game-farm-life": {
+      "name": "Game English: farm life",
+      "description": "510 words for farming games: crops, animals, fishing, mining, cooking, and town life; an independent list, not official for any game"
+    },
+    "game-block-building": {
+      "name": "Game English: block building",
+      "description": "525 words for block-building games: terrain, ores, crafting, building, circuits, monsters, and exploring; an independent list, not official for any game"
     },
     "ja-compound-verbs-idioms": {
       "name": "Japanese compound verbs & everyday idioms",
@@ -2724,7 +2740,7 @@
     "湘少版 新教材": "Xiangshao, new edition",
     "闽教版 新教材": "Minjiao, new edition",
     "人教精通版 新教材": "PEP Jingtong, new edition",
-    "动词变化 · 短语 · 句型": "Verb forms, phrases & sentences",
+    "动词变化 · 拼写 · 短语 · 句型": "Verb forms, spelling, phrases & sentences",
     "生活 · 场景": "Everyday scenes"
   }
 }

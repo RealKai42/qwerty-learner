@@ -596,7 +596,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         ],
       },
       { name: '公共英语', items: ['pets1', 'pets2', 'pets3-2023', 'pets3', 'pets4', 'pets5'] },
-      { name: '其他考试', items: ['neccs-c', 'english-ab'] },
+      { name: '其他考试', items: ['neccs-c', 'english-ab', 'politics-news-translation'] },
       {
         name: '大学教材',
         accepts: hasTag('大学教材'),
@@ -1081,11 +1081,13 @@ export const dictionaryTabs: DictionaryTab[] = [
           'job-interview-career',
           'office-daily-english',
           'sports-outdoor-gaming-english',
+          'game-farm-life',
+          'game-block-building',
         ],
       },
       {
-        name: '动词变化 · 短语 · 句型',
-        items: ['irregular-verbs', 'phrasal-verbs-core', 'golden-collocations', 'global-media-idioms'],
+        name: '动词变化 · 拼写 · 短语 · 句型',
+        items: ['irregular-verbs', 'commonly-misspelled-words', 'phrasal-verbs-core', 'golden-collocations', 'global-media-idioms'],
       },
       {
         name: '词根词缀',
