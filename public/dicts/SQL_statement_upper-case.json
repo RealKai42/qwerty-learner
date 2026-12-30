@@ -1,74 +1,22 @@
 [
-  {
-    "name": "ALTER TABLE",
-    "trans": [
-      "ALTER TABLE 用来更新现存表的模式。可以用 CREATE TABLE 来创建一个新表。"
-    ]
-  },
-  {
-    "name": "COMMIT",
-    "trans": [
-      "COMMIT 用来将事务写入数据库。"
-    ]
-  },
-  {
-    "name": "CREATE INDEX",
-    "trans": [
-      "CREATE INDEX 用来为一列或多列创建索引。"
-    ]
-  },
-  {
-    "name": "CREATE TABLE",
-    "trans": [
-      "CREATE TABLE 用来创建新的数据库表。可以用 ALTER TABLE 来更新一个现存表的模式。"
-    ]
-  },
-  {
-    "name": "CREATE VIEW",
-    "trans": [
-      "CREATE VIEW 用来创建一个或多个表的视图。"
-    ]
-  },
-  {
-    "name": "DELETE",
-    "trans": [
-      "DELETE 用来从表中删除一行或多行。"
-    ]
-  },
-  {
-    "name": "DROP",
-    "trans": [
-      "DROP 用来永久性地删除数据库对象（表、视图和索引等）"
-    ]
-  },
-  {
-    "name": "INSERT",
-    "trans": [
-      "INSERT 用来对表添加一个新行。"
-    ]
-  },
-  {
-    "name": "INSERT SELECT",
-    "trans": [
-      "INSERT SELECT 用来将 SELECT 的结果插入到表中。"
-    ]
-  },
-  {
-    "name": "ROLLBACK",
-    "trans": [
-      "ROLLBACK 用来撤销事务块。"
-    ]
-  },
-  {
-    "name": "SELECT",
-    "trans": [
-      "SELECT 用来从一个或多个表（或视图）中检索数据。"
-    ]
-  },
-  {
-    "name": "UPDATE",
-    "trans": [
-      "UPDATE 用来对表中的一行或多行进行更新。"
-    ]
-  }
+  { "name": "ALTER TABLE", "trans": ["修改已有数据表的结构，如增加、删除一列"] },
+  { "name": "COMMIT", "trans": ["提交事务，让改动正式生效"] },
+  { "name": "CREATE INDEX", "trans": ["给一列或多列建立索引，加快查询"] },
+  { "name": "CREATE TABLE", "trans": ["新建一张数据表"] },
+  { "name": "CREATE VIEW", "trans": ["把一条查询保存成视图，像表一样使用"] },
+  { "name": "DELETE", "trans": ["删除表里的行，不带条件时删除所有行"] },
+  { "name": "DROP", "trans": ["永久删除表、视图或索引这样的整个对象"] },
+  { "name": "INSERT", "trans": ["向表里添加新的行"] },
+  { "name": "INSERT SELECT", "trans": ["把一条查询的结果添加到表里"] },
+  { "name": "ROLLBACK", "trans": ["撤销当前事务里的所有改动"] },
+  { "name": "SELECT", "trans": ["从表或视图里查询数据"] },
+  { "name": "UPDATE", "trans": ["修改表里已有的行"] },
+  { "name": "WHERE", "trans": ["只处理满足条件的行，在分组之前筛选"] },
+  { "name": "GROUP BY", "trans": ["把某些列的值相同的行归为一组，配合统计函数使用"] },
+  { "name": "HAVING", "trans": ["筛选分组之后的结果，可以使用统计函数"] },
+  { "name": "ORDER BY", "trans": ["给查询结果排序，默认从小到大"] },
+  { "name": "INNER JOIN", "trans": ["连接两张表，只保留两边都能对上的行"] },
+  { "name": "LEFT JOIN", "trans": ["连接两张表，保留第一张表的所有行，对不上的填空值"] },
+  { "name": "DISTINCT", "trans": ["去掉查询结果里重复的行"] },
+  { "name": "UNION", "trans": ["把两条查询的结果上下合并，并去掉重复的行"] }
 ]

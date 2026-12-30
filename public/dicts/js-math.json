@@ -1,230 +1,45 @@
 [
-    {
-        "name": "Math.PI",
-        "trans": [
-            "Math.PI 表示一个圆的周长与直径的比例，约为 3.14159："
-        ]
-    },
-    {
-        "name": "Math.SQRT1_2",
-        "trans": [
-            "Math.SQRT1_2 属性表示 1/2 的平方根，约为 0.707："
-        ]
-    },
-    {
-        "name": "Math.SQRT2",
-        "trans": [
-            "Math.SQRT2 属性表示 2 的平方根，约为 1.414："
-        ]
-    },
-    {
-        "name": "Math.abs()",
-        "trans": [
-            "Math.abs(x) 函数返回指定数字 x 的绝对值。"
-        ]
-    },
-    {
-        "name": "Math.acos()",
-        "trans": [
-            "Math.acos() 返回一个数的反余弦值（单位为弧度）。"
-        ]
-    },
-    {
-        "name": "Math.acosh()",
-        "trans": [
-            "Math.acosh() 返回一个数字的反双曲余弦值。"
-        ]
-    },
-    {
-        "name": "Math.asin()",
-        "trans": [
-            "Math.asin() 方法返回一个数值的反正弦（单位为弧度）。"
-        ]
-    },
-    {
-        "name": "Math.asinh()",
-        "trans": [
-            "Math.asinh() 函数返回给定数字的反双曲正弦值。"
-        ]
-    },
-    {
-        "name": "Math.atan()",
-        "trans": [
-            "Math.atan() 函数返回一个数值的反正切（以弧度为单位）。"
-        ]
-    },
-    {
-        "name": "Math.atan2()",
-        "trans": [
-            "Math.atan2() 返回其参数比值的反正切值。"
-        ]
-    },
-    {
-        "name": "Math.atanh()",
-        "trans": [
-            "Math.atanh() 函数返回一个数值的反双曲正切值。"
-        ]
-    },
-    {
-        "name": "Math.cbrt()",
-        "trans": [
-            "Math.cbrt() 函数返回任意数字的立方根."
-        ]
-    },
-    {
-        "name": "Math.ceil()",
-        "trans": [
-            "Math.ceil() 函数返回大于或等于一个给定数字的最小整数。"
-        ]
-    },
-    {
-        "name": "Math.clz32()",
-        "trans": [
-            "Math.clz32() 函数返回一个数字在转换成 32 无符号整形数字的二进制形式后, 开头的 0 的个数, 比如 1000000 转换成 32 位无符号整形数字的二进制形式后是 00000000000011110100001001000000, 开头的 0 的个数是 12 个, 则 Math.clz32(1000000) 返回 12."
-        ]
-    },
-    {
-        "name": "Math.cos()",
-        "trans": [
-            "Math.cos() 函数返回一个数值的余弦值。"
-        ]
-    },
-    {
-        "name": "Math.cosh()",
-        "trans": [
-            "Math.cosh() 函数返回数值的双曲余弦值。"
-        ]
-    },
-    {
-        "name": "Math.exp()",
-        "trans": [
-            "Math.exp() 函数返回 ex，x 表示参数，e 是欧拉常数（Euler's constant），自然对数的底数。"
-        ]
-    },
-    {
-        "name": "Math.expm1()",
-        "trans": [
-            "Math.expm1() 函数返回 Ex - 1, 其中 x 是该函数的参数, E 是自然对数的底数 2.718281828459045."
-        ]
-    },
-    {
-        "name": "Math.floor()",
-        "trans": [
-            "Math.floor() 返回小于或等于一个给定数字的最大整数。"
-        ]
-    },
-    {
-        "name": "Math.fround()",
-        "trans": [
-            "Math.fround() 可以将任意的数字转换为离它最近的单精度浮点数形式的数字。"
-        ]
-    },
-    {
-        "name": "Math.hypot()",
-        "trans": [
-            "Math.hypot() 函数返回它的所有参数的平方和的平方根。"
-        ]
-    },
-    {
-        "name": "Math.imul()",
-        "trans": [
-            "该函数返回两个参数的类C的32位整数乘法运算的运算结果."
-        ]
-    },
-    {
-        "name": "Math.log()",
-        "trans": [
-            "Math.log() 函数返回一个数的自然对数。"
-        ]
-    },
-    {
-        "name": "Math.log10()",
-        "trans": [
-            "Math.log10() 函数返回一个数字以 10 为底的对数."
-        ]
-    },
-    {
-        "name": "Math.log1p()",
-        "trans": [
-            "Math.log1p() 函数返回一个数字加1后的自然对数 (底为 E), 既log(x+1)."
-        ]
-    },
-    {
-        "name": "Math.log2()",
-        "trans": [
-            "Math.log2() 函数返回一个数字以 2 为底的对数."
-        ]
-    },
-    {
-        "name": "Math.max()",
-        "trans": [
-            "Math.max() 函数返回一组数中的最大值。"
-        ]
-    },
-    {
-        "name": "Math.min()",
-        "trans": [
-            "Math.min() 返回零个或更多个数值的最小值。"
-        ]
-    },
-    {
-        "name": "Math.pow()",
-        "trans": [
-            "Math.pow() 函数返回基数（base）的指数（exponent）次幂，即 baseexponent。"
-        ]
-    },
-    {
-        "name": "Math.random()",
-        "trans": [
-            "Math.random() 函数返回一个范围在 [0, 1) 的伪随机浮点数，包括 0，不包括 1。"
-        ]
-    },
-    {
-        "name": "Math.round()",
-        "trans": [
-            "Math.round() 函数返回一个数字四舍五入后最接近的整数。"
-        ]
-    },
-    {
-        "name": "Math.sign()",
-        "trans": [
-            "Math.sign() 函数返回一个数字的符号, 指示数字是正数，负数还是零。"
-        ]
-    },
-    {
-        "name": "Math.sin()",
-        "trans": [
-            "Math.sin() 函数返回一个数值的正弦值。"
-        ]
-    },
-    {
-        "name": "Math.sinh()",
-        "trans": [
-            "Math.sinh() 函数返回一个数值的双曲正弦值。"
-        ]
-    },
-    {
-        "name": "Math.sqrt()",
-        "trans": [
-            "Math.sqrt() 函数返回一个数的平方根。"
-        ]
-    },
-    {
-        "name": "Math.tan()",
-        "trans": [
-            "Math.tan() 方法返回一个数值的正切值。"
-        ]
-    },
-    {
-        "name": "Math.tanh()",
-        "trans": [
-            "Math.tanh() 函数返回一个数的双曲正切值。"
-        ]
-    },
-    {
-        "name": "Math.trunc()",
-        "trans": [
-            "Math.trunc() 方法会将数字的小数部分去掉，只保留整数部分。"
-        ]
-    }
+  { "name": "Math.PI", "trans": ["圆周率，约为 3.14159"] },
+  { "name": "Math.SQRT1_2", "trans": ["二分之一的平方根，约为 0.707"] },
+  { "name": "Math.SQRT2", "trans": ["2 的平方根，约为 1.414"] },
+  { "name": "Math.abs()", "trans": ["返回绝对值"] },
+  { "name": "Math.acos()", "trans": ["返回反余弦，单位是弧度"] },
+  { "name": "Math.acosh()", "trans": ["返回反双曲余弦"] },
+  { "name": "Math.asin()", "trans": ["返回反正弦，单位是弧度"] },
+  { "name": "Math.asinh()", "trans": ["返回反双曲正弦"] },
+  { "name": "Math.atan()", "trans": ["返回反正切，单位是弧度，只有一个参数"] },
+  { "name": "Math.atan2()", "trans": ["用 y 和 x 两个坐标算出角度，单位是弧度，能区分四个象限"] },
+  { "name": "Math.atanh()", "trans": ["返回反双曲正切"] },
+  { "name": "Math.cbrt()", "trans": ["返回立方根"] },
+  { "name": "Math.ceil()", "trans": ["向上取整，返回大于或等于它的最小整数"] },
+  { "name": "Math.clz32()", "trans": ["返回 32 位二进制形式开头有几个 0"] },
+  { "name": "Math.cos()", "trans": ["返回余弦，参数是弧度"] },
+  { "name": "Math.cosh()", "trans": ["返回双曲余弦"] },
+  { "name": "Math.exp()", "trans": ["返回自然常数的 x 次方"] },
+  { "name": "Math.expm1()", "trans": ["返回自然常数的 x 次方减 1，x 很小时更精确"] },
+  { "name": "Math.floor()", "trans": ["向下取整，返回小于或等于它的最大整数"] },
+  { "name": "Math.fround()", "trans": ["返回最接近的 32 位单精度浮点数"] },
+  { "name": "Math.hypot()", "trans": ["返回所有参数平方和的平方根，可用来算距离"] },
+  { "name": "Math.imul()", "trans": ["按 32 位整数做乘法，溢出时和 C 语言一样截断"] },
+  { "name": "Math.log()", "trans": ["返回自然对数，以自然常数为底"] },
+  { "name": "Math.log10()", "trans": ["返回以 10 为底的对数"] },
+  { "name": "Math.log1p()", "trans": ["返回 1 + x 的自然对数，x 很小时更精确"] },
+  { "name": "Math.log2()", "trans": ["返回以 2 为底的对数"] },
+  { "name": "Math.max()", "trans": ["返回一组数里最大的"] },
+  { "name": "Math.min()", "trans": ["返回一组数里最小的"] },
+  { "name": "Math.pow()", "trans": ["返回 x 的 y 次方，等同于 x ** y"] },
+  { "name": "Math.random()", "trans": ["返回 0（含）到 1（不含）之间的伪随机数"] },
+  { "name": "Math.round()", "trans": ["取最接近的整数，正好一半时取较大的那个"] },
+  { "name": "Math.sign()", "trans": ["判断正负：正数返回 1，负数返回 -1，零返回零"] },
+  { "name": "Math.sin()", "trans": ["返回正弦，参数是弧度"] },
+  { "name": "Math.sinh()", "trans": ["返回双曲正弦"] },
+  { "name": "Math.sqrt()", "trans": ["返回平方根"] },
+  { "name": "Math.tan()", "trans": ["返回正切，参数是弧度"] },
+  { "name": "Math.tanh()", "trans": ["返回双曲正切"] },
+  { "name": "Math.trunc()", "trans": ["直接去掉小数部分，只留整数"] },
+  { "name": "Math.E", "trans": ["自然常数，自然对数的底，约为 2.718"] },
+  { "name": "Math.LN10", "trans": ["10 的自然对数，约为 2.303"] },
+  { "name": "Math.LN2", "trans": ["2 的自然对数，约为 0.693"] },
+  { "name": "Math.f16round()", "trans": ["返回最接近的 16 位半精度浮点数"] },
+  { "name": "Math.sumPrecise()", "trans": ["精确地求出一组数的和，减少浮点误差"] }
 ]

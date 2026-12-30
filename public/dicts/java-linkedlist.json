@@ -1,152 +1,36 @@
 [
-    {
-        "name": "offerLast()",
-        "trans": [
-            "public boolean offerLast(E e):尾部插入元素，返回是否成功，成功为 true，失败为 false。"
-        ]
-    },
-    {
-        "name": "clear()",
-        "trans": [
-            "public void clear():清空链表。"
-        ]
-    },
-    {
-        "name": "removeFirst()",
-        "trans": [
-            "public E removeFirst():删除并返回第一个元素。"
-        ]
-    },
-    {
-        "name": "removeLast()",
-        "trans": [
-            "public E removeLast():删除并返回最后一个元素。"
-        ]
-    },
-    {
-        "name": "remove()",
-        "trans": [
-            "public boolean remove(Object o):删除某一元素，返回是否成功，成功为 true，失败为 false。"
-        ]
-    },
-    {
-        "name": "remove()",
-        "trans": [
-            "public E remove(int index):删除指定位置的元素。"
-        ]
-    },
-    {
-        "name": "poll()",
-        "trans": [
-            "public E poll():删除并返回第一个元素。"
-        ]
-    },
-    {
-        "name": "remove()",
-        "trans": [
-            "public E remove():删除并返回第一个元素。"
-        ]
-    },
-    {
-        "name": "contains()",
-        "trans": [
-            "public boolean contains(Object o):判断是否含有某一元素。"
-        ]
-    },
-    {
-        "name": "get()",
-        "trans": [
-            "public E get(int index):返回指定位置的元素。"
-        ]
-    },
-    {
-        "name": "getFirst()",
-        "trans": [
-            "public E getFirst():返回第一个元素。"
-        ]
-    },
-    {
-        "name": "getLast()",
-        "trans": [
-            "public E getLast():返回最后一个元素。"
-        ]
-    },
-    {
-        "name": "indexOf()",
-        "trans": [
-            "public int indexOf(Object o):查找指定元素从前往后第一次出现的索引。"
-        ]
-    },
-    {
-        "name": "lastIndexOf()",
-        "trans": [
-            "public int lastIndexOf(Object o):查找指定元素最后一次出现的索引。"
-        ]
-    },
-    {
-        "name": "peek()",
-        "trans": [
-            "public E peek():返回第一个元素。"
-        ]
-    },
-    {
-        "name": "element()",
-        "trans": [
-            "public E element():返回第一个元素。"
-        ]
-    },
-    {
-        "name": "peekFirst()",
-        "trans": [
-            "public E peekFirst():返回头部元素。"
-        ]
-    },
-    {
-        "name": "peekLast()",
-        "trans": [
-            "public E peekLast():返回尾部元素。"
-        ]
-    },
-    {
-        "name": "set()",
-        "trans": [
-            "public E set(int index, E element):设置指定位置的元素。"
-        ]
-    },
-    {
-        "name": "clone()",
-        "trans": [
-            "public Object clone():克隆该列表。"
-        ]
-    },
-    {
-        "name": "descendingIterator()",
-        "trans": [
-            "public Iterator descendingIterator():返回倒序迭代器。"
-        ]
-    },
-    {
-        "name": "size()",
-        "trans": [
-            "public int size():返回链表元素个数。"
-        ]
-    },
-    {
-        "name": "listIterator()",
-        "trans": [
-            "public ListIterator listIterator(int index):返回从指定位置开始到末尾的迭代器。"
-        ]
-    },
-    {
-        "name": "toArray()",
-        "trans": [
-            "public Object[] toArray():返回一个由链表元素组成的数组。"
-        ]
-    },
-    {
-        "name": "toArray()",
-        "trans": [
-            "public  T[] toArray(T[] a):返回一个由链表元素转换类型而成的数组。"
-        ]
-    }
+  { "name": "offerLast()", "trans": ["在末尾添加一个元素，返回 true"] },
+  { "name": "clear()", "trans": ["删除全部元素"] },
+  { "name": "removeFirst()", "trans": ["删除并返回第一个元素，为空时抛出异常"] },
+  { "name": "removeLast()", "trans": ["删除并返回最后一个元素，为空时抛出异常"] },
+  { "name": "remove()", "trans": ["不带参数时删除开头的元素，也可以按下标或按内容删除"] },
+  { "name": "addFirst()", "trans": ["在开头添加一个元素，没有返回值"] },
+  { "name": "poll()", "trans": ["删除并返回开头的元素，为空时返回 null"] },
+  { "name": "addLast()", "trans": ["在末尾添加一个元素，没有返回值"] },
+  { "name": "contains()", "trans": ["判断是否包含某个元素"] },
+  { "name": "get()", "trans": ["返回指定下标的元素，要从一端逐个数过去"] },
+  { "name": "getFirst()", "trans": ["返回第一个元素但不删除，为空时抛出异常"] },
+  { "name": "getLast()", "trans": ["返回最后一个元素但不删除，为空时抛出异常"] },
+  { "name": "indexOf()", "trans": ["返回某个元素第一次出现的下标，没有则返回 -1"] },
+  { "name": "lastIndexOf()", "trans": ["返回某个元素最后一次出现的下标，没有则返回 -1"] },
+  { "name": "peek()", "trans": ["队列方法：查看队头的元素但不删除，为空时返回 null"] },
+  { "name": "element()", "trans": ["队列方法：查看队头的元素但不删除，为空时抛出异常"] },
+  { "name": "peekFirst()", "trans": ["双端队列方法：查看开头的元素但不删除，为空时返回 null"] },
+  { "name": "peekLast()", "trans": ["双端队列方法：查看末尾的元素但不删除，为空时返回 null"] },
+  { "name": "set()", "trans": ["替换指定下标的元素，返回原来的元素"] },
+  { "name": "clone()", "trans": ["返回一份浅拷贝，元素本身不复制"] },
+  { "name": "descendingIterator()", "trans": ["返回从末尾往开头遍历的迭代器"] },
+  { "name": "size()", "trans": ["返回元素个数"] },
+  { "name": "listIterator()", "trans": ["返回可以向前、向后移动的迭代器，可指定起始下标"] },
+  { "name": "toArray()", "trans": ["转换成数组"] },
+  { "name": "add()", "trans": ["在末尾添加一个元素，也可以插入到指定下标"] },
+  { "name": "push()", "trans": ["栈方法：把元素压到开头"] },
+  { "name": "pop()", "trans": ["栈方法：弹出开头的元素，为空时抛出异常"] },
+  { "name": "offer()", "trans": ["队列方法：在队尾添加一个元素，返回 true"] },
+  { "name": "offerFirst()", "trans": ["双端队列方法：在开头添加一个元素，返回 true"] },
+  { "name": "pollFirst()", "trans": ["双端队列方法：删除并返回开头的元素，为空时返回 null"] },
+  { "name": "pollLast()", "trans": ["双端队列方法：删除并返回末尾的元素，为空时返回 null"] },
+  { "name": "removeFirstOccurrence()", "trans": ["从前往后查找，删除第一个相同的元素，返回是否删除成功"] },
+  { "name": "removeLastOccurrence()", "trans": ["从后往前查找，删除第一个相同的元素，返回是否删除成功"] },
+  { "name": "reversed()", "trans": ["返回顺序颠倒的视图，不改变原链表（Java 21）"] }
 ]

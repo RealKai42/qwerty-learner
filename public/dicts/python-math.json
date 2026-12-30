@@ -1,224 +1,51 @@
 [
-  {
-    "name": "math.ceil(x)",
-    "trans": [
-      "返回数字的上入整数（返回传入数字的向上取整的值）"
-    ]
-  },
-  {
-    "name": "math.copysign(x,y)",
-    "trans": [
-      "方法返回一个浮点数，该浮点数由第一个参数的值和第二个参数的正负号（+/-）组成"
-    ]
-  },
-  {
-    "name": "math.fabs(x)",
-    "trans": [
-      "返回浮点型数字的绝对值，如​math.fabs(-10) ​返回10.0。"
-    ]
-  },
-  {
-    "name": "math.factorial(x)",
-    "trans": [
-      "返回数字的阶乘"
-    ]
-  },
-  {
-    "name": "math.floor(x)",
-    "trans": [
-      "返回数字的下舍整数（向下取整的浮点型整数）"
-    ]
-  },
-  {
-    "name": "math.fmod(x,y)",
-    "trans": [
-      "返回x/y的余数（模）"
-    ]
-  },
-  {
-    "name": "math.frexp(x)",
-    "trans": [
-      "以成对（m，e）的形式返回尾数和指定数字的指数"
-    ]
-  },
-  {
-    "name": "math.fsum(iterable)",
-    "trans": [
-      "返回所有项目的总和"
-    ]
-  },
-  {
-    "name": "math.isinf(x)",
-    "trans": [
-      "检查值是否为无穷大"
-    ]
-  },
-  {
-    "name": "math.isnan(x)",
-    "trans": [
-      "检查值是否为NaN"
-    ]
-  },
-  {
-    "name": "math.ldexp(x,i)",
-    "trans": [
-      "返回给定数字x和i的x * (2 ** i)，这是math.frexp()的反函数"
-    ]
-  },
-  {
-    "name": "math.modf(x)",
-    "trans": [
-      "返回x的整数部分与小数部分，两部分的数值符号与x相同，整数部分以浮点型表示"
-    ]
-  },
-  {
-    "name": "math.trunc()",
-    "trans": [
-      "返回数字的截断的整数部分"
-    ]
-  },
-  {
-    "name": "math.exp(x)",
-    "trans": [
-      "返回x的指数,ex"
-    ]
-  },
-  {
-    "name": "math.log(x[,base])",
-    "trans": [
-      "返回数字的自然对数，或数字以对数为底的对数"
-    ]
-  },
-  {
-    "name": "math.log10(x)",
-    "trans": [
-      "返回数字的以10为底的对数"
-    ]
-  },
-  {
-    "name": "math.log1p(x)",
-    "trans": [
-      "返回log(1 + number)，即使在number的值接近于零的情况下，其计算方式也是准确的"
-    ]
-  },
-  {
-    "name": "math.pow(x,y)",
-    "trans": [
-      "方法返回 xy（x的y次方） 的值。"
-    ]
-  },
-  {
-    "name": "math.sqrt(x)",
-    "trans": [
-      "​方法返回数字x的平方根"
-    ]
-  },
-  {
-    "name": "math.acos(x)",
-    "trans": [
-      "返回x的反余弦弧度值"
-    ]
-  },
-  {
-    "name": "math.asin(x)",
-    "trans": [
-      "返回x的反正弦弧度值。"
-    ]
-  },
-  {
-    "name": "math.atan(x)",
-    "trans": [
-      "返回x的反正切弧度值。"
-    ]
-  },
-  {
-    "name": "math.atan2(y,x)",
-    "trans": [
-      "返回给定的 X 及 Y 坐标值的反正切值。"
-    ]
-  },
-  {
-    "name": "math.cos(x)",
-    "trans": [
-      "返回x的弧度的余弦值"
-    ]
-  },
-  {
-    "name": "math.hypot(x,y)",
-    "trans": [
-      "返回欧几里德范数 sqrt(x*x + y*y)"
-    ]
-  },
-  {
-    "name": "math.sin(x)",
-    "trans": [
-      "返回的x弧度的正弦值"
-    ]
-  },
-  {
-    "name": "math.tan(x)",
-    "trans": [
-      "返回 x 弧度的正切值"
-    ]
-  },
-  {
-    "name": "math.degrees(x)",
-    "trans": [
-      "弧度转换为角度"
-    ]
-  },
-  {
-    "name": "math.radians(x)",
-    "trans": [
-      "将角度转换为弧度"
-    ]
-  },
-  {
-    "name": "math.acosh(x)",
-    "trans": [
-      "返回数字的反双曲余弦值"
-    ]
-  },
-  {
-    "name": "math.asinh(x)",
-    "trans": [
-      "返回数字的反双曲正弦"
-    ]
-  },
-  {
-    "name": "math.atanh(x)",
-    "trans": [
-      "返回数字的反双曲正切值"
-    ]
-  },
-  {
-    "name": "math.cosh(x)",
-    "trans": [
-      "求不同数的双曲余弦"
-    ]
-  },
-  {
-    "name": "math.sinh(x)",
-    "trans": [
-      "查找不同数字的双曲正弦值"
-    ]
-  },
-  {
-    "name": "math.tanh(x)",
-    "trans": [
-      "返回不同数的双曲正切"
-    ]
-  },
-  {
-    "name": "math.e",
-    "trans": [
-      "数学常量 e，e即自然常数（自然常数）。"
-    ]
-  },
-  {
-    "name": "math.pi",
-    "trans": [
-      "数学常量 pi（圆周率，一般以π来表示）。"
-    ]
-  }
+  { "name": "math.ceil(x)", "trans": ["向上取整，返回大于或等于 x 的最小整数"] },
+  { "name": "math.copysign(x,y)", "trans": ["返回大小取 x、正负号取 y 的浮点数"] },
+  { "name": "math.fabs(x)", "trans": ["返回绝对值，结果总是浮点数"] },
+  { "name": "math.factorial(x)", "trans": ["返回阶乘，即从 1 乘到 x"] },
+  { "name": "math.floor(x)", "trans": ["向下取整，返回小于或等于 x 的最大整数"] },
+  { "name": "math.fmod(x,y)", "trans": ["返回 x 除以 y 的余数，正负号和 x 相同"] },
+  { "name": "math.frexp(x)", "trans": ["把 x 拆成尾数和 2 的指数，返回这两个数"] },
+  { "name": "math.fsum(iterable)", "trans": ["精确地求出一组浮点数的和，减少误差"] },
+  { "name": "math.isinf(x)", "trans": ["判断是不是正或负的无穷大"] },
+  { "name": "math.isnan(x)", "trans": ["判断是不是「不是数字」这个特殊值"] },
+  { "name": "math.ldexp(x,i)", "trans": ["返回 x 乘以 2 的 i 次方"] },
+  { "name": "math.modf(x)", "trans": ["把 x 拆成小数部分和整数部分，返回这两个浮点数"] },
+  { "name": "math.trunc(x)", "trans": ["直接去掉小数部分，返回整数"] },
+  { "name": "math.exp(x)", "trans": ["返回自然常数的 x 次方"] },
+  { "name": "math.log(x[,base])", "trans": ["返回对数，不指定底数时以自然常数为底"] },
+  { "name": "math.log10(x)", "trans": ["返回以 10 为底的对数"] },
+  { "name": "math.log1p(x)", "trans": ["返回 1 + x 的自然对数，x 很小时更精确"] },
+  { "name": "math.pow(x,y)", "trans": ["返回 x 的 y 次方，结果总是浮点数"] },
+  { "name": "math.sqrt(x)", "trans": ["返回平方根"] },
+  { "name": "math.acos(x)", "trans": ["返回反余弦，单位是弧度"] },
+  { "name": "math.asin(x)", "trans": ["返回反正弦，单位是弧度"] },
+  { "name": "math.atan(x)", "trans": ["返回反正切，单位是弧度，只有一个参数"] },
+  { "name": "math.atan2(y,x)", "trans": ["用两个坐标算出角度，单位是弧度，能区分四个象限"] },
+  { "name": "math.cos(x)", "trans": ["返回余弦，参数是弧度"] },
+  { "name": "math.hypot(x,y)", "trans": ["返回平方和的平方根，即直角三角形的斜边长"] },
+  { "name": "math.sin(x)", "trans": ["返回正弦，参数是弧度"] },
+  { "name": "math.tan(x)", "trans": ["返回正切，参数是弧度"] },
+  { "name": "math.degrees(x)", "trans": ["把弧度换算成角度"] },
+  { "name": "math.radians(x)", "trans": ["把角度换算成弧度"] },
+  { "name": "math.acosh(x)", "trans": ["返回反双曲余弦"] },
+  { "name": "math.asinh(x)", "trans": ["返回反双曲正弦"] },
+  { "name": "math.atanh(x)", "trans": ["返回反双曲正切"] },
+  { "name": "math.cosh(x)", "trans": ["返回双曲余弦"] },
+  { "name": "math.sinh(x)", "trans": ["返回双曲正弦"] },
+  { "name": "math.tanh(x)", "trans": ["返回双曲正切"] },
+  { "name": "math.e", "trans": ["自然常数，约为 2.718"] },
+  { "name": "math.pi", "trans": ["圆周率，约为 3.14159"] },
+  { "name": "math.tau", "trans": ["圆周率的两倍，约为 6.283，正好是一整圈的弧度"] },
+  { "name": "math.inf", "trans": ["正无穷大，浮点数"] },
+  { "name": "math.nan", "trans": ["表示「不是数字」的特殊值，和自己也不相等"] },
+  { "name": "math.isclose(a, b)", "trans": ["判断两个浮点数是否足够接近"] },
+  { "name": "math.gcd(a, b)", "trans": ["返回最大公约数"] },
+  { "name": "math.lcm(a, b)", "trans": ["返回最小公倍数（3.9）"] },
+  { "name": "math.isqrt(n)", "trans": ["返回平方根的整数部分，对大整数也精确"] },
+  { "name": "math.prod(iterable)", "trans": ["把一组数全部相乘"] },
+  { "name": "math.comb(n, k)", "trans": ["组合数：从 n 个里选 k 个，不分先后"] },
+  { "name": "math.perm(n, k)", "trans": ["排列数：从 n 个里选 k 个，要分先后"] },
+  { "name": "math.dist(p, q)", "trans": ["返回两个点之间的直线距离"] },
+  { "name": "math.log2(x)", "trans": ["返回以 2 为底的对数"] }
 ]
