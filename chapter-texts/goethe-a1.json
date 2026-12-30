@@ -240,7 +240,6 @@
       "sein": "是（不规则）；他的，它的",
       "ich": "我",
       "du": "你（熟人之间）",
-      "Sie": "您；你们（尊称）",
       "kennen": "认识；了解",
       "ja": "是，对",
       "nein": "不，不是",
@@ -285,7 +284,8 @@
       "nur": "只，仅仅",
       "und": "和",
       "auf": "在……上（+D/+A）",
-      "mit": "和……一起；用（+D）"
+      "mit": "和……一起；用（+D）",
+      "sie": "她；他们；它"
     },
     "text": [
       [
@@ -389,7 +389,7 @@
       "oma": "die Oma",
       "sitzt": "sitzen",
       "links": "links",
-      "sie": "Sie",
+      "sie": "sie",
       "fünf": "fünf",
       "kinder": "das Kind",
       "einmal": "einmal",
@@ -1735,7 +1735,6 @@
       "sein": "是（不规则）；他的，它的",
       "ich": "我",
       "du": "你（熟人之间）",
-      "Sie": "您；你们（尊称）",
       "bitte": "请；不客气",
       "nein": "不，不是",
       "der Geburtstag": "生日（复数 -e）",
@@ -1794,7 +1793,8 @@
       "an": "在……旁；在……（日子）（+D/+A）",
       "mit": "和……一起；用（+D）",
       "für": "为了，给（+A）",
-      "um": "（钟点）在；围绕（+A）"
+      "um": "（钟点）在；围绕（+A）",
+      "sie": "她；他们；它"
     },
     "text": [
       [
@@ -1902,7 +1902,7 @@
       "sein": "sein",
       "handy": "das Handy",
       "ruft": "anrufen",
-      "sie": "Sie",
+      "sie": "sie",
       "heißt": "heißen",
       "warum": "warum",
       "bist": "sein",
