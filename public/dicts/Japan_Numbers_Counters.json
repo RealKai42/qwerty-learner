@@ -1,0 +1,2109 @@
+[
+  {
+    "name": "rei",
+    "trans": [
+      "数 零"
+    ],
+    "notation": "零(れい)"
+  },
+  {
+    "name": "zero",
+    "trans": [
+      "数 零"
+    ],
+    "notation": "ゼロ"
+  },
+  {
+    "name": "ichi",
+    "trans": [
+      "数 一"
+    ],
+    "notation": "一(いち)"
+  },
+  {
+    "name": "ni",
+    "trans": [
+      "数 二"
+    ],
+    "notation": "二(に)"
+  },
+  {
+    "name": "san",
+    "trans": [
+      "数 三"
+    ],
+    "notation": "三(さん)"
+  },
+  {
+    "name": "yon",
+    "trans": [
+      "数 四"
+    ],
+    "notation": "四(よん)"
+  },
+  {
+    "name": "shi",
+    "trans": [
+      "数 四"
+    ],
+    "notation": "四(し)"
+  },
+  {
+    "name": "go",
+    "trans": [
+      "数 五"
+    ],
+    "notation": "五(ご)"
+  },
+  {
+    "name": "roku",
+    "trans": [
+      "数 六"
+    ],
+    "notation": "六(ろく)"
+  },
+  {
+    "name": "nana",
+    "trans": [
+      "数 七"
+    ],
+    "notation": "七(なな)"
+  },
+  {
+    "name": "shichi",
+    "trans": [
+      "数 七"
+    ],
+    "notation": "七(しち)"
+  },
+  {
+    "name": "hachi",
+    "trans": [
+      "数 八"
+    ],
+    "notation": "八(はち)"
+  },
+  {
+    "name": "kyuu",
+    "trans": [
+      "数 九"
+    ],
+    "notation": "九(きゅう)"
+  },
+  {
+    "name": "ku",
+    "trans": [
+      "数 九"
+    ],
+    "notation": "九(く)"
+  },
+  {
+    "name": "juu",
+    "trans": [
+      "数 十"
+    ],
+    "notation": "十(じゅう)"
+  },
+  {
+    "name": "juuichi",
+    "trans": [
+      "数 十一"
+    ],
+    "notation": "十一(じゅういち)"
+  },
+  {
+    "name": "juuyon",
+    "trans": [
+      "数 十四"
+    ],
+    "notation": "十四(じゅうよん)"
+  },
+  {
+    "name": "juunana",
+    "trans": [
+      "数 十七"
+    ],
+    "notation": "十七(じゅうなな)"
+  },
+  {
+    "name": "juukyuu",
+    "trans": [
+      "数 十九"
+    ],
+    "notation": "十九(じゅうきゅう)"
+  },
+  {
+    "name": "nijuu",
+    "trans": [
+      "数 二十"
+    ],
+    "notation": "二十(にじゅう)"
+  },
+  {
+    "name": "yonjuu",
+    "trans": [
+      "数 四十"
+    ],
+    "notation": "四十(よんじゅう)"
+  },
+  {
+    "name": "nanajuu",
+    "trans": [
+      "数 七十"
+    ],
+    "notation": "七十(ななじゅう)"
+  },
+  {
+    "name": "kyuujuu",
+    "trans": [
+      "数 九十"
+    ],
+    "notation": "九十(きゅうじゅう)"
+  },
+  {
+    "name": "hyaku",
+    "trans": [
+      "数 一百"
+    ],
+    "notation": "百(ひゃく)"
+  },
+  {
+    "name": "sanbyaku",
+    "trans": [
+      "数 三百"
+    ],
+    "notation": "三百(さんびゃく)"
+  },
+  {
+    "name": "roppyaku",
+    "trans": [
+      "数 六百"
+    ],
+    "notation": "六百(ろっぴゃく)"
+  },
+  {
+    "name": "happyaku",
+    "trans": [
+      "数 八百"
+    ],
+    "notation": "八百(はっぴゃく)"
+  },
+  {
+    "name": "nanbyaku",
+    "trans": [
+      "疑 好几百；几百"
+    ],
+    "notation": "何百(なんびゃく)"
+  },
+  {
+    "name": "sen",
+    "trans": [
+      "数 一千"
+    ],
+    "notation": "千(せん)"
+  },
+  {
+    "name": "sanzen",
+    "trans": [
+      "数 三千"
+    ],
+    "notation": "三千(さんぜん)"
+  },
+  {
+    "name": "hassen",
+    "trans": [
+      "数 八千"
+    ],
+    "notation": "八千(はっせん)"
+  },
+  {
+    "name": "nanzen",
+    "trans": [
+      "疑 好几千；几千"
+    ],
+    "notation": "何千(なんぜん)"
+  },
+  {
+    "name": "ichiman",
+    "trans": [
+      "数 一万"
+    ],
+    "notation": "一万(いちまん)"
+  },
+  {
+    "name": "juuman",
+    "trans": [
+      "数 十万"
+    ],
+    "notation": "十万(じゅうまん)"
+  },
+  {
+    "name": "hyakuman",
+    "trans": [
+      "数 一百万"
+    ],
+    "notation": "百万(ひゃくまん)"
+  },
+  {
+    "name": "issenman",
+    "trans": [
+      "数 一千万"
+    ],
+    "notation": "一千万(いっせんまん)"
+  },
+  {
+    "name": "ichioku",
+    "trans": [
+      "数 一亿"
+    ],
+    "notation": "一億(いちおく)"
+  },
+  {
+    "name": "icchou",
+    "trans": [
+      "数 一万亿"
+    ],
+    "notation": "一兆(いっちょう)"
+  },
+  {
+    "name": "shousuuten",
+    "trans": [
+      "名 小数点"
+    ],
+    "notation": "小数点(しょうすうてん)"
+  },
+  {
+    "name": "hanbun",
+    "trans": [
+      "名 一半"
+    ],
+    "notation": "半分(はんぶん)"
+  },
+  {
+    "name": "sanbunnoichi",
+    "trans": [
+      "名 三分之一"
+    ],
+    "notation": "三分(さんぶん)の一(いち)"
+  },
+  {
+    "name": "hitotsu",
+    "trans": [
+      "量 一个"
+    ],
+    "notation": "一(ひと)つ"
+  },
+  {
+    "name": "futatsu",
+    "trans": [
+      "量 两个"
+    ],
+    "notation": "二(ふた)つ"
+  },
+  {
+    "name": "mittsu",
+    "trans": [
+      "量 三个"
+    ],
+    "notation": "三(みっ)つ"
+  },
+  {
+    "name": "yottsu",
+    "trans": [
+      "量 四个"
+    ],
+    "notation": "四(よっ)つ"
+  },
+  {
+    "name": "itsutsu",
+    "trans": [
+      "量 五个"
+    ],
+    "notation": "五(いつ)つ"
+  },
+  {
+    "name": "muttsu",
+    "trans": [
+      "量 六个"
+    ],
+    "notation": "六(むっ)つ"
+  },
+  {
+    "name": "nanatsu",
+    "trans": [
+      "量 七个"
+    ],
+    "notation": "七(なな)つ"
+  },
+  {
+    "name": "yattsu",
+    "trans": [
+      "量 八个"
+    ],
+    "notation": "八(やっ)つ"
+  },
+  {
+    "name": "kokonotsu",
+    "trans": [
+      "量 九个"
+    ],
+    "notation": "九(ここの)つ"
+  },
+  {
+    "name": "too",
+    "trans": [
+      "数 十个；十岁"
+    ],
+    "notation": "十(とお)"
+  },
+  {
+    "name": "ikutsu",
+    "trans": [
+      "疑 几个；几岁"
+    ],
+    "notation": "いくつ"
+  },
+  {
+    "name": "hitori",
+    "trans": [
+      "量 一个人；独自"
+    ],
+    "notation": "一人(ひとり)"
+  },
+  {
+    "name": "futari",
+    "trans": [
+      "量 两个人"
+    ],
+    "notation": "二人(ふたり)"
+  },
+  {
+    "name": "sannin",
+    "trans": [
+      "量 三个人"
+    ],
+    "notation": "三人(さんにん)"
+  },
+  {
+    "name": "yonin",
+    "trans": [
+      "量 四个人"
+    ],
+    "notation": "四人(よにん)"
+  },
+  {
+    "name": "nananin",
+    "trans": [
+      "量 七个人"
+    ],
+    "notation": "七人(ななにん)"
+  },
+  {
+    "name": "kyuunin",
+    "trans": [
+      "量 九个人"
+    ],
+    "notation": "九人(きゅうにん)"
+  },
+  {
+    "name": "nannin",
+    "trans": [
+      "疑 几个人"
+    ],
+    "notation": "何人(なんにん)"
+  },
+  {
+    "name": "nimei",
+    "trans": [
+      "量 两位；两名"
+    ],
+    "notation": "二名(にめい)"
+  },
+  {
+    "name": "nanmei",
+    "trans": [
+      "疑 几位；几名"
+    ],
+    "notation": "何名(なんめい)"
+  },
+  {
+    "name": "issai",
+    "trans": [
+      "量 一岁"
+    ],
+    "notation": "一歳(いっさい)"
+  },
+  {
+    "name": "yonsai",
+    "trans": [
+      "量 四岁"
+    ],
+    "notation": "四歳(よんさい)"
+  },
+  {
+    "name": "hassai",
+    "trans": [
+      "量 八岁"
+    ],
+    "notation": "八歳(はっさい)"
+  },
+  {
+    "name": "jussai",
+    "trans": [
+      "量 十岁"
+    ],
+    "notation": "十歳(じゅっさい)"
+  },
+  {
+    "name": "hatachi",
+    "trans": [
+      "名 二十岁"
+    ],
+    "notation": "二十歳(はたち)"
+  },
+  {
+    "name": "nansai",
+    "trans": [
+      "疑 几岁；多大年纪"
+    ],
+    "notation": "何歳(なんさい)"
+  },
+  {
+    "name": "gozen",
+    "trans": [
+      "名 上午"
+    ],
+    "notation": "午前(ごぜん)"
+  },
+  {
+    "name": "gogo",
+    "trans": [
+      "名 下午"
+    ],
+    "notation": "午後(ごご)"
+  },
+  {
+    "name": "ichiji",
+    "trans": [
+      "名 一点"
+    ],
+    "notation": "一時(いちじ)"
+  },
+  {
+    "name": "yoji",
+    "trans": [
+      "名 四点"
+    ],
+    "notation": "四時(よじ)"
+  },
+  {
+    "name": "shichiji",
+    "trans": [
+      "名 七点"
+    ],
+    "notation": "七時(しちじ)"
+  },
+  {
+    "name": "kuji",
+    "trans": [
+      "名 九点"
+    ],
+    "notation": "九時(くじ)"
+  },
+  {
+    "name": "juuyoji",
+    "trans": [
+      "名 十四点（下午两点）"
+    ],
+    "notation": "十四時(じゅうよじ)"
+  },
+  {
+    "name": "juushichiji",
+    "trans": [
+      "名 十七点（下午五点）"
+    ],
+    "notation": "十七時(じゅうしちじ)"
+  },
+  {
+    "name": "juukuji",
+    "trans": [
+      "名 十九点（晚上七点）"
+    ],
+    "notation": "十九時(じゅうくじ)"
+  },
+  {
+    "name": "reiji",
+    "trans": [
+      "名 零点"
+    ],
+    "notation": "零時(れいじ)"
+  },
+  {
+    "name": "nanji",
+    "trans": [
+      "疑 几点"
+    ],
+    "notation": "何時(なんじ)"
+  },
+  {
+    "name": "han",
+    "trans": [
+      "名 半；半点"
+    ],
+    "notation": "半(はん)"
+  },
+  {
+    "name": "ippun",
+    "trans": [
+      "名 一分；一分钟"
+    ],
+    "notation": "一分(いっぷん)"
+  },
+  {
+    "name": "nifun",
+    "trans": [
+      "名 两分；两分钟"
+    ],
+    "notation": "二分(にふん)"
+  },
+  {
+    "name": "sanpun",
+    "trans": [
+      "名 三分；三分钟"
+    ],
+    "notation": "三分(さんぷん)"
+  },
+  {
+    "name": "yonpun",
+    "trans": [
+      "名 四分；四分钟"
+    ],
+    "notation": "四分(よんぷん)"
+  },
+  {
+    "name": "gofun",
+    "trans": [
+      "名 五分；五分钟"
+    ],
+    "notation": "五分(ごふん)"
+  },
+  {
+    "name": "roppun",
+    "trans": [
+      "名 六分；六分钟"
+    ],
+    "notation": "六分(ろっぷん)"
+  },
+  {
+    "name": "nanafun",
+    "trans": [
+      "名 七分；七分钟"
+    ],
+    "notation": "七分(ななふん)"
+  },
+  {
+    "name": "happun",
+    "trans": [
+      "名 八分；八分钟"
+    ],
+    "notation": "八分(はっぷん)"
+  },
+  {
+    "name": "kyuufun",
+    "trans": [
+      "名 九分；九分钟"
+    ],
+    "notation": "九分(きゅうふん)"
+  },
+  {
+    "name": "juppun",
+    "trans": [
+      "名 十分；十分钟"
+    ],
+    "notation": "十分(じゅっぷん)"
+  },
+  {
+    "name": "juugofun",
+    "trans": [
+      "名 十五分；十五分钟"
+    ],
+    "notation": "十五分(じゅうごふん)"
+  },
+  {
+    "name": "nijuppun",
+    "trans": [
+      "名 二十分；二十分钟"
+    ],
+    "notation": "二十分(にじゅっぷん)"
+  },
+  {
+    "name": "sanjuppun",
+    "trans": [
+      "名 三十分；三十分钟"
+    ],
+    "notation": "三十分(さんじゅっぷん)"
+  },
+  {
+    "name": "yonjuugofun",
+    "trans": [
+      "名 四十五分；四十五分钟"
+    ],
+    "notation": "四十五分(よんじゅうごふん)"
+  },
+  {
+    "name": "nanpun",
+    "trans": [
+      "疑 几分；几分钟"
+    ],
+    "notation": "何分(なんぷん)"
+  },
+  {
+    "name": "ichibyou",
+    "trans": [
+      "名 一秒；一秒钟"
+    ],
+    "notation": "一秒(いちびょう)"
+  },
+  {
+    "name": "nanbyou",
+    "trans": [
+      "疑 几秒；几秒钟"
+    ],
+    "notation": "何秒(なんびょう)"
+  },
+  {
+    "name": "getsuyoubi",
+    "trans": [
+      "名 星期一"
+    ],
+    "notation": "月曜日(げつようび)"
+  },
+  {
+    "name": "kayoubi",
+    "trans": [
+      "名 星期二"
+    ],
+    "notation": "火曜日(かようび)"
+  },
+  {
+    "name": "suiyoubi",
+    "trans": [
+      "名 星期三"
+    ],
+    "notation": "水曜日(すいようび)"
+  },
+  {
+    "name": "mokuyoubi",
+    "trans": [
+      "名 星期四"
+    ],
+    "notation": "木曜日(もくようび)"
+  },
+  {
+    "name": "kin'youbi",
+    "trans": [
+      "名 星期五"
+    ],
+    "notation": "金曜日(きんようび)"
+  },
+  {
+    "name": "doyoubi",
+    "trans": [
+      "名 星期六"
+    ],
+    "notation": "土曜日(どようび)"
+  },
+  {
+    "name": "nichiyoubi",
+    "trans": [
+      "名 星期天"
+    ],
+    "notation": "日曜日(にちようび)"
+  },
+  {
+    "name": "nan'youbi",
+    "trans": [
+      "疑 星期几"
+    ],
+    "notation": "何曜日(なんようび)"
+  },
+  {
+    "name": "ichigatsu",
+    "trans": [
+      "名 一月"
+    ],
+    "notation": "一月(いちがつ)"
+  },
+  {
+    "name": "nigatsu",
+    "trans": [
+      "名 二月"
+    ],
+    "notation": "二月(にがつ)"
+  },
+  {
+    "name": "sangatsu",
+    "trans": [
+      "名 三月"
+    ],
+    "notation": "三月(さんがつ)"
+  },
+  {
+    "name": "shigatsu",
+    "trans": [
+      "名 四月"
+    ],
+    "notation": "四月(しがつ)"
+  },
+  {
+    "name": "gogatsu",
+    "trans": [
+      "名 五月"
+    ],
+    "notation": "五月(ごがつ)"
+  },
+  {
+    "name": "rokugatsu",
+    "trans": [
+      "名 六月"
+    ],
+    "notation": "六月(ろくがつ)"
+  },
+  {
+    "name": "shichigatsu",
+    "trans": [
+      "名 七月"
+    ],
+    "notation": "七月(しちがつ)"
+  },
+  {
+    "name": "hachigatsu",
+    "trans": [
+      "名 八月"
+    ],
+    "notation": "八月(はちがつ)"
+  },
+  {
+    "name": "kugatsu",
+    "trans": [
+      "名 九月"
+    ],
+    "notation": "九月(くがつ)"
+  },
+  {
+    "name": "juugatsu",
+    "trans": [
+      "名 十月"
+    ],
+    "notation": "十月(じゅうがつ)"
+  },
+  {
+    "name": "juuichigatsu",
+    "trans": [
+      "名 十一月"
+    ],
+    "notation": "十一月(じゅういちがつ)"
+  },
+  {
+    "name": "juunigatsu",
+    "trans": [
+      "名 十二月"
+    ],
+    "notation": "十二月(じゅうにがつ)"
+  },
+  {
+    "name": "nangatsu",
+    "trans": [
+      "疑 几月"
+    ],
+    "notation": "何月(なんがつ)"
+  },
+  {
+    "name": "tsuitachi",
+    "trans": [
+      "名 一号（每月第一天）"
+    ],
+    "notation": "一日(ついたち)"
+  },
+  {
+    "name": "futsuka",
+    "trans": [
+      "名 二号；两天"
+    ],
+    "notation": "二日(ふつか)"
+  },
+  {
+    "name": "mikka",
+    "trans": [
+      "名 三号；三天"
+    ],
+    "notation": "三日(みっか)"
+  },
+  {
+    "name": "yokka",
+    "trans": [
+      "名 四号；四天"
+    ],
+    "notation": "四日(よっか)"
+  },
+  {
+    "name": "itsuka",
+    "trans": [
+      "名 五号；五天"
+    ],
+    "notation": "五日(いつか)"
+  },
+  {
+    "name": "muika",
+    "trans": [
+      "名 六号；六天"
+    ],
+    "notation": "六日(むいか)"
+  },
+  {
+    "name": "nanoka",
+    "trans": [
+      "名 七号；七天"
+    ],
+    "notation": "七日(なのか)"
+  },
+  {
+    "name": "youka",
+    "trans": [
+      "名 八号；八天"
+    ],
+    "notation": "八日(ようか)"
+  },
+  {
+    "name": "kokonoka",
+    "trans": [
+      "名 九号；九天"
+    ],
+    "notation": "九日(ここのか)"
+  },
+  {
+    "name": "tooka",
+    "trans": [
+      "名 十号；十天"
+    ],
+    "notation": "十日(とおか)"
+  },
+  {
+    "name": "juuichinichi",
+    "trans": [
+      "名 十一号；十一天"
+    ],
+    "notation": "十一日(じゅういちにち)"
+  },
+  {
+    "name": "juuyokka",
+    "trans": [
+      "名 十四号；十四天"
+    ],
+    "notation": "十四日(じゅうよっか)"
+  },
+  {
+    "name": "juushichinichi",
+    "trans": [
+      "名 十七号；十七天"
+    ],
+    "notation": "十七日(じゅうしちにち)"
+  },
+  {
+    "name": "juukunichi",
+    "trans": [
+      "名 十九号；十九天"
+    ],
+    "notation": "十九日(じゅうくにち)"
+  },
+  {
+    "name": "hatsuka",
+    "trans": [
+      "名 二十号；二十天"
+    ],
+    "notation": "二十日(はつか)"
+  },
+  {
+    "name": "nijuuyokka",
+    "trans": [
+      "名 二十四号；二十四天"
+    ],
+    "notation": "二十四日(にじゅうよっか)"
+  },
+  {
+    "name": "nijuushichinichi",
+    "trans": [
+      "名 二十七号；二十七天"
+    ],
+    "notation": "二十七日(にじゅうしちにち)"
+  },
+  {
+    "name": "nijuukunichi",
+    "trans": [
+      "名 二十九号；二十九天"
+    ],
+    "notation": "二十九日(にじゅうくにち)"
+  },
+  {
+    "name": "sanjuuichinichi",
+    "trans": [
+      "名 三十一号；三十一天"
+    ],
+    "notation": "三十一日(さんじゅういちにち)"
+  },
+  {
+    "name": "nannichi",
+    "trans": [
+      "疑 几号；几天"
+    ],
+    "notation": "何日(なんにち)"
+  },
+  {
+    "name": "kyou",
+    "trans": [
+      "名 今天"
+    ],
+    "notation": "今日(きょう)"
+  },
+  {
+    "name": "ashita",
+    "trans": [
+      "名 明天"
+    ],
+    "notation": "明日(あした)"
+  },
+  {
+    "name": "asatte",
+    "trans": [
+      "名 后天"
+    ],
+    "notation": "明後日(あさって)"
+  },
+  {
+    "name": "kinou",
+    "trans": [
+      "名 昨天"
+    ],
+    "notation": "昨日(きのう)"
+  },
+  {
+    "name": "ototoi",
+    "trans": [
+      "名 前天"
+    ],
+    "notation": "一昨日(おととい)"
+  },
+  {
+    "name": "kesa",
+    "trans": [
+      "名 今天早上"
+    ],
+    "notation": "今朝(けさ)"
+  },
+  {
+    "name": "mainichi",
+    "trans": [
+      "名 每天"
+    ],
+    "notation": "毎日(まいにち)"
+  },
+  {
+    "name": "senshuu",
+    "trans": [
+      "名 上周"
+    ],
+    "notation": "先週(せんしゅう)"
+  },
+  {
+    "name": "konshuu",
+    "trans": [
+      "名 这周"
+    ],
+    "notation": "今週(こんしゅう)"
+  },
+  {
+    "name": "raishuu",
+    "trans": [
+      "名 下周"
+    ],
+    "notation": "来週(らいしゅう)"
+  },
+  {
+    "name": "saraishuu",
+    "trans": [
+      "名 下下周"
+    ],
+    "notation": "再来週(さらいしゅう)"
+  },
+  {
+    "name": "maishuu",
+    "trans": [
+      "名 每周"
+    ],
+    "notation": "毎週(まいしゅう)"
+  },
+  {
+    "name": "sengetsu",
+    "trans": [
+      "名 上个月"
+    ],
+    "notation": "先月(せんげつ)"
+  },
+  {
+    "name": "kongetsu",
+    "trans": [
+      "名 这个月"
+    ],
+    "notation": "今月(こんげつ)"
+  },
+  {
+    "name": "raigetsu",
+    "trans": [
+      "名 下个月"
+    ],
+    "notation": "来月(らいげつ)"
+  },
+  {
+    "name": "saraigetsu",
+    "trans": [
+      "名 下下个月"
+    ],
+    "notation": "再来月(さらいげつ)"
+  },
+  {
+    "name": "maitsuki",
+    "trans": [
+      "名 每个月"
+    ],
+    "notation": "毎月(まいつき)"
+  },
+  {
+    "name": "kyonen",
+    "trans": [
+      "名 去年"
+    ],
+    "notation": "去年(きょねん)"
+  },
+  {
+    "name": "kotoshi",
+    "trans": [
+      "名 今年"
+    ],
+    "notation": "今年(ことし)"
+  },
+  {
+    "name": "rainen",
+    "trans": [
+      "名 明年"
+    ],
+    "notation": "来年(らいねん)"
+  },
+  {
+    "name": "sarainen",
+    "trans": [
+      "名 后年"
+    ],
+    "notation": "再来年(さらいねん)"
+  },
+  {
+    "name": "ototoshi",
+    "trans": [
+      "名 前年"
+    ],
+    "notation": "一昨年(おととし)"
+  },
+  {
+    "name": "maitoshi",
+    "trans": [
+      "名 每年"
+    ],
+    "notation": "毎年(まいとし)"
+  },
+  {
+    "name": "ichijikan",
+    "trans": [
+      "名 一个小时"
+    ],
+    "notation": "一時間(いちじかん)"
+  },
+  {
+    "name": "yojikan",
+    "trans": [
+      "名 四个小时"
+    ],
+    "notation": "四時間(よじかん)"
+  },
+  {
+    "name": "shichijikan",
+    "trans": [
+      "名 七个小时"
+    ],
+    "notation": "七時間(しちじかん)"
+  },
+  {
+    "name": "kujikan",
+    "trans": [
+      "名 九个小时"
+    ],
+    "notation": "九時間(くじかん)"
+  },
+  {
+    "name": "nanjikan",
+    "trans": [
+      "疑 几个小时"
+    ],
+    "notation": "何時間(なんじかん)"
+  },
+  {
+    "name": "ichinichi",
+    "trans": [
+      "名 一天；一整天"
+    ],
+    "notation": "一日(いちにち)"
+  },
+  {
+    "name": "hannichi",
+    "trans": [
+      "名 半天"
+    ],
+    "notation": "半日(はんにち)"
+  },
+  {
+    "name": "futsukakan",
+    "trans": [
+      "名 两天（时间长度）"
+    ],
+    "notation": "二日間(ふつかかん)"
+  },
+  {
+    "name": "nannichikan",
+    "trans": [
+      "疑 几天（时间长度）"
+    ],
+    "notation": "何日間(なんにちかん)"
+  },
+  {
+    "name": "hitoban",
+    "trans": [
+      "名 一个晚上；一夜"
+    ],
+    "notation": "一晩(ひとばん)"
+  },
+  {
+    "name": "ippaku",
+    "trans": [
+      "量 住一晚"
+    ],
+    "notation": "一泊(いっぱく)"
+  },
+  {
+    "name": "sanpaku",
+    "trans": [
+      "量 住三晚"
+    ],
+    "notation": "三泊(さんぱく)"
+  },
+  {
+    "name": "nanpaku",
+    "trans": [
+      "疑 住几晚"
+    ],
+    "notation": "何泊(なんぱく)"
+  },
+  {
+    "name": "isshuukan",
+    "trans": [
+      "名 一个星期"
+    ],
+    "notation": "一週間(いっしゅうかん)"
+  },
+  {
+    "name": "hasshuukan",
+    "trans": [
+      "名 八个星期"
+    ],
+    "notation": "八週間(はっしゅうかん)"
+  },
+  {
+    "name": "jusshuukan",
+    "trans": [
+      "名 十个星期"
+    ],
+    "notation": "十週間(じゅっしゅうかん)"
+  },
+  {
+    "name": "nanshuukan",
+    "trans": [
+      "疑 几个星期"
+    ],
+    "notation": "何週間(なんしゅうかん)"
+  },
+  {
+    "name": "ikkagetsu",
+    "trans": [
+      "名 一个月"
+    ],
+    "notation": "一(いっ)か月(げつ)"
+  },
+  {
+    "name": "sankagetsu",
+    "trans": [
+      "名 三个月"
+    ],
+    "notation": "三(さん)か月(げつ)"
+  },
+  {
+    "name": "rokkagetsu",
+    "trans": [
+      "名 六个月"
+    ],
+    "notation": "六(ろっ)か月(げつ)"
+  },
+  {
+    "name": "hantoshi",
+    "trans": [
+      "名 半年"
+    ],
+    "notation": "半年(はんとし)"
+  },
+  {
+    "name": "hachikagetsu",
+    "trans": [
+      "名 八个月"
+    ],
+    "notation": "八(はち)か月(げつ)"
+  },
+  {
+    "name": "jukkagetsu",
+    "trans": [
+      "名 十个月"
+    ],
+    "notation": "十(じゅっ)か月(げつ)"
+  },
+  {
+    "name": "nankagetsu",
+    "trans": [
+      "疑 几个月"
+    ],
+    "notation": "何(なん)か月(げつ)"
+  },
+  {
+    "name": "ichinen",
+    "trans": [
+      "名 一年"
+    ],
+    "notation": "一年(いちねん)"
+  },
+  {
+    "name": "yonen",
+    "trans": [
+      "名 四年"
+    ],
+    "notation": "四年(よねん)"
+  },
+  {
+    "name": "nananen",
+    "trans": [
+      "名 七年"
+    ],
+    "notation": "七年(ななねん)"
+  },
+  {
+    "name": "kyuunen",
+    "trans": [
+      "名 九年"
+    ],
+    "notation": "九年(きゅうねん)"
+  },
+  {
+    "name": "nannen",
+    "trans": [
+      "疑 几年；哪一年"
+    ],
+    "notation": "何年(なんねん)"
+  },
+  {
+    "name": "ikko",
+    "trans": [
+      "量 一个"
+    ],
+    "notation": "一個(いっこ)"
+  },
+  {
+    "name": "rokko",
+    "trans": [
+      "量 六个"
+    ],
+    "notation": "六個(ろっこ)"
+  },
+  {
+    "name": "hakko",
+    "trans": [
+      "量 八个"
+    ],
+    "notation": "八個(はっこ)"
+  },
+  {
+    "name": "jukko",
+    "trans": [
+      "量 十个"
+    ],
+    "notation": "十個(じゅっこ)"
+  },
+  {
+    "name": "nanko",
+    "trans": [
+      "疑 几个"
+    ],
+    "notation": "何個(なんこ)"
+  },
+  {
+    "name": "ippon",
+    "trans": [
+      "量 一根；一把；一瓶（细长的东西）"
+    ],
+    "notation": "一本(いっぽん)"
+  },
+  {
+    "name": "sanbon",
+    "trans": [
+      "量 三根；三瓶（细长的东西）"
+    ],
+    "notation": "三本(さんぼん)"
+  },
+  {
+    "name": "roppon",
+    "trans": [
+      "量 六根；六瓶（细长的东西）"
+    ],
+    "notation": "六本(ろっぽん)"
+  },
+  {
+    "name": "happon",
+    "trans": [
+      "量 八根；八条（细长的东西）"
+    ],
+    "notation": "八本(はっぽん)"
+  },
+  {
+    "name": "juppon",
+    "trans": [
+      "量 十根；十支（细长的东西）"
+    ],
+    "notation": "十本(じゅっぽん)"
+  },
+  {
+    "name": "nanbon",
+    "trans": [
+      "疑 几根；几瓶（细长的东西）"
+    ],
+    "notation": "何本(なんぼん)"
+  },
+  {
+    "name": "ippai",
+    "trans": [
+      "量 一杯；一碗"
+    ],
+    "notation": "一杯(いっぱい)"
+  },
+  {
+    "name": "sanbai",
+    "trans": [
+      "量 三杯；三碗"
+    ],
+    "notation": "三杯(さんばい)"
+  },
+  {
+    "name": "roppai",
+    "trans": [
+      "量 六杯；六碗"
+    ],
+    "notation": "六杯(ろっぱい)"
+  },
+  {
+    "name": "happai",
+    "trans": [
+      "量 八杯；八碗"
+    ],
+    "notation": "八杯(はっぱい)"
+  },
+  {
+    "name": "juppai",
+    "trans": [
+      "量 十杯；十碗"
+    ],
+    "notation": "十杯(じゅっぱい)"
+  },
+  {
+    "name": "nanbai",
+    "trans": [
+      "疑 几杯；几碗"
+    ],
+    "notation": "何杯(なんばい)"
+  },
+  {
+    "name": "ippiki",
+    "trans": [
+      "量 一只；一条（小动物）"
+    ],
+    "notation": "一匹(いっぴき)"
+  },
+  {
+    "name": "sanbiki",
+    "trans": [
+      "量 三只；三条（小动物）"
+    ],
+    "notation": "三匹(さんびき)"
+  },
+  {
+    "name": "roppiki",
+    "trans": [
+      "量 六只；六条（小动物）"
+    ],
+    "notation": "六匹(ろっぴき)"
+  },
+  {
+    "name": "happiki",
+    "trans": [
+      "量 八只；八条（小动物）"
+    ],
+    "notation": "八匹(はっぴき)"
+  },
+  {
+    "name": "juppiki",
+    "trans": [
+      "量 十只；十条（小动物）"
+    ],
+    "notation": "十匹(じゅっぴき)"
+  },
+  {
+    "name": "nanbiki",
+    "trans": [
+      "疑 几只；几条（小动物）"
+    ],
+    "notation": "何匹(なんびき)"
+  },
+  {
+    "name": "issatsu",
+    "trans": [
+      "量 一本（书、本子）"
+    ],
+    "notation": "一冊(いっさつ)"
+  },
+  {
+    "name": "hassatsu",
+    "trans": [
+      "量 八本（书、本子）"
+    ],
+    "notation": "八冊(はっさつ)"
+  },
+  {
+    "name": "jussatsu",
+    "trans": [
+      "量 十本（书、本子）"
+    ],
+    "notation": "十冊(じゅっさつ)"
+  },
+  {
+    "name": "nansatsu",
+    "trans": [
+      "疑 几本（书、本子）"
+    ],
+    "notation": "何冊(なんさつ)"
+  },
+  {
+    "name": "ikkai",
+    "trans": [
+      "量 一次"
+    ],
+    "notation": "一回(いっかい)"
+  },
+  {
+    "name": "rokkai",
+    "trans": [
+      "量 六次"
+    ],
+    "notation": "六回(ろっかい)"
+  },
+  {
+    "name": "hakkai",
+    "trans": [
+      "量 八次"
+    ],
+    "notation": "八回(はっかい)"
+  },
+  {
+    "name": "jukkai",
+    "trans": [
+      "量 十次"
+    ],
+    "notation": "十回(じゅっかい)"
+  },
+  {
+    "name": "nankai",
+    "trans": [
+      "疑 几次"
+    ],
+    "notation": "何回(なんかい)"
+  },
+  {
+    "name": "ikkai",
+    "trans": [
+      "量 一楼；一层"
+    ],
+    "notation": "一階(いっかい)"
+  },
+  {
+    "name": "sangai",
+    "trans": [
+      "量 三楼；三层"
+    ],
+    "notation": "三階(さんがい)"
+  },
+  {
+    "name": "rokkai",
+    "trans": [
+      "量 六楼；六层"
+    ],
+    "notation": "六階(ろっかい)"
+  },
+  {
+    "name": "hakkai",
+    "trans": [
+      "量 八楼；八层"
+    ],
+    "notation": "八階(はっかい)"
+  },
+  {
+    "name": "jukkai",
+    "trans": [
+      "量 十楼；十层"
+    ],
+    "notation": "十階(じゅっかい)"
+  },
+  {
+    "name": "nangai",
+    "trans": [
+      "疑 几楼；几层"
+    ],
+    "notation": "何階(なんがい)"
+  },
+  {
+    "name": "icchaku",
+    "trans": [
+      "量 一套；一件（衣服）"
+    ],
+    "notation": "一着(いっちゃく)"
+  },
+  {
+    "name": "hacchaku",
+    "trans": [
+      "量 八套；八件（衣服）"
+    ],
+    "notation": "八着(はっちゃく)"
+  },
+  {
+    "name": "jucchaku",
+    "trans": [
+      "量 十套；十件（衣服）"
+    ],
+    "notation": "十着(じゅっちゃく)"
+  },
+  {
+    "name": "nanchaku",
+    "trans": [
+      "疑 几套；几件（衣服）"
+    ],
+    "notation": "何着(なんちゃく)"
+  },
+  {
+    "name": "issoku",
+    "trans": [
+      "量 一双（鞋、袜子）"
+    ],
+    "notation": "一足(いっそく)"
+  },
+  {
+    "name": "sanzoku",
+    "trans": [
+      "量 三双（鞋、袜子）"
+    ],
+    "notation": "三足(さんぞく)"
+  },
+  {
+    "name": "hassoku",
+    "trans": [
+      "量 八双（鞋、袜子）"
+    ],
+    "notation": "八足(はっそく)"
+  },
+  {
+    "name": "jussoku",
+    "trans": [
+      "量 十双（鞋、袜子）"
+    ],
+    "notation": "十足(じゅっそく)"
+  },
+  {
+    "name": "nanzoku",
+    "trans": [
+      "疑 几双（鞋、袜子）"
+    ],
+    "notation": "何足(なんぞく)"
+  },
+  {
+    "name": "ikken",
+    "trans": [
+      "量 一栋；一家（房子、店）"
+    ],
+    "notation": "一軒(いっけん)"
+  },
+  {
+    "name": "sangen",
+    "trans": [
+      "量 三栋；三家（房子、店）"
+    ],
+    "notation": "三軒(さんげん)"
+  },
+  {
+    "name": "rokken",
+    "trans": [
+      "量 六栋；六家（房子、店）"
+    ],
+    "notation": "六軒(ろっけん)"
+  },
+  {
+    "name": "hakken",
+    "trans": [
+      "量 八栋；八家（房子、店）"
+    ],
+    "notation": "八軒(はっけん)"
+  },
+  {
+    "name": "jukken",
+    "trans": [
+      "量 十栋；十家（房子、店）"
+    ],
+    "notation": "十軒(じゅっけん)"
+  },
+  {
+    "name": "nangen",
+    "trans": [
+      "疑 几栋；几家（房子、店）"
+    ],
+    "notation": "何軒(なんげん)"
+  },
+  {
+    "name": "ikken",
+    "trans": [
+      "量 一件（事）；一封（邮件）"
+    ],
+    "notation": "一件(いっけん)"
+  },
+  {
+    "name": "nanken",
+    "trans": [
+      "疑 几件（事）；几封（邮件）"
+    ],
+    "notation": "何件(なんけん)"
+  },
+  {
+    "name": "itten",
+    "trans": [
+      "量 （商品）一件；一分"
+    ],
+    "notation": "一点(いってん)"
+  },
+  {
+    "name": "ittou",
+    "trans": [
+      "量 一头；一匹（大动物）"
+    ],
+    "notation": "一頭(いっとう)"
+  },
+  {
+    "name": "hattou",
+    "trans": [
+      "量 八头；八匹（大动物）"
+    ],
+    "notation": "八頭(はっとう)"
+  },
+  {
+    "name": "juttou",
+    "trans": [
+      "量 十头；十匹（大动物）"
+    ],
+    "notation": "十頭(じゅっとう)"
+  },
+  {
+    "name": "nantou",
+    "trans": [
+      "疑 几头；几匹（大动物）"
+    ],
+    "notation": "何頭(なんとう)"
+  },
+  {
+    "name": "ittsuu",
+    "trans": [
+      "量 一封（信、邮件）"
+    ],
+    "notation": "一通(いっつう)"
+  },
+  {
+    "name": "hattsuu",
+    "trans": [
+      "量 八封（信、邮件）"
+    ],
+    "notation": "八通(はっつう)"
+  },
+  {
+    "name": "juttsuu",
+    "trans": [
+      "量 十封（信、邮件）"
+    ],
+    "notation": "十通(じゅっつう)"
+  },
+  {
+    "name": "nantsuu",
+    "trans": [
+      "疑 几封（信、邮件）"
+    ],
+    "notation": "何通(なんつう)"
+  },
+  {
+    "name": "ichikiro",
+    "trans": [
+      "量 一公斤；一公里"
+    ],
+    "notation": "一(いち)キロ"
+  },
+  {
+    "name": "rokkiro",
+    "trans": [
+      "量 六公斤；六公里"
+    ],
+    "notation": "六(ろっ)キロ"
+  },
+  {
+    "name": "jukkiro",
+    "trans": [
+      "量 十公里；十公斤"
+    ],
+    "notation": "十(じゅっ)キロ"
+  },
+  {
+    "name": "nankiro",
+    "trans": [
+      "疑 几公斤；几公里"
+    ],
+    "notation": "何(なん)キロ"
+  },
+  {
+    "name": "ichimai",
+    "trans": [
+      "量 一张；一件（薄的东西）"
+    ],
+    "notation": "一枚(いちまい)"
+  },
+  {
+    "name": "nanmai",
+    "trans": [
+      "疑 几张；几件（薄的东西）"
+    ],
+    "notation": "何枚(なんまい)"
+  },
+  {
+    "name": "ichidai",
+    "trans": [
+      "量 一台；一辆（机器、车）"
+    ],
+    "notation": "一台(いちだい)"
+  },
+  {
+    "name": "nandai",
+    "trans": [
+      "疑 几台；几辆（机器、车）"
+    ],
+    "notation": "何台(なんだい)"
+  },
+  {
+    "name": "ichiwa",
+    "trans": [
+      "量 一只（鸟、兔子）"
+    ],
+    "notation": "一羽(いちわ)"
+  },
+  {
+    "name": "sanwa",
+    "trans": [
+      "量 三只（鸟、兔子）"
+    ],
+    "notation": "三羽(さんわ)"
+  },
+  {
+    "name": "nanwa",
+    "trans": [
+      "疑 几只（鸟、兔子）"
+    ],
+    "notation": "何羽(なんわ)"
+  },
+  {
+    "name": "ichiban",
+    "trans": [
+      "名 一号；第一；最"
+    ],
+    "notation": "一番(いちばん)"
+  },
+  {
+    "name": "yonban",
+    "trans": [
+      "名 四号；第四"
+    ],
+    "notation": "四番(よんばん)"
+  },
+  {
+    "name": "nanban",
+    "trans": [
+      "疑 几号"
+    ],
+    "notation": "何番(なんばん)"
+  },
+  {
+    "name": "nibanme",
+    "trans": [
+      "名 第二个"
+    ],
+    "notation": "二番目(にばんめ)"
+  },
+  {
+    "name": "nanbanme",
+    "trans": [
+      "疑 第几个"
+    ],
+    "notation": "何番目(なんばんめ)"
+  },
+  {
+    "name": "ichibansen",
+    "trans": [
+      "名 一号站台"
+    ],
+    "notation": "一番線(いちばんせん)"
+  },
+  {
+    "name": "nanbansen",
+    "trans": [
+      "疑 几号站台"
+    ],
+    "notation": "何番線(なんばんせん)"
+  },
+  {
+    "name": "yonensei",
+    "trans": [
+      "名 四年级学生"
+    ],
+    "notation": "四年生(よねんせい)"
+  },
+  {
+    "name": "nannensei",
+    "trans": [
+      "疑 几年级"
+    ],
+    "notation": "何年生(なんねんせい)"
+  },
+  {
+    "name": "hitosara",
+    "trans": [
+      "量 一盘"
+    ],
+    "notation": "一皿(ひとさら)"
+  },
+  {
+    "name": "hitohako",
+    "trans": [
+      "量 一箱；一盒"
+    ],
+    "notation": "一箱(ひとはこ)"
+  },
+  {
+    "name": "hitofukuro",
+    "trans": [
+      "量 一袋"
+    ],
+    "notation": "一袋(ひとふくろ)"
+  },
+  {
+    "name": "ichininmae",
+    "trans": [
+      "量 一人份；独当一面"
+    ],
+    "notation": "一人前(いちにんまえ)"
+  },
+  {
+    "name": "nininmae",
+    "trans": [
+      "量 两人份"
+    ],
+    "notation": "二人前(ににんまえ)"
+  },
+  {
+    "name": "yoninmae",
+    "trans": [
+      "量 四人份"
+    ],
+    "notation": "四人前(よにんまえ)"
+  },
+  {
+    "name": "nanninmae",
+    "trans": [
+      "疑 几人份"
+    ],
+    "notation": "何人前(なんにんまえ)"
+  },
+  {
+    "name": "ichido",
+    "trans": [
+      "量 一次；一度（温度）"
+    ],
+    "notation": "一度(いちど)"
+  },
+  {
+    "name": "sanjuuhachido",
+    "trans": [
+      "量 三十八度"
+    ],
+    "notation": "三十八度(さんじゅうはちど)"
+  },
+  {
+    "name": "nando",
+    "trans": [
+      "疑 几度；几次"
+    ],
+    "notation": "何度(なんど)"
+  },
+  {
+    "name": "yoen",
+    "trans": [
+      "量 四日元"
+    ],
+    "notation": "四円(よえん)"
+  },
+  {
+    "name": "hyakuen",
+    "trans": [
+      "量 一百日元"
+    ],
+    "notation": "百円(ひゃくえん)"
+  },
+  {
+    "name": "sen'en",
+    "trans": [
+      "量 一千日元"
+    ],
+    "notation": "千円(せんえん)"
+  },
+  {
+    "name": "ichiman'en",
+    "trans": [
+      "量 一万日元"
+    ],
+    "notation": "一万円(いちまんえん)"
+  },
+  {
+    "name": "nan'en",
+    "trans": [
+      "疑 几日元；多少日元"
+    ],
+    "notation": "何円(なんえん)"
+  },
+  {
+    "name": "ikura",
+    "trans": [
+      "疑 多少钱"
+    ],
+    "notation": "いくら"
+  },
+  {
+    "name": "ichiwari",
+    "trans": [
+      "量 一成（10%）"
+    ],
+    "notation": "一割(いちわり)"
+  },
+  {
+    "name": "niwaribiki",
+    "trans": [
+      "名 打八折"
+    ],
+    "notation": "二割引(にわりび)き"
+  },
+  {
+    "name": "yonwari",
+    "trans": [
+      "量 四成（40%）"
+    ],
+    "notation": "四割(よんわり)"
+  },
+  {
+    "name": "kyuuwari",
+    "trans": [
+      "量 九成（90%）"
+    ],
+    "notation": "九割(きゅうわり)"
+  },
+  {
+    "name": "nanwari",
+    "trans": [
+      "疑 几成"
+    ],
+    "notation": "何割(なんわり)"
+  },
+  {
+    "name": "ichipaasento",
+    "trans": [
+      "量 百分之一"
+    ],
+    "notation": "一(いち)パーセント"
+  },
+  {
+    "name": "juppaasento",
+    "trans": [
+      "量 百分之十"
+    ],
+    "notation": "十(じゅっ)パーセント"
+  },
+  {
+    "name": "hyakupaasento",
+    "trans": [
+      "量 百分之百"
+    ],
+    "notation": "百(ひゃく)パーセント"
+  },
+  {
+    "name": "nanpaasento",
+    "trans": [
+      "疑 百分之几"
+    ],
+    "notation": "何(なん)パーセント"
+  },
+  {
+    "name": "nibai",
+    "trans": [
+      "量 两倍"
+    ],
+    "notation": "二倍(にばい)"
+  },
+  {
+    "name": "sanbai",
+    "trans": [
+      "量 三倍"
+    ],
+    "notation": "三倍(さんばい)"
+  },
+  {
+    "name": "nanbai",
+    "trans": [
+      "疑 几倍；好几倍"
+    ],
+    "notation": "何倍(なんばい)"
+  }
+]

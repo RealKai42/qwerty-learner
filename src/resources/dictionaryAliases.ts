@@ -211,7 +211,23 @@ export const dictionaryAliases: DictionaryAlias[] = [
     tags: ['大家的日语'],
   },
   { words: ['高考日语', '日语高考', '高中日语', '日语课标', '日语高考词汇'], tags: ['高考日语'] },
-  { words: ['日剧', '日漫', '二次元', '日本生活', '日语口语', '租房日语'], ids: ['ja-anime-daily-spoken'] },
+  { words: ['日剧', '日漫', '二次元', '日语口语'], ids: ['ja-anime-daily-spoken'] },
+  {
+    words: ['日本生活', '生活日语', '日语生活', '租房日语', '日语租房', '日语看病', '看病日语', '区役所', '在留'],
+    ids: ['ja-living-in-japan'],
+  },
+  { words: ['熟字训', '熟字訓', '特殊读音', '日语特殊读法', '日语难读汉字', '難読漢字'], ids: ['ja-special-readings'] },
+  { words: ['外来语', '外來語', '片假名词', '片假名单词', '和制英语', 'カタカナ語', '外来語'], ids: ['ja-loanwords'] },
+  { words: ['中日同形词', '同形异义', '同形词', '日语易混词', '日语假朋友'], ids: ['ja-false-friends'] },
+  { words: ['日语成语', '四字熟语', '四字熟語', '日语四字成语'], ids: ['ja-yojijukugo'] },
+  {
+    words: ['日语数字', '日语量词', '日语数词', '日语日期', '日语时间', '日语星期', '日语月份', '日语年龄', '日语助数词', '助数詞'],
+    ids: ['ja-numbers-counters'],
+  },
+  {
+    words: ['日语打工', '日本打工', '日本兼职', '日语接客', '接客用语', '便利店日语', '居酒屋打工', '日语面试', 'アルバイト', 'バイト'],
+    ids: ['ja-part-time-job'],
+  },
   { words: ['日语语法', '接续词', '機能語', '日语副词', 'N1语法', 'N2语法', 'N3语法'], ids: ['ja-jlpt-grammar-connectors'] },
   ...['一', '二', '三', '四', '五'].map((level, index) => ({
     words: [`日语${level}级`, `日语 N${index + 1}`],
@@ -489,5 +505,5 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['影视', '电影', '摄影', '音乐', '乐理', '美术', '艺术'], ids: ['film-music-art-photography'] },
   { words: ['新能源', '光伏', '储能', '碳中和', 'ESG', '气候', '氢能'], ids: ['climate-clean-energy-esg'] },
   { words: ['体育', '篮球', '足球', '户外', '徒步', '露营', '游戏', '电竞'], ids: ['sports-outdoor-gaming-english'] },
-  { words: ['复合动词', '日语惯用句', '日语成语', '惯用表达'], ids: ['ja-compound-verbs-idioms'] },
+  { words: ['复合动词', '日语惯用句', '惯用表达'], ids: ['ja-compound-verbs-idioms'] },
 ]
