@@ -10,10 +10,11 @@ import { useDictPractices } from './hooks/useDictPractices'
 import { useIsForSentences } from './hooks/useOpenChapter'
 import { hasSearchText, prepareSearch, searchDictionaries } from './searchDictionaries'
 import type { ShelfPosition } from './shelves'
-import { getShelfPosition, isListed } from './shelves'
+import { MY_TAB, getLanguagePosition, getShelfPosition, isListed } from './shelves'
 import PageFrame from '@/components/PageFrame'
 import { buttonVariants } from '@/components/ui/button'
 import { Disclosure } from '@/components/ui/disclosure'
+import { CHIP } from '@/components/ui/styles'
 import type { PageLocationState } from '@/hooks/useBackToPractice'
 import { useBackToPractice, useNextPageState } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
@@ -30,11 +31,14 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useLocation, useNavigate } from 'react-router-dom'
+import IconUser from '~icons/tabler/user'
 
 export type GalleryLocationState = PageLocationState & {
   openedDictId?: string
   /** The gallery opens at the shelf of this dictionary instead of the current one. */
   shelfOf?: string
+  /** The language to open the gallery at, such as `de`. */
+  language?: string
   /** What to search for at first. */
   searchText?: string
   /** Opened by an address, so there may be no gallery behind an open dictionary. */
@@ -44,7 +48,12 @@ export type GalleryLocationState = PageLocationState & {
 /** The introduction is outside of the app, so its links have the search and the dictionary in the address. */
 function readLink(address: string): GalleryLocationState {
   const params = new URLSearchParams(address)
-  return { openedDictId: params.get('dict') ?? undefined, searchText: params.get('search') ?? undefined, isFromLink: true }
+  return {
+    openedDictId: params.get('dict') ?? undefined,
+    language: params.get('language') ?? undefined,
+    searchText: params.get('search') ?? undefined,
+    isFromLink: true,
+  }
 }
 
 const NO_PRACTICES = new Map<string, DictPractice>()
@@ -62,8 +71,8 @@ export default function GalleryPage() {
   const [chosenPosition, setChosenPosition] = useState<ShelfPosition>()
   const { pathname, search: address, state: ownState } = useLocation()
   const state = (ownState as GalleryLocationState | null) ?? readLink(address)
-  const { openedDictId, shelfOf, searchText: firstText = '' } = state
-  const position = chosenPosition ?? getShelfPosition(shelfOf ?? currentDictId)
+  const { openedDictId, shelfOf, language, searchText: firstText = '' } = state
+  const position = chosenPosition ?? getLanguagePosition(language) ?? getShelfPosition(shelfOf ?? currentDictId)
 
   const onBack = useBackToPractice()
 
@@ -132,7 +141,8 @@ export default function GalleryPage() {
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
   const showDictionary = (dictId: string | undefined) => {
-    if (!dictId && state.isFromLink && !isIntroductionBehind()) navigate(pathname, { replace: true, state: { searchText: firstText } })
+    if (!dictId && state.isFromLink && !isIntroductionBehind())
+      navigate(pathname, { replace: true, state: { language, searchText: firstText } })
     else if (!dictId) goBack(navigate, 1)
     // Another volume takes the place of the one on show.
     else navigate(pathname, { replace: true, state: { ...state, openedDictId: dictId } })
@@ -140,13 +150,31 @@ export default function GalleryPage() {
   const openerRef = useRef<Element | null>(null)
   const openDictionary = (dictId: string) => {
     openerRef.current = document.activeElement
-    navigate(pathname, { state: { ...nextPageState, openedDictId: dictId, shelfOf } })
+    navigate(pathname, { state: { ...nextPageState, openedDictId: dictId, shelfOf, language } })
   }
 
   return (
     <PageFrame
       title={t('gallery.title')}
       tabTitle={t('gallery.tabTitle')}
+      sideAction={
+        isPhone && (
+          <button
+            type="button"
+            aria-pressed={position.tab === MY_TAB}
+            onClick={() => {
+              setSearchText('')
+              setQuery('')
+              inputRef.current?.blur()
+              setChosenPosition({ tab: MY_TAB, shelf: 0 })
+            }}
+            className={`${CHIP} flex h-11 items-center gap-1.5 phone:text-[15px]`}
+          >
+            <IconUser className="h-[18px] w-[18px]" aria-hidden />
+            {t('gallery.myTab')}
+          </button>
+        )
+      }
       actions={
         isPhone ? undefined : (
           <>

@@ -577,8 +577,8 @@
     "progress": "已练习 {{done}} / {{total}} 章",
     "search": {
       "label": "搜索词典",
-      "placeholder": "搜索词典，例如 雅思、红宝书、人教版三年级",
-      "shortPlaceholder": "搜索词典，例如 雅思、红宝书",
+      "placeholder": "搜索词典，例如 雅思、红宝书、德语",
+      "shortPlaceholder": "搜索词典，例如 雅思、德语",
       "clear": "Esc 清空",
       "count_one": "{{count}} 本词典",
       "count_other": "{{count}} 本词典",
@@ -605,6 +605,7 @@
       "continue": "继续",
       "continueName": "继续 {{name}}"
     },
+    "languages": "语言",
     "tabs": "在学什么",
     "shelves": "分类",
     "newDictionaries": "最近新增 {{count}} 本词典",

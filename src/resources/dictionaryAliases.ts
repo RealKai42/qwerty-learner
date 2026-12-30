@@ -214,7 +214,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   })),
   { words: ['五十音', '假名', '50 音', '五十音图'], tags: ['五十音'] },
   { words: ['德语', '德文', 'deyu', 'Deutsch'], categories: ['德语学习'] },
-  { words: ['韩语', '韩文', '朝鲜语', '한국어', 'TOPIK', '韩语能力考'], categories: ['韩语学习'] },
+  { words: ['韩语', '韩文', '朝鲜语', '한국어'], categories: ['韩语学习'] },
   { words: ['印尼语', '印度尼西亚语'], categories: ['印尼语'] },
   // 2026-12 整理名字以前的叫法，照旧搜得到
   { words: ['考研闪过 2023'], ids: ['kaoyanshanguo_2023'], wasName: true },
