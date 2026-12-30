@@ -22,7 +22,7 @@ const ErrorRow: FC<IErrorRowProps> = ({ record, onDelete }) => {
   const { t } = useTranslation()
   const setCurrentRowDetail = useSetAtom(currentRowDetailAtom)
   const dictInfo = idDictionaryMap[record.dict]
-  const { word, notation, isLoading, hasError } = useGetWord(record.word, dictInfo)
+  const { word, notation, isLoading, hasError, isRemoved } = useGetWord(record.word, dictInfo)
   const language = dictInfo?.language ?? 'en'
 
   const name = getPlainWord({ name: record.word, notation }, language)
@@ -37,7 +37,7 @@ const ErrorRow: FC<IErrorRowProps> = ({ record, onDelete }) => {
       word={record.word}
       notation={notation}
       sound={{ text: word ? getPronunciationText(word, language) : record.word, language, notation: word?.notation }}
-      meaning={word ? word.trans.join('；') : <LoadingWordUI isLoading={isLoading} hasError={hasError} />}
+      meaning={word ? word.trans.join('；') : <LoadingWordUI isLoading={isLoading} hasError={hasError} isRemoved={isRemoved} />}
       note={dictInfo ? getDictionaryName(dictInfo) : record.dict}
       value={t('errorBook.mistakeCount', { count: record.wrongCount })}
       open={{ label: t('errorBook.openDetail', { word: name }), onClick }}

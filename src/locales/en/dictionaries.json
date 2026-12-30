@@ -8,7 +8,9 @@
     "专业英语": "Professional English",
     "基础": "Basic",
     "标准日本语": "Standard Japanese (Biaori)",
+    "大家的日语": "Minna no Nihongo",
     "高考日语": "Gaokao Japanese",
+    "留考": "EJU",
     "五十音": "Kana",
     "平假名": "Hiragana",
     "片假名": "Katakana",
@@ -25,6 +27,7 @@
     "考研": "Kaoyan",
     "自考英语二": "Self-study exam English II",
     "航空": "Aviation",
+    "教师资格证": "Teacher certificate",
     "西里尔字母": "Cyrillic script",
     "译林版": "Yilin",
     "课外词汇": "Extracurricular",
@@ -351,6 +354,10 @@
       "name": "PRETCO levels A and B",
       "description": "Practical English Test for vocational colleges"
     },
+    "english-teacher-certificate": {
+      "name": "English teacher certificate",
+      "description": "356 terms of phonetics, vocabulary, grammar, teaching methods, assessment, and lesson plans, for the teacher certificate in English"
+    },
     "neccs-c": {
       "name": "NECCS level C",
       "description": "Core words for the National English Competition for College Students, level C"
@@ -611,6 +618,10 @@
       "name": "Medical English",
       "description": "Diseases, anatomy, medicines and tests, in alphabetical order"
     },
+    "nursing-english": {
+      "name": "Nursing English",
+      "description": "453 words and phrases for nurses: vital signs, medication, wounds, emergencies, mothers and babies, handover, and talking to patients"
+    },
     "biomedical-terms": {
       "name": "Biomedical English",
       "description": "Biomedical English"
@@ -618,6 +629,10 @@
     "aviation": {
       "name": "Aviation English",
       "description": "Aviation, travel and airport words, covering security, service, customs and quarantine"
+    },
+    "maritime-english": {
+      "name": "Maritime English",
+      "description": "532 terms for seafarers: ships, charts, collision rules, manoeuvring, cargo, engines, safety, emergencies, and radio phrases"
     },
     "IELTS_tinglichangjing": {
       "name": "IELTS Listening scenarios",
@@ -908,6 +923,14 @@
     "toefl-order": {
       "name": "TOEFL, A to Z",
       "description": "Common TOEFL words in alphabetical order"
+    },
+    "ielts-writing-topics": {
+      "name": "IELTS writing topics",
+      "description": "297 words and phrases for IELTS essays by topic, such as education, technology, the environment, and crime, plus arguments and charts"
+    },
+    "ielts-speaking-topics": {
+      "name": "IELTS speaking topics",
+      "description": "373 spoken phrases and idioms for IELTS speaking by topic, such as home, work, people, hobbies, and memories, plus ways to give opinions and gain time"
     },
     "toefl-writing": {
       "name": "TOEFL Writing words",
@@ -1570,6 +1593,14 @@
     "writing-topic-words": {
       "name": "High school writing topic words",
       "description": "Words and phrases for essays, in 10 topics such as the environment, culture and health"
+    },
+    "gaokao-story-writing": {
+      "name": "Gaokao story writing",
+      "description": "404 words and phrases that describe actions, faces, and feelings, for the story writing task of the Gaokao"
+    },
+    "gaokao-practical-writing": {
+      "name": "Gaokao letters and notices",
+      "description": "322 phrases for the letters, notices, and speeches of the Gaokao, by type"
     },
     "waiyan9": {
       "name": "FLTRP Grade 1 Vol. 1",
@@ -2878,6 +2909,18 @@
       "name": "Kaoyan phrases",
       "description": "Common phrases and collocations in the Kaoyan exam, in alphabetical order"
     },
+    "cet-kaoyan-writing": {
+      "name": "CET and Kaoyan writing",
+      "description": "332 phrases for the essays of CET and the postgraduate exam: pictures, charts, reasons, advice, letters, and common topics"
+    },
+    "kaoyan-interview": {
+      "name": "Kaoyan interview",
+      "description": "301 phrases for the English interview of the postgraduate exam: yourself, your major, thesis, research interests, and plans"
+    },
+    "linguistics-literature": {
+      "name": "Linguistics and literature",
+      "description": "452 terms of linguistics, poetry, fiction, drama, and criticism, for postgraduate exams in English studies"
+    },
     "kaoyan-rare-senses": {
       "name": "Kaoyan lesser-known senses",
       "description": "Common words with the lesser-known senses that the Kaoyan exam tests"
@@ -2938,6 +2981,10 @@
       "name": "Finance & accounting core",
       "description": "545 practical terms covering financial statements, valuation, markets, and risk control"
     },
+    "accounting-audit": {
+      "name": "Accounting and auditing",
+      "description": "456 terms of bookkeeping, statements, consolidation, costing, auditing, and tax"
+    },
     "product-design-growth": {
       "name": "Product design & growth",
       "description": "441 terms for UX research, interaction design, growth experiments, and monetization"
@@ -2945,6 +2992,10 @@
     "legal-contracts-compliance": {
       "name": "Legal contracts & compliance",
       "description": "391 practical terms for contract clauses, IP, data privacy, and corporate compliance"
+    },
+    "legal-english": {
+      "name": "Legal English",
+      "description": "451 terms of courts, crime, the constitution, contracts, torts, property, evidence, wills, arbitration, and legal Latin"
     },
     "ja-travel-survival": {
       "name": "Japan travel survival",
@@ -2965,6 +3016,18 @@
     "home-daily-life": {
       "name": "Home & daily life",
       "description": "560 everyday words for cooking, kitchens, cleaning, laundry, small repairs, and clothes; basic words like fork and pillow are left out"
+    },
+    "food-cooking-menu": {
+      "name": "Food, cooking and menus",
+      "description": "532 words for ingredients, cooking, textures, menus, drinks, allergies, and Chinese dishes"
+    },
+    "beauty-shopping": {
+      "name": "Beauty and online shopping",
+      "description": "417 words for skincare, make-up, hair, nails, sizes, online orders, discounts, returns, and reviews"
+    },
+    "internet-slang": {
+      "name": "Internet slang",
+      "description": "404 chat abbreviations, social media words, and informal phrases of American and British English"
     },
     "study-abroad-campus-life": {
       "name": "Study abroad & campus life",
@@ -3006,6 +3069,14 @@
       "name": "Cross-border e-commerce & DTC",
       "description": "327 practical terms for storefronts, paid ads ROAS, retention, supply chain, Amazon FBA, and global compliance"
     },
+    "foreign-trade-logistics": {
+      "name": "Foreign trade and logistics",
+      "description": "414 terms and email phrases of foreign trade: enquiries, quotations, Incoterms, letters of credit, shipping, customs, insurance, and claims"
+    },
+    "hotel-restaurant-service": {
+      "name": "Hotel and restaurant service",
+      "description": "410 words and phrases for hotel and restaurant staff: bookings, rooms, orders, drinks, banquets, and complaints"
+    },
     "ja-anime-daily-spoken": {
       "name": "Japanese anime, drama & daily life",
       "description": "362 authentic spoken Japanese expressions for reactions, casual talk, renting, clinics, banks, and everyday living"
@@ -3033,6 +3104,14 @@
     "mechanical-automotive": {
       "name": "Mechanical engineering & automotive",
       "description": "514 common terms for parts, machine tools, machining, measuring, drawings, production, and cars"
+    },
+    "electrical-automation": {
+      "name": "Electrical and automation",
+      "description": "438 terms of motors, transformers, power distribution, protection, earthing, PLCs, instruments, drives, safety, and testing"
+    },
+    "construction-site": {
+      "name": "Construction site",
+      "description": "447 terms for building sites: surveying, earthworks, concrete, steel, roads, services, quality, safety, contracts, and handover"
     },
     "biotech-pharma-clinical": {
       "name": "Biotech, pharma & clinical trials",
@@ -3078,6 +3157,22 @@
       "name": "International school economics",
       "description": "256 subject terms for A-Level, IGCSE, and AP students: supply and demand, elasticity, market structures, national income, inflation, policy, and trade"
     },
+    "intl-business": {
+      "name": "International school business",
+      "description": "249 subject terms for A-Level and IGCSE students: types of business, people, marketing, production, finance, accounts, and the economy"
+    },
+    "intl-computer-science": {
+      "name": "International school computer science",
+      "description": "339 subject terms for A-Level and IGCSE students: data, networks, hardware, software, security, algorithms, programming, databases, and logic circuits"
+    },
+    "intl-geography": {
+      "name": "International school geography",
+      "description": "379 subject terms for A-Level and IGCSE students: maps, rivers, coasts, climate, tectonics, ecosystems, population, cities, farming, and energy"
+    },
+    "ap-psychology": {
+      "name": "AP Psychology",
+      "description": "401 terms for AP Psychology: research, the brain, perception, memory, development, learning, social psychology, personality, and mental health"
+    },
     "film-music-art-photography": {
       "name": "Film, photography, music & visual arts English",
       "description": "286 creative-industry terms covering cinematography, editing, camera exposure, color grading, music theory, visual arts, and literary criticism"
@@ -3098,6 +3193,54 @@
       "name": "Game English: block building",
       "description": "525 words for block-building games: terrain, ores, crafting, building, circuits, monsters, and exploring; an independent list, not official for any game"
     },
+    "ja-numbers-counters": {
+      "name": "Japanese numbers, dates and counters",
+      "description": "301 readings of numbers, dates, times, ages and counters, with the sound changes and the irregular ones"
+    },
+    "ja-part-time-job": {
+      "name": "Japanese for part-time jobs",
+      "description": "300 words and phrases for interviews, shifts, restaurants, convenience stores, supermarkets, payslips and quitting"
+    },
+    "ja-living-in-japan": {
+      "name": "Japanese for living in Japan",
+      "description": "350 words and phrases for the ward office, renting, utilities, banking, rubbish, clinics, emergencies and raising children"
+    },
+    "ja-special-readings": {
+      "name": "Japanese words with special kanji readings",
+      "description": "131 words such as 大人 and 今日 that cannot be read character by character, with prefectures"
+    },
+    "ja-loanwords": {
+      "name": "Japanese loanwords",
+      "description": "594 katakana words: false friends of English, shortened forms, and words used at work, in the news and online"
+    },
+    "ja-false-friends": {
+      "name": "Japanese–Chinese false friends",
+      "description": "200 words written like Chinese words but used differently, with the Japanese for the Chinese meaning"
+    },
+    "ja-yojijukugo": {
+      "name": "Japanese four-character idioms",
+      "description": "250 four-character idioms, grouped by how they differ from Chinese in characters and meaning"
+    },
+    "ja-transitive-pairs": {
+      "name": "Japanese transitive and intransitive verbs",
+      "description": "220 verbs in pairs such as 開く and 開ける, grouped by how their endings change"
+    },
+    "ja-anime-novels": {
+      "name": "Japanese in anime and light novels",
+      "description": "254 words and phrases from anime and light novels: pronouns, sentence endings, battles, other worlds, school and fan slang"
+    },
+    "ja-news": {
+      "name": "Japanese for the news",
+      "description": "484 words for the news: politics, the economy, world affairs, crime, disasters, society and the style of headlines"
+    },
+    "ja-eju-science": {
+      "name": "EJU mathematics and science",
+      "description": "554 Japanese terms for mathematics, physics, chemistry and biology in the EJU, by topic, with the words that exam questions use"
+    },
+    "ja-eju-japan-world": {
+      "name": "EJU Japan and the World",
+      "description": "351 Japanese terms for politics, the economy, society, geography and history in the EJU, with the words that exam questions use"
+    },
     "ja-compound-verbs-idioms": {
       "name": "Japanese compound verbs & everyday idioms",
       "description": "312 practical Japanese compound verbs (~komu/~dasu/~kiru/~au) and high-frequency body/daily idioms"
@@ -3117,6 +3260,14 @@
     "biaori-zhongji-2": {
       "name": "Biaori Intermediate 2",
       "description": "Words of Standard Japanese (2nd ed.) Intermediate, lessons 17–32, with Chinese translations"
+    },
+    "minna-no-nihongo-1": {
+      "name": "Minna no Nihongo Elementary 1",
+      "description": "Words of Minna no Nihongo Elementary 1 (2nd ed.), lessons 1–25, with verbs in the masu form and Chinese translations"
+    },
+    "minna-no-nihongo-2": {
+      "name": "Minna no Nihongo Elementary 2",
+      "description": "Words of Minna no Nihongo Elementary 2 (2nd ed.), lessons 26–50, with verbs in the masu form and Chinese translations"
     },
     "gaokao-japanese-1": {
       "name": "Gaokao Japanese: basic words",
@@ -3292,11 +3443,16 @@
     "九上": "9A",
     "九下": "9B",
     "标准日本语": "Standard Japanese (Biaori)",
+    "大家的日语": "Minna no Nihongo",
+    "日语留考": "EJU",
+    "数学和理科": "Mathematics and science",
+    "综合科目": "Japan and the World",
     "高考日语": "Gaokao Japanese",
     "初级上": "Elementary 1",
     "初级下": "Elementary 2",
     "中级上": "Intermediate 1",
     "中级下": "Intermediate 2",
+    "初级 {n}": "Elementary {n}",
     "基础词": "Basic words",
     "高中词": "Senior high words",
     "日语单词": "Japanese words",
