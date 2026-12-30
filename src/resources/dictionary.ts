@@ -1440,7 +1440,7 @@ const internationalExam: DictionaryResource[] = [
     category: '国际考试',
     tags: ['PET'],
     url: '/dicts/pet-vacabulary-list-2024.json',
-    length: 3665,
+    length: 3662,
     language: 'en',
     languageCategory: 'en',
   },
