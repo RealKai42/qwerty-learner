@@ -58,7 +58,7 @@ async function readAnswers() {
 const states = new Map<string, { key: string; state?: CardState }>()
 
 function getState(word: string, results: DayResult[]): CardState | undefined {
-  const key = results.map(({ day, isRecalled }) => (isRecalled ? day : -day)).join()
+  const key = results.map(({ day, isRecalled, isSlow }) => `${isRecalled ? day : -day}${isSlow ? 's' : ''}`).join()
   let known = states.get(word)
   if (known?.key !== key) {
     known = { key, state: replay(results) }

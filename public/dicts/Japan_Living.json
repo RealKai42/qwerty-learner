@@ -1,0 +1,2452 @@
+[
+  {
+    "name": "nihongogayokuwakarimasen",
+    "trans": [
+      "句子 我不太懂日语"
+    ],
+    "notation": "日本語(にほんご)がよく分(わ)かりません"
+  },
+  {
+    "name": "yukkurihanashiteitadakemasuka",
+    "trans": [
+      "句子 能请您说慢一点吗"
+    ],
+    "notation": "ゆっくり話(はな)していただけますか"
+  },
+  {
+    "name": "kokonikaiteitadakemasuka",
+    "trans": [
+      "句子 能请您写在这里吗"
+    ],
+    "notation": "ここに書(か)いていただけますか"
+  },
+  {
+    "name": "chuugokugonowakarukatahaimasuka",
+    "trans": [
+      "句子 有懂中文的人吗"
+    ],
+    "notation": "中国語(ちゅうごくご)の分(わ)かる方(かた)はいますか"
+  },
+  {
+    "name": "dokonikakebaiidesuka",
+    "trans": [
+      "句子 该写在哪里"
+    ],
+    "notation": "どこに書(か)けばいいですか"
+  },
+  {
+    "name": "nanigahitsuyoudesuka",
+    "trans": [
+      "句子 需要带（准备）什么"
+    ],
+    "notation": "何(なに)が必要(ひつよう)ですか"
+  },
+  {
+    "name": "hikkoshinotetsuzukiwoshitainodesuga",
+    "trans": [
+      "句子 我想办搬家的手续"
+    ],
+    "notation": "引(ひ)っ越(こ)しの手続(てつづ)きをしたいのですが"
+  },
+  {
+    "name": "donomadoguchiniikebaiidesuka",
+    "trans": [
+      "句子 该去哪个窗口"
+    ],
+    "notation": "どの窓口(まどぐち)に行(い)けばいいですか"
+  },
+  {
+    "name": "bangoufuda",
+    "trans": [
+      "名 排队号码牌；号票"
+    ],
+    "notation": "番号札(ばんごうふだ)"
+  },
+  {
+    "name": "okakeninatteomachikudasai",
+    "trans": [
+      "句子 请坐着稍等"
+    ],
+    "notation": "お掛(か)けになってお待(ま)ちください"
+  },
+  {
+    "name": "honninkakuninshorui",
+    "trans": [
+      "名 身份证件（证明是本人的文件）"
+    ],
+    "notation": "本人確認書類(ほんにんかくにんしょるい)"
+  },
+  {
+    "name": "tennyuutodoke",
+    "trans": [
+      "名 迁入登记（从别的城市或国外搬来时交）"
+    ],
+    "notation": "転入届(てんにゅうとどけ)"
+  },
+  {
+    "name": "tenshutsutodoke",
+    "trans": [
+      "名 迁出登记（要搬去别的城市或国外时交）"
+    ],
+    "notation": "転出届(てんしゅつとどけ)"
+  },
+  {
+    "name": "tenkyotodoke",
+    "trans": [
+      "名 同城搬家登记；（邮局的）改址申请"
+    ],
+    "notation": "転居届(てんきょとどけ)"
+  },
+  {
+    "name": "juuminhyou",
+    "trans": [
+      "名 住民票（证明住址和家庭成员的文件）"
+    ],
+    "notation": "住民票(じゅうみんひょう)"
+  },
+  {
+    "name": "setainushi",
+    "trans": [
+      "名 户主"
+    ],
+    "notation": "世帯主(せたいぬし)"
+  },
+  {
+    "name": "tsuzukigara",
+    "trans": [
+      "名 （与户主或本人的）亲属关系"
+    ],
+    "notation": "続柄(つづきがら)"
+  },
+  {
+    "name": "kinyuumore",
+    "trans": [
+      "名 漏填"
+    ],
+    "notation": "記入漏(きにゅうも)れ"
+  },
+  {
+    "name": "furigana",
+    "trans": [
+      "名 （写在名字上方的）假名读音"
+    ],
+    "notation": "フリガナ"
+  },
+  {
+    "name": "nijuusen",
+    "trans": [
+      "名 双横线（改错时划掉原字用）"
+    ],
+    "notation": "二重線(にじゅうせん)"
+  },
+  {
+    "name": "shuunyuuinshi",
+    "trans": [
+      "名 印花票（交手续费、印花税用）"
+    ],
+    "notation": "収入印紙(しゅうにゅういんし)"
+  },
+  {
+    "name": "ininjou",
+    "trans": [
+      "名 委托书"
+    ],
+    "notation": "委任状(いにんじょう)"
+  },
+  {
+    "name": "inkantouroku",
+    "trans": [
+      "名 印章登记（在市区町村登记自己的印章）"
+    ],
+    "notation": "印鑑登録(いんかんとうろく)"
+  },
+  {
+    "name": "mitomein",
+    "trans": [
+      "名 （没登记过的）日常用印章"
+    ],
+    "notation": "認印(みとめいん)"
+  },
+  {
+    "name": "kon'intodoke",
+    "trans": [
+      "名 结婚登记表"
+    ],
+    "notation": "婚姻届(こんいんとどけ)"
+  },
+  {
+    "name": "mainanbaakaado",
+    "trans": [
+      "名 个人编号卡（带照片和芯片）"
+    ],
+    "notation": "マイナンバーカード"
+  },
+  {
+    "name": "zairyuushikaku",
+    "trans": [
+      "名 在留资格（在日本居留的身份类别）"
+    ],
+    "notation": "在留資格(ざいりゅうしかく)"
+  },
+  {
+    "name": "zairyuukikan",
+    "trans": [
+      "名 在留期间，准许居留的期限"
+    ],
+    "notation": "在留期間(ざいりゅうきかん)"
+  },
+  {
+    "name": "nyuukan",
+    "trans": [
+      "名 入管局（出入国在留管理机关的简称）"
+    ],
+    "notation": "入管(にゅうかん)"
+  },
+  {
+    "name": "zairyuukaadowohaikenshimasu",
+    "trans": [
+      "句子 请让我看一下您的在留卡"
+    ],
+    "notation": "在留(ざいりゅう)カードを拝見(はいけん)します"
+  },
+  {
+    "name": "zairyuukaadowonakushimashita",
+    "trans": [
+      "句子 我把在留卡弄丢了"
+    ],
+    "notation": "在留(ざいりゅう)カードをなくしました"
+  },
+  {
+    "name": "eijuukyoka",
+    "trans": [
+      "名 永久居留许可，永住"
+    ],
+    "notation": "永住許可(えいじゅうきょか)"
+  },
+  {
+    "name": "minashisainyuukoku",
+    "trans": [
+      "名 视同再入国许可（短期离境不用另办许可）"
+    ],
+    "notation": "みなし再入国(さいにゅうこく)"
+  },
+  {
+    "name": "mimotohoshounin",
+    "trans": [
+      "名 （申请在留等时的）身份担保人"
+    ],
+    "notation": "身元保証人(みもとほしょうにん)"
+  },
+  {
+    "name": "konoheyahamadaaiteimasuka",
+    "trans": [
+      "句子 这间房还空着吗"
+    ],
+    "notation": "この部屋(へや)はまだ空(あ)いていますか"
+  },
+  {
+    "name": "gaikokujindemokariraremasuka",
+    "trans": [
+      "句子 外国人也能租吗"
+    ],
+    "notation": "外国人(がいこくじん)でも借(か)りられますか"
+  },
+  {
+    "name": "naikenshitainodesuga",
+    "trans": [
+      "句子 我想去看房"
+    ],
+    "notation": "内見(ないけん)したいのですが"
+  },
+  {
+    "name": "sokunyuukyoka",
+    "trans": [
+      "连语 可马上入住"
+    ],
+    "notation": "即入居可(そくにゅうきょか)"
+  },
+  {
+    "name": "chikunensuu",
+    "trans": [
+      "名 房龄"
+    ],
+    "notation": "築年数(ちくねんすう)"
+  },
+  {
+    "name": "yunittobasu",
+    "trans": [
+      "名 整体浴室；（租房时多指）浴缸马桶在一间"
+    ],
+    "notation": "ユニットバス"
+  },
+  {
+    "name": "oidaki",
+    "trans": [
+      "名·他动3 （浴缸里的水）重新加热"
+    ],
+    "notation": "追(お)い焚(だ)き"
+  },
+  {
+    "name": "jikobukken",
+    "trans": [
+      "名 （有人非正常死亡的）凶宅"
+    ],
+    "notation": "事故物件(じこぶっけん)"
+  },
+  {
+    "name": "shokihiyou",
+    "trans": [
+      "名 （租房等）一开始要付的全部费用"
+    ],
+    "notation": "初期費用(しょきひよう)"
+  },
+  {
+    "name": "shikikin",
+    "trans": [
+      "名 （租房）押金"
+    ],
+    "notation": "敷金(しききん)"
+  },
+  {
+    "name": "reikin",
+    "trans": [
+      "名 礼金（租房时给房东、不退的钱）"
+    ],
+    "notation": "礼金(れいきん)"
+  },
+  {
+    "name": "chuukaitesuuryou",
+    "trans": [
+      "名 中介费"
+    ],
+    "notation": "仲介手数料(ちゅうかいてすうりょう)"
+  },
+  {
+    "name": "hiwari",
+    "trans": [
+      "名 按天数计算"
+    ],
+    "notation": "日割(ひわ)り"
+  },
+  {
+    "name": "kyouekihi",
+    "trans": [
+      "名 公共区域维护费（走廊、电梯等）"
+    ],
+    "notation": "共益費(きょうえきひ)"
+  },
+  {
+    "name": "kasaihoken",
+    "trans": [
+      "名 火灾保险（租房时常要一起买）"
+    ],
+    "notation": "火災保険(かさいほけん)"
+  },
+  {
+    "name": "nyuukyoshinsa",
+    "trans": [
+      "名 租客资格审查"
+    ],
+    "notation": "入居審査(にゅうきょしんさ)"
+  },
+  {
+    "name": "kinkyuurenrakusaki",
+    "trans": [
+      "名 紧急联系人"
+    ],
+    "notation": "緊急連絡先(きんきゅうれんらくさき)"
+  },
+  {
+    "name": "hoshounin",
+    "trans": [
+      "名 担保人"
+    ],
+    "notation": "保証人(ほしょうにん)"
+  },
+  {
+    "name": "hoshougaisha",
+    "trans": [
+      "名 （租房）担保公司"
+    ],
+    "notation": "保証会社(ほしょうがいしゃ)"
+  },
+  {
+    "name": "juuyoujikousetsumei",
+    "trans": [
+      "名 （签约前的）重要事项说明"
+    ],
+    "notation": "重要事項説明(じゅうようじこうせつめい)"
+  },
+  {
+    "name": "meigi",
+    "trans": [
+      "名 名义，（合同、账户上的）登记人"
+    ],
+    "notation": "名義(めいぎ)"
+  },
+  {
+    "name": "koushinryou",
+    "trans": [
+      "名 （租房合同的）续约费"
+    ],
+    "notation": "更新料(こうしんりょう)"
+  },
+  {
+    "name": "matagashi",
+    "trans": [
+      "名·他动3 转租，转借给别人"
+    ],
+    "notation": "又貸(またが)し"
+  },
+  {
+    "name": "ooya",
+    "trans": [
+      "名 房东"
+    ],
+    "notation": "大家(おおや)"
+  },
+  {
+    "name": "kanrigaisha",
+    "trans": [
+      "名 （公寓的）物业管理公司"
+    ],
+    "notation": "管理会社(かんりがいしゃ)"
+  },
+  {
+    "name": "kagiwonakushiteshimaimashita",
+    "trans": [
+      "句子 我把钥匙弄丢了"
+    ],
+    "notation": "鍵(かぎ)をなくしてしまいました"
+  },
+  {
+    "name": "eakongaugokimasen",
+    "trans": [
+      "句子 空调不工作了"
+    ],
+    "notation": "エアコンが動(うご)きません"
+  },
+  {
+    "name": "toiregatsumarimashita",
+    "trans": [
+      "句子 马桶堵了"
+    ],
+    "notation": "トイレが詰(つ)まりました"
+  },
+  {
+    "name": "ketsuro",
+    "trans": [
+      "名·自动3 （窗户、墙上）结水珠"
+    ],
+    "notation": "結露(けつろ)"
+  },
+  {
+    "name": "taikyoshitainodesuga",
+    "trans": [
+      "句子 我想退租"
+    ],
+    "notation": "退去(たいきょ)したいのですが"
+  },
+  {
+    "name": "tankikaiyakuiyakukin",
+    "trans": [
+      "名 短期退租违约金"
+    ],
+    "notation": "短期解約違約金(たんきかいやくいやくきん)"
+  },
+  {
+    "name": "genjoukaifuku",
+    "trans": [
+      "名 （退租时）恢复原状"
+    ],
+    "notation": "原状回復(げんじょうかいふく)"
+  },
+  {
+    "name": "uchiwakewooshietekudasai",
+    "trans": [
+      "句子 请告诉我费用明细"
+    ],
+    "notation": "内訳(うちわけ)を教(おし)えてください"
+  },
+  {
+    "name": "denkinokeiyakuwoshitainodesuga",
+    "trans": [
+      "句子 我想开通用电"
+    ],
+    "notation": "電気(でんき)の契約(けいやく)をしたいのですが"
+  },
+  {
+    "name": "kaisen",
+    "trans": [
+      "名·他动3 （搬入时）开通煤气、自来水；打开瓶塞"
+    ],
+    "notation": "開栓(かいせん)"
+  },
+  {
+    "name": "tachiai",
+    "trans": [
+      "名 （办事时本人）在场，到场"
+    ],
+    "notation": "立(た)ち会(あ)い"
+  },
+  {
+    "name": "heisen",
+    "trans": [
+      "名·他动3 （搬走时）停用煤气、自来水"
+    ],
+    "notation": "閉栓(へいせん)"
+  },
+  {
+    "name": "kenshinhyou",
+    "trans": [
+      "名 （水电煤气的）抄表单"
+    ],
+    "notation": "検針票(けんしんひょう)"
+  },
+  {
+    "name": "puropangasu",
+    "trans": [
+      "名 瓶装液化气"
+    ],
+    "notation": "プロパンガス"
+  },
+  {
+    "name": "bureekaagaochimashita",
+    "trans": [
+      "句子 跳闸了"
+    ],
+    "notation": "ブレーカーが落(お)ちました"
+  },
+  {
+    "name": "oyugademasen",
+    "trans": [
+      "句子 不出热水"
+    ],
+    "notation": "お湯(ゆ)が出(で)ません"
+  },
+  {
+    "name": "kyuutouki",
+    "trans": [
+      "名 热水器"
+    ],
+    "notation": "給湯器(きゅうとうき)"
+  },
+  {
+    "name": "motosen",
+    "trans": [
+      "名 （煤气、自来水的）总阀门"
+    ],
+    "notation": "元栓(もとせん)"
+  },
+  {
+    "name": "gasumore",
+    "trans": [
+      "名 煤气泄漏"
+    ],
+    "notation": "ガス漏(も)れ"
+  },
+  {
+    "name": "mizumore",
+    "trans": [
+      "名 漏水"
+    ],
+    "notation": "水漏(みずも)れ"
+  },
+  {
+    "name": "suidouwotometainodesuga",
+    "trans": [
+      "句子 我想停用自来水"
+    ],
+    "notation": "水道(すいどう)を止(と)めたいのですが"
+  },
+  {
+    "name": "keitaiwokeiyakushitainodesuga",
+    "trans": [
+      "句子 我想办手机号"
+    ],
+    "notation": "携帯(けいたい)を契約(けいやく)したいのですが"
+  },
+  {
+    "name": "kakuyasusumaho",
+    "trans": [
+      "名 低价手机套餐"
+    ],
+    "notation": "格安(かくやす)スマホ"
+  },
+  {
+    "name": "bangouhasonomamatsukaemasuka",
+    "trans": [
+      "句子 号码能照旧用吗"
+    ],
+    "notation": "番号(ばんごう)はそのまま使(つか)えますか"
+  },
+  {
+    "name": "giga",
+    "trans": [
+      "名 （手机）流量"
+    ],
+    "notation": "ギガ"
+  },
+  {
+    "name": "kengai",
+    "trans": [
+      "名 （手机）没信号，不在服务区"
+    ],
+    "notation": "圏外(けんがい)"
+  },
+  {
+    "name": "nettogatsunagarimasen",
+    "trans": [
+      "句子 网络连不上"
+    ],
+    "notation": "ネットがつながりません"
+  },
+  {
+    "name": "hikarikaisen",
+    "trans": [
+      "名 光纤宽带"
+    ],
+    "notation": "光回線(ひかりかいせん)"
+  },
+  {
+    "name": "purobaidaa",
+    "trans": [
+      "名 网络服务商"
+    ],
+    "notation": "プロバイダー"
+  },
+  {
+    "name": "kaiyakushitainodesuga",
+    "trans": [
+      "句子 我想解约"
+    ],
+    "notation": "解約(かいやく)したいのですが"
+  },
+  {
+    "name": "ninshoukoodo",
+    "trans": [
+      "名 验证码"
+    ],
+    "notation": "認証(にんしょう)コード"
+  },
+  {
+    "name": "fisshingusagi",
+    "trans": [
+      "名 钓鱼诈骗（用假网页骗账号密码）"
+    ],
+    "notation": "フィッシング詐欺(さぎ)"
+  },
+  {
+    "name": "kouzawotsukuritainodesuga",
+    "trans": [
+      "句子 我想开个账户"
+    ],
+    "notation": "口座(こうざ)を作(つく)りたいのですが"
+  },
+  {
+    "name": "ginkouin",
+    "trans": [
+      "名 银行预留印章"
+    ],
+    "notation": "銀行印(ぎんこういん)"
+  },
+  {
+    "name": "kouzabangou",
+    "trans": [
+      "名 账号"
+    ],
+    "notation": "口座番号(こうざばんごう)"
+  },
+  {
+    "name": "kouzameigi",
+    "trans": [
+      "名 账户户名"
+    ],
+    "notation": "口座名義(こうざめいぎ)"
+  },
+  {
+    "name": "anshoubangouwowasuremashita",
+    "trans": [
+      "句子 我忘了密码"
+    ],
+    "notation": "暗証番号(あんしょうばんごう)を忘(わす)れました"
+  },
+  {
+    "name": "kaadowonakushimashita",
+    "trans": [
+      "句子 我的卡丢了"
+    ],
+    "notation": "カードをなくしました"
+  },
+  {
+    "name": "furikomi",
+    "trans": [
+      "名 （银行）转账，汇款"
+    ],
+    "notation": "振込(ふりこみ)"
+  },
+  {
+    "name": "kichou",
+    "trans": [
+      "名·他动3 补登存折（把收支打印进存折）；记账"
+    ],
+    "notation": "記帳(きちょう)"
+  },
+  {
+    "name": "chuugokunisoukinshitainodesuga",
+    "trans": [
+      "句子 我想往中国汇款"
+    ],
+    "notation": "中国(ちゅうごく)に送金(そうきん)したいのですが"
+  },
+  {
+    "name": "ribobarai",
+    "trans": [
+      "名 循环分期（每月只还固定金额）"
+    ],
+    "notation": "リボ払(ばら)い"
+  },
+  {
+    "name": "touketsu",
+    "trans": [
+      "名·自动3·他动3 （账户）冻结；结冰"
+    ],
+    "notation": "凍結(とうけつ)"
+  },
+  {
+    "name": "kouzawokaiyakushitaidesu",
+    "trans": [
+      "句子 我想销户"
+    ],
+    "notation": "口座(こうざ)を解約(かいやく)したいです"
+  },
+  {
+    "name": "furikomesagi",
+    "trans": [
+      "名 转账诈骗（打电话骗人汇款）"
+    ],
+    "notation": "振(ふ)り込(こ)め詐欺(さぎ)"
+  },
+  {
+    "name": "korehananigomidesuka",
+    "trans": [
+      "句子 这个算什么垃圾"
+    ],
+    "notation": "これは何(なに)ごみですか"
+  },
+  {
+    "name": "moerugomi",
+    "trans": [
+      "名 可燃垃圾"
+    ],
+    "notation": "燃(も)えるごみ"
+  },
+  {
+    "name": "shiteibukuro",
+    "trans": [
+      "名 （当地规定的）指定垃圾袋"
+    ],
+    "notation": "指定袋(していぶくろ)"
+  },
+  {
+    "name": "shuusekijo",
+    "trans": [
+      "名 （一片住户共用的）垃圾投放点"
+    ],
+    "notation": "集積所(しゅうせきじょ)"
+  },
+  {
+    "name": "koshi",
+    "trans": [
+      "名 废纸（报纸、纸箱等可回收的纸）"
+    ],
+    "notation": "古紙(こし)"
+  },
+  {
+    "name": "supureekan",
+    "trans": [
+      "名 喷雾罐"
+    ],
+    "notation": "スプレー缶(かん)"
+  },
+  {
+    "name": "juudenshikidenchi",
+    "trans": [
+      "名 充电电池"
+    ],
+    "notation": "充電式電池(じゅうでんしきでんち)"
+  },
+  {
+    "name": "shuushuudekimasen",
+    "trans": [
+      "连语 （这袋垃圾）不能收走"
+    ],
+    "notation": "収集(しゅうしゅう)できません"
+  },
+  {
+    "name": "sodaigomi",
+    "trans": [
+      "名 大件垃圾（家具、被褥等）"
+    ],
+    "notation": "粗大(そだい)ごみ"
+  },
+  {
+    "name": "shoriken",
+    "trans": [
+      "名 （贴在大件垃圾上的）付费贴纸"
+    ],
+    "notation": "処理券(しょりけん)"
+  },
+  {
+    "name": "kadenrisaikuruhou",
+    "trans": [
+      "名 家电回收法"
+    ],
+    "notation": "家電(かでん)リサイクル法(ほう)"
+  },
+  {
+    "name": "fuyouhinkaishuu",
+    "trans": [
+      "名 上门回收旧物"
+    ],
+    "notation": "不用品回収(ふようひんかいしゅう)"
+  },
+  {
+    "name": "fuhoutouki",
+    "trans": [
+      "名·他动3 违法乱扔垃圾"
+    ],
+    "notation": "不法投棄(ふほうとうき)"
+  },
+  {
+    "name": "tonarinihikkoshitekimashita",
+    "trans": [
+      "句子 我刚搬到隔壁"
+    ],
+    "notation": "隣(となり)に引(ひ)っ越(こ)してきました"
+  },
+  {
+    "name": "gomeiwakuwookakeshimasu",
+    "trans": [
+      "句子 给您添麻烦了"
+    ],
+    "notation": "ご迷惑(めいわく)をおかけします"
+  },
+  {
+    "name": "jichikai",
+    "trans": [
+      "名 居民自治会"
+    ],
+    "notation": "自治会(じちかい)"
+  },
+  {
+    "name": "kairanbanwomottekimashita",
+    "trans": [
+      "句子 我来送传阅板"
+    ],
+    "notation": "回覧板(かいらんばん)を持(も)ってきました"
+  },
+  {
+    "name": "otowochiisakushiteitadakemasuka",
+    "trans": [
+      "句子 能请您把声音放小一点吗"
+    ],
+    "notation": "音(おと)を小(ちい)さくしていただけますか"
+  },
+  {
+    "name": "urusakushitesumimasen",
+    "trans": [
+      "句子 吵到您了，对不起"
+    ],
+    "notation": "うるさくしてすみません"
+  },
+  {
+    "name": "kekkoudesu",
+    "trans": [
+      "句子 不用了，不需要"
+    ],
+    "notation": "結構(けっこう)です"
+  },
+  {
+    "name": "houmonhanbai",
+    "trans": [
+      "名 上门推销"
+    ],
+    "notation": "訪問販売(ほうもんはんばい)"
+  },
+  {
+    "name": "nimotsuwookuritainodesuga",
+    "trans": [
+      "句子 我想寄包裹"
+    ],
+    "notation": "荷物(にもつ)を送(おく)りたいのですが"
+  },
+  {
+    "name": "chuugokumadeikuradesuka",
+    "trans": [
+      "句子 寄到中国多少钱"
+    ],
+    "notation": "中国(ちゅうごく)までいくらですか"
+  },
+  {
+    "name": "tenchimuyou",
+    "trans": [
+      "名 请勿倒置"
+    ],
+    "notation": "天地無用(てんちむよう)"
+  },
+  {
+    "name": "daibiki",
+    "trans": [
+      "名 货到付款"
+    ],
+    "notation": "代引(だいび)き"
+  },
+  {
+    "name": "okihai",
+    "trans": [
+      "名 （快递）放门口，不当面签收"
+    ],
+    "notation": "置(お)き配(はい)"
+  },
+  {
+    "name": "fuzaihyou",
+    "trans": [
+      "名 （快递员留下的）未能送达通知单"
+    ],
+    "notation": "不在票(ふざいひょう)"
+  },
+  {
+    "name": "saihaitatsu",
+    "trans": [
+      "名·他动3 （没人在家时）重新派送"
+    ],
+    "notation": "再配達(さいはいたつ)"
+  },
+  {
+    "name": "tsuisekibangou",
+    "trans": [
+      "名 快递单号（查询用）"
+    ],
+    "notation": "追跡番号(ついせきばんごう)"
+  },
+  {
+    "name": "nimotsugamadatodokimasen",
+    "trans": [
+      "句子 包裹还没到"
+    ],
+    "notation": "荷物(にもつ)がまだ届(とど)きません"
+  },
+  {
+    "name": "kan'ikakitome",
+    "trans": [
+      "名 简易挂号信"
+    ],
+    "notation": "簡易書留(かんいかきとめ)"
+  },
+  {
+    "name": "korewosagashiteirundesuga",
+    "trans": [
+      "句子 我在找这个"
+    ],
+    "notation": "これを探(さが)しているんですが"
+  },
+  {
+    "name": "shichakushitemoiidesuka",
+    "trans": [
+      "句子 可以试穿吗"
+    ],
+    "notation": "試着(しちゃく)してもいいですか"
+  },
+  {
+    "name": "henpinshitainodesuga",
+    "trans": [
+      "句子 我想退货"
+    ],
+    "notation": "返品(へんぴん)したいのですが"
+  },
+  {
+    "name": "saizuwokoukandekimasuka",
+    "trans": [
+      "句子 能换个尺码吗"
+    ],
+    "notation": "サイズを交換(こうかん)できますか"
+  },
+  {
+    "name": "kattabakarinanoniugokimasen",
+    "trans": [
+      "句子 刚买的就不能用"
+    ],
+    "notation": "買(か)ったばかりなのに動(うご)きません"
+  },
+  {
+    "name": "hoshousho",
+    "trans": [
+      "名 保修单"
+    ],
+    "notation": "保証書(ほしょうしょ)"
+  },
+  {
+    "name": "teikikounyuu",
+    "trans": [
+      "名 定期购买（每月自动寄来并扣款）"
+    ],
+    "notation": "定期購入(ていきこうにゅう)"
+  },
+  {
+    "name": "kuuringuofu",
+    "trans": [
+      "名 冷静期退约（一定期间内可无条件解约）"
+    ],
+    "notation": "クーリングオフ"
+  },
+  {
+    "name": "shouhiseikatsusentaa",
+    "trans": [
+      "名 消费者咨询中心"
+    ],
+    "notation": "消費生活(しょうひせいかつ)センター"
+  },
+  {
+    "name": "nanikaniikebaiidesuka",
+    "trans": [
+      "句子 该看哪个科"
+    ],
+    "notation": "何科(な)に行(かにい)けばいいですか"
+  },
+  {
+    "name": "yoyakuwotoritainodesuga",
+    "trans": [
+      "句子 我想预约"
+    ],
+    "notation": "予約(よやく)を取(と)りたいのですが"
+  },
+  {
+    "name": "yoyakushiteinainodesuga",
+    "trans": [
+      "句子 我没有预约"
+    ],
+    "notation": "予約(よやく)していないのですが"
+  },
+  {
+    "name": "shoshin",
+    "trans": [
+      "名 （在这家医院）第一次看病"
+    ],
+    "notation": "初診(しょしん)"
+  },
+  {
+    "name": "hajimetenandesuga",
+    "trans": [
+      "句子 我是第一次来"
+    ],
+    "notation": "初(はじ)めてなんですが"
+  },
+  {
+    "name": "mainahokenshou",
+    "trans": [
+      "名 当医保卡用的个人编号卡"
+    ],
+    "notation": "マイナ保険証(ほけんしょう)"
+  },
+  {
+    "name": "shikakukakuninsho",
+    "trans": [
+      "名 医保资格证明（没用个人编号卡就诊时出示）"
+    ],
+    "notation": "資格確認書(しかくかくにんしょ)"
+  },
+  {
+    "name": "monshinhyou",
+    "trans": [
+      "名 （看病前填的）病情问卷"
+    ],
+    "notation": "問診票(もんしんひょう)"
+  },
+  {
+    "name": "kakaritsukei",
+    "trans": [
+      "名 常去的、熟悉自己情况的医生"
+    ],
+    "notation": "かかりつけ医(い)"
+  },
+  {
+    "name": "hatsunetsugairai",
+    "trans": [
+      "名 发烧门诊"
+    ],
+    "notation": "発熱外来(はつねつがいらい)"
+  },
+  {
+    "name": "kyuushinbi",
+    "trans": [
+      "名 （医院、诊所的）休息日"
+    ],
+    "notation": "休診日(きゅうしんび)"
+  },
+  {
+    "name": "shoukaijou",
+    "trans": [
+      "名 （转院用的）介绍信"
+    ],
+    "notation": "紹介状(しょうかいじょう)"
+  },
+  {
+    "name": "seikeigeka",
+    "trans": [
+      "名 骨科"
+    ],
+    "notation": "整形外科(せいけいげか)"
+  },
+  {
+    "name": "jibiinkouka",
+    "trans": [
+      "名 耳鼻喉科"
+    ],
+    "notation": "耳鼻咽喉科(じびいんこうか)"
+  },
+  {
+    "name": "shinryounaika",
+    "trans": [
+      "名 身心科（看压力、失眠等）"
+    ],
+    "notation": "心療内科(しんりょうないか)"
+  },
+  {
+    "name": "dousaremashitaka",
+    "trans": [
+      "句子 您哪里不舒服；您怎么了"
+    ],
+    "notation": "どうされましたか"
+  },
+  {
+    "name": "itsukaradesuka",
+    "trans": [
+      "句子 从什么时候开始的"
+    ],
+    "notation": "いつからですか"
+  },
+  {
+    "name": "donnaitamidesuka",
+    "trans": [
+      "句子 是怎样的疼"
+    ],
+    "notation": "どんな痛(いた)みですか"
+  },
+  {
+    "name": "kioushou",
+    "trans": [
+      "名 以前得过的病，既往病史"
+    ],
+    "notation": "既往症(きおうしょう)"
+  },
+  {
+    "name": "imanondeirukusurihaarimasuka",
+    "trans": [
+      "句子 现在在吃什么药吗"
+    ],
+    "notation": "今飲(いまの)んでいる薬(くすり)はありますか"
+  },
+  {
+    "name": "kusurinoarerugiihaarimasuka",
+    "trans": [
+      "句子 对药物过敏吗"
+    ],
+    "notation": "薬(くすり)のアレルギーはありますか"
+  },
+  {
+    "name": "yokoninattekudasai",
+    "trans": [
+      "句子 请躺下"
+    ],
+    "notation": "横(よこ)になってください"
+  },
+  {
+    "name": "ikiwosuttetometekudasai",
+    "trans": [
+      "句子 吸气，憋住"
+    ],
+    "notation": "息(いき)を吸(す)って、止(と)めてください"
+  },
+  {
+    "name": "donokuraimachimasuka",
+    "trans": [
+      "句子 要等多久"
+    ],
+    "notation": "どのくらい待(ま)ちますか"
+  },
+  {
+    "name": "shindanshowoonegaishimasu",
+    "trans": [
+      "句子 请给我开诊断证明"
+    ],
+    "notation": "診断書(しんだんしょ)をお願(ねが)いします"
+  },
+  {
+    "name": "atamagaitaidesu",
+    "trans": [
+      "句子 我头疼"
+    ],
+    "notation": "頭(あたま)が痛(いた)いです"
+  },
+  {
+    "name": "onakagaitaidesu",
+    "trans": [
+      "句子 我肚子疼"
+    ],
+    "notation": "お腹(なか)が痛(いた)いです"
+  },
+  {
+    "name": "nodogaitaidesu",
+    "trans": [
+      "句子 我嗓子疼"
+    ],
+    "notation": "喉(のど)が痛(いた)いです"
+  },
+  {
+    "name": "munegaitaidesu",
+    "trans": [
+      "句子 我胸口疼"
+    ],
+    "notation": "胸(むね)が痛(いた)いです"
+  },
+  {
+    "name": "netsugaarimasu",
+    "trans": [
+      "句子 我发烧"
+    ],
+    "notation": "熱(ねつ)があります"
+  },
+  {
+    "name": "samukegashimasu",
+    "trans": [
+      "句子 我浑身发冷"
+    ],
+    "notation": "寒気(さむけ)がします"
+  },
+  {
+    "name": "sekigatomarimasen",
+    "trans": [
+      "句子 我咳个不停"
+    ],
+    "notation": "咳(せき)が止(と)まりません"
+  },
+  {
+    "name": "tan",
+    "trans": [
+      "名 痰"
+    ],
+    "notation": "痰(たん)"
+  },
+  {
+    "name": "hanamizugatomarimasen",
+    "trans": [
+      "句子 我一直流鼻涕"
+    ],
+    "notation": "鼻水(はなみず)が止(と)まりません"
+  },
+  {
+    "name": "hakikegashimasu",
+    "trans": [
+      "句子 我想吐"
+    ],
+    "notation": "吐(は)き気(け)がします"
+  },
+  {
+    "name": "nandomohakimashita",
+    "trans": [
+      "句子 我吐了好几次"
+    ],
+    "notation": "何度(なんど)も吐(は)きました"
+  },
+  {
+    "name": "geriwoshiteimasu",
+    "trans": [
+      "句子 我在拉肚子"
+    ],
+    "notation": "下痢(げり)をしています"
+  },
+  {
+    "name": "bennichigamajitteimasu",
+    "trans": [
+      "句子 大便里带血"
+    ],
+    "notation": "便(べん)に血(ち)が混(ま)じっています"
+  },
+  {
+    "name": "shokuyokugaarimasen",
+    "trans": [
+      "句子 我没有胃口"
+    ],
+    "notation": "食欲(しょくよく)がありません"
+  },
+  {
+    "name": "karadagadaruidesu",
+    "trans": [
+      "句子 我浑身没力气"
+    ],
+    "notation": "体(からだ)がだるいです"
+  },
+  {
+    "name": "memaigashimasu",
+    "trans": [
+      "句子 我头晕"
+    ],
+    "notation": "めまいがします"
+  },
+  {
+    "name": "ikigakurushiidesu",
+    "trans": [
+      "句子 我喘不上气"
+    ],
+    "notation": "息(いき)が苦(くる)しいです"
+  },
+  {
+    "name": "douki",
+    "trans": [
+      "名·自动3 心慌，心跳得厉害"
+    ],
+    "notation": "動悸(どうき)"
+  },
+  {
+    "name": "nemuremasen",
+    "trans": [
+      "句子 我睡不着"
+    ],
+    "notation": "眠(ねむ)れません"
+  },
+  {
+    "name": "tegashibiremasu",
+    "trans": [
+      "句子 我手发麻"
+    ],
+    "notation": "手(て)がしびれます"
+  },
+  {
+    "name": "kayukutenemuremasen",
+    "trans": [
+      "句子 痒得睡不着"
+    ],
+    "notation": "かゆくて眠(ねむ)れません"
+  },
+  {
+    "name": "shisshin",
+    "trans": [
+      "名 湿疹"
+    ],
+    "notation": "湿疹(しっしん)"
+  },
+  {
+    "name": "jinmashingademashita",
+    "trans": [
+      "句子 我起荨麻疹了"
+    ],
+    "notation": "蕁麻疹(じんましん)が出(で)ました"
+  },
+  {
+    "name": "shokumotsuarerugii",
+    "trans": [
+      "名 食物过敏"
+    ],
+    "notation": "食物(しょくもつ)アレルギー"
+  },
+  {
+    "name": "ashikubiwohinerimashita",
+    "trans": [
+      "句子 我扭到脚腕了"
+    ],
+    "notation": "足首(あしくび)をひねりました"
+  },
+  {
+    "name": "korondeatamawouchimashita",
+    "trans": [
+      "句子 摔倒撞到头了"
+    ],
+    "notation": "転(ころ)んで頭(あたま)を打(う)ちました"
+  },
+  {
+    "name": "yakedowoshimashita",
+    "trans": [
+      "句子 我烫伤了"
+    ],
+    "notation": "やけどをしました"
+  },
+  {
+    "name": "chigatomarimasen",
+    "trans": [
+      "句子 血止不住"
+    ],
+    "notation": "血(ち)が止(と)まりません"
+  },
+  {
+    "name": "gikkurigoshi",
+    "trans": [
+      "名 闪了腰（急性腰扭伤）"
+    ],
+    "notation": "ぎっくり腰(ごし)"
+  },
+  {
+    "name": "oshikkonotokiniitamimasu",
+    "trans": [
+      "句子 小便时疼"
+    ],
+    "notation": "おしっこの時(とき)に痛(いた)みます"
+  },
+  {
+    "name": "keiren",
+    "trans": [
+      "名·自动3 抽搐，痉挛"
+    ],
+    "notation": "けいれん"
+  },
+  {
+    "name": "seirigaokureteimasu",
+    "trans": [
+      "句子 我月经推迟了"
+    ],
+    "notation": "生理(せいり)が遅(おく)れています"
+  },
+  {
+    "name": "seiritsuu",
+    "trans": [
+      "名 痛经"
+    ],
+    "notation": "生理痛(せいりつう)"
+  },
+  {
+    "name": "ninshinshiteirukamoshiremasen",
+    "trans": [
+      "句子 我可能怀孕了"
+    ],
+    "notation": "妊娠(にんしん)しているかもしれません"
+  },
+  {
+    "name": "dandanhidokunatteimasu",
+    "trans": [
+      "句子 越来越厉害了"
+    ],
+    "notation": "だんだんひどくなっています"
+  },
+  {
+    "name": "kodomogaguttarishiteimasu",
+    "trans": [
+      "句子 孩子浑身瘫软没精神"
+    ],
+    "notation": "子(こ)どもがぐったりしています"
+  },
+  {
+    "name": "zukizuki",
+    "trans": [
+      "副·自动3 一跳一跳地疼"
+    ],
+    "notation": "ズキズキ"
+  },
+  {
+    "name": "kirikiri",
+    "trans": [
+      "副·自动3 绞着疼，像针钻一样疼"
+    ],
+    "notation": "キリキリ"
+  },
+  {
+    "name": "hirihiri",
+    "trans": [
+      "副·自动3 火辣辣地疼"
+    ],
+    "notation": "ヒリヒリ"
+  },
+  {
+    "name": "mukamuka",
+    "trans": [
+      "副·自动3 恶心，反胃；火冒三丈"
+    ],
+    "notation": "ムカムカ"
+  },
+  {
+    "name": "tenteki",
+    "trans": [
+      "名 输液，打点滴"
+    ],
+    "notation": "点滴(てんてき)"
+  },
+  {
+    "name": "ikamera",
+    "trans": [
+      "名 胃镜"
+    ],
+    "notation": "胃(い)カメラ"
+  },
+  {
+    "name": "tsukisoi",
+    "trans": [
+      "名 陪同，陪护（的人）"
+    ],
+    "notation": "付(つ)き添(そ)い"
+  },
+  {
+    "name": "sagakubeddodai",
+    "trans": [
+      "名 （住单间等的）病房差价费"
+    ],
+    "notation": "差額(さがく)ベッド代(だい)"
+  },
+  {
+    "name": "kougakuryouyouhi",
+    "trans": [
+      "名 高额医疗费补助（自付太多时退还一部分）"
+    ],
+    "notation": "高額療養費(こうがくりょうようひ)"
+  },
+  {
+    "name": "boshitechou",
+    "trans": [
+      "名 母子手册（记录怀孕、发育和疫苗）"
+    ],
+    "notation": "母子手帳(ぼしてちょう)"
+  },
+  {
+    "name": "ninpukenshin",
+    "trans": [
+      "名 产检"
+    ],
+    "notation": "妊婦健診(にんぷけんしん)"
+  },
+  {
+    "name": "tsuwari",
+    "trans": [
+      "名 孕吐，妊娠反应"
+    ],
+    "notation": "つわり"
+  },
+  {
+    "name": "hasuishimashita",
+    "trans": [
+      "句子 羊水破了"
+    ],
+    "notation": "破水(はすい)しました"
+  },
+  {
+    "name": "teiousekkai",
+    "trans": [
+      "名 剖宫产"
+    ],
+    "notation": "帝王切開(ていおうせっかい)"
+  },
+  {
+    "name": "okusuritechou",
+    "trans": [
+      "名 用药记录本"
+    ],
+    "notation": "お薬手帳(くすりてちょう)"
+  },
+  {
+    "name": "jenerikkuiyakuhin",
+    "trans": [
+      "名 仿制药（成分相同、价格较低的药）"
+    ],
+    "notation": "ジェネリック医薬品(いやくひん)"
+  },
+  {
+    "name": "konagusuri",
+    "trans": [
+      "名 药粉"
+    ],
+    "notation": "粉薬(こなぐすり)"
+  },
+  {
+    "name": "shokkan",
+    "trans": [
+      "名 两顿饭之间（吃药的时间）"
+    ],
+    "notation": "食間(しょっかん)"
+  },
+  {
+    "name": "tonpuku",
+    "trans": [
+      "名 （疼、发烧等）需要时才吃的药"
+    ],
+    "notation": "頓服(とんぷく)"
+  },
+  {
+    "name": "zayaku",
+    "trans": [
+      "名 栓剂（从肛门塞入的药）"
+    ],
+    "notation": "座薬(ざやく)"
+  },
+  {
+    "name": "ichinichisankaishokugoninondekudasai",
+    "trans": [
+      "句子 一天三次，饭后吃"
+    ],
+    "notation": "一日三回(い)、食後(ち)に飲(ちさんかいしょくごにの)んでください"
+  },
+  {
+    "name": "nomiwasure",
+    "trans": [
+      "名 忘了吃药"
+    ],
+    "notation": "飲(の)み忘(わす)れ"
+  },
+  {
+    "name": "nemukunarimasuka",
+    "trans": [
+      "句子 吃了会犯困吗"
+    ],
+    "notation": "眠(ねむ)くなりますか"
+  },
+  {
+    "name": "kodomoganondemodaijoubudesuka",
+    "trans": [
+      "句子 孩子吃也没问题吗"
+    ],
+    "notation": "子(こ)どもが飲(の)んでも大丈夫(だいじょうぶ)ですか"
+  },
+  {
+    "name": "mushisasare",
+    "trans": [
+      "名 蚊虫叮咬（的包）"
+    ],
+    "notation": "虫刺(むしさ)され"
+  },
+  {
+    "name": "yoidome",
+    "trans": [
+      "名 晕车药，晕船药"
+    ],
+    "notation": "酔(よ)い止(ど)め"
+  },
+  {
+    "name": "hagaitaidesu",
+    "trans": [
+      "句子 我牙疼"
+    ],
+    "notation": "歯(は)が痛(いた)いです"
+  },
+  {
+    "name": "oyashirazu",
+    "trans": [
+      "名 智齿"
+    ],
+    "notation": "親知(おやし)らず"
+  },
+  {
+    "name": "shimiru",
+    "trans": [
+      "自动1 （碰到冷热、药时）刺痛；渗入"
+    ],
+    "notation": "しみる"
+  },
+  {
+    "name": "tsumemonogatoremashita",
+    "trans": [
+      "句子 补牙的材料掉了"
+    ],
+    "notation": "詰(つ)め物(もの)が取(と)れました"
+  },
+  {
+    "name": "shinkeiwonuku",
+    "trans": [
+      "连语 （牙科）抽神经，做根管治疗"
+    ],
+    "notation": "神経(しんけい)を抜(ぬ)く"
+  },
+  {
+    "name": "shiseki",
+    "trans": [
+      "名 牙结石"
+    ],
+    "notation": "歯石(しせき)"
+  },
+  {
+    "name": "hokengatsukaemasuka",
+    "trans": [
+      "句子 能用医保吗"
+    ],
+    "notation": "保険(ほけん)が使(つか)えますか"
+  },
+  {
+    "name": "monomorai",
+    "trans": [
+      "名 麦粒肿，针眼"
+    ],
+    "notation": "ものもらい"
+  },
+  {
+    "name": "megajuuketsushiteimasu",
+    "trans": [
+      "句子 眼睛发红充血"
+    ],
+    "notation": "目(め)が充血(じゅうけつ)しています"
+  },
+  {
+    "name": "kajidesukakyuukyuudesuka",
+    "trans": [
+      "句子 是着火还是要救护车"
+    ],
+    "notation": "火事(かじ)ですか、救急(きゅうきゅう)ですか"
+  },
+  {
+    "name": "kyuukyuushawoonegaishimasu",
+    "trans": [
+      "句子 请派救护车"
+    ],
+    "notation": "救急車(きゅうきゅうしゃ)をお願(ねが)いします"
+  },
+  {
+    "name": "juushohachuuouchousanchoumedesu",
+    "trans": [
+      "句子 地址是中央町三丁目"
+    ],
+    "notation": "住所(じゅうしょ)は中央町三丁目(ちゅうおうちょうさんちょうめ)です"
+  },
+  {
+    "name": "bashogawakarimasen",
+    "trans": [
+      "句子 我不知道这是哪里"
+    ],
+    "notation": "場所(ばしょ)が分(わ)かりません"
+  },
+  {
+    "name": "hitogataoreteimasu",
+    "trans": [
+      "句子 有人倒在地上"
+    ],
+    "notation": "人(ひと)が倒(たお)れています"
+  },
+  {
+    "name": "ishikigaarimasen",
+    "trans": [
+      "句子 没有意识了"
+    ],
+    "notation": "意識(いしき)がありません"
+  },
+  {
+    "name": "ikiwoshiteimasen",
+    "trans": [
+      "句子 没有呼吸了"
+    ],
+    "notation": "息(いき)をしていません"
+  },
+  {
+    "name": "eeiidii",
+    "trans": [
+      "名 自动体外除颤器（急救用）"
+    ],
+    "notation": "ＡＥＤ"
+  },
+  {
+    "name": "kajidesu",
+    "trans": [
+      "句子 着火了"
+    ],
+    "notation": "火事(かじ)です"
+  },
+  {
+    "name": "shoukaki",
+    "trans": [
+      "名 灭火器"
+    ],
+    "notation": "消火器(しょうかき)"
+  },
+  {
+    "name": "jikendesukajikodesuka",
+    "trans": [
+      "句子 是案件还是事故"
+    ],
+    "notation": "事件(じけん)ですか、事故(じこ)ですか"
+  },
+  {
+    "name": "dorobounihairaremashita",
+    "trans": [
+      "句子 我家进小偷了"
+    ],
+    "notation": "泥棒(どろぼう)に入(はい)られました"
+  },
+  {
+    "name": "saifuwonusumaremashita",
+    "trans": [
+      "句子 我钱包被偷了"
+    ],
+    "notation": "財布(さいふ)を盗(ぬす)まれました"
+  },
+  {
+    "name": "shiranaihitonitsukerareteimasu",
+    "trans": [
+      "句子 有陌生人在跟踪我"
+    ],
+    "notation": "知(し)らない人(ひと)につけられています"
+  },
+  {
+    "name": "tasuketekudasai",
+    "trans": [
+      "句子 救救我；请帮帮我"
+    ],
+    "notation": "助(たす)けてください"
+  },
+  {
+    "name": "chikan",
+    "trans": [
+      "名 （电车等上的）色狼，猥亵行为"
+    ],
+    "notation": "痴漢(ちかん)"
+  },
+  {
+    "name": "diibui",
+    "trans": [
+      "名 家庭暴力，伴侣暴力"
+    ],
+    "notation": "ＤＶ"
+  },
+  {
+    "name": "kinkyuujishinsokuhou",
+    "trans": [
+      "名 紧急地震速报（强震来之前的警报）"
+    ],
+    "notation": "緊急地震速報(きんきゅうじしんそくほう)"
+  },
+  {
+    "name": "yoshin",
+    "trans": [
+      "名 余震"
+    ],
+    "notation": "余震(よしん)"
+  },
+  {
+    "name": "tsunamikeihou",
+    "trans": [
+      "名 海啸警报"
+    ],
+    "notation": "津波警報(つなみけいほう)"
+  },
+  {
+    "name": "takadai",
+    "trans": [
+      "名 高处，地势高的地方"
+    ],
+    "notation": "高台(たかだい)"
+  },
+  {
+    "name": "keikaireberu",
+    "trans": [
+      "名 警戒级别（1到5级）"
+    ],
+    "notation": "警戒(けいかい)レベル"
+  },
+  {
+    "name": "hinanshiji",
+    "trans": [
+      "名 避难指示（要求离开危险地区）"
+    ],
+    "notation": "避難指示(ひなんしじ)"
+  },
+  {
+    "name": "koureishatouhinan",
+    "trans": [
+      "名 （警戒3级）老人等先行避难"
+    ],
+    "notation": "高齢者等避難(こうれいしゃとうひなん)"
+  },
+  {
+    "name": "doshakuzure",
+    "trans": [
+      "名 山体滑坡，塌方"
+    ],
+    "notation": "土砂崩(どしゃくず)れ"
+  },
+  {
+    "name": "hinanjo",
+    "trans": [
+      "名 避难所（灾后可以暂住的地方）"
+    ],
+    "notation": "避難所(ひなんじょ)"
+  },
+  {
+    "name": "hazaadomappu",
+    "trans": [
+      "名 灾害风险地图"
+    ],
+    "notation": "ハザードマップ"
+  },
+  {
+    "name": "hijoumochidashibukuro",
+    "trans": [
+      "名 应急包"
+    ],
+    "notation": "非常持(ひじょうも)ち出(だ)し袋(ぶくろ)"
+  },
+  {
+    "name": "bousaimusen",
+    "trans": [
+      "名 防灾广播（街上的大喇叭）"
+    ],
+    "notation": "防災無線(ぼうさいむせん)"
+  },
+  {
+    "name": "kazokutorenrakugatoremasen",
+    "trans": [
+      "句子 我联系不上家人"
+    ],
+    "notation": "家族(かぞく)と連絡(れんらく)が取(と)れません"
+  },
+  {
+    "name": "anpikakunin",
+    "trans": [
+      "名 确认是否平安"
+    ],
+    "notation": "安否確認(あんぴかくにん)"
+  },
+  {
+    "name": "kyuusuisha",
+    "trans": [
+      "名 送水车"
+    ],
+    "notation": "給水車(きゅうすいしゃ)"
+  },
+  {
+    "name": "takidashi",
+    "trans": [
+      "名 （灾时）给灾民做热饭分发"
+    ],
+    "notation": "炊(た)き出(だ)し"
+  },
+  {
+    "name": "keikakuunkyuu",
+    "trans": [
+      "名 （台风等前）预先宣布的列车停运"
+    ],
+    "notation": "計画運休(けいかくうんきゅう)"
+  },
+  {
+    "name": "risaishoumeisho",
+    "trans": [
+      "名 受灾证明（证明房屋受损程度）"
+    ],
+    "notation": "罹災証明書(りさいしょうめいしょ)"
+  },
+  {
+    "name": "kokuminkenkouhoken",
+    "trans": [
+      "名 国民健康保险（没加入单位医保的人参加）"
+    ],
+    "notation": "国民健康保険(こくみんけんこうほけん)"
+  },
+  {
+    "name": "shakaihoken",
+    "trans": [
+      "名 社会保险（公司办的医保、年金等）"
+    ],
+    "notation": "社会保険(しゃかいほけん)"
+  },
+  {
+    "name": "kokuhowoyamerutetsuzukiwoshitainodesuga",
+    "trans": [
+      "句子 我想办退出国保的手续"
+    ],
+    "notation": "国保(こくほ)をやめる手続(てつづ)きをしたいのですが"
+  },
+  {
+    "name": "hifuyousha",
+    "trans": [
+      "名 被抚养人（算在家人医保里的人）"
+    ],
+    "notation": "被扶養者(ひふようしゃ)"
+  },
+  {
+    "name": "jikofutan",
+    "trans": [
+      "名 自付，自己出的部分"
+    ],
+    "notation": "自己負担(じこふたん)"
+  },
+  {
+    "name": "kouseinenkin",
+    "trans": [
+      "名 厚生年金（上班族通过公司加入的养老保险）"
+    ],
+    "notation": "厚生年金(こうせいねんきん)"
+  },
+  {
+    "name": "kokuminnenkin",
+    "trans": [
+      "名 国民年金（20到59岁的居民都要加入）"
+    ],
+    "notation": "国民年金(こくみんねんきん)"
+  },
+  {
+    "name": "hokenryougaharaenainodesuga",
+    "trans": [
+      "句子 我付不起保险费"
+    ],
+    "notation": "保険料(ほけんりょう)が払(はら)えないのですが"
+  },
+  {
+    "name": "dattaiichijikin",
+    "trans": [
+      "名 （外国人离开日本后可申请的）退保一次性年金"
+    ],
+    "notation": "脱退一時金(だったいいちじきん)"
+  },
+  {
+    "name": "gensenchoushuu",
+    "trans": [
+      "名·他动3 （发工资时）代扣所得税"
+    ],
+    "notation": "源泉徴収(げんせんちょうしゅう)"
+  },
+  {
+    "name": "nenmatsuchousei",
+    "trans": [
+      "名 年末调整（公司年底替员工多退少补所得税）"
+    ],
+    "notation": "年末調整(ねんまつちょうせい)"
+  },
+  {
+    "name": "fuyoukoujo",
+    "trans": [
+      "名 扶养扣除（养家人可少交税）"
+    ],
+    "notation": "扶養控除(ふようこうじょ)"
+  },
+  {
+    "name": "kakuteishinkoku",
+    "trans": [
+      "名 （个人）报税，所得税申报"
+    ],
+    "notation": "確定申告(かくていしんこく)"
+  },
+  {
+    "name": "iryouhikoujo",
+    "trans": [
+      "名 医疗费扣除"
+    ],
+    "notation": "医療費控除(いりょうひこうじょ)"
+  },
+  {
+    "name": "kanpukin",
+    "trans": [
+      "名 退税款；退还的钱"
+    ],
+    "notation": "還付金(かんぷきん)"
+  },
+  {
+    "name": "noufusho",
+    "trans": [
+      "名 缴款单"
+    ],
+    "notation": "納付書(のうふしょ)"
+  },
+  {
+    "name": "noukigen",
+    "trans": [
+      "名 （税、保险费的）缴纳截止日"
+    ],
+    "notation": "納期限(のうきげん)"
+  },
+  {
+    "name": "tokusokujou",
+    "trans": [
+      "名 催款单，催缴通知"
+    ],
+    "notation": "督促状(とくそくじょう)"
+  },
+  {
+    "name": "kazeishoumeisho",
+    "trans": [
+      "名 课税证明（写明收入和应缴住民税的文件）"
+    ],
+    "notation": "課税証明書(かぜいしょうめいしょ)"
+  },
+  {
+    "name": "haroowaaku",
+    "trans": [
+      "名 公共职业介绍所"
+    ],
+    "notation": "ハローワーク"
+  },
+  {
+    "name": "shusshoutodoke",
+    "trans": [
+      "名 出生登记"
+    ],
+    "notation": "出生届(しゅっしょうとどけ)"
+  },
+  {
+    "name": "shussan'ikujiichijikin",
+    "trans": [
+      "名 生育一次性补贴（由医保发）"
+    ],
+    "notation": "出産育児一時金(しゅっさんいくじいちじきん)"
+  },
+  {
+    "name": "jidouteate",
+    "trans": [
+      "名 儿童补贴（发给养育孩子的家庭）"
+    ],
+    "notation": "児童手当(じどうてあて)"
+  },
+  {
+    "name": "yobousesshu",
+    "trans": [
+      "名 打预防针，接种疫苗"
+    ],
+    "notation": "予防接種(よぼうせっしゅ)"
+  },
+  {
+    "name": "hoikuenniiretainodesuga",
+    "trans": [
+      "句子 我想让孩子上保育园"
+    ],
+    "notation": "保育園(ほいくえん)に入(い)れたいのですが"
+  },
+  {
+    "name": "ninkagaihoikuen",
+    "trans": [
+      "名 （没经政府认可标准的）认可外保育园"
+    ],
+    "notation": "認可外保育園(にんかがいほいくえん)"
+  },
+  {
+    "name": "shuuroushoumeisho",
+    "trans": [
+      "名 在职证明（申请保育园用）"
+    ],
+    "notation": "就労証明書(しゅうろうしょうめいしょ)"
+  },
+  {
+    "name": "taikijidou",
+    "trans": [
+      "名 排队等保育园名额的孩子"
+    ],
+    "notation": "待機児童(たいきじどう)"
+  },
+  {
+    "name": "narashihoiku",
+    "trans": [
+      "名 （刚入园时）逐步延长时间的适应期"
+    ],
+    "notation": "慣(な)らし保育(ほいく)"
+  },
+  {
+    "name": "kyouhaoyasumishimasu",
+    "trans": [
+      "句子 今天请假"
+    ],
+    "notation": "今日(きょう)はお休(やす)みします"
+  },
+  {
+    "name": "omukaegasukoshiokuremasu",
+    "trans": [
+      "句子 我会晚一点去接"
+    ],
+    "notation": "お迎(むか)えが少(すこ)し遅(おく)れます"
+  },
+  {
+    "name": "byoujihoiku",
+    "trans": [
+      "名 生病孩子的临时托管"
+    ],
+    "notation": "病児保育(びょうじほいく)"
+  },
+  {
+    "name": "hogosha",
+    "trans": [
+      "名 （孩子的）家长，监护人"
+    ],
+    "notation": "保護者(ほごしゃ)"
+  },
+  {
+    "name": "shuugakuenjo",
+    "trans": [
+      "名 就学补助（帮困难家庭付学校费用）"
+    ],
+    "notation": "就学援助(しゅうがくえんじょ)"
+  },
+  {
+    "name": "naniwomotaserebaiidesuka",
+    "trans": [
+      "句子 该让孩子带什么"
+    ],
+    "notation": "何(なに)を持(も)たせればいいですか"
+  },
+  {
+    "name": "uwabaki",
+    "trans": [
+      "名 室内鞋"
+    ],
+    "notation": "上履(うわば)き"
+  },
+  {
+    "name": "renrakuchou",
+    "trans": [
+      "名 （家长和老师之间的）联络本"
+    ],
+    "notation": "連絡帳(れんらくちょう)"
+  },
+  {
+    "name": "jugyousankan",
+    "trans": [
+      "名 家长听课，开放课堂"
+    ],
+    "notation": "授業参観(じゅぎょうさんかん)"
+  },
+  {
+    "name": "gakkyuuheisa",
+    "trans": [
+      "名 （流感等时）全班停课"
+    ],
+    "notation": "学級閉鎖(がっきゅうへいさ)"
+  },
+  {
+    "name": "piitiiee",
+    "trans": [
+      "名 家长教师联合会"
+    ],
+    "notation": "ＰＴＡ"
+  },
+  {
+    "name": "gakudouhoiku",
+    "trans": [
+      "名 小学生课后托管"
+    ],
+    "notation": "学童保育(がくどうほいく)"
+  },
+  {
+    "name": "madanihongoganigatenandesu",
+    "trans": [
+      "句子 日语还不太行"
+    ],
+    "notation": "まだ日本語(にほんご)が苦手(にがて)なんです"
+  },
+  {
+    "name": "naishinten",
+    "trans": [
+      "名 （升高中用的）平时成绩分"
+    ],
+    "notation": "内申点(ないしんてん)"
+  },
+  {
+    "name": "ijime",
+    "trans": [
+      "名 欺负，霸凌"
+    ],
+    "notation": "いじめ"
+  },
+  {
+    "name": "denshaniwasuremonowoshimashita",
+    "trans": [
+      "句子 我把东西忘在电车上了"
+    ],
+    "notation": "電車(でんしゃ)に忘(わす)れ物(もの)をしました"
+  },
+  {
+    "name": "untenmiawase",
+    "trans": [
+      "名 暂停运行"
+    ],
+    "notation": "運転見合(うんてんみあ)わせ"
+  },
+  {
+    "name": "furikaeyusou",
+    "trans": [
+      "名 （停运时）改乘其他线路"
+    ],
+    "notation": "振替輸送(ふりかえゆそう)"
+  },
+  {
+    "name": "chienshoumeisho",
+    "trans": [
+      "名 电车晚点证明"
+    ],
+    "notation": "遅延証明書(ちえんしょうめいしょ)"
+  },
+  {
+    "name": "aokippu",
+    "trans": [
+      "名 （较轻交通违章的）罚单"
+    ],
+    "notation": "青切符(あおきっぷ)"
+  },
+  {
+    "name": "ichijiteishi",
+    "trans": [
+      "名·自动3 停车再走；暂停"
+    ],
+    "notation": "一時停止(いちじていし)"
+  },
+  {
+    "name": "nagaraunten",
+    "trans": [
+      "名 边看手机边开车（骑车）"
+    ],
+    "notation": "ながら運転(うんてん)"
+  },
+  {
+    "name": "inshuunten",
+    "trans": [
+      "名 酒后驾驶"
+    ],
+    "notation": "飲酒運転(いんしゅうんてん)"
+  },
+  {
+    "name": "bouhantouroku",
+    "trans": [
+      "名 自行车防盗登记"
+    ],
+    "notation": "防犯登録(ぼうはんとうろく)"
+  },
+  {
+    "name": "jitenshawotekkyosaremashita",
+    "trans": [
+      "句子 我的自行车被拖走了"
+    ],
+    "notation": "自転車(じてんしゃ)を撤去(てっきょ)されました"
+  },
+  {
+    "name": "tsukigimechuushajou",
+    "trans": [
+      "名 按月租的停车场"
+    ],
+    "notation": "月極駐車場(つきぎめちゅうしゃじょう)"
+  },
+  {
+    "name": "butsukeraremashita",
+    "trans": [
+      "句子 我被撞了"
+    ],
+    "notation": "ぶつけられました"
+  },
+  {
+    "name": "atenige",
+    "trans": [
+      "名 （只撞坏东西的）肇事逃逸"
+    ],
+    "notation": "当(あ)て逃(に)げ"
+  },
+  {
+    "name": "jidan",
+    "trans": [
+      "名 私下和解"
+    ],
+    "notation": "示談(じだん)"
+  },
+  {
+    "name": "jibaisekihoken",
+    "trans": [
+      "名 交强险（汽车、摩托车必须买）"
+    ],
+    "notation": "自賠責保険(じばいせきほけん)"
+  },
+  {
+    "name": "chuugokunomenkyowokirikaetainodesuga",
+    "trans": [
+      "句子 我想把中国驾照换成日本的"
+    ],
+    "notation": "中国(ちゅうごく)の免許(めんきょ)を切(き)り替(か)えたいのですが"
+  },
+  {
+    "name": "gaimenkirikae",
+    "trans": [
+      "名 外国驾照换日本驾照"
+    ],
+    "notation": "外免切替(がいめんきりかえ)"
+  },
+  {
+    "name": "gakkashiken",
+    "trans": [
+      "名 笔试，交通规则考试"
+    ],
+    "notation": "学科試験(がっかしけん)"
+  },
+  {
+    "name": "kyoushuujo",
+    "trans": [
+      "名 驾校"
+    ],
+    "notation": "教習所(きょうしゅうじょ)"
+  },
+  {
+    "name": "menkyonokoushin",
+    "trans": [
+      "连语 驾照换新，延长驾照有效期"
+    ],
+    "notation": "免許(めんきょ)の更新(こうしん)"
+  },
+  {
+    "name": "donokuraikirimasuka",
+    "trans": [
+      "句子 剪多少"
+    ],
+    "notation": "どのくらい切(き)りますか"
+  },
+  {
+    "name": "nisenchiguraikittekudasai",
+    "trans": [
+      "句子 请剪掉两厘米左右"
+    ],
+    "notation": "二(に)センチぐらい切(き)ってください"
+  },
+  {
+    "name": "konoshashinmitainishitekudasai",
+    "trans": [
+      "句子 请剪成这张照片这样"
+    ],
+    "notation": "この写真(しゃしん)みたいにしてください"
+  },
+  {
+    "name": "soroerudakedeiidesu",
+    "trans": [
+      "句子 修齐就行"
+    ],
+    "notation": "揃(そろ)えるだけでいいです"
+  },
+  {
+    "name": "sukoshisuitekudasai",
+    "trans": [
+      "句子 请稍微打薄一点"
+    ],
+    "notation": "少(すこ)しすいてください"
+  },
+  {
+    "name": "maegami",
+    "trans": [
+      "名 刘海"
+    ],
+    "notation": "前髪(まえがみ)"
+  },
+  {
+    "name": "kariage",
+    "trans": [
+      "名 （后面和两侧）往上推短的发型"
+    ],
+    "notation": "刈(か)り上(あ)げ"
+  },
+  {
+    "name": "shiragazome",
+    "trans": [
+      "名 染白发，染黑白发的药水"
+    ],
+    "notation": "白髪染(しらがぞ)め"
+  },
+  {
+    "name": "shukumoukyousei",
+    "trans": [
+      "名 （把卷发）拉直"
+    ],
+    "notation": "縮毛矯正(しゅくもうきょうせい)"
+  },
+  {
+    "name": "kayuitokorohagozaimasenka",
+    "trans": [
+      "句子 有哪里痒吗（洗头时问）"
+    ],
+    "notation": "かゆいところはございませんか"
+  },
+  {
+    "name": "omakaseshimasu",
+    "trans": [
+      "句子 交给您了，您看着办"
+    ],
+    "notation": "おまかせします"
+  }
+]

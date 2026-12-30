@@ -5,10 +5,11 @@ import type { LanguageType, WordWithIndex } from '@/typings'
 import { isKnownWord } from '@/utils/db/known-words'
 import { loadReviews } from '@/utils/memorize'
 import { addMissingWords, readDueWords } from '@/utils/review'
+import { isSlowRecall } from '@/utils/review/slowRecall'
 
 /** How many words come after a chapter. */
 export const CHAPTER_REVIEW_LENGTH = 10
-/** How many of them the user has just missed in the chapter. */
+/** How many of them the user has just missed in the chapter, or remembered late. */
 const MAX_MISSED = 5
 
 /** The words from earlier for the end of a chapter. Throws when a dictionary can't be loaded. */
@@ -37,11 +38,15 @@ type FinishedChapter = {
   dict: Pick<PracticeWord, 'dict' | 'language' | 'languageCategory'>
 }
 
-/** First what the user has missed in the chapter, in the order of the chapter, and then the words from earlier. */
+/** First what the user has missed in the chapter, or remembered late, in the order of the chapter, and then the words from earlier. */
 export function chooseReviewWords({ words, userInputLogs, dict }: FinishedChapter, earlier: readonly PracticeWord[]) {
+  const times = userInputLogs.flatMap(({ thinkingTime }) => thinkingTime ?? [])
+  const isMissed = ({ wrongCount, isPeeked }: UserInputLog) => wrongCount > 0 || !!isPeeked
   const missed = userInputLogs
-    .filter(({ index, wrongCount, isPeeked }) => (wrongCount > 0 || isPeeked) && words[index] && !isKnownWord(words[index], dict.language))
-    .sort((a, b) => b.wrongCount - a.wrongCount)
+    .filter((log) => (isMissed(log) || isSlowRecall(log.thinkingTime, times)) && words[log.index])
+    .filter(({ index }) => !isKnownWord(words[index], dict.language))
+    // The late ones without a mistake come last.
+    .sort((a, b) => Number(isMissed(b)) - Number(isMissed(a)) || b.wrongCount - a.wrongCount)
     .slice(0, MAX_MISSED)
     .sort((a, b) => a.index - b.index)
     .map(({ index }): PracticeWord => ({ ...words[index], ...dict }))

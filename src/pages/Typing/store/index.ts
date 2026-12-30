@@ -74,6 +74,7 @@ export enum TypingStateActionType {
   REPORT_WRONG_WORD = 'REPORT_WRONG_WORD',
   REPORT_CORRECT_WORD = 'REPORT_CORRECT_WORD',
   REPORT_PEEKED_WORD = 'REPORT_PEEKED_WORD',
+  REPORT_THINKING_TIME = 'REPORT_THINKING_TIME',
   NEXT_WORD = 'NEXT_WORD',
   LOOP_CURRENT_WORD = 'LOOP_CURRENT_WORD',
   FINISH_CHAPTER = 'FINISH_CHAPTER',
@@ -107,6 +108,7 @@ export type TypingStateAction =
   /** The phone reports the letters of a word at once, with their `count`. */
   | { type: TypingStateActionType.REPORT_CORRECT_WORD; count?: number; index?: number; isPhone?: boolean }
   | { type: TypingStateActionType.REPORT_PEEKED_WORD }
+  | { type: TypingStateActionType.REPORT_THINKING_TIME; time: number }
   | { type: TypingStateActionType.NEXT_WORD }
   | { type: TypingStateActionType.LOOP_CURRENT_WORD }
   | { type: TypingStateActionType.FINISH_CHAPTER }
@@ -197,6 +199,11 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.REPORT_PEEKED_WORD: {
       state.chapterData.userInputLogs[state.chapterData.index].isPeeked = true
+      break
+    }
+    case TypingStateActionType.REPORT_THINKING_TIME: {
+      const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
+      wordLog.thinkingTime = Math.max(wordLog.thinkingTime ?? 0, action.time)
       break
     }
     case TypingStateActionType.REPORT_WRONG_WORD: {

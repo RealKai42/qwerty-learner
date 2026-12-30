@@ -1,0 +1,3618 @@
+[
+  {
+    "name": "design feature",
+    "trans": [
+      "识别特征；设计特征（人类语言独有的性质）"
+    ],
+    "usphone": "dɪˈzaɪn ˈfiːtʃər",
+    "ukphone": "dɪˈzaɪn ˈfiːtʃə"
+  },
+  {
+    "name": "arbitrariness",
+    "trans": [
+      "n. 任意性（音和义没有必然联系）"
+    ],
+    "usphone": "ˈɑːrbɪtrerinəs",
+    "ukphone": "ˈɑːbɪtrərinəs"
+  },
+  {
+    "name": "duality",
+    "trans": [
+      "n. 二重性；双层性（音本身无义，组合成有义单位）"
+    ],
+    "usphone": "duːˈæləti",
+    "ukphone": "djuːˈæləti"
+  },
+  {
+    "name": "displacement",
+    "trans": [
+      "n. 移位性（能谈论不在眼前的事物）"
+    ],
+    "usphone": "dɪsˈpleɪsmənt",
+    "ukphone": "dɪsˈpleɪsmənt"
+  },
+  {
+    "name": "creativity",
+    "trans": [
+      "n. 创造性（能造出从没听过的句子）"
+    ],
+    "usphone": "ˌkriːeɪˈtɪvəti",
+    "ukphone": "ˌkriːeɪˈtɪvəti"
+  },
+  {
+    "name": "cultural transmission",
+    "trans": [
+      "文化传递性（语言靠后天学会，不靠遗传）"
+    ],
+    "usphone": "ˈkʌltʃərəl trænzˈmɪʃn",
+    "ukphone": "ˈkʌltʃərəl trænzˈmɪʃn"
+  },
+  {
+    "name": "interchangeability",
+    "trans": [
+      "n. 互换性（人既能说也能听）"
+    ],
+    "usphone": "ˌɪntərˌtʃeɪndʒəˈbɪləti",
+    "ukphone": "ˌɪntəˌtʃeɪndʒəˈbɪləti"
+  },
+  {
+    "name": "iconicity",
+    "trans": [
+      "n. 象似性（形式和意义有相似之处）"
+    ],
+    "usphone": "ˌaɪkəˈnɪsəti",
+    "ukphone": "ˌaɪkəˈnɪsəti"
+  },
+  {
+    "name": "onomatopoeia",
+    "trans": [
+      "n. 拟声；拟声词"
+    ],
+    "usphone": "ˌɑːnəˌmætəˈpiːə",
+    "ukphone": "ˌɒnəˌmætəˈpiːə"
+  },
+  {
+    "name": "referential function",
+    "trans": [
+      "所指功能；信息功能（传达事实）"
+    ],
+    "usphone": "ˌrefəˈrenʃl ˈfʌŋkʃn",
+    "ukphone": "ˌrefəˈrenʃl ˈfʌŋkʃn"
+  },
+  {
+    "name": "emotive function",
+    "trans": [
+      "情感功能（表达说话人的感受）"
+    ],
+    "usphone": "ɪˈmoʊtɪv ˈfʌŋkʃn",
+    "ukphone": "ɪˈməʊtɪv ˈfʌŋkʃn"
+  },
+  {
+    "name": "conative function",
+    "trans": [
+      "意动功能（影响听话人的行为）"
+    ],
+    "usphone": "ˈkoʊnətɪv ˈfʌŋkʃn",
+    "ukphone": "ˈkəʊnətɪv ˈfʌŋkʃn"
+  },
+  {
+    "name": "poetic function",
+    "trans": [
+      "诗学功能（注意力放在语言形式本身）"
+    ],
+    "usphone": "poʊˈetɪk ˈfʌŋkʃn",
+    "ukphone": "pəʊˈetɪk ˈfʌŋkʃn"
+  },
+  {
+    "name": "metalingual function",
+    "trans": [
+      "元语言功能（用语言谈论语言）"
+    ],
+    "usphone": "ˌmetəˈlɪŋɡwəl ˈfʌŋkʃn",
+    "ukphone": "ˌmetəˈlɪŋɡwəl ˈfʌŋkʃn"
+  },
+  {
+    "name": "phatic communion",
+    "trans": [
+      "寒暄交谈；应酬语（只为维持关系）"
+    ],
+    "usphone": "ˈfætɪk kəˈmjuːniən",
+    "ukphone": "ˈfætɪk kəˈmjuːniən"
+  },
+  {
+    "name": "metafunction",
+    "trans": [
+      "n. 元功能（功能语法的三大功能）"
+    ],
+    "usphone": "ˈmetəfʌŋkʃn",
+    "ukphone": "ˈmetəfʌŋkʃn"
+  },
+  {
+    "name": "ideational function",
+    "trans": [
+      "概念功能（表达经验和逻辑）"
+    ],
+    "usphone": "ˌaɪdiˈeɪʃənl ˈfʌŋkʃn",
+    "ukphone": "ˌaɪdiˈeɪʃənl ˈfʌŋkʃn"
+  },
+  {
+    "name": "interpersonal function",
+    "trans": [
+      "人际功能（建立和维持社会关系）"
+    ],
+    "usphone": "ˌɪntərˈpɜːrsənl ˈfʌŋkʃn",
+    "ukphone": "ˌɪntəˈpɜːsənl ˈfʌŋkʃn"
+  },
+  {
+    "name": "textual function",
+    "trans": [
+      "语篇功能（把话组织成连贯的整体）"
+    ],
+    "usphone": "ˈtekstʃuəl ˈfʌŋkʃn",
+    "ukphone": "ˈtekstʃuəl ˈfʌŋkʃn"
+  },
+  {
+    "name": "descriptive linguistics",
+    "trans": [
+      "描写语言学（如实记录人们怎么说）"
+    ],
+    "usphone": "dɪˈskrɪptɪv lɪŋˈɡwɪstɪks",
+    "ukphone": "dɪˈskrɪptɪv lɪŋˈɡwɪstɪks"
+  },
+  {
+    "name": "prescriptive",
+    "trans": [
+      "adj. 规定性的（规定人们该怎么说）"
+    ],
+    "usphone": "prɪˈskrɪptɪv",
+    "ukphone": "prɪˈskrɪptɪv"
+  },
+  {
+    "name": "synchronic",
+    "trans": [
+      "adj. 共时的（只看某一时间点）"
+    ],
+    "usphone": "sɪŋˈkrɑːnɪk",
+    "ukphone": "sɪŋˈkrɒnɪk"
+  },
+  {
+    "name": "diachronic",
+    "trans": [
+      "adj. 历时的（看语言随时间的变化）"
+    ],
+    "usphone": "ˌdaɪəˈkrɑːnɪk",
+    "ukphone": "ˌdaɪəˈkrɒnɪk"
+  },
+  {
+    "name": "langue",
+    "trans": [
+      "n. 语言（全社会共有的抽象系统）"
+    ],
+    "usphone": "lɑːŋ",
+    "ukphone": "lɒŋɡ"
+  },
+  {
+    "name": "parole",
+    "trans": [
+      "n. 言语（个人实际说出的话）"
+    ],
+    "usphone": "pəˈroʊl",
+    "ukphone": "pəˈrəʊl"
+  },
+  {
+    "name": "signifier",
+    "trans": [
+      "n. 能指（符号的声音或形式）"
+    ],
+    "usphone": "ˈsɪɡnɪfaɪər",
+    "ukphone": "ˈsɪɡnɪfaɪə"
+  },
+  {
+    "name": "signified",
+    "trans": [
+      "n. 所指（符号表示的概念）"
+    ],
+    "usphone": "ˈsɪɡnɪfaɪd",
+    "ukphone": "ˈsɪɡnɪfaɪd"
+  },
+  {
+    "name": "linguistic sign",
+    "trans": [
+      "语言符号（能指和所指的结合）"
+    ],
+    "usphone": "lɪŋˈɡwɪstɪk ˈsaɪn",
+    "ukphone": "lɪŋˈɡwɪstɪk ˈsaɪn"
+  },
+  {
+    "name": "syntagmatic relation",
+    "trans": [
+      "组合关系；横组合关系（前后相连的成分）"
+    ],
+    "usphone": "ˌsɪntæɡˈmætɪk rɪˈleɪʃn",
+    "ukphone": "ˌsɪntæɡˈmætɪk rɪˈleɪʃn"
+  },
+  {
+    "name": "paradigmatic relation",
+    "trans": [
+      "聚合关系；纵聚合关系（可互相替换的成分）"
+    ],
+    "usphone": "ˌpærədɪɡˈmætɪk rɪˈleɪʃn",
+    "ukphone": "ˌpærədɪɡˈmætɪk rɪˈleɪʃn"
+  },
+  {
+    "name": "corpus linguistics",
+    "trans": [
+      "语料库语言学"
+    ],
+    "usphone": "ˈkɔːrpəs lɪŋˈɡwɪstɪks",
+    "ukphone": "ˈkɔːpəs lɪŋˈɡwɪstɪks"
+  },
+  {
+    "name": "historical linguistics",
+    "trans": [
+      "历史语言学"
+    ],
+    "usphone": "hɪˈstɔːrɪkl lɪŋˈɡwɪstɪks",
+    "ukphone": "hɪˈstɒrɪkl lɪŋˈɡwɪstɪks"
+  },
+  {
+    "name": "language family",
+    "trans": [
+      "语系"
+    ],
+    "usphone": "ˈlæŋɡwɪdʒ ˈfæməli",
+    "ukphone": "ˈlæŋɡwɪdʒ ˈfæməli"
+  },
+  {
+    "name": "Indo-European",
+    "trans": [
+      "adj. 印欧语系的"
+    ],
+    "usphone": "ˌɪndoʊˌjʊrəˈpiːən",
+    "ukphone": "ˌɪndəʊˌjʊərəˈpiːən"
+  },
+  {
+    "name": "protolanguage",
+    "trans": [
+      "n. 原始母语；原始语（推测出来的共同祖先）"
+    ],
+    "usphone": "ˈproʊtoʊlæŋɡwɪdʒ",
+    "ukphone": "ˈprəʊtəʊlæŋɡwɪdʒ"
+  },
+  {
+    "name": "cognate",
+    "trans": [
+      "n. 同源词"
+    ],
+    "usphone": "ˈkɑːɡneɪt",
+    "ukphone": "ˈkɒɡneɪt"
+  },
+  {
+    "name": "Grimm's Law",
+    "trans": [
+      "格里姆定律（日耳曼语辅音的规律性变化）"
+    ],
+    "usphone": "ˈɡrɪmz ˈlɔː",
+    "ukphone": "ˈɡrɪmz ˈlɔː"
+  },
+  {
+    "name": "Great Vowel Shift",
+    "trans": [
+      "元音大转移；元音大推移"
+    ],
+    "usphone": "ˈɡreɪt ˈvaʊəl ˈʃɪft",
+    "ukphone": "ˈɡreɪt ˈvaʊəl ˈʃɪft"
+  },
+  {
+    "name": "Old English",
+    "trans": [
+      "古英语（约 450 年到 1150 年）"
+    ],
+    "usphone": "ˈoʊld ˈɪŋɡlɪʃ",
+    "ukphone": "ˈəʊld ˈɪŋɡlɪʃ"
+  },
+  {
+    "name": "Middle English",
+    "trans": [
+      "中古英语（约 1150 年到 1500 年）"
+    ],
+    "usphone": "ˈmɪdl ˈɪŋɡlɪʃ",
+    "ukphone": "ˈmɪdl ˈɪŋɡlɪʃ"
+  },
+  {
+    "name": "semantic broadening",
+    "trans": [
+      "词义扩大"
+    ],
+    "usphone": "sɪˈmæntɪk ˈbrɔːdnɪŋ",
+    "ukphone": "sɪˈmæntɪk ˈbrɔːdnɪŋ"
+  },
+  {
+    "name": "semantic narrowing",
+    "trans": [
+      "词义缩小"
+    ],
+    "usphone": "sɪˈmæntɪk ˈnæroʊɪŋ",
+    "ukphone": "sɪˈmæntɪk ˈnærəʊɪŋ"
+  },
+  {
+    "name": "amelioration",
+    "trans": [
+      "n. 词义升格；词义扬升（意思变好）"
+    ],
+    "usphone": "əˌmiːliəˈreɪʃn",
+    "ukphone": "əˌmiːliəˈreɪʃn"
+  },
+  {
+    "name": "pejoration",
+    "trans": [
+      "n. 词义降格；词义贬降（意思变坏）"
+    ],
+    "usphone": "ˌpedʒəˈreɪʃn",
+    "ukphone": "ˌpiːdʒəˈreɪʃn"
+  },
+  {
+    "name": "folk etymology",
+    "trans": [
+      "俗词源；民间词源（误解来历而改变词形）"
+    ],
+    "usphone": "ˈfoʊk ˌetɪˈmɑːlədʒi",
+    "ukphone": "ˈfəʊk ˌetɪˈmɒlədʒi"
+  },
+  {
+    "name": "grammaticalization",
+    "trans": [
+      "n. 语法化（实词逐渐变成语法成分）"
+    ],
+    "usphone": "ɡrəˌmætɪkələˈzeɪʃn",
+    "ukphone": "ɡrəˌmætɪkəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "articulatory phonetics",
+    "trans": [
+      "发音语音学（研究怎样发音）"
+    ],
+    "usphone": "ɑːrˈtɪkjələtɔːri fəˈnetɪks",
+    "ukphone": "ɑːˈtɪkjələtəri fəˈnetɪks"
+  },
+  {
+    "name": "acoustic phonetics",
+    "trans": [
+      "声学语音学（研究声波）"
+    ],
+    "usphone": "əˈkuːstɪk fəˈnetɪks",
+    "ukphone": "əˈkuːstɪk fəˈnetɪks"
+  },
+  {
+    "name": "auditory phonetics",
+    "trans": [
+      "听觉语音学（研究怎样听到语音）"
+    ],
+    "usphone": "ˈɔːdətɔːri fəˈnetɪks",
+    "ukphone": "ˈɔːdətri fəˈnetɪks"
+  },
+  {
+    "name": "vocal tract",
+    "trans": [
+      "声道（喉以上的气流通道）"
+    ],
+    "usphone": "ˈvoʊkl ˈtrækt",
+    "ukphone": "ˈvəʊkl ˈtrækt"
+  },
+  {
+    "name": "vocal cords",
+    "trans": [
+      "声带"
+    ],
+    "usphone": "ˈvoʊkl ˈkɔːrdz",
+    "ukphone": "ˈvəʊkl ˈkɔːdz"
+  },
+  {
+    "name": "soft palate",
+    "trans": [
+      "软腭"
+    ],
+    "usphone": "ˈsɔːft ˈpælət",
+    "ukphone": "ˈsɒft ˈpælət"
+  },
+  {
+    "name": "approximant",
+    "trans": [
+      "n. 近音；通音（气流几乎不受阻）"
+    ],
+    "usphone": "əˈprɑːksɪmənt",
+    "ukphone": "əˈprɒksɪmənt"
+  },
+  {
+    "name": "lateral",
+    "trans": [
+      "n. 边音；边辅音（气流从舌两侧出）"
+    ],
+    "usphone": "ˈlætərəl",
+    "ukphone": "ˈlætərəl"
+  },
+  {
+    "name": "obstruent",
+    "trans": [
+      "n. 阻塞音（塞音、擦音、塞擦音的总称）"
+    ],
+    "usphone": "ˈɑːbstruənt",
+    "ukphone": "ˈɒbstruənt"
+  },
+  {
+    "name": "sonorant",
+    "trans": [
+      "n. 响音（气流畅通，如鼻音、元音）"
+    ],
+    "usphone": "ˈsɑːnərənt",
+    "ukphone": "ˈsɒnərənt"
+  },
+  {
+    "name": "tense vowel",
+    "trans": [
+      "紧元音"
+    ],
+    "usphone": "ˈtens ˈvaʊəl",
+    "ukphone": "ˈtens ˈvaʊəl"
+  },
+  {
+    "name": "lax vowel",
+    "trans": [
+      "松元音"
+    ],
+    "usphone": "ˈlæks ˈvaʊəl",
+    "ukphone": "ˈlæks ˈvaʊəl"
+  },
+  {
+    "name": "cardinal vowel",
+    "trans": [
+      "基本元音；标准元音（描写元音的参照点）"
+    ],
+    "usphone": "ˈkɑːrdɪnl ˈvaʊəl",
+    "ukphone": "ˈkɑːdɪnl ˈvaʊəl"
+  },
+  {
+    "name": "broad transcription",
+    "trans": [
+      "宽式音标；宽式标音"
+    ],
+    "usphone": "ˈbrɔːd trænˈskrɪpʃn",
+    "ukphone": "ˈbrɔːd trænˈskrɪpʃn"
+  },
+  {
+    "name": "narrow transcription",
+    "trans": [
+      "严式音标；严式标音（标出发音细节）"
+    ],
+    "usphone": "ˈnæroʊ trænˈskrɪpʃn",
+    "ukphone": "ˈnærəʊ trænˈskrɪpʃn"
+  },
+  {
+    "name": "International Phonetic Alphabet",
+    "trans": [
+      "国际音标"
+    ],
+    "usphone": "ˌɪntərˈnæʃnl fəˈnetɪk ˈælfəbet",
+    "ukphone": "ˌɪntəˈnæʃnl fəˈnetɪk ˈælfəbet"
+  },
+  {
+    "name": "coarticulation",
+    "trans": [
+      "n. 协同发音（相邻的音互相影响）"
+    ],
+    "usphone": "ˌkoʊɑːrˌtɪkjuˈleɪʃn",
+    "ukphone": "ˌkəʊɑːˌtɪkjuˈleɪʃn"
+  },
+  {
+    "name": "distinctive feature",
+    "trans": [
+      "区别性特征"
+    ],
+    "usphone": "dɪˈstɪŋktɪv ˈfiːtʃər",
+    "ukphone": "dɪˈstɪŋktɪv ˈfiːtʃə"
+  },
+  {
+    "name": "phonemic contrast",
+    "trans": [
+      "音位对立（换一个音，意思就变）"
+    ],
+    "usphone": "fəˈniːmɪk ˈkɑːntræst",
+    "ukphone": "fəˈniːmɪk ˈkɒntrɑːst"
+  },
+  {
+    "name": "free variation",
+    "trans": [
+      "自由变异；自由变体（换了读法，意思不变）"
+    ],
+    "usphone": "ˈfriː ˌveriˈeɪʃn",
+    "ukphone": "ˈfriː ˌveəriˈeɪʃn"
+  },
+  {
+    "name": "phonological rule",
+    "trans": [
+      "音系规则；音位规则"
+    ],
+    "usphone": "ˌfoʊnəˈlɑːdʒɪkl ˈruːl",
+    "ukphone": "ˌfəʊnəˈlɒdʒɪkl ˈruːl"
+  },
+  {
+    "name": "underlying form",
+    "trans": [
+      "底层形式（规则作用之前的抽象形式）"
+    ],
+    "usphone": "ˌʌndərˈlaɪɪŋ ˈfɔːrm",
+    "ukphone": "ˌʌndəˈlaɪɪŋ ˈfɔːm"
+  },
+  {
+    "name": "dissimilation",
+    "trans": [
+      "n. 异化（相同的音变得不同）"
+    ],
+    "usphone": "dɪˌsɪmɪˈleɪʃn",
+    "ukphone": "dɪˌsɪmɪˈleɪʃn"
+  },
+  {
+    "name": "epenthesis",
+    "trans": [
+      "n. 增音；插音"
+    ],
+    "usphone": "ɪˈpenθəsɪs",
+    "ukphone": "ɪˈpenθəsɪs"
+  },
+  {
+    "name": "metathesis",
+    "trans": [
+      "n. 换位（两个音调换位置）"
+    ],
+    "usphone": "məˈtæθəsɪs",
+    "ukphone": "məˈtæθəsɪs"
+  },
+  {
+    "name": "suprasegmental feature",
+    "trans": [
+      "超音段特征（如重音、声调、语调）"
+    ],
+    "usphone": "ˌsuːprəseɡˈmentl ˈfiːtʃər",
+    "ukphone": "ˌsuːprəseɡˈmentl ˈfiːtʃə"
+  },
+  {
+    "name": "tone language",
+    "trans": [
+      "声调语言"
+    ],
+    "usphone": "ˈtoʊn ˈlæŋɡwɪdʒ",
+    "ukphone": "ˈtəʊn ˈlæŋɡwɪdʒ"
+  },
+  {
+    "name": "phonotactics",
+    "trans": [
+      "n. 音位配列；语音组合规则"
+    ],
+    "usphone": "ˌfoʊnəˈtæktɪks",
+    "ukphone": "ˌfəʊnəˈtæktɪks"
+  },
+  {
+    "name": "maximal onset principle",
+    "trans": [
+      "最大节首原则（中间辅音尽量归后一音节）"
+    ],
+    "usphone": "ˈmæksɪml ˈɑːnset ˈprɪnsəpl",
+    "ukphone": "ˈmæksɪml ˈɒnset ˈprɪnsəpl"
+  },
+  {
+    "name": "onset",
+    "trans": [
+      "n. 节首；音节首（元音前的辅音）"
+    ],
+    "usphone": "ˈɑːnset",
+    "ukphone": "ˈɒnset"
+  },
+  {
+    "name": "nucleus",
+    "trans": [
+      "n. 节核；音节核（通常是元音）"
+    ],
+    "usphone": "ˈnuːkliəs",
+    "ukphone": "ˈnjuːkliəs"
+  },
+  {
+    "name": "coda",
+    "trans": [
+      "n. 节尾；音节尾（元音后的辅音）"
+    ],
+    "usphone": "ˈkoʊdə",
+    "ukphone": "ˈkəʊdə"
+  },
+  {
+    "name": "sonority scale",
+    "trans": [
+      "响度等级"
+    ],
+    "usphone": "səˈnɔːrəti ˈskeɪl",
+    "ukphone": "səˈnɒrəti ˈskeɪl"
+  },
+  {
+    "name": "lexeme",
+    "trans": [
+      "n. 词位（一个词各种形式的总称）"
+    ],
+    "usphone": "ˈleksiːm",
+    "ukphone": "ˈleksiːm"
+  },
+  {
+    "name": "lexicon",
+    "trans": [
+      "n. 词库；全部词汇"
+    ],
+    "usphone": "ˈleksɪkən",
+    "ukphone": "ˈleksɪkən"
+  },
+  {
+    "name": "open-class word",
+    "trans": [
+      "开放类词（可不断增加的实词）"
+    ],
+    "usphone": "ˌoʊpənˈklæs ˈwɜːrd",
+    "ukphone": "ˌəʊpənˈklɑːs ˈwɜːd"
+  },
+  {
+    "name": "closed-class word",
+    "trans": [
+      "封闭类词（数量固定的虚词）"
+    ],
+    "usphone": "ˌkloʊzdˈklæs ˈwɜːrd",
+    "ukphone": "ˌkləʊzdˈklɑːs ˈwɜːd"
+  },
+  {
+    "name": "type",
+    "trans": [
+      "n. 类符；词种（重复出现只算一个）"
+    ],
+    "usphone": "taɪp",
+    "ukphone": "taɪp"
+  },
+  {
+    "name": "token",
+    "trans": [
+      "n. 形符；词例（每出现一次算一个）"
+    ],
+    "usphone": "ˈtoʊkən",
+    "ukphone": "ˈtəʊkən"
+  },
+  {
+    "name": "allomorph",
+    "trans": [
+      "n. 语素变体；词素变体"
+    ],
+    "usphone": "ˈæləmɔːrf",
+    "ukphone": "ˈæləmɔːf"
+  },
+  {
+    "name": "stem",
+    "trans": [
+      "n. 词干（加屈折词缀的部分）"
+    ],
+    "usphone": "stem",
+    "ukphone": "stem"
+  },
+  {
+    "name": "infix",
+    "trans": [
+      "n. 中缀（插在词中间的词缀）"
+    ],
+    "usphone": "ˈɪnfɪks",
+    "ukphone": "ˈɪnfɪks"
+  },
+  {
+    "name": "inflectional affix",
+    "trans": [
+      "屈折词缀（只改语法形式，不造新词）"
+    ],
+    "usphone": "ɪnˈflekʃənl ˈæfɪks",
+    "ukphone": "ɪnˈflekʃənl ˈæfɪks"
+  },
+  {
+    "name": "derivational affix",
+    "trans": [
+      "派生词缀（用来造新词）"
+    ],
+    "usphone": "ˌderɪˈveɪʃənl ˈæfɪks",
+    "ukphone": "ˌderɪˈveɪʃənl ˈæfɪks"
+  },
+  {
+    "name": "suppletion",
+    "trans": [
+      "n. 异干互补；异根（词形完全不同）"
+    ],
+    "usphone": "səˈpliːʃn",
+    "ukphone": "səˈpliːʃn"
+  },
+  {
+    "name": "coinage",
+    "trans": [
+      "n. 新造词；创新词"
+    ],
+    "usphone": "ˈkɔɪnɪdʒ",
+    "ukphone": "ˈkɔɪnɪdʒ"
+  },
+  {
+    "name": "loanword",
+    "trans": [
+      "n. 借词；外来词"
+    ],
+    "usphone": "ˈloʊnwɜːrd",
+    "ukphone": "ˈləʊnwɜːd"
+  },
+  {
+    "name": "loan translation",
+    "trans": [
+      "翻译借词；仿译词（逐字直译外语）"
+    ],
+    "usphone": "ˈloʊn trænzˈleɪʃn",
+    "ukphone": "ˈləʊn trænzˈleɪʃn"
+  },
+  {
+    "name": "loan blend",
+    "trans": [
+      "混合借词（一半借、一半本族）"
+    ],
+    "usphone": "ˈloʊn ˈblend",
+    "ukphone": "ˈləʊn ˈblend"
+  },
+  {
+    "name": "endocentric compound",
+    "trans": [
+      "向心复合词（中心词表明类别）"
+    ],
+    "usphone": "ˌendoʊˈsentrɪk ˈkɑːmpaʊnd",
+    "ukphone": "ˌendəʊˈsentrɪk ˈkɒmpaʊnd"
+  },
+  {
+    "name": "exocentric compound",
+    "trans": [
+      "离心复合词（整体不属于其中任一类）"
+    ],
+    "usphone": "ˌeksoʊˈsentrɪk ˈkɑːmpaʊnd",
+    "ukphone": "ˌeksəʊˈsentrɪk ˈkɒmpaʊnd"
+  },
+  {
+    "name": "grammaticality",
+    "trans": [
+      "n. 合语法性"
+    ],
+    "usphone": "ɡrəˌmætɪˈkæləti",
+    "ukphone": "ɡrəˌmætɪˈkæləti"
+  },
+  {
+    "name": "concord",
+    "trans": [
+      "n. 一致关系（数、人称等要相配）"
+    ],
+    "usphone": "ˈkɑːnkɔːrd",
+    "ukphone": "ˈkɒŋkɔːd"
+  },
+  {
+    "name": "government",
+    "trans": [
+      "n. 支配关系；管辖"
+    ],
+    "usphone": "ˈɡʌvərnmənt",
+    "ukphone": "ˈɡʌvənmənt"
+  },
+  {
+    "name": "head",
+    "trans": [
+      "n. 中心语；中心词"
+    ],
+    "usphone": "hed",
+    "ukphone": "hed"
+  },
+  {
+    "name": "specifier",
+    "trans": [
+      "n. 标志语；指示语（位于中心语前）"
+    ],
+    "usphone": "ˈspesɪfaɪər",
+    "ukphone": "ˈspesɪfaɪə"
+  },
+  {
+    "name": "complement",
+    "trans": [
+      "n. 补足语；补语（中心语必须带的成分）"
+    ],
+    "usphone": "ˈkɑːmplɪment",
+    "ukphone": "ˈkɒmplɪment"
+  },
+  {
+    "name": "adjunct",
+    "trans": [
+      "n. 附加语；修饰语（可有可无的成分）"
+    ],
+    "usphone": "ˈædʒʌŋkt",
+    "ukphone": "ˈædʒʌŋkt"
+  },
+  {
+    "name": "immediate constituent analysis",
+    "trans": [
+      "直接成分分析法"
+    ],
+    "usphone": "ɪˈmiːdiət kənˈstɪtʃuənt əˈnæləsɪs",
+    "ukphone": "ɪˈmiːdiət kənˈstɪtʃuənt əˈnæləsɪs"
+  },
+  {
+    "name": "tree diagram",
+    "trans": [
+      "树形图"
+    ],
+    "usphone": "ˈtriː ˈdaɪəɡræm",
+    "ukphone": "ˈtriː ˈdaɪəɡræm"
+  },
+  {
+    "name": "phrase structure rule",
+    "trans": [
+      "短语结构规则"
+    ],
+    "usphone": "ˈfreɪz ˈstrʌktʃər ˈruːl",
+    "ukphone": "ˈfreɪz ˈstrʌktʃə ˈruːl"
+  },
+  {
+    "name": "X-bar theory",
+    "trans": [
+      "阶标理论；标杆理论"
+    ],
+    "usphone": "ˈeksbɑːr ˈθiːəri",
+    "ukphone": "ˈeksbɑː ˈθɪəri"
+  },
+  {
+    "name": "endocentric construction",
+    "trans": [
+      "向心结构（整体功能等同于中心词）"
+    ],
+    "usphone": "ˌendoʊˈsentrɪk kənˈstrʌkʃn",
+    "ukphone": "ˌendəʊˈsentrɪk kənˈstrʌkʃn"
+  },
+  {
+    "name": "exocentric construction",
+    "trans": [
+      "离心结构（没有中心词）"
+    ],
+    "usphone": "ˌeksoʊˈsentrɪk kənˈstrʌkʃn",
+    "ukphone": "ˌeksəʊˈsentrɪk kənˈstrʌkʃn"
+  },
+  {
+    "name": "subcategorization",
+    "trans": [
+      "n. 次范畴化；次语类化（动词要求带什么成分）"
+    ],
+    "usphone": "ˌsʌbˌkætəɡərəˈzeɪʃn",
+    "ukphone": "ˌsʌbˌkætəɡəraɪˈzeɪʃn"
+  },
+  {
+    "name": "coordination",
+    "trans": [
+      "n. 并列结构；并列"
+    ],
+    "usphone": "koʊˌɔːrdɪˈneɪʃn",
+    "ukphone": "kəʊˌɔːdɪˈneɪʃn"
+  },
+  {
+    "name": "embedding",
+    "trans": [
+      "n. 嵌入；内嵌（从句放进主句）"
+    ],
+    "usphone": "ɪmˈbedɪŋ",
+    "ukphone": "ɪmˈbedɪŋ"
+  },
+  {
+    "name": "recursion",
+    "trans": [
+      "n. 递归性（规则可反复使用）"
+    ],
+    "usphone": "rɪˈkɜːrʒn",
+    "ukphone": "rɪˈkɜːʃn"
+  },
+  {
+    "name": "structural ambiguity",
+    "trans": [
+      "结构歧义"
+    ],
+    "usphone": "ˈstrʌktʃərəl ˌæmbɪˈɡjuːəti",
+    "ukphone": "ˈstrʌktʃərəl ˌæmbɪˈɡjuːəti"
+  },
+  {
+    "name": "generative grammar",
+    "trans": [
+      "生成语法"
+    ],
+    "usphone": "ˈdʒenərətɪv ˈɡræmər",
+    "ukphone": "ˈdʒenərətɪv ˈɡræmə"
+  },
+  {
+    "name": "transformational rule",
+    "trans": [
+      "转换规则"
+    ],
+    "usphone": "ˌtrænsfərˈmeɪʃənl ˈruːl",
+    "ukphone": "ˌtrænsfəˈmeɪʃənl ˈruːl"
+  },
+  {
+    "name": "kernel sentence",
+    "trans": [
+      "核心句（简单、主动、肯定的陈述句）"
+    ],
+    "usphone": "ˈkɜːrnl ˈsentəns",
+    "ukphone": "ˈkɜːnl ˈsentəns"
+  },
+  {
+    "name": "deep structure",
+    "trans": [
+      "深层结构（决定意义的底层结构）"
+    ],
+    "usphone": "ˈdiːp ˈstrʌktʃər",
+    "ukphone": "ˈdiːp ˈstrʌktʃə"
+  },
+  {
+    "name": "surface structure",
+    "trans": [
+      "表层结构（实际说出的形式）"
+    ],
+    "usphone": "ˈsɜːrfɪs ˈstrʌktʃər",
+    "ukphone": "ˈsɜːfɪs ˈstrʌktʃə"
+  },
+  {
+    "name": "movement",
+    "trans": [
+      "n. 移位（成分从原位移走）"
+    ],
+    "usphone": "ˈmuːvmənt",
+    "ukphone": "ˈmuːvmənt"
+  },
+  {
+    "name": "wh-movement",
+    "trans": [
+      "n. 疑问词移位"
+    ],
+    "usphone": "ˌdʌbljuːˈeɪtʃˌmuːvmənt",
+    "ukphone": "ˌdʌbljuːˈeɪtʃˌmuːvmənt"
+  },
+  {
+    "name": "trace",
+    "trans": [
+      "n. 语迹（移位后留在原处的空位）"
+    ],
+    "usphone": "treɪs",
+    "ukphone": "treɪs"
+  },
+  {
+    "name": "c-command",
+    "trans": [
+      "n. 成分统制"
+    ],
+    "usphone": "ˈsiːkəˌmænd",
+    "ukphone": "ˈsiːkəˌmɑːnd"
+  },
+  {
+    "name": "binding theory",
+    "trans": [
+      "约束理论（规定代词和名词的所指）"
+    ],
+    "usphone": "ˈbaɪndɪŋ ˈθiːəri",
+    "ukphone": "ˈbaɪndɪŋ ˈθɪəri"
+  },
+  {
+    "name": "theta role",
+    "trans": [
+      "题元角色；论旨角色（如施事、受事）"
+    ],
+    "usphone": "ˈθeɪtə ˈroʊl",
+    "ukphone": "ˈθiːtə ˈrəʊl"
+  },
+  {
+    "name": "government and binding theory",
+    "trans": [
+      "管辖与约束理论；管约论"
+    ],
+    "usphone": "ˈɡʌvərnmənt ən ˈbaɪndɪŋ ˈθiːəri",
+    "ukphone": "ˈɡʌvənmənt ən ˈbaɪndɪŋ ˈθɪəri"
+  },
+  {
+    "name": "principles and parameters",
+    "trans": [
+      "原则与参数（理论）"
+    ],
+    "usphone": "ˈprɪnsəplz ən pəˈræmɪtərz",
+    "ukphone": "ˈprɪnsəplz ən pəˈræmɪtəz"
+  },
+  {
+    "name": "minimalist program",
+    "trans": [
+      "最简方案"
+    ],
+    "usphone": "ˈmɪnəməlɪst ˈproʊɡræm",
+    "ukphone": "ˈmɪnɪməlɪst ˈprəʊɡræm"
+  },
+  {
+    "name": "innateness hypothesis",
+    "trans": [
+      "天赋假说；先天性假说"
+    ],
+    "usphone": "ɪˈneɪtnəs haɪˈpɑːθəsɪs",
+    "ukphone": "ɪˈneɪtnəs haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "reference",
+    "trans": [
+      "n. 指称（词和外部世界的关系）"
+    ],
+    "usphone": "ˈrefrəns",
+    "ukphone": "ˈrefrəns"
+  },
+  {
+    "name": "referent",
+    "trans": [
+      "n. 所指对象（词所指的那个事物）"
+    ],
+    "usphone": "ˈrefərənt",
+    "ukphone": "ˈrefərənt"
+  },
+  {
+    "name": "sense",
+    "trans": [
+      "n. 涵义；系统意义（词在语言内部的意义）"
+    ],
+    "usphone": "sens",
+    "ukphone": "sens"
+  },
+  {
+    "name": "semantic triangle",
+    "trans": [
+      "语义三角（词、概念、事物的关系）"
+    ],
+    "usphone": "sɪˈmæntɪk ˈtraɪæŋɡl",
+    "ukphone": "sɪˈmæntɪk ˈtraɪæŋɡl"
+  },
+  {
+    "name": "naming theory",
+    "trans": [
+      "命名论（词就是事物的名称）"
+    ],
+    "usphone": "ˈneɪmɪŋ ˈθiːəri",
+    "ukphone": "ˈneɪmɪŋ ˈθɪəri"
+  },
+  {
+    "name": "conceptualism",
+    "trans": [
+      "n. 概念论；意念论（词经由概念指向事物）"
+    ],
+    "usphone": "kənˈseptʃuəlɪzəm",
+    "ukphone": "kənˈseptʃuəlɪzəm"
+  },
+  {
+    "name": "contextualism",
+    "trans": [
+      "n. 语境论（意义来自使用环境）"
+    ],
+    "usphone": "kənˈtekstʃuəlɪzəm",
+    "ukphone": "kənˈtekstʃuəlɪzəm"
+  },
+  {
+    "name": "componential analysis",
+    "trans": [
+      "成分分析法"
+    ],
+    "usphone": "ˌkɑːmpəˈnenʃl əˈnæləsɪs",
+    "ukphone": "ˌkɒmpəˈnenʃl əˈnæləsɪs"
+  },
+  {
+    "name": "affective meaning",
+    "trans": [
+      "情感意义（表达感情和态度）"
+    ],
+    "usphone": "əˈfektɪv ˈmiːnɪŋ",
+    "ukphone": "əˈfektɪv ˈmiːnɪŋ"
+  },
+  {
+    "name": "social meaning",
+    "trans": [
+      "社会意义（反映说话人身份和场合）"
+    ],
+    "usphone": "ˈsoʊʃl ˈmiːnɪŋ",
+    "ukphone": "ˈsəʊʃl ˈmiːnɪŋ"
+  },
+  {
+    "name": "reflected meaning",
+    "trans": [
+      "反映意义（一个义项引起对另一义项的联想）"
+    ],
+    "usphone": "rɪˈflektɪd ˈmiːnɪŋ",
+    "ukphone": "rɪˈflektɪd ˈmiːnɪŋ"
+  },
+  {
+    "name": "thematic meaning",
+    "trans": [
+      "主题意义（由语序和强调方式传达）"
+    ],
+    "usphone": "θɪˈmætɪk ˈmiːnɪŋ",
+    "ukphone": "θɪˈmætɪk ˈmiːnɪŋ"
+  },
+  {
+    "name": "lexical ambiguity",
+    "trans": [
+      "词汇歧义"
+    ],
+    "usphone": "ˈleksɪkl ˌæmbɪˈɡjuːəti",
+    "ukphone": "ˈleksɪkl ˌæmbɪˈɡjuːəti"
+  },
+  {
+    "name": "meronymy",
+    "trans": [
+      "n. 整体与部分关系"
+    ],
+    "usphone": "məˈrɑːnəmi",
+    "ukphone": "məˈrɒnəmi"
+  },
+  {
+    "name": "selectional restriction",
+    "trans": [
+      "选择限制（词与词能否搭配的语义要求）"
+    ],
+    "usphone": "sɪˈlekʃənl rɪˈstrɪkʃn",
+    "ukphone": "sɪˈlekʃənl rɪˈstrɪkʃn"
+  },
+  {
+    "name": "proposition",
+    "trans": [
+      "n. 命题"
+    ],
+    "usphone": "ˌprɑːpəˈzɪʃn",
+    "ukphone": "ˌprɒpəˈzɪʃn"
+  },
+  {
+    "name": "truth condition",
+    "trans": [
+      "真值条件（句子为真所需的情况）"
+    ],
+    "usphone": "ˈtruːθ kənˈdɪʃn",
+    "ukphone": "ˈtruːθ kənˈdɪʃn"
+  },
+  {
+    "name": "predicate",
+    "trans": [
+      "n. 谓词（表示性质、动作或关系）"
+    ],
+    "usphone": "ˈpredɪkət",
+    "ukphone": "ˈpredɪkət"
+  },
+  {
+    "name": "argument",
+    "trans": [
+      "n. 论元（谓词所带的名词成分）"
+    ],
+    "usphone": "ˈɑːrɡjumənt",
+    "ukphone": "ˈɑːɡjumənt"
+  },
+  {
+    "name": "contradiction",
+    "trans": [
+      "n. 矛盾；矛盾句（永远为假）"
+    ],
+    "usphone": "ˌkɑːntrəˈdɪkʃn",
+    "ukphone": "ˌkɒntrəˈdɪkʃn"
+  },
+  {
+    "name": "tautology",
+    "trans": [
+      "n. 重言式；同义反复（永远为真）"
+    ],
+    "usphone": "tɔːˈtɑːlədʒi",
+    "ukphone": "tɔːˈtɒlədʒi"
+  },
+  {
+    "name": "principle of compositionality",
+    "trans": [
+      "组合性原则（整体意义由部分意义构成）"
+    ],
+    "usphone": "ˈprɪnsəpl əv ˌkɑːmpəzɪʃəˈnæləti",
+    "ukphone": "ˈprɪnsəpl əv ˌkɒmpəzɪʃəˈnæləti"
+  },
+  {
+    "name": "sentence meaning",
+    "trans": [
+      "句子意义（脱离语境的字面意义）"
+    ],
+    "usphone": "ˈsentəns ˈmiːnɪŋ",
+    "ukphone": "ˈsentəns ˈmiːnɪŋ"
+  },
+  {
+    "name": "utterance meaning",
+    "trans": [
+      "话语意义（在具体语境中的意义）"
+    ],
+    "usphone": "ˈʌtərəns ˈmiːnɪŋ",
+    "ukphone": "ˈʌtərəns ˈmiːnɪŋ"
+  },
+  {
+    "name": "performative",
+    "trans": [
+      "n. 施为句（说出来就是做事）"
+    ],
+    "usphone": "pərˈfɔːrmətɪv",
+    "ukphone": "pəˈfɔːmətɪv"
+  },
+  {
+    "name": "constative",
+    "trans": [
+      "n. 表述句；叙述句（陈述，可判断真假）"
+    ],
+    "usphone": "ˈkɑːnstətɪv",
+    "ukphone": "ˈkɒnstətɪv"
+  },
+  {
+    "name": "felicity condition",
+    "trans": [
+      "合适条件；适切条件（言语行为成立的条件）"
+    ],
+    "usphone": "fəˈlɪsəti kənˈdɪʃn",
+    "ukphone": "fəˈlɪsəti kənˈdɪʃn"
+  },
+  {
+    "name": "illocutionary force",
+    "trans": [
+      "言外之力；语力"
+    ],
+    "usphone": "ˌɪləˈkjuːʃəneri ˈfɔːrs",
+    "ukphone": "ˌɪləˈkjuːʃənəri ˈfɔːs"
+  },
+  {
+    "name": "representative",
+    "trans": [
+      "n. 阐述类；断言类（言语行为）"
+    ],
+    "usphone": "ˌreprɪˈzentətɪv",
+    "ukphone": "ˌreprɪˈzentətɪv"
+  },
+  {
+    "name": "directive",
+    "trans": [
+      "n. 指令类（让对方做事的言语行为）"
+    ],
+    "usphone": "dəˈrektɪv",
+    "ukphone": "dəˈrektɪv"
+  },
+  {
+    "name": "commissive",
+    "trans": [
+      "n. 承诺类（答应将来做某事）"
+    ],
+    "usphone": "kəˈmɪsɪv",
+    "ukphone": "kəˈmɪsɪv"
+  },
+  {
+    "name": "expressive",
+    "trans": [
+      "n. 表达类（表达感情，如道谢、道歉）"
+    ],
+    "usphone": "ɪkˈspresɪv",
+    "ukphone": "ɪkˈspresɪv"
+  },
+  {
+    "name": "declaration",
+    "trans": [
+      "n. 宣告类（说出来就改变现状）"
+    ],
+    "usphone": "ˌdekləˈreɪʃn",
+    "ukphone": "ˌdekləˈreɪʃn"
+  },
+  {
+    "name": "generalized conversational implicature",
+    "trans": [
+      "一般会话含义（不靠特殊语境就能推出）"
+    ],
+    "usphone": "ˈdʒenrəlaɪzd ˌkɑːnvərˈseɪʃənl ˈɪmplɪkətʃər",
+    "ukphone": "ˈdʒenrəlaɪzd ˌkɒnvəˈseɪʃənl ɪmˈplɪkətʃə"
+  },
+  {
+    "name": "cancellability",
+    "trans": [
+      "n. 可取消性（含义可被后话否定）"
+    ],
+    "usphone": "ˌkænsələˈbɪləti",
+    "ukphone": "ˌkænsələˈbɪləti"
+  },
+  {
+    "name": "flout a maxim",
+    "trans": [
+      "故意违反准则（好让对方听出言外之意）"
+    ],
+    "usphone": "ˈflaʊt ə ˈmæksɪm",
+    "ukphone": "ˈflaʊt ə ˈmæksɪm"
+  },
+  {
+    "name": "relevance theory",
+    "trans": [
+      "关联理论"
+    ],
+    "usphone": "ˈreləvəns ˈθiːəri",
+    "ukphone": "ˈreləvəns ˈθɪəri"
+  },
+  {
+    "name": "ostensive-inferential communication",
+    "trans": [
+      "明示推理交际"
+    ],
+    "usphone": "ɑːˌstensɪvˌɪnfəˈrenʃl kəˌmjuːnɪˈkeɪʃn",
+    "ukphone": "ɒˌstensɪvˌɪnfəˈrenʃl kəˌmjuːnɪˈkeɪʃn"
+  },
+  {
+    "name": "face theory",
+    "trans": [
+      "面子理论"
+    ],
+    "usphone": "ˈfeɪs ˈθiːəri",
+    "ukphone": "ˈfeɪs ˈθɪəri"
+  },
+  {
+    "name": "positive face",
+    "trans": [
+      "积极面子（希望被喜欢、被认可）"
+    ],
+    "usphone": "ˈpɑːzətɪv ˈfeɪs",
+    "ukphone": "ˈpɒzətɪv ˈfeɪs"
+  },
+  {
+    "name": "negative face",
+    "trans": [
+      "消极面子（希望不受打扰和强迫）"
+    ],
+    "usphone": "ˈneɡətɪv ˈfeɪs",
+    "ukphone": "ˈneɡətɪv ˈfeɪs"
+  },
+  {
+    "name": "face-threatening act",
+    "trans": [
+      "威胁面子的行为"
+    ],
+    "usphone": "ˈfeɪsˌθretnɪŋ ˈækt",
+    "ukphone": "ˈfeɪsˌθretnɪŋ ˈækt"
+  },
+  {
+    "name": "tact maxim",
+    "trans": [
+      "得体准则（尽量少让对方吃亏）"
+    ],
+    "usphone": "ˈtækt ˈmæksɪm",
+    "ukphone": "ˈtækt ˈmæksɪm"
+  },
+  {
+    "name": "presupposition trigger",
+    "trans": [
+      "预设触发语"
+    ],
+    "usphone": "ˌpriːsʌpəˈzɪʃn ˈtrɪɡər",
+    "ukphone": "ˌpriːsʌpəˈzɪʃn ˈtrɪɡə"
+  },
+  {
+    "name": "utterance",
+    "trans": [
+      "n. 话语（实际说出的一段话）"
+    ],
+    "usphone": "ˈʌtərəns",
+    "ukphone": "ˈʌtərəns"
+  },
+  {
+    "name": "conversation analysis",
+    "trans": [
+      "会话分析"
+    ],
+    "usphone": "ˌkɑːnvərˈseɪʃn əˈnæləsɪs",
+    "ukphone": "ˌkɒnvəˈseɪʃn əˈnæləsɪs"
+  },
+  {
+    "name": "adjacency pair",
+    "trans": [
+      "相邻对；毗邻对（如问和答）"
+    ],
+    "usphone": "əˈdʒeɪsnsi ˈper",
+    "ukphone": "əˈdʒeɪsnsi ˈpeə"
+  },
+  {
+    "name": "turn",
+    "trans": [
+      "n. 话轮"
+    ],
+    "usphone": "tɜːrn",
+    "ukphone": "tɜːn"
+  },
+  {
+    "name": "repair",
+    "trans": [
+      "n. 会话修正"
+    ],
+    "usphone": "rɪˈper",
+    "ukphone": "rɪˈpeə"
+  },
+  {
+    "name": "hedge",
+    "trans": [
+      "n. 模糊限制语（使语气不那么绝对）"
+    ],
+    "usphone": "hedʒ",
+    "ukphone": "hedʒ"
+  },
+  {
+    "name": "anaphora",
+    "trans": [
+      "n. 回指（指代前面说过的）"
+    ],
+    "usphone": "əˈnæfərə",
+    "ukphone": "əˈnæfərə"
+  },
+  {
+    "name": "cataphora",
+    "trans": [
+      "n. 下指；后指（指代后面才说出的）"
+    ],
+    "usphone": "kəˈtæfərə",
+    "ukphone": "kəˈtæfərə"
+  },
+  {
+    "name": "substitution",
+    "trans": [
+      "n. 替代（用别的词代替前文）"
+    ],
+    "usphone": "ˌsʌbstɪˈtuːʃn",
+    "ukphone": "ˌsʌbstɪˈtjuːʃn"
+  },
+  {
+    "name": "lexical cohesion",
+    "trans": [
+      "词汇衔接（靠重复、同义等联系）"
+    ],
+    "usphone": "ˈleksɪkl koʊˈhiːʒn",
+    "ukphone": "ˈleksɪkl kəʊˈhiːʒn"
+  },
+  {
+    "name": "theme",
+    "trans": [
+      "n. 主位（小句的出发点）"
+    ],
+    "usphone": "θiːm",
+    "ukphone": "θiːm"
+  },
+  {
+    "name": "rheme",
+    "trans": [
+      "n. 述位（主位之后的部分）"
+    ],
+    "usphone": "riːm",
+    "ukphone": "riːm"
+  },
+  {
+    "name": "given information",
+    "trans": [
+      "已知信息"
+    ],
+    "usphone": "ˈɡɪvn ˌɪnfərˈmeɪʃn",
+    "ukphone": "ˈɡɪvn ˌɪnfəˈmeɪʃn"
+  },
+  {
+    "name": "new information",
+    "trans": [
+      "新信息"
+    ],
+    "usphone": "ˈnuː ˌɪnfərˈmeɪʃn",
+    "ukphone": "ˈnjuː ˌɪnfəˈmeɪʃn"
+  },
+  {
+    "name": "critical discourse analysis",
+    "trans": [
+      "批评话语分析"
+    ],
+    "usphone": "ˈkrɪtɪkl ˈdɪskɔːrs əˈnæləsɪs",
+    "ukphone": "ˈkrɪtɪkl ˈdɪskɔːs əˈnæləsɪs"
+  },
+  {
+    "name": "sociolinguistics",
+    "trans": [
+      "n. 社会语言学"
+    ],
+    "usphone": "ˌsoʊsioʊlɪŋˈɡwɪstɪks",
+    "ukphone": "ˌsəʊsiəʊlɪŋˈɡwɪstɪks"
+  },
+  {
+    "name": "speech community",
+    "trans": [
+      "言语社区；言语共同体"
+    ],
+    "usphone": "ˈspiːtʃ kəˈmjuːnəti",
+    "ukphone": "ˈspiːtʃ kəˈmjuːnəti"
+  },
+  {
+    "name": "idiolect",
+    "trans": [
+      "n. 个人语；个人方言"
+    ],
+    "usphone": "ˈɪdiəlekt",
+    "ukphone": "ˈɪdiəlekt"
+  },
+  {
+    "name": "sociolect",
+    "trans": [
+      "n. 社会方言（某一阶层或群体的语言）"
+    ],
+    "usphone": "ˈsoʊsioʊlekt",
+    "ukphone": "ˈsəʊsiəʊlekt"
+  },
+  {
+    "name": "vernacular",
+    "trans": [
+      "n. 本地话；土语；白话"
+    ],
+    "usphone": "vərˈnækjələr",
+    "ukphone": "vəˈnækjələ"
+  },
+  {
+    "name": "standard language",
+    "trans": [
+      "标准语"
+    ],
+    "usphone": "ˈstændərd ˈlæŋɡwɪdʒ",
+    "ukphone": "ˈstændəd ˈlæŋɡwɪdʒ"
+  },
+  {
+    "name": "lingua franca",
+    "trans": [
+      "通用语（母语不同的人之间共用）"
+    ],
+    "usphone": "ˈlɪŋɡwə ˈfræŋkə",
+    "ukphone": "ˈlɪŋɡwə ˈfræŋkə"
+  },
+  {
+    "name": "pidgin",
+    "trans": [
+      "n. 皮钦语；洋泾浜语（贸易中产生的简化混合语）"
+    ],
+    "usphone": "ˈpɪdʒɪn",
+    "ukphone": "ˈpɪdʒɪn"
+  },
+  {
+    "name": "creole",
+    "trans": [
+      "n. 克里奥尔语；混合语（皮钦语变成了母语）"
+    ],
+    "usphone": "ˈkriːoʊl",
+    "ukphone": "ˈkriːəʊl"
+  },
+  {
+    "name": "bilingualism",
+    "trans": [
+      "n. 双语现象；双语能力"
+    ],
+    "usphone": "baɪˈlɪŋɡwəlɪzəm",
+    "ukphone": "ˌbaɪˈlɪŋɡwəlɪzəm"
+  },
+  {
+    "name": "diglossia",
+    "trans": [
+      "n. 双言现象；双言制（两种变体各有分工）"
+    ],
+    "usphone": "daɪˈɡlɑːsiə",
+    "ukphone": "daɪˈɡlɒsiə"
+  },
+  {
+    "name": "code-switching",
+    "trans": [
+      "n. 语码转换（交替使用两种语言）"
+    ],
+    "usphone": "ˈkoʊdˌswɪtʃɪŋ",
+    "ukphone": "ˈkəʊdˌswɪtʃɪŋ"
+  },
+  {
+    "name": "taboo",
+    "trans": [
+      "n. 禁忌语；禁忌"
+    ],
+    "usphone": "təˈbuː",
+    "ukphone": "təˈbuː"
+  },
+  {
+    "name": "overt prestige",
+    "trans": [
+      "显性声望（标准语带来的声望）"
+    ],
+    "usphone": "oʊˈvɜːrt preˈstiːʒ",
+    "ukphone": "əʊˈvɜːt preˈstiːʒ"
+  },
+  {
+    "name": "covert prestige",
+    "trans": [
+      "隐性声望（非标准语在群体内的声望）"
+    ],
+    "usphone": "ˈkʌvərt preˈstiːʒ",
+    "ukphone": "ˈkʌvət preˈstiːʒ"
+  },
+  {
+    "name": "field of discourse",
+    "trans": [
+      "语场（谈的是什么）"
+    ],
+    "usphone": "ˈfiːld əv ˈdɪskɔːrs",
+    "ukphone": "ˈfiːld əv ˈdɪskɔːs"
+  },
+  {
+    "name": "tenor of discourse",
+    "trans": [
+      "语旨（谈话双方的关系）"
+    ],
+    "usphone": "ˈtenər əv ˈdɪskɔːrs",
+    "ukphone": "ˈtenə əv ˈdɪskɔːs"
+  },
+  {
+    "name": "mode of discourse",
+    "trans": [
+      "语式（口头还是书面）"
+    ],
+    "usphone": "ˈmoʊd əv ˈdɪskɔːrs",
+    "ukphone": "ˈməʊd əv ˈdɪskɔːs"
+  },
+  {
+    "name": "language planning",
+    "trans": [
+      "语言规划"
+    ],
+    "usphone": "ˈlæŋɡwɪdʒ ˈplænɪŋ",
+    "ukphone": "ˈlæŋɡwɪdʒ ˈplænɪŋ"
+  },
+  {
+    "name": "Sapir-Whorf hypothesis",
+    "trans": [
+      "萨丕尔－沃尔夫假说（语言影响思维）"
+    ],
+    "usphone": "səˌpɪrˈwɔːrf haɪˈpɑːθəsɪs",
+    "ukphone": "səˌpɪəˈwɔːf haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "linguistic determinism",
+    "trans": [
+      "语言决定论（语言决定思维，强式假说）"
+    ],
+    "usphone": "lɪŋˈɡwɪstɪk dɪˈtɜːrmɪnɪzəm",
+    "ukphone": "lɪŋˈɡwɪstɪk dɪˈtɜːmɪnɪzəm"
+  },
+  {
+    "name": "linguistic relativity",
+    "trans": [
+      "语言相对论（语言不同，看世界也不同）"
+    ],
+    "usphone": "lɪŋˈɡwɪstɪk ˌreləˈtɪvəti",
+    "ukphone": "lɪŋˈɡwɪstɪk ˌreləˈtɪvəti"
+  },
+  {
+    "name": "psycholinguistics",
+    "trans": [
+      "n. 心理语言学"
+    ],
+    "usphone": "ˌsaɪkoʊlɪŋˈɡwɪstɪks",
+    "ukphone": "ˌsaɪkəʊlɪŋˈɡwɪstɪks"
+  },
+  {
+    "name": "neurolinguistics",
+    "trans": [
+      "n. 神经语言学"
+    ],
+    "usphone": "ˌnʊroʊlɪŋˈɡwɪstɪks",
+    "ukphone": "ˌnjʊərəʊlɪŋˈɡwɪstɪks"
+  },
+  {
+    "name": "lateralization",
+    "trans": [
+      "n. 侧化；偏侧化（左右脑分工）"
+    ],
+    "usphone": "ˌlætərələˈzeɪʃn",
+    "ukphone": "ˌlætərəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "Broca's area",
+    "trans": [
+      "布罗卡区（主管言语产出的脑区）"
+    ],
+    "usphone": "ˈbroʊkəz ˈeriə",
+    "ukphone": "ˈbrəʊkəz ˈeəriə"
+  },
+  {
+    "name": "Wernicke's area",
+    "trans": [
+      "韦尼克区（主管言语理解的脑区）"
+    ],
+    "usphone": "ˈvɜːrnɪkəz ˈeriə",
+    "ukphone": "ˈvɜːnɪkəz ˈeəriə"
+  },
+  {
+    "name": "aphasia",
+    "trans": [
+      "n. 失语症"
+    ],
+    "usphone": "əˈfeɪʒə",
+    "ukphone": "əˈfeɪziə"
+  },
+  {
+    "name": "dichotic listening",
+    "trans": [
+      "双耳分听（两耳同时听不同的声音）"
+    ],
+    "usphone": "daɪˈkɑːtɪk ˈlɪsnɪŋ",
+    "ukphone": "daɪˈkɒtɪk ˈlɪsnɪŋ"
+  },
+  {
+    "name": "mental lexicon",
+    "trans": [
+      "心理词汇；心理词库"
+    ],
+    "usphone": "ˈmentl ˈleksɪkən",
+    "ukphone": "ˈmentl ˈleksɪkən"
+  },
+  {
+    "name": "priming effect",
+    "trans": [
+      "启动效应（前一个词加快后一个词的识别）"
+    ],
+    "usphone": "ˈpraɪmɪŋ ɪˈfekt",
+    "ukphone": "ˈpraɪmɪŋ ɪˈfekt"
+  },
+  {
+    "name": "lexical decision task",
+    "trans": [
+      "词汇判断任务（判断是不是真词）"
+    ],
+    "usphone": "ˈleksɪkl dɪˈsɪʒn ˈtæsk",
+    "ukphone": "ˈleksɪkl dɪˈsɪʒn ˈtɑːsk"
+  },
+  {
+    "name": "cohort model",
+    "trans": [
+      "集群模型；交股模型（听词头逐步排除候选词）"
+    ],
+    "usphone": "ˈkoʊhɔːrt ˈmɑːdl",
+    "ukphone": "ˈkəʊhɔːt ˈmɒdl"
+  },
+  {
+    "name": "parsing",
+    "trans": [
+      "n. 句法分析；句子解析"
+    ],
+    "usphone": "ˈpɑːrsɪŋ",
+    "ukphone": "ˈpɑːzɪŋ"
+  },
+  {
+    "name": "garden path sentence",
+    "trans": [
+      "花园路径句（读到中途才发现理解错了）"
+    ],
+    "usphone": "ˈɡɑːrdn ˈpæθ ˈsentəns",
+    "ukphone": "ˈɡɑːdn ˈpɑːθ ˈsentəns"
+  },
+  {
+    "name": "tip-of-the-tongue phenomenon",
+    "trans": [
+      "舌尖现象（话到嘴边想不起来）"
+    ],
+    "usphone": "ˌtɪpəvðəˈtʌŋ fəˈnɑːmɪnən",
+    "ukphone": "ˌtɪpəvðəˈtʌŋ fəˈnɒmɪnən"
+  },
+  {
+    "name": "spoonerism",
+    "trans": [
+      "n. 首音误置（两个词的开头音对调）"
+    ],
+    "usphone": "ˈspuːnərɪzəm",
+    "ukphone": "ˈspuːnərɪzəm"
+  },
+  {
+    "name": "cognitive linguistics",
+    "trans": [
+      "认知语言学"
+    ],
+    "usphone": "ˈkɑːɡnətɪv lɪŋˈɡwɪstɪks",
+    "ukphone": "ˈkɒɡnətɪv lɪŋˈɡwɪstɪks"
+  },
+  {
+    "name": "embodiment",
+    "trans": [
+      "n. 体验性；具身性（认知来自身体经验）"
+    ],
+    "usphone": "ɪmˈbɑːdimənt",
+    "ukphone": "ɪmˈbɒdimənt"
+  },
+  {
+    "name": "categorization",
+    "trans": [
+      "n. 范畴化（把事物归类）"
+    ],
+    "usphone": "ˌkætəɡərəˈzeɪʃn",
+    "ukphone": "ˌkætəɡəraɪˈzeɪʃn"
+  },
+  {
+    "name": "prototype theory",
+    "trans": [
+      "原型理论（范畴有典型成员和边缘成员）"
+    ],
+    "usphone": "ˈproʊtətaɪp ˈθiːəri",
+    "ukphone": "ˈprəʊtətaɪp ˈθɪəri"
+  },
+  {
+    "name": "basic-level category",
+    "trans": [
+      "基本层次范畴（最常用的一层，如“狗”）"
+    ],
+    "usphone": "ˌbeɪsɪkˈlevl ˈkætəɡɔːri",
+    "ukphone": "ˌbeɪsɪkˈlevl ˈkætəɡəri"
+  },
+  {
+    "name": "conceptual metaphor",
+    "trans": [
+      "概念隐喻（用一种概念理解另一种）"
+    ],
+    "usphone": "kənˈseptʃuəl ˈmetəfər",
+    "ukphone": "kənˈseptʃuəl ˈmetəfə"
+  },
+  {
+    "name": "source domain",
+    "trans": [
+      "始源域；源域（借来作比的具体领域）"
+    ],
+    "usphone": "ˈsɔːrs doʊˈmeɪn",
+    "ukphone": "ˈsɔːs dəˈmeɪn"
+  },
+  {
+    "name": "target domain",
+    "trans": [
+      "目标域；靶域（要理解的抽象领域）"
+    ],
+    "usphone": "ˈtɑːrɡɪt doʊˈmeɪn",
+    "ukphone": "ˈtɑːɡɪt dəˈmeɪn"
+  },
+  {
+    "name": "mapping",
+    "trans": [
+      "n. 映射（两个领域之间的对应）"
+    ],
+    "usphone": "ˈmæpɪŋ",
+    "ukphone": "ˈmæpɪŋ"
+  },
+  {
+    "name": "structural metaphor",
+    "trans": [
+      "结构隐喻（用一个概念的结构理解另一个）"
+    ],
+    "usphone": "ˈstrʌktʃərəl ˈmetəfər",
+    "ukphone": "ˈstrʌktʃərəl ˈmetəfə"
+  },
+  {
+    "name": "orientational metaphor",
+    "trans": [
+      "方位隐喻（用上下、内外等方位理解）"
+    ],
+    "usphone": "ˌɔːriənˈteɪʃənl ˈmetəfər",
+    "ukphone": "ˌɔːriənˈteɪʃənl ˈmetəfə"
+  },
+  {
+    "name": "ontological metaphor",
+    "trans": [
+      "本体隐喻（把抽象事物当成实体）"
+    ],
+    "usphone": "ˌɑːntəˈlɑːdʒɪkl ˈmetəfər",
+    "ukphone": "ˌɒntəˈlɒdʒɪkl ˈmetəfə"
+  },
+  {
+    "name": "image schema",
+    "trans": [
+      "意象图式（如容器、路径等基本图形）"
+    ],
+    "usphone": "ˈɪmɪdʒ ˈskiːmə",
+    "ukphone": "ˈɪmɪdʒ ˈskiːmə"
+  },
+  {
+    "name": "construal",
+    "trans": [
+      "n. 识解（从什么角度看同一情景）"
+    ],
+    "usphone": "kənˈstruːəl",
+    "ukphone": "kənˈstruːəl"
+  },
+  {
+    "name": "figure and ground",
+    "trans": [
+      "图形与背景（突出的部分和衬托的部分）"
+    ],
+    "usphone": "ˈfɪɡjər ən ˈɡraʊnd",
+    "ukphone": "ˈfɪɡə ən ˈɡraʊnd"
+  },
+  {
+    "name": "conceptual blending",
+    "trans": [
+      "概念整合；概念合成"
+    ],
+    "usphone": "kənˈseptʃuəl ˈblendɪŋ",
+    "ukphone": "kənˈseptʃuəl ˈblendɪŋ"
+  },
+  {
+    "name": "first language acquisition",
+    "trans": [
+      "第一语言习得；母语习得"
+    ],
+    "usphone": "ˈfɜːrst ˈlæŋɡwɪdʒ ˌækwɪˈzɪʃn",
+    "ukphone": "ˈfɜːst ˈlæŋɡwɪdʒ ˌækwɪˈzɪʃn"
+  },
+  {
+    "name": "child-directed speech",
+    "trans": [
+      "儿向语；对儿童说的话"
+    ],
+    "usphone": "ˈtʃaɪlddəˌrektɪd ˈspiːtʃ",
+    "ukphone": "ˈtʃaɪlddəˌrektɪd ˈspiːtʃ"
+  },
+  {
+    "name": "babbling",
+    "trans": [
+      "n. 咿呀语（婴儿发出重复音节的阶段）"
+    ],
+    "usphone": "ˈbæblɪŋ",
+    "ukphone": "ˈbæblɪŋ"
+  },
+  {
+    "name": "holophrastic stage",
+    "trans": [
+      "独词句阶段（一个词当一句话用）"
+    ],
+    "usphone": "ˌhɑːləˈfræstɪk ˈsteɪdʒ",
+    "ukphone": "ˌhɒləˈfræstɪk ˈsteɪdʒ"
+  },
+  {
+    "name": "two-word stage",
+    "trans": [
+      "双词句阶段"
+    ],
+    "usphone": "ˈtuːwɜːrd ˈsteɪdʒ",
+    "ukphone": "ˈtuːwɜːd ˈsteɪdʒ"
+  },
+  {
+    "name": "telegraphic speech",
+    "trans": [
+      "电报式言语（只有实词，没有虚词）"
+    ],
+    "usphone": "ˌtelɪˈɡræfɪk ˈspiːtʃ",
+    "ukphone": "ˌtelɪˈɡræfɪk ˈspiːtʃ"
+  },
+  {
+    "name": "overextension",
+    "trans": [
+      "n. 过度扩展（用一个词指太多事物）"
+    ],
+    "usphone": "ˌoʊvərɪkˈstenʃn",
+    "ukphone": "ˌəʊvərɪkˈstenʃn"
+  },
+  {
+    "name": "underextension",
+    "trans": [
+      "n. 扩展不足（用词范围过窄）"
+    ],
+    "usphone": "ˌʌndərɪkˈstenʃn",
+    "ukphone": "ˌʌndərɪkˈstenʃn"
+  },
+  {
+    "name": "contrastive analysis",
+    "trans": [
+      "对比分析（比较两种语言来预测难点）"
+    ],
+    "usphone": "kənˈtræstɪv əˈnæləsɪs",
+    "ukphone": "kənˈtrɑːstɪv əˈnæləsɪs"
+  },
+  {
+    "name": "acquisition-learning hypothesis",
+    "trans": [
+      "习得－学得假说（无意识习得与有意识学习不同）"
+    ],
+    "usphone": "ˌækwɪˈzɪʃnˈlɜːrnɪŋ haɪˈpɑːθəsɪs",
+    "ukphone": "ˌækwɪˈzɪʃnˈlɜːnɪŋ haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "natural order hypothesis",
+    "trans": [
+      "自然顺序假说（语法按固定顺序习得）"
+    ],
+    "usphone": "ˈnætʃrəl ˈɔːrdər haɪˈpɑːθəsɪs",
+    "ukphone": "ˈnætʃrəl ˈɔːdə haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "comprehensible output",
+    "trans": [
+      "可理解性输出"
+    ],
+    "usphone": "ˌkɑːmprɪˈhensəbl ˈaʊtpʊt",
+    "ukphone": "ˌkɒmprɪˈhensəbl ˈaʊtpʊt"
+  },
+  {
+    "name": "intake",
+    "trans": [
+      "n. 吸收（真正学进去的输入）"
+    ],
+    "usphone": "ˈɪnteɪk",
+    "ukphone": "ˈɪnteɪk"
+  },
+  {
+    "name": "avoidance",
+    "trans": [
+      "n. 回避（因为难就不用）"
+    ],
+    "usphone": "əˈvɔɪdəns",
+    "ukphone": "əˈvɔɪdəns"
+  },
+  {
+    "name": "language transfer",
+    "trans": [
+      "语言迁移（母语对学外语的影响）"
+    ],
+    "usphone": "ˈlæŋɡwɪdʒ ˈtrænsfɜːr",
+    "ukphone": "ˈlæŋɡwɪdʒ ˈtrænsfɜː"
+  },
+  {
+    "name": "structuralism",
+    "trans": [
+      "n. 结构主义（意义来自系统内部的关系）"
+    ],
+    "usphone": "ˈstrʌktʃərəlɪzəm",
+    "ukphone": "ˈstrʌktʃərəlɪzəm"
+  },
+  {
+    "name": "formalism",
+    "trans": [
+      "n. 形式主义（重形式结构，轻使用环境）"
+    ],
+    "usphone": "ˈfɔːrməlɪzəm",
+    "ukphone": "ˈfɔːməlɪzəm"
+  },
+  {
+    "name": "functionalism",
+    "trans": [
+      "n. 功能主义（从交际功能解释语言）"
+    ],
+    "usphone": "ˈfʌŋkʃənəlɪzəm",
+    "ukphone": "ˈfʌŋkʃənəlɪzəm"
+  },
+  {
+    "name": "Prague School",
+    "trans": [
+      "布拉格学派（以音位研究和功能观著称）"
+    ],
+    "usphone": "ˈprɑːɡ ˈskuːl",
+    "ukphone": "ˈprɑːɡ ˈskuːl"
+  },
+  {
+    "name": "functional sentence perspective",
+    "trans": [
+      "功能句子观（从信息分布看句子）"
+    ],
+    "usphone": "ˈfʌŋkʃənl ˈsentəns pərˈspektɪv",
+    "ukphone": "ˈfʌŋkʃənl ˈsentəns pəˈspektɪv"
+  },
+  {
+    "name": "communicative dynamism",
+    "trans": [
+      "交际动力（成分推动交际的程度）"
+    ],
+    "usphone": "kəˈmjuːnɪkeɪtɪv ˈdaɪnəmɪzəm",
+    "ukphone": "kəˈmjuːnɪkətɪv ˈdaɪnəmɪzəm"
+  },
+  {
+    "name": "London School",
+    "trans": [
+      "伦敦学派（重视语境和语言系统）"
+    ],
+    "usphone": "ˈlʌndən ˈskuːl",
+    "ukphone": "ˈlʌndən ˈskuːl"
+  },
+  {
+    "name": "context of situation",
+    "trans": [
+      "情景语境（说话时的具体场合）"
+    ],
+    "usphone": "ˈkɑːntekst əv ˌsɪtʃuˈeɪʃn",
+    "ukphone": "ˈkɒntekst əv ˌsɪtʃuˈeɪʃn"
+  },
+  {
+    "name": "systemic functional grammar",
+    "trans": [
+      "系统功能语法"
+    ],
+    "usphone": "sɪˈstemɪk ˈfʌŋkʃənl ˈɡræmər",
+    "ukphone": "sɪˈstiːmɪk ˈfʌŋkʃənl ˈɡræmə"
+  },
+  {
+    "name": "transitivity",
+    "trans": [
+      "n. 及物性（用过程和参与者表现经验）"
+    ],
+    "usphone": "ˌtrænzəˈtɪvəti",
+    "ukphone": "ˌtrænzəˈtɪvəti"
+  },
+  {
+    "name": "material process",
+    "trans": [
+      "物质过程（做某件事）"
+    ],
+    "usphone": "məˈtɪriəl ˈprɑːses",
+    "ukphone": "məˈtɪəriəl ˈprəʊses"
+  },
+  {
+    "name": "mental process",
+    "trans": [
+      "心理过程（感觉、喜欢、思考）"
+    ],
+    "usphone": "ˈmentl ˈprɑːses",
+    "ukphone": "ˈmentl ˈprəʊses"
+  },
+  {
+    "name": "relational process",
+    "trans": [
+      "关系过程（是什么、有什么特点）"
+    ],
+    "usphone": "rɪˈleɪʃənl ˈprɑːses",
+    "ukphone": "rɪˈleɪʃənl ˈprəʊses"
+  },
+  {
+    "name": "American structuralism",
+    "trans": [
+      "美国结构主义（又称描写语言学派）"
+    ],
+    "usphone": "əˈmerɪkən ˈstrʌktʃərəlɪzəm",
+    "ukphone": "əˈmerɪkən ˈstrʌktʃərəlɪzəm"
+  },
+  {
+    "name": "transformational-generative grammar",
+    "trans": [
+      "转换生成语法"
+    ],
+    "usphone": "ˌtrænsfərˌmeɪʃənlˈdʒenərətɪv ˈɡræmər",
+    "ukphone": "ˌtrænsfəˌmeɪʃənlˈdʒenərətɪv ˈɡræmə"
+  },
+  {
+    "name": "case grammar",
+    "trans": [
+      "格语法（分析名词和动词的语义关系）"
+    ],
+    "usphone": "ˈkeɪs ˈɡræmər",
+    "ukphone": "ˈkeɪs ˈɡræmə"
+  },
+  {
+    "name": "metre",
+    "trans": [
+      "n. 格律；韵律（轻重音节的规则排列）"
+    ],
+    "usphone": "ˈmiːtər",
+    "ukphone": "ˈmiːtə"
+  },
+  {
+    "name": "foot",
+    "trans": [
+      "n. 音步（格律的最小单位）"
+    ],
+    "usphone": "fʊt",
+    "ukphone": "fʊt"
+  },
+  {
+    "name": "iamb",
+    "trans": [
+      "n. 抑扬格（一轻一重）"
+    ],
+    "usphone": "ˈaɪæm",
+    "ukphone": "ˈaɪæm"
+  },
+  {
+    "name": "trochee",
+    "trans": [
+      "n. 扬抑格（一重一轻）"
+    ],
+    "usphone": "ˈtroʊkiː",
+    "ukphone": "ˈtrəʊkiː"
+  },
+  {
+    "name": "anapaest",
+    "trans": [
+      "n. 抑抑扬格（两轻一重）"
+    ],
+    "usphone": "ˈænəpest",
+    "ukphone": "ˈænəpiːst"
+  },
+  {
+    "name": "dactyl",
+    "trans": [
+      "n. 扬抑抑格（一重两轻）"
+    ],
+    "usphone": "ˈdæktɪl",
+    "ukphone": "ˈdæktɪl"
+  },
+  {
+    "name": "iambic pentameter",
+    "trans": [
+      "五步抑扬格；抑扬格五音步"
+    ],
+    "usphone": "aɪˈæmbɪk penˈtæmɪtər",
+    "ukphone": "aɪˈæmbɪk penˈtæmɪtə"
+  },
+  {
+    "name": "scansion",
+    "trans": [
+      "n. 韵律分析；标出格律"
+    ],
+    "usphone": "ˈskænʃən",
+    "ukphone": "ˈskænʃən"
+  },
+  {
+    "name": "caesura",
+    "trans": [
+      "n. 行间停顿"
+    ],
+    "usphone": "sɪˈzʊrə",
+    "ukphone": "sɪˈzjʊərə"
+  },
+  {
+    "name": "enjambment",
+    "trans": [
+      "n. 跨行连续（句子越过行尾）"
+    ],
+    "usphone": "ɪnˈdʒæmmənt",
+    "ukphone": "ɪnˈdʒæmmənt"
+  },
+  {
+    "name": "end-stopped line",
+    "trans": [
+      "行末停顿的诗行"
+    ],
+    "usphone": "ˈendstɑːpt ˈlaɪn",
+    "ukphone": "ˈendstɒpt ˈlaɪn"
+  },
+  {
+    "name": "rhyme scheme",
+    "trans": [
+      "韵式；押韵格式"
+    ],
+    "usphone": "ˈraɪm ˈskiːm",
+    "ukphone": "ˈraɪm ˈskiːm"
+  },
+  {
+    "name": "end rhyme",
+    "trans": [
+      "尾韵；行尾韵"
+    ],
+    "usphone": "ˈend ˈraɪm",
+    "ukphone": "ˈend ˈraɪm"
+  },
+  {
+    "name": "internal rhyme",
+    "trans": [
+      "行内韵；中间韵"
+    ],
+    "usphone": "ɪnˈtɜːrnl ˈraɪm",
+    "ukphone": "ɪnˈtɜːnl ˈraɪm"
+  },
+  {
+    "name": "assonance",
+    "trans": [
+      "n. 元音韵；腹韵；半谐韵"
+    ],
+    "usphone": "ˈæsənəns",
+    "ukphone": "ˈæsənəns"
+  },
+  {
+    "name": "consonance",
+    "trans": [
+      "n. 辅音韵；和音（重复词尾辅音）"
+    ],
+    "usphone": "ˈkɑːnsənəns",
+    "ukphone": "ˈkɒnsənəns"
+  },
+  {
+    "name": "stanza",
+    "trans": [
+      "n. 诗节"
+    ],
+    "usphone": "ˈstænzə",
+    "ukphone": "ˈstænzə"
+  },
+  {
+    "name": "couplet",
+    "trans": [
+      "n. 对句；双行体"
+    ],
+    "usphone": "ˈkʌplət",
+    "ukphone": "ˈkʌplət"
+  },
+  {
+    "name": "heroic couplet",
+    "trans": [
+      "英雄双韵体；英雄对偶句"
+    ],
+    "usphone": "həˈroʊɪk ˈkʌplət",
+    "ukphone": "həˈrəʊɪk ˈkʌplət"
+  },
+  {
+    "name": "quatrain",
+    "trans": [
+      "n. 四行诗节"
+    ],
+    "usphone": "ˈkwɑːtreɪn",
+    "ukphone": "ˈkwɒtreɪn"
+  },
+  {
+    "name": "sonnet",
+    "trans": [
+      "n. 十四行诗；商籁体"
+    ],
+    "usphone": "ˈsɑːnɪt",
+    "ukphone": "ˈsɒnɪt"
+  },
+  {
+    "name": "Italian sonnet",
+    "trans": [
+      "意大利体十四行诗（前八后六）"
+    ],
+    "usphone": "ɪˈtæliən ˈsɑːnɪt",
+    "ukphone": "ɪˈtæliən ˈsɒnɪt"
+  },
+  {
+    "name": "Shakespearean sonnet",
+    "trans": [
+      "莎士比亚体十四行诗（三个四行加一个对句）"
+    ],
+    "usphone": "ʃeɪkˈspɪriən ˈsɑːnɪt",
+    "ukphone": "ʃeɪkˈspɪəriən ˈsɒnɪt"
+  },
+  {
+    "name": "octave",
+    "trans": [
+      "n. 八行诗节；前八行"
+    ],
+    "usphone": "ˈɑːktɪv",
+    "ukphone": "ˈɒktɪv"
+  },
+  {
+    "name": "sestet",
+    "trans": [
+      "n. 六行诗节；后六行"
+    ],
+    "usphone": "sesˈtet",
+    "ukphone": "sesˈtet"
+  },
+  {
+    "name": "blank verse",
+    "trans": [
+      "无韵体；素体诗（有格律但不押韵）"
+    ],
+    "usphone": "ˈblæŋk ˈvɜːrs",
+    "ukphone": "ˈblæŋk ˈvɜːs"
+  },
+  {
+    "name": "free verse",
+    "trans": [
+      "自由诗；自由体（无固定格律和韵脚）"
+    ],
+    "usphone": "ˈfriː ˈvɜːrs",
+    "ukphone": "ˈfriː ˈvɜːs"
+  },
+  {
+    "name": "Spenserian stanza",
+    "trans": [
+      "斯宾塞诗节（九行，末行加长）"
+    ],
+    "usphone": "spenˈsɪriən ˈstænzə",
+    "ukphone": "spenˈsɪəriən ˈstænzə"
+  },
+  {
+    "name": "ballad",
+    "trans": [
+      "n. 民谣；歌谣"
+    ],
+    "usphone": "ˈbæləd",
+    "ukphone": "ˈbæləd"
+  },
+  {
+    "name": "epic",
+    "trans": [
+      "n. 史诗（讲英雄故事的长诗）"
+    ],
+    "usphone": "ˈepɪk",
+    "ukphone": "ˈepɪk"
+  },
+  {
+    "name": "ode",
+    "trans": [
+      "n. 颂；颂歌"
+    ],
+    "usphone": "oʊd",
+    "ukphone": "əʊd"
+  },
+  {
+    "name": "elegy",
+    "trans": [
+      "n. 挽歌；哀歌（悼念死者的诗）"
+    ],
+    "usphone": "ˈelədʒi",
+    "ukphone": "ˈelədʒi"
+  },
+  {
+    "name": "pastoral",
+    "trans": [
+      "n. 田园诗；牧歌"
+    ],
+    "usphone": "ˈpæstərəl",
+    "ukphone": "ˈpɑːstərəl"
+  },
+  {
+    "name": "dramatic monologue",
+    "trans": [
+      "戏剧独白诗（一人对沉默的听者说话）"
+    ],
+    "usphone": "drəˈmætɪk ˈmɑːnəlɔːɡ",
+    "ukphone": "drəˈmætɪk ˈmɒnəlɒɡ"
+  },
+  {
+    "name": "refrain",
+    "trans": [
+      "n. 叠句；副歌"
+    ],
+    "usphone": "rɪˈfreɪn",
+    "ukphone": "rɪˈfreɪn"
+  },
+  {
+    "name": "imagery",
+    "trans": [
+      "n. 意象（唤起感官感受的描写）"
+    ],
+    "usphone": "ˈɪmɪdʒəri",
+    "ukphone": "ˈɪmɪdʒəri"
+  },
+  {
+    "name": "conceit",
+    "trans": [
+      "n. 奇喻；曲喻（出人意料的长比喻）"
+    ],
+    "usphone": "kənˈsiːt",
+    "ukphone": "kənˈsiːt"
+  },
+  {
+    "name": "plot",
+    "trans": [
+      "n. 情节"
+    ],
+    "usphone": "plɑːt",
+    "ukphone": "plɒt"
+  },
+  {
+    "name": "exposition",
+    "trans": [
+      "n. 开端；交代背景的部分"
+    ],
+    "usphone": "ˌekspəˈzɪʃn",
+    "ukphone": "ˌekspəˈzɪʃn"
+  },
+  {
+    "name": "rising action",
+    "trans": [
+      "上升情节（冲突逐步加剧）"
+    ],
+    "usphone": "ˈraɪzɪŋ ˈækʃn",
+    "ukphone": "ˈraɪzɪŋ ˈækʃn"
+  },
+  {
+    "name": "climax",
+    "trans": [
+      "n. 高潮"
+    ],
+    "usphone": "ˈklaɪmæks",
+    "ukphone": "ˈklaɪmæks"
+  },
+  {
+    "name": "falling action",
+    "trans": [
+      "下降情节（高潮后走向结局）"
+    ],
+    "usphone": "ˈfɔːlɪŋ ˈækʃn",
+    "ukphone": "ˈfɔːlɪŋ ˈækʃn"
+  },
+  {
+    "name": "denouement",
+    "trans": [
+      "n. 结局；收场"
+    ],
+    "usphone": "ˌdeɪnuːˈmɑːn",
+    "ukphone": "deɪˈnuːmɒn"
+  },
+  {
+    "name": "in medias res",
+    "trans": [
+      "从中间开始（一开篇就进入事件中途）"
+    ],
+    "usphone": "ɪn ˈmiːdiæs ˈreɪz",
+    "ukphone": "ɪn ˈmiːdiæs ˈreɪz"
+  },
+  {
+    "name": "flashback",
+    "trans": [
+      "n. 倒叙；闪回"
+    ],
+    "usphone": "ˈflæʃbæk",
+    "ukphone": "ˈflæʃbæk"
+  },
+  {
+    "name": "foreshadowing",
+    "trans": [
+      "n. 伏笔；预示"
+    ],
+    "usphone": "fɔːrˈʃædoʊɪŋ",
+    "ukphone": "fɔːˈʃædəʊɪŋ"
+  },
+  {
+    "name": "epiphany",
+    "trans": [
+      "n. 顿悟（突然看清真相的时刻）"
+    ],
+    "usphone": "ɪˈpɪfəni",
+    "ukphone": "ɪˈpɪfəni"
+  },
+  {
+    "name": "protagonist",
+    "trans": [
+      "n. 主人公；主角"
+    ],
+    "usphone": "prəˈtæɡənɪst",
+    "ukphone": "prəˈtæɡənɪst"
+  },
+  {
+    "name": "antagonist",
+    "trans": [
+      "n. 对手；反面角色（与主角对立的一方）"
+    ],
+    "usphone": "ænˈtæɡənɪst",
+    "ukphone": "ænˈtæɡənɪst"
+  },
+  {
+    "name": "antihero",
+    "trans": [
+      "n. 反英雄（缺少传统英雄品质的主角）"
+    ],
+    "usphone": "ˈæntihɪroʊ",
+    "ukphone": "ˈæntihɪərəʊ"
+  },
+  {
+    "name": "foil",
+    "trans": [
+      "n. 陪衬人物"
+    ],
+    "usphone": "fɔɪl",
+    "ukphone": "fɔɪl"
+  },
+  {
+    "name": "round character",
+    "trans": [
+      "圆形人物（性格复杂多面）"
+    ],
+    "usphone": "ˈraʊnd ˈkærəktər",
+    "ukphone": "ˈraʊnd ˈkærəktə"
+  },
+  {
+    "name": "flat character",
+    "trans": [
+      "扁平人物（只有一种突出特点）"
+    ],
+    "usphone": "ˈflæt ˈkærəktər",
+    "ukphone": "ˈflæt ˈkærəktə"
+  },
+  {
+    "name": "motif",
+    "trans": [
+      "n. 母题；反复出现的主题元素"
+    ],
+    "usphone": "moʊˈtiːf",
+    "ukphone": "məʊˈtiːf"
+  },
+  {
+    "name": "point of view",
+    "trans": [
+      "叙事视角；观察点"
+    ],
+    "usphone": "ˈpɔɪnt əv ˈvjuː",
+    "ukphone": "ˈpɔɪnt əv ˈvjuː"
+  },
+  {
+    "name": "omniscient narrator",
+    "trans": [
+      "全知叙述者"
+    ],
+    "usphone": "ɑːmˈnɪʃənt ˈnæreɪtər",
+    "ukphone": "ɒmˈnɪsiənt nəˈreɪtə"
+  },
+  {
+    "name": "first-person narrator",
+    "trans": [
+      "第一人称叙述者"
+    ],
+    "usphone": "ˌfɜːrstˈpɜːrsn ˈnæreɪtər",
+    "ukphone": "ˌfɜːstˈpɜːsn nəˈreɪtə"
+  },
+  {
+    "name": "unreliable narrator",
+    "trans": [
+      "不可靠叙述者"
+    ],
+    "usphone": "ˌʌnrɪˈlaɪəbl ˈnæreɪtər",
+    "ukphone": "ˌʌnrɪˈlaɪəbl nəˈreɪtə"
+  },
+  {
+    "name": "implied author",
+    "trans": [
+      "隐含作者（读者从作品中推想出的作者）"
+    ],
+    "usphone": "ɪmˈplaɪd ˈɔːθər",
+    "ukphone": "ɪmˈplaɪd ˈɔːθə"
+  },
+  {
+    "name": "focalization",
+    "trans": [
+      "n. 聚焦（通过谁的眼睛来看）"
+    ],
+    "usphone": "ˌfoʊkələˈzeɪʃn",
+    "ukphone": "ˌfəʊkəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "stream of consciousness",
+    "trans": [
+      "意识流"
+    ],
+    "usphone": "ˈstriːm əv ˈkɑːnʃəsnəs",
+    "ukphone": "ˈstriːm əv ˈkɒnʃəsnəs"
+  },
+  {
+    "name": "interior monologue",
+    "trans": [
+      "内心独白"
+    ],
+    "usphone": "ɪnˈtɪriər ˈmɑːnəlɔːɡ",
+    "ukphone": "ɪnˈtɪəriə ˈmɒnəlɒɡ"
+  },
+  {
+    "name": "free indirect speech",
+    "trans": [
+      "自由间接引语"
+    ],
+    "usphone": "ˈfriː ˌɪndəˈrekt ˈspiːtʃ",
+    "ukphone": "ˈfriː ˌɪndəˈrekt ˈspiːtʃ"
+  },
+  {
+    "name": "parable",
+    "trans": [
+      "n. 寓言故事；道德或宗教寓言（以人为主角）"
+    ],
+    "usphone": "ˈpærəbl",
+    "ukphone": "ˈpærəbl"
+  },
+  {
+    "name": "allegory",
+    "trans": [
+      "n. 寓言体；讽喻（人物情节代表抽象观念）"
+    ],
+    "usphone": "ˈæləɡɔːri",
+    "ukphone": "ˈæləɡəri"
+  },
+  {
+    "name": "romance",
+    "trans": [
+      "n. 传奇；罗曼史（骑士冒险故事）"
+    ],
+    "usphone": "ˈroʊmæns",
+    "ukphone": "rəʊˈmæns"
+  },
+  {
+    "name": "Bildungsroman",
+    "trans": [
+      "n. 成长小说；教育小说"
+    ],
+    "usphone": "ˈbɪldʊŋzroʊˌmɑːn",
+    "ukphone": "ˈbɪldʊŋzrəʊˌmɑːn"
+  },
+  {
+    "name": "epistolary novel",
+    "trans": [
+      "书信体小说"
+    ],
+    "usphone": "ɪˈpɪstəleri ˈnɑːvl",
+    "ukphone": "ɪˈpɪstələri ˈnɒvl"
+  },
+  {
+    "name": "picaresque novel",
+    "trans": [
+      "流浪汉小说"
+    ],
+    "usphone": "ˌpɪkəˈresk ˈnɑːvl",
+    "ukphone": "ˌpɪkəˈresk ˈnɒvl"
+  },
+  {
+    "name": "Gothic novel",
+    "trans": [
+      "哥特式小说"
+    ],
+    "usphone": "ˈɡɑːθɪk ˈnɑːvl",
+    "ukphone": "ˈɡɒθɪk ˈnɒvl"
+  },
+  {
+    "name": "dystopia",
+    "trans": [
+      "n. 反乌托邦（可怕的未来社会）"
+    ],
+    "usphone": "dɪsˈtoʊpiə",
+    "ukphone": "dɪsˈtəʊpiə"
+  },
+  {
+    "name": "metafiction",
+    "trans": [
+      "n. 元小说（谈论自身如何写成的小说）"
+    ],
+    "usphone": "ˈmetəfɪkʃn",
+    "ukphone": "ˈmetəfɪkʃn"
+  },
+  {
+    "name": "tragic hero",
+    "trans": [
+      "悲剧英雄；悲剧主人公"
+    ],
+    "usphone": "ˈtrædʒɪk ˈhɪroʊ",
+    "ukphone": "ˈtrædʒɪk ˈhɪərəʊ"
+  },
+  {
+    "name": "tragic flaw",
+    "trans": [
+      "悲剧性缺陷；性格缺陷"
+    ],
+    "usphone": "ˈtrædʒɪk ˈflɔː",
+    "ukphone": "ˈtrædʒɪk ˈflɔː"
+  },
+  {
+    "name": "hamartia",
+    "trans": [
+      "n. 悲剧性过失（造成主角毁灭的错误判断）"
+    ],
+    "usphone": "ˌhɑːmɑːrˈtiːə",
+    "ukphone": "ˌhɑːmɑːˈtiːə"
+  },
+  {
+    "name": "hubris",
+    "trans": [
+      "n. 狂妄；过度自负（招来毁灭）"
+    ],
+    "usphone": "ˈhjuːbrɪs",
+    "ukphone": "ˈhjuːbrɪs"
+  },
+  {
+    "name": "peripeteia",
+    "trans": [
+      "n. 突转；命运逆转"
+    ],
+    "usphone": "ˌperəpəˈtiːə",
+    "ukphone": "ˌperəpəˈtiːə"
+  },
+  {
+    "name": "anagnorisis",
+    "trans": [
+      "n. 发现（主角认清真相的时刻）"
+    ],
+    "usphone": "ˌænəɡˈnɔːrɪsɪs",
+    "ukphone": "ˌænəɡˈnɒrɪsɪs"
+  },
+  {
+    "name": "catharsis",
+    "trans": [
+      "n. 净化；宣泄（悲剧引起怜悯和恐惧后的释放）"
+    ],
+    "usphone": "kəˈθɑːrsɪs",
+    "ukphone": "kəˈθɑːsɪs"
+  },
+  {
+    "name": "soliloquy",
+    "trans": [
+      "n. 独白（独自一人说出心里话）"
+    ],
+    "usphone": "səˈlɪləkwi",
+    "ukphone": "səˈlɪləkwi"
+  },
+  {
+    "name": "aside",
+    "trans": [
+      "n. 旁白（说给观众听，台上别人听不见）"
+    ],
+    "usphone": "əˈsaɪd",
+    "ukphone": "əˈsaɪd"
+  },
+  {
+    "name": "dramatic irony",
+    "trans": [
+      "戏剧反讽（观众知道而角色不知道）"
+    ],
+    "usphone": "drəˈmætɪk ˈaɪrəni",
+    "ukphone": "drəˈmætɪk ˈaɪrəni"
+  },
+  {
+    "name": "chorus",
+    "trans": [
+      "n. 歌队"
+    ],
+    "usphone": "ˈkɔːrəs",
+    "ukphone": "ˈkɔːrəs"
+  },
+  {
+    "name": "prologue",
+    "trans": [
+      "n. 序幕；开场白"
+    ],
+    "usphone": "ˈproʊlɔːɡ",
+    "ukphone": "ˈprəʊlɒɡ"
+  },
+  {
+    "name": "epilogue",
+    "trans": [
+      "n. 收场白；尾声"
+    ],
+    "usphone": "ˈepɪlɔːɡ",
+    "ukphone": "ˈepɪlɒɡ"
+  },
+  {
+    "name": "three unities",
+    "trans": [
+      "三一律（时间、地点、情节的一致）"
+    ],
+    "usphone": "ˈθriː ˈjuːnətiz",
+    "ukphone": "ˈθriː ˈjuːnətiz"
+  },
+  {
+    "name": "comic relief",
+    "trans": [
+      "喜剧性穿插；喜剧调剂"
+    ],
+    "usphone": "ˈkɑːmɪk rɪˈliːf",
+    "ukphone": "ˈkɒmɪk rɪˈliːf"
+  },
+  {
+    "name": "deus ex machina",
+    "trans": [
+      "解围之神；牵强的突然解救"
+    ],
+    "usphone": "ˈdeɪəs ˈeks ˈmɑːkɪnə",
+    "ukphone": "ˈdeɪʊs ˈeks ˈmækɪnə"
+  },
+  {
+    "name": "miracle play",
+    "trans": [
+      "奇迹剧（演圣徒的故事）"
+    ],
+    "usphone": "ˈmɪrəkl ˈpleɪ",
+    "ukphone": "ˈmɪrəkl ˈpleɪ"
+  },
+  {
+    "name": "morality play",
+    "trans": [
+      "道德剧（人物代表善恶等抽象品质）"
+    ],
+    "usphone": "məˈræləti ˈpleɪ",
+    "ukphone": "məˈræləti ˈpleɪ"
+  },
+  {
+    "name": "comedy of manners",
+    "trans": [
+      "风俗喜剧（讽刺上流社会的举止）"
+    ],
+    "usphone": "ˈkɑːmədi əv ˈmænərz",
+    "ukphone": "ˈkɒmədi əv ˈmænəz"
+  },
+  {
+    "name": "problem play",
+    "trans": [
+      "问题剧；社会问题剧"
+    ],
+    "usphone": "ˈprɑːbləm ˈpleɪ",
+    "ukphone": "ˈprɒbləm ˈpleɪ"
+  },
+  {
+    "name": "theatre of the absurd",
+    "trans": [
+      "荒诞派戏剧"
+    ],
+    "usphone": "ˈθiːətər əv ðə əbˈsɜːrd",
+    "ukphone": "ˈθɪətə əv ðə əbˈsɜːd"
+  },
+  {
+    "name": "irony",
+    "trans": [
+      "n. 反讽；反语"
+    ],
+    "usphone": "ˈaɪrəni",
+    "ukphone": "ˈaɪrəni"
+  },
+  {
+    "name": "situational irony",
+    "trans": [
+      "情境反讽（结果与预期相反）"
+    ],
+    "usphone": "ˌsɪtʃuˈeɪʃənl ˈaɪrəni",
+    "ukphone": "ˌsɪtʃuˈeɪʃənl ˈaɪrəni"
+  },
+  {
+    "name": "satire",
+    "trans": [
+      "n. 讽刺作品；讽刺"
+    ],
+    "usphone": "ˈsætaɪər",
+    "ukphone": "ˈsætaɪə"
+  },
+  {
+    "name": "parody",
+    "trans": [
+      "n. 戏仿；滑稽模仿"
+    ],
+    "usphone": "ˈpærədi",
+    "ukphone": "ˈpærədi"
+  },
+  {
+    "name": "mock epic",
+    "trans": [
+      "仿史诗；戏拟史诗（用史诗笔调写小事）"
+    ],
+    "usphone": "ˈmɑːk ˈepɪk",
+    "ukphone": "ˈmɒk ˈepɪk"
+  },
+  {
+    "name": "paradox",
+    "trans": [
+      "n. 悖论；似非而是的话"
+    ],
+    "usphone": "ˈpærədɑːks",
+    "ukphone": "ˈpærədɒks"
+  },
+  {
+    "name": "pun",
+    "trans": [
+      "n. 双关"
+    ],
+    "usphone": "pʌn",
+    "ukphone": "pʌn"
+  },
+  {
+    "name": "antithesis",
+    "trans": [
+      "n. 对照；对偶（把相反的意思对着写）"
+    ],
+    "usphone": "ænˈtɪθəsɪs",
+    "ukphone": "ænˈtɪθəsɪs"
+  },
+  {
+    "name": "parallelism",
+    "trans": [
+      "n. 平行结构；排比"
+    ],
+    "usphone": "ˈpærəlelɪzəm",
+    "ukphone": "ˈpærəlelɪzəm"
+  },
+  {
+    "name": "chiasmus",
+    "trans": [
+      "n. 交错配列；回环（前后次序颠倒）"
+    ],
+    "usphone": "kaɪˈæzməs",
+    "ukphone": "kaɪˈæzməs"
+  },
+  {
+    "name": "apostrophe",
+    "trans": [
+      "n. 呼语（对不在场的人或事物说话）"
+    ],
+    "usphone": "əˈpɑːstrəfi",
+    "ukphone": "əˈpɒstrəfi"
+  },
+  {
+    "name": "allusion",
+    "trans": [
+      "n. 典故；用典"
+    ],
+    "usphone": "əˈluːʒn",
+    "ukphone": "əˈluːʒn"
+  },
+  {
+    "name": "understatement",
+    "trans": [
+      "n. 低调陈述；含蓄说法（故意说轻）"
+    ],
+    "usphone": "ˈʌndərsteɪtmənt",
+    "ukphone": "ˈʌndəsteɪtmənt"
+  },
+  {
+    "name": "litotes",
+    "trans": [
+      "n. 反叙；曲言（用否定反面来表示肯定）"
+    ],
+    "usphone": "laɪˈtoʊtiːz",
+    "ukphone": "laɪˈtəʊtiːz"
+  },
+  {
+    "name": "synaesthesia",
+    "trans": [
+      "n. 通感；联觉"
+    ],
+    "usphone": "ˌsɪnəsˈθiːʒə",
+    "ukphone": "ˌsɪnəsˈθiːziə"
+  },
+  {
+    "name": "transferred epithet",
+    "trans": [
+      "移就；转移修饰"
+    ],
+    "usphone": "trænsˈfɜːrd ˈepɪθet",
+    "ukphone": "trænsˈfɜːd ˈepɪθet"
+  },
+  {
+    "name": "zeugma",
+    "trans": [
+      "n. 轭式搭配（一个词管两个词，意思不同）"
+    ],
+    "usphone": "ˈzuːɡmə",
+    "ukphone": "ˈzjuːɡmə"
+  },
+  {
+    "name": "anticlimax",
+    "trans": [
+      "n. 突降；反高潮"
+    ],
+    "usphone": "ˌæntiˈklaɪmæks",
+    "ukphone": "ˌæntiˈklaɪmæks"
+  },
+  {
+    "name": "pathetic fallacy",
+    "trans": [
+      "感情误置（把人的感情加给自然）"
+    ],
+    "usphone": "pəˈθetɪk ˈfæləsi",
+    "ukphone": "pəˈθetɪk ˈfæləsi"
+  },
+  {
+    "name": "kenning",
+    "trans": [
+      "n. 隐喻复合词（古英语诗的代称）"
+    ],
+    "usphone": "ˈkenɪŋ",
+    "ukphone": "ˈkenɪŋ"
+  },
+  {
+    "name": "Anglo-Saxon period",
+    "trans": [
+      "盎格鲁-撒克逊时期"
+    ],
+    "usphone": "ˌæŋɡloʊˈsæksn ˈpɪriəd",
+    "ukphone": "ˌæŋɡləʊˈsæksn ˈpɪəriəd"
+  },
+  {
+    "name": "Renaissance",
+    "trans": [
+      "n. 文艺复兴"
+    ],
+    "usphone": "ˈrenəsɑːns",
+    "ukphone": "rɪˈneɪsns"
+  },
+  {
+    "name": "Elizabethan drama",
+    "trans": [
+      "伊丽莎白时代戏剧"
+    ],
+    "usphone": "ɪˌlɪzəˈbiːθn ˈdrɑːmə",
+    "ukphone": "ɪˌlɪzəˈbiːθn ˈdrɑːmə"
+  },
+  {
+    "name": "University Wits",
+    "trans": [
+      "大学才子派（16 世纪末的一群剧作家）"
+    ],
+    "usphone": "ˌjuːnɪˈvɜːrsəti ˈwɪts",
+    "ukphone": "ˌjuːnɪˈvɜːsəti ˈwɪts"
+  },
+  {
+    "name": "metaphysical poetry",
+    "trans": [
+      "玄学派诗歌（17 世纪，多用奇喻）"
+    ],
+    "usphone": "ˌmetəˈfɪzɪkl ˈpoʊətri",
+    "ukphone": "ˌmetəˈfɪzɪkl ˈpəʊətri"
+  },
+  {
+    "name": "carpe diem",
+    "trans": [
+      "及时行乐（诗歌主题）"
+    ],
+    "usphone": "ˈkɑːrpeɪ ˈdiːem",
+    "ukphone": "ˈkɑːpeɪ ˈdiːem"
+  },
+  {
+    "name": "Enlightenment",
+    "trans": [
+      "n. 启蒙运动"
+    ],
+    "usphone": "ɪnˈlaɪtnmənt",
+    "ukphone": "ɪnˈlaɪtnmənt"
+  },
+  {
+    "name": "neoclassicism",
+    "trans": [
+      "n. 新古典主义（崇尚理性、秩序和古典）"
+    ],
+    "usphone": "ˌniːoʊˈklæsɪsɪzəm",
+    "ukphone": "ˌniːəʊˈklæsɪsɪzəm"
+  },
+  {
+    "name": "sentimentalism",
+    "trans": [
+      "n. 感伤主义（18 世纪，重感情和同情）"
+    ],
+    "usphone": "ˌsentɪˈmentəlɪzəm",
+    "ukphone": "ˌsentɪˈmentəlɪzəm"
+  },
+  {
+    "name": "Graveyard School",
+    "trans": [
+      "墓园派（18 世纪写死亡和墓地的诗人）"
+    ],
+    "usphone": "ˈɡreɪvjɑːrd ˈskuːl",
+    "ukphone": "ˈɡreɪvjɑːd ˈskuːl"
+  },
+  {
+    "name": "Romanticism",
+    "trans": [
+      "n. 浪漫主义"
+    ],
+    "usphone": "roʊˈmæntɪsɪzəm",
+    "ukphone": "rəʊˈmæntɪsɪzəm"
+  },
+  {
+    "name": "Lake Poets",
+    "trans": [
+      "湖畔派诗人"
+    ],
+    "usphone": "ˈleɪk ˈpoʊəts",
+    "ukphone": "ˈleɪk ˈpəʊɪts"
+  },
+  {
+    "name": "Byronic hero",
+    "trans": [
+      "拜伦式英雄（高傲、孤独、反叛）"
+    ],
+    "usphone": "baɪˈrɑːnɪk ˈhɪroʊ",
+    "ukphone": "baɪˈrɒnɪk ˈhɪərəʊ"
+  },
+  {
+    "name": "critical realism",
+    "trans": [
+      "批判现实主义（19 世纪，揭露社会问题）"
+    ],
+    "usphone": "ˈkrɪtɪkl ˈriːəlɪzəm",
+    "ukphone": "ˈkrɪtɪkl ˈriːəlɪzəm"
+  },
+  {
+    "name": "aestheticism",
+    "trans": [
+      "n. 唯美主义"
+    ],
+    "usphone": "esˈθetɪsɪzəm",
+    "ukphone": "iːsˈθetɪsɪzəm"
+  },
+  {
+    "name": "modernism",
+    "trans": [
+      "n. 现代主义"
+    ],
+    "usphone": "ˈmɑːdərnɪzəm",
+    "ukphone": "ˈmɒdənɪzəm"
+  },
+  {
+    "name": "Bloomsbury Group",
+    "trans": [
+      "布卢姆斯伯里团体（20 世纪初伦敦文人圈）"
+    ],
+    "usphone": "ˈbluːmzberi ˈɡruːp",
+    "ukphone": "ˈbluːmzbəri ˈɡruːp"
+  },
+  {
+    "name": "Angry Young Men",
+    "trans": [
+      "愤怒的青年（20 世纪 50 年代英国作家）"
+    ],
+    "usphone": "ˈæŋɡri ˈjʌŋ ˈmen",
+    "ukphone": "ˈæŋɡri ˈjʌŋ ˈmen"
+  },
+  {
+    "name": "American Puritanism",
+    "trans": [
+      "美国清教主义"
+    ],
+    "usphone": "əˈmerɪkən ˈpjʊrɪtənɪzəm",
+    "ukphone": "əˈmerɪkən ˈpjʊərɪtənɪzəm"
+  },
+  {
+    "name": "Transcendentalism",
+    "trans": [
+      "n. 超验主义（19 世纪新英格兰，重直觉和自然）"
+    ],
+    "usphone": "ˌtrænsenˈdentəlɪzəm",
+    "ukphone": "ˌtrænsenˈdentəlɪzəm"
+  },
+  {
+    "name": "Oversoul",
+    "trans": [
+      "n. 超灵（超验主义中遍及万物的精神）"
+    ],
+    "usphone": "ˈoʊvərsoʊl",
+    "ukphone": "ˈəʊvəsəʊl"
+  },
+  {
+    "name": "American Dream",
+    "trans": [
+      "美国梦"
+    ],
+    "usphone": "əˈmerɪkən ˈdriːm",
+    "ukphone": "əˈmerɪkən ˈdriːm"
+  },
+  {
+    "name": "realism",
+    "trans": [
+      "n. 现实主义"
+    ],
+    "usphone": "ˈriːəlɪzəm",
+    "ukphone": "ˈriːəlɪzəm"
+  },
+  {
+    "name": "local colourism",
+    "trans": [
+      "地方色彩主义；乡土文学"
+    ],
+    "usphone": "ˈloʊkl ˈkʌlərɪzəm",
+    "ukphone": "ˈləʊkl ˈkʌlərɪzəm"
+  },
+  {
+    "name": "Gilded Age",
+    "trans": [
+      "镀金时代（内战后外表繁荣、内里腐败）"
+    ],
+    "usphone": "ˈɡɪldɪd ˈeɪdʒ",
+    "ukphone": "ˈɡɪldɪd ˈeɪdʒ"
+  },
+  {
+    "name": "naturalism",
+    "trans": [
+      "n. 自然主义（人受遗传和环境支配）"
+    ],
+    "usphone": "ˈnætʃrəlɪzəm",
+    "ukphone": "ˈnætʃrəlɪzəm"
+  },
+  {
+    "name": "Imagism",
+    "trans": [
+      "n. 意象派（20 世纪初，主张语言简洁、意象鲜明）"
+    ],
+    "usphone": "ˈɪmədʒɪzəm",
+    "ukphone": "ˈɪmədʒɪzəm"
+  },
+  {
+    "name": "Lost Generation",
+    "trans": [
+      "迷惘的一代（一战后的美国作家）"
+    ],
+    "usphone": "ˈlɔːst ˌdʒenəˈreɪʃn",
+    "ukphone": "ˈlɒst ˌdʒenəˈreɪʃn"
+  },
+  {
+    "name": "Jazz Age",
+    "trans": [
+      "爵士时代（20 世纪 20 年代）"
+    ],
+    "usphone": "ˈdʒæz ˈeɪdʒ",
+    "ukphone": "ˈdʒæz ˈeɪdʒ"
+  },
+  {
+    "name": "iceberg theory",
+    "trans": [
+      "冰山原则（只写出八分之一，其余靠读者体会）"
+    ],
+    "usphone": "ˈaɪsbɜːrɡ ˈθiːəri",
+    "ukphone": "ˈaɪsbɜːɡ ˈθɪəri"
+  },
+  {
+    "name": "Harlem Renaissance",
+    "trans": [
+      "哈莱姆文艺复兴（20 年代黑人文艺运动）"
+    ],
+    "usphone": "ˈhɑːrləm ˈrenəsɑːns",
+    "ukphone": "ˈhɑːləm rɪˈneɪsns"
+  },
+  {
+    "name": "Southern Gothic",
+    "trans": [
+      "南方哥特式（怪诞、衰败的美国南方故事）"
+    ],
+    "usphone": "ˈsʌðərn ˈɡɑːθɪk",
+    "ukphone": "ˈsʌðən ˈɡɒθɪk"
+  },
+  {
+    "name": "Beat Generation",
+    "trans": [
+      "垮掉的一代（20 世纪 50 年代）"
+    ],
+    "usphone": "ˈbiːt ˌdʒenəˈreɪʃn",
+    "ukphone": "ˈbiːt ˌdʒenəˈreɪʃn"
+  },
+  {
+    "name": "confessional poetry",
+    "trans": [
+      "自白派诗歌"
+    ],
+    "usphone": "kənˈfeʃənl ˈpoʊətri",
+    "ukphone": "kənˈfeʃənl ˈpəʊətri"
+  },
+  {
+    "name": "black humour",
+    "trans": [
+      "黑色幽默"
+    ],
+    "usphone": "ˈblæk ˈhjuːmər",
+    "ukphone": "ˈblæk ˈhjuːmə"
+  },
+  {
+    "name": "literary canon",
+    "trans": [
+      "文学经典；经典作品总汇"
+    ],
+    "usphone": "ˈlɪtəreri ˈkænən",
+    "ukphone": "ˈlɪtərəri ˈkænən"
+  },
+  {
+    "name": "mimesis",
+    "trans": [
+      "n. 模仿说；模仿（艺术模仿现实）"
+    ],
+    "usphone": "mɪˈmiːsɪs",
+    "ukphone": "mɪˈmiːsɪs"
+  },
+  {
+    "name": "New Criticism",
+    "trans": [
+      "新批评（只看文本本身）"
+    ],
+    "usphone": "ˈnuː ˈkrɪtɪsɪzəm",
+    "ukphone": "ˈnjuː ˈkrɪtɪsɪzəm"
+  },
+  {
+    "name": "close reading",
+    "trans": [
+      "文本细读"
+    ],
+    "usphone": "ˈkloʊs ˈriːdɪŋ",
+    "ukphone": "ˈkləʊs ˈriːdɪŋ"
+  },
+  {
+    "name": "intentional fallacy",
+    "trans": [
+      "意图谬误（用作者意图来判断作品）"
+    ],
+    "usphone": "ɪnˈtenʃənl ˈfæləsi",
+    "ukphone": "ɪnˈtenʃənl ˈfæləsi"
+  },
+  {
+    "name": "affective fallacy",
+    "trans": [
+      "感受谬误（用读者感受来判断作品）"
+    ],
+    "usphone": "əˈfektɪv ˈfæləsi",
+    "ukphone": "əˈfektɪv ˈfæləsi"
+  },
+  {
+    "name": "objective correlative",
+    "trans": [
+      "客观对应物（用具体事物唤起某种感情）"
+    ],
+    "usphone": "əbˈdʒektɪv kəˈrelətɪv",
+    "ukphone": "əbˈdʒektɪv kəˈrelətɪv"
+  },
+  {
+    "name": "defamiliarization",
+    "trans": [
+      "n. 陌生化（让熟悉的事物显得新奇）"
+    ],
+    "usphone": "ˌdiːfəˌmɪliərəˈzeɪʃn",
+    "ukphone": "ˌdiːfəˌmɪliəraɪˈzeɪʃn"
+  },
+  {
+    "name": "foregrounding",
+    "trans": [
+      "n. 前景化（用偏离常规的语言突出某处）"
+    ],
+    "usphone": "ˈfɔːrɡraʊndɪŋ",
+    "ukphone": "ˈfɔːɡraʊndɪŋ"
+  },
+  {
+    "name": "existentialism",
+    "trans": [
+      "n. 存在主义"
+    ],
+    "usphone": "ˌeɡzɪˈstenʃəlɪzəm",
+    "ukphone": "ˌeɡzɪˈstenʃəlɪzəm"
+  },
+  {
+    "name": "postmodernism",
+    "trans": [
+      "n. 后现代主义"
+    ],
+    "usphone": "ˌpoʊstˈmɑːdərnɪzəm",
+    "ukphone": "ˌpəʊstˈmɒdənɪzəm"
+  },
+  {
+    "name": "binary opposition",
+    "trans": [
+      "二元对立"
+    ],
+    "usphone": "ˈbaɪnəri ˌɑːpəˈzɪʃn",
+    "ukphone": "ˈbaɪnəri ˌɒpəˈzɪʃn"
+  },
+  {
+    "name": "narratology",
+    "trans": [
+      "n. 叙事学"
+    ],
+    "usphone": "ˌnærəˈtɑːlədʒi",
+    "ukphone": "ˌnærəˈtɒlədʒi"
+  },
+  {
+    "name": "post-structuralism",
+    "trans": [
+      "n. 后结构主义"
+    ],
+    "usphone": "ˌpoʊstˈstrʌktʃərəlɪzəm",
+    "ukphone": "ˌpəʊstˈstrʌktʃərəlɪzəm"
+  },
+  {
+    "name": "deconstruction",
+    "trans": [
+      "n. 解构主义；解构"
+    ],
+    "usphone": "ˌdiːkənˈstrʌkʃn",
+    "ukphone": "ˌdiːkənˈstrʌkʃn"
+  },
+  {
+    "name": "intertextuality",
+    "trans": [
+      "n. 互文性（文本之间的相互联系）"
+    ],
+    "usphone": "ˌɪntərˌtekstʃuˈæləti",
+    "ukphone": "ˌɪntəˌtekstʃuˈæləti"
+  },
+  {
+    "name": "psychoanalytic criticism",
+    "trans": [
+      "精神分析批评"
+    ],
+    "usphone": "ˌsaɪkoʊˌænəˈlɪtɪk ˈkrɪtɪsɪzəm",
+    "ukphone": "ˌsaɪkəʊˌænəˈlɪtɪk ˈkrɪtɪsɪzəm"
+  },
+  {
+    "name": "Oedipus complex",
+    "trans": [
+      "俄狄浦斯情结；恋母情结"
+    ],
+    "usphone": "ˈedɪpəs ˈkɑːmpleks",
+    "ukphone": "ˈiːdɪpəs ˈkɒmpleks"
+  },
+  {
+    "name": "archetype",
+    "trans": [
+      "n. 原型（各文化反复出现的形象）"
+    ],
+    "usphone": "ˈɑːrkitaɪp",
+    "ukphone": "ˈɑːkitaɪp"
+  },
+  {
+    "name": "collective unconscious",
+    "trans": [
+      "集体无意识"
+    ],
+    "usphone": "kəˈlektɪv ʌnˈkɑːnʃəs",
+    "ukphone": "kəˈlektɪv ʌnˈkɒnʃəs"
+  },
+  {
+    "name": "Marxist criticism",
+    "trans": [
+      "马克思主义批评"
+    ],
+    "usphone": "ˈmɑːrksɪst ˈkrɪtɪsɪzəm",
+    "ukphone": "ˈmɑːksɪst ˈkrɪtɪsɪzəm"
+  },
+  {
+    "name": "feminist criticism",
+    "trans": [
+      "女性主义批评；女权主义批评"
+    ],
+    "usphone": "ˈfemənɪst ˈkrɪtɪsɪzəm",
+    "ukphone": "ˈfemənɪst ˈkrɪtɪsɪzəm"
+  },
+  {
+    "name": "patriarchy",
+    "trans": [
+      "n. 父权制；男权社会"
+    ],
+    "usphone": "ˈpeɪtriɑːrki",
+    "ukphone": "ˈpeɪtriɑːki"
+  },
+  {
+    "name": "postcolonialism",
+    "trans": [
+      "n. 后殖民主义"
+    ],
+    "usphone": "ˌpoʊstkəˈloʊniəlɪzəm",
+    "ukphone": "ˌpəʊstkəˈləʊniəlɪzəm"
+  },
+  {
+    "name": "Orientalism",
+    "trans": [
+      "n. 东方主义（西方对东方的刻板想象）"
+    ],
+    "usphone": "ˌɔːriˈentəlɪzəm",
+    "ukphone": "ˌɔːriˈentəlɪzəm"
+  },
+  {
+    "name": "New Historicism",
+    "trans": [
+      "新历史主义"
+    ],
+    "usphone": "ˈnuː hɪˈstɔːrɪsɪzəm",
+    "ukphone": "ˈnjuː hɪˈstɒrɪsɪzəm"
+  },
+  {
+    "name": "reader-response criticism",
+    "trans": [
+      "读者反应批评"
+    ],
+    "usphone": "ˌriːdərrɪˈspɑːns ˈkrɪtɪsɪzəm",
+    "ukphone": "ˌriːdərɪˈspɒns ˈkrɪtɪsɪzəm"
+  },
+  {
+    "name": "horizon of expectations",
+    "trans": [
+      "期待视野（读者阅读前的预期）"
+    ],
+    "usphone": "həˈraɪzn əv ˌekspekˈteɪʃnz",
+    "ukphone": "həˈraɪzn əv ˌekspekˈteɪʃnz"
+  },
+  {
+    "name": "hermeneutics",
+    "trans": [
+      "n. 阐释学；解释学"
+    ],
+    "usphone": "ˌhɜːrməˈnuːtɪks",
+    "ukphone": "ˌhɜːməˈnjuːtɪks"
+  },
+  {
+    "name": "polyphony",
+    "trans": [
+      "n. 复调（多种独立声音并存）"
+    ],
+    "usphone": "pəˈlɪfəni",
+    "ukphone": "pəˈlɪfəni"
+  },
+  {
+    "name": "ecocriticism",
+    "trans": [
+      "n. 生态批评"
+    ],
+    "usphone": "ˌiːkoʊˈkrɪtɪsɪzəm",
+    "ukphone": "ˌiːkəʊˈkrɪtɪsɪzəm"
+  }
+]

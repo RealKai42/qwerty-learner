@@ -338,3 +338,16 @@ for (const isPhone of [false, true])
     expect(await width()).toEqual(before)
     await context.close()
   })
+
+test('every key of a syllable counts, also the ones after a mistake that stays', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('errorHandleConfig', JSON.stringify({ type: 'continue' })))
+  await open(page)
+  const count = (name: string) => page.getByText(name, { exact: true }).locator('xpath=..')
+  await type(page, 'gkrry')
+  await word(page, '과일')
+  await expect(count('正确数')).toContainText(/^5\D/)
+  // The first ㅗ is wrong, and the ㅏ after it belongs to the same syllable.
+  await type(page, 'rpk')
+  await expect(count('正确数')).toContainText(/^7\D/)
+  await expect(count('输入数')).toContainText(/^8\D/)
+})
