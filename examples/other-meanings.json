@@ -7882,6 +7882,27 @@
       ],
       "k": "diff",
       "m": "as 表身份“作为”；like 表相似“像”"
+    },
+    {
+      "for": [
+        "prep. 作为；像；conj. 当……时"
+      ],
+      "en": "I work as a helper in class.",
+      "zh": "我在班里当小帮手。",
+      "c": [
+        [
+          "as big as",
+          "和……一样大"
+        ],
+        [
+          "as soon as",
+          "一……就……"
+        ],
+        [
+          "dress up as",
+          "装扮成"
+        ]
+      ]
     }
   ],
   "ascend": [
@@ -10401,6 +10422,27 @@
       ],
       "k": "diff",
       "m": "at the back of 内部后方；behind 外部"
+    },
+    {
+      "for": [
+        "n. 背部；后面"
+      ],
+      "en": "Dad carries me on his back.",
+      "zh": "爸爸把我背在背上。",
+      "c": [
+        [
+          "on my back",
+          "在我背上"
+        ],
+        [
+          "at the back of",
+          "在……后部"
+        ],
+        [
+          "back door",
+          "后门"
+        ]
+      ]
     }
   ],
   "background": [
@@ -13511,6 +13553,29 @@
         [
           "better off",
           "境况更好"
+        ]
+      ],
+      "k": "use",
+      "m": "had better 后接动词原形。"
+    },
+    {
+      "for": [
+        "adj. 更好的"
+      ],
+      "en": "My picture is better than before.",
+      "zh": "我的画比以前画得好了。",
+      "c": [
+        [
+          "get better",
+          "变好"
+        ],
+        [
+          "feel better",
+          "感觉好些了"
+        ],
+        [
+          "had better",
+          "最好"
         ]
       ],
       "k": "use",
@@ -57551,29 +57616,6 @@
     },
     {
       "for": [
-        "v. 落下；跌倒；n. 秋天"
-      ],
-      "en": "Leaves fall from the trees in autumn.",
-      "zh": "秋天树叶从树上落下。",
-      "c": [
-        [
-          "fall down",
-          "跌倒"
-        ],
-        [
-          "a fall in prices",
-          "价格下跌"
-        ],
-        [
-          "fall asleep",
-          "入睡"
-        ]
-      ],
-      "k": "diff",
-      "m": "fall-fell-fallen；勿混 feel-felt"
-    },
-    {
-      "for": [
         "n. 秋天（美式） v. 落下"
       ],
       "en": "Pumpkins grow best in the fall.",
@@ -57632,6 +57674,29 @@
         [
           "fall in love",
           "坠入爱河"
+        ]
+      ],
+      "k": "diff",
+      "m": "fall-fell-fallen；勿混 feel-felt"
+    },
+    {
+      "for": [
+        "v. 落下；跌倒；n. 秋天"
+      ],
+      "en": "Leaves fall from the trees in autumn.",
+      "zh": "秋天树叶从树上落下。",
+      "c": [
+        [
+          "fall down",
+          "跌倒"
+        ],
+        [
+          "fall asleep",
+          "睡着"
+        ],
+        [
+          "in the fall",
+          "在秋天（美式）"
         ]
       ],
       "k": "diff",
@@ -58304,6 +58369,23 @@
       ],
       "k": "diff",
       "m": "farmer 多指农场经营者，peasant 指贫苦小农"
+    },
+    {
+      "for": [
+        "n. 农民；农场主"
+      ],
+      "en": "The farmer grows rice in the field.",
+      "zh": "农民在地里种水稻。",
+      "c": [
+        [
+          "a rice farmer",
+          "稻农"
+        ],
+        [
+          "an old farmer",
+          "老农民"
+        ]
+      ]
     }
   ],
   "fashion": [
@@ -64818,20 +64900,16 @@
       "for": [
         "v. 找到；发现（find 的过去式）"
       ],
-      "en": "I've finally found my keys.",
-      "zh": "我终于找到钥匙了。",
+      "en": "I found my toy under the bed.",
+      "zh": "我在床底下找到了我的玩具。",
       "c": [
         [
-          "found my keys",
-          "找到了我的钥匙"
+          "found my toy",
+          "找到了我的玩具"
         ],
         [
-          "found out",
-          "查明了"
-        ],
-        [
-          "nowhere to be found",
-          "到处找不到"
+          "found a shell",
+          "发现了一个贝壳"
         ]
       ],
       "k": "diff",
@@ -69366,6 +69444,27 @@
       ],
       "k": "use",
       "m": "作“现行的”讲时只放在名词前"
+    },
+    {
+      "for": [
+        "v. 去；走（go 的 -ing 形式）"
+      ],
+      "en": "We are going to the zoo.",
+      "zh": "我们要去动物园。",
+      "c": [
+        [
+          "be going to",
+          "打算；将要"
+        ],
+        [
+          "going home",
+          "正在回家"
+        ],
+        [
+          "going to school",
+          "去上学"
+        ]
+      ]
     }
   ],
   "golden": [
@@ -75277,6 +75376,29 @@
         [
           "hold a meeting",
           "召开会议"
+        ]
+      ],
+      "k": "use",
+      "m": "动词过去式和过去分词均为 held。"
+    },
+    {
+      "for": [
+        "v. 拿着；抱住"
+      ],
+      "en": "Hold my hand when we cross the street.",
+      "zh": "过马路时拉着我的手。",
+      "c": [
+        [
+          "hold my hand",
+          "拉着我的手"
+        ],
+        [
+          "hold the baby",
+          "抱着宝宝"
+        ],
+        [
+          "hold on",
+          "等一等"
         ]
       ],
       "k": "use",
@@ -83346,6 +83468,27 @@
       ],
       "k": "use",
       "m": "此义基本只用于earn one's keep"
+    },
+    {
+      "for": [
+        "v. 保留；保持"
+      ],
+      "en": "I keep my toys in a box.",
+      "zh": "我把玩具收在一个盒子里。",
+      "c": [
+        [
+          "keep a pet",
+          "养宠物"
+        ],
+        [
+          "keep warm",
+          "保暖"
+        ],
+        [
+          "keep still",
+          "别动"
+        ]
+      ]
     }
   ],
   "kernel": [
@@ -104143,6 +104286,29 @@
       ],
       "k": "diff",
       "m": "off /ɒf/ 表脱离；of /əv/ 表所属。"
+    },
+    {
+      "for": [
+        "adv. 离开；脱下；prep. 从……上掉下"
+      ],
+      "en": "Take off your wet shoes.",
+      "zh": "把湿鞋子脱下来。",
+      "c": [
+        [
+          "take off",
+          "脱下"
+        ],
+        [
+          "get off the bus",
+          "下公交车"
+        ],
+        [
+          "fall off",
+          "掉下来"
+        ]
+      ],
+      "k": "diff",
+      "m": "off /ɒf/ 表脱离；of /əv/ 表所属。"
     }
   ],
   "offense": [
@@ -107357,6 +107523,29 @@
           "在河的上方"
         ]
       ]
+    },
+    {
+      "for": [
+        "prep. 在……上方；越过；adv. 结束"
+      ],
+      "en": "The cow jumped over the moon.",
+      "zh": "奶牛跳过了月亮。",
+      "c": [
+        [
+          "jump over",
+          "跳过"
+        ],
+        [
+          "over the river",
+          "在河的上方"
+        ],
+        [
+          "be over",
+          "结束"
+        ]
+      ],
+      "k": "diff",
+      "m": "over 常指正上方或越过，above 指高于。"
     }
   ],
   "over-the-counter": [
@@ -112763,6 +112952,27 @@
       ],
       "k": "diff",
       "m": "pick 较口语，choose 通用，select 较正式"
+    },
+    {
+      "for": [
+        "v. 摘；捡；挑选"
+      ],
+      "en": "Let's pick some apples today.",
+      "zh": "我们今天去摘点苹果吧。",
+      "c": [
+        [
+          "pick apples",
+          "摘苹果"
+        ],
+        [
+          "pick up",
+          "捡起"
+        ],
+        [
+          "pick a book",
+          "挑一本书"
+        ]
+      ]
     }
   ],
   "pickup": [
@@ -124763,23 +124973,20 @@
       "for": [
         "n. 雨；v. 下雨"
       ],
-      "en": "It is likely to rain again.",
-      "zh": "很可能又要下雨了。",
-      "tatoeba": {
-        "id": 32642,
-        "author": "CK",
-        "zhId": 1361959,
-        "zhAuthor": "sadhen",
-        "edited": true
-      },
+      "en": "I like to jump in the rain.",
+      "zh": "我喜欢在雨里蹦蹦跳跳。",
       "c": [
+        [
+          "in the rain",
+          "在雨中"
+        ],
         [
           "heavy rain",
           "大雨"
         ],
         [
-          "in the rain",
-          "在雨中"
+          "rain boots",
+          "雨靴"
         ]
       ],
       "k": "use",
@@ -133984,6 +134191,27 @@
       ],
       "k": "use",
       "m": "表“响、打电话”时：ring-rang-rung。"
+    },
+    {
+      "for": [
+        "n. 戒指；圆圈；v. （铃）响"
+      ],
+      "en": "There is a ring on her finger.",
+      "zh": "她的手指上戴着一枚戒指。",
+      "c": [
+        [
+          "a gold ring",
+          "金戒指"
+        ],
+        [
+          "make a ring",
+          "围成一圈"
+        ],
+        [
+          "ring the bell",
+          "按铃；摇铃"
+        ]
+      ]
     }
   ],
   "ringer": [
@@ -135095,6 +135323,27 @@
       ],
       "k": "use",
       "m": "作“围绕”讲时，英式常用 round 代 around。"
+    },
+    {
+      "for": [
+        "adj. 圆的"
+      ],
+      "en": "The moon is round tonight.",
+      "zh": "今晚的月亮是圆的。",
+      "c": [
+        [
+          "a round table",
+          "圆桌"
+        ],
+        [
+          "a round face",
+          "圆脸"
+        ],
+        [
+          "a round ball",
+          "圆球"
+        ]
+      ]
     }
   ],
   "roundabout": [
@@ -136585,6 +136834,29 @@
       ],
       "k": "use",
       "m": "多用于法律文书，放在名词前"
+    },
+    {
+      "for": [
+        "v. 说（say 的过去式）"
+      ],
+      "en": "\"I am hungry,\" said the bear.",
+      "zh": "“我饿了。”小熊说。",
+      "c": [
+        [
+          "said hello",
+          "问了好"
+        ],
+        [
+          "said goodbye",
+          "说了再见"
+        ],
+        [
+          "he said yes",
+          "他说好"
+        ]
+      ],
+      "k": "spell",
+      "m": "said 读 /sed/，不读 /seɪd/。"
     }
   ],
   "sail": [
@@ -154100,6 +154372,23 @@
       ],
       "k": "use",
       "m": "动词过去式和过去分词均为stuck。"
+    },
+    {
+      "for": [
+        "n. 木棍；棍子"
+      ],
+      "en": "The dog has a stick in its mouth.",
+      "zh": "小狗嘴里叼着一根木棍。",
+      "c": [
+        [
+          "a long stick",
+          "长棍子"
+        ],
+        [
+          "pick up a stick",
+          "捡起一根木棍"
+        ]
+      ]
     }
   ],
   "stickiness": [
@@ -166531,6 +166820,27 @@
           "最上面的架子"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 顶部；上面"
+      ],
+      "en": "The bird is at the top of the tree.",
+      "zh": "小鸟在树顶上。",
+      "c": [
+        [
+          "at the top of",
+          "在……顶部"
+        ],
+        [
+          "on top of",
+          "在……上面"
+        ],
+        [
+          "the top step",
+          "最上面一级台阶"
+        ]
+      ]
     }
   ],
   "topic": [
@@ -171616,6 +171926,23 @@
       ],
       "k": "use",
       "m": "upon+名词/动名词，表示“一…就…”"
+    },
+    {
+      "for": [
+        "prep. 在……上面（同 on，故事里常用）"
+      ],
+      "en": "The cat sat upon the bed.",
+      "zh": "猫坐在床上。",
+      "c": [
+        [
+          "once upon a time",
+          "很久很久以前"
+        ],
+        [
+          "sit upon the hill",
+          "坐在小山上"
+        ]
+      ]
     }
   ],
   "upper": [
@@ -175081,29 +175408,6 @@
     },
     {
       "for": [
-        "n. 手表；v. 看；观看"
-      ],
-      "en": "This is my new watch.",
-      "zh": "这是我的新手表。",
-      "c": [
-        [
-          "wear a watch",
-          "戴手表"
-        ],
-        [
-          "a new watch",
-          "新手表"
-        ],
-        [
-          "watch TV",
-          "看电视"
-        ]
-      ],
-      "k": "diff",
-      "m": "watch注视动态事物；see强调看见。"
-    },
-    {
-      "for": [
         "v. 看；观看；n. 手表"
       ],
       "en": "I watch the birds in the garden.",
@@ -175124,6 +175428,27 @@
       ],
       "k": "diff",
       "m": "watch注视动态事物；see强调看见。"
+    },
+    {
+      "for": [
+        "n. 手表；v. 看；观看"
+      ],
+      "en": "I have a new watch.",
+      "zh": "我有一块新手表。",
+      "c": [
+        [
+          "a new watch",
+          "新手表"
+        ],
+        [
+          "wear a watch",
+          "戴手表"
+        ],
+        [
+          "watch TV",
+          "看电视"
+        ]
+      ]
     }
   ],
   "watchdog": [
@@ -177541,6 +177866,23 @@
       ],
       "k": "diff",
       "m": "wish 从句用虚拟语气；hope 表可能实现"
+    },
+    {
+      "for": [
+        "v. 希望；祝愿；n. 愿望"
+      ],
+      "en": "I wish I could fly like a bird.",
+      "zh": "我真希望能像小鸟一样飞。",
+      "c": [
+        [
+          "make a wish",
+          "许愿"
+        ],
+        [
+          "best wishes",
+          "最好的祝愿"
+        ]
+      ]
     }
   ],
   "with": [
@@ -177998,6 +178340,36 @@
         [
           "a walk in the woods",
           "林间散步"
+        ]
+      ],
+      "k": "use",
+      "m": "木材；树林（常用 woods）"
+    },
+    {
+      "for": [
+        "n. 木头；树林"
+      ],
+      "en": "There is a path through the wood.",
+      "zh": "有一条穿过树林的小路。",
+      "tatoeba": {
+        "id": 269494,
+        "author": "CK",
+        "zhId": 900254,
+        "zhAuthor": "Martha",
+        "edited": true
+      },
+      "c": [
+        [
+          "a piece of wood",
+          "一块木头"
+        ],
+        [
+          "made of wood",
+          "木头做的"
+        ],
+        [
+          "in the woods",
+          "在树林里"
         ]
       ],
       "k": "use",
@@ -218597,27 +218969,20 @@
       "for": [
         "adv. 不；adj. 没有"
       ],
-      "en": "There were no hats in that store that fit me.",
-      "zh": "那家店里没有合我尺寸的帽子。",
-      "tatoeba": {
-        "id": 67909,
-        "author": "CK",
-        "zhId": 2661328,
-        "zhAuthor": "cienias",
-        "edited": true
-      },
+      "en": "There is no milk in the cup.",
+      "zh": "杯子里没有牛奶。",
       "c": [
         [
           "no problem",
           "没问题"
         ],
         [
-          "no longer",
-          "不再"
+          "no more",
+          "不再；没有更多"
         ],
         [
-          "no smoking",
-          "禁止吸烟"
+          "say no",
+          "说不"
         ]
       ],
       "k": "use",
@@ -226809,34 +227174,6 @@
   "snow": [
     {
       "for": [
-        "n. 雪；v. 下雪"
-      ],
-      "en": "Because of the snow, I couldn't see anything.",
-      "zh": "因为下雪，我什么也看不见。",
-      "tatoeba": {
-        "id": 2976746,
-        "author": "CK",
-        "zhId": 4147255,
-        "zhAuthor": "sissima",
-        "edited": true
-      },
-      "c": [
-        [
-          "heavy snow",
-          "大雪"
-        ],
-        [
-          "play in the snow",
-          "玩雪"
-        ],
-        [
-          "snow-covered",
-          "白雪覆盖的"
-        ]
-      ]
-    },
-    {
-      "for": [
         "v. 下雪；n. 雪"
       ],
       "en": "Because of the snow, I couldn't see anything.",
@@ -226860,6 +227197,27 @@
         [
           "play in the snow",
           "玩雪"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 雪；v. 下雪"
+      ],
+      "en": "The snow is white and cold.",
+      "zh": "雪又白又冷。",
+      "c": [
+        [
+          "play in the snow",
+          "在雪里玩"
+        ],
+        [
+          "white snow",
+          "白雪"
+        ],
+        [
+          "heavy snow",
+          "大雪"
         ]
       ]
     }
@@ -237470,6 +237828,166 @@
       ],
       "en": "Victoria is the capital of Seychelles.",
       "zh": "维多利亚是塞舌尔的首都。"
+    }
+  ],
+  "been": [
+    {
+      "for": [
+        "v. 是；到过（be 的过去分词）"
+      ],
+      "en": "I have been to the zoo.",
+      "zh": "我去过动物园。",
+      "c": [
+        [
+          "have been to",
+          "去过"
+        ],
+        [
+          "have been there",
+          "去过那里"
+        ]
+      ],
+      "k": "diff",
+      "m": "have been to 去过；gone to 去了未回"
+    }
+  ],
+  "goes": [
+    {
+      "for": [
+        "v. 去；走（go 的第三人称单数形式）"
+      ],
+      "en": "She goes to school with her brother.",
+      "zh": "她和哥哥一起去上学。",
+      "c": [
+        [
+          "goes to school",
+          "去上学"
+        ],
+        [
+          "goes home",
+          "回家"
+        ],
+        [
+          "goes to bed",
+          "上床睡觉"
+        ]
+      ],
+      "k": "spell",
+      "m": "go的第三人称单数，加-es。"
+    }
+  ],
+  "ran": [
+    {
+      "for": [
+        "v. 跑（run 的过去式）"
+      ],
+      "en": "The dog ran after the ball.",
+      "zh": "小狗追着球跑。",
+      "c": [
+        [
+          "ran after",
+          "追着跑"
+        ],
+        [
+          "ran home",
+          "跑回家"
+        ],
+        [
+          "ran away",
+          "跑掉了"
+        ]
+      ],
+      "k": "use",
+      "m": "run-ran-run，过去分词是 run。"
+    }
+  ],
+  "kitty": [
+    {
+      "for": [
+        "n. 小猫；猫咪"
+      ],
+      "en": "My kitty loves to chase balls.",
+      "zh": "我的小猫喜欢追球。",
+      "c": [
+        [
+          "a little kitty",
+          "小猫咪"
+        ],
+        [
+          "here, kitty",
+          "咪咪，过来"
+        ]
+      ]
+    }
+  ],
+  "got": [
+    {
+      "for": [
+        "v. 得到；收到（get 的过去式）"
+      ],
+      "en": "I got a kite for my birthday.",
+      "zh": "我过生日得到了一只风筝。",
+      "c": [
+        [
+          "got a letter",
+          "收到了一封信"
+        ],
+        [
+          "got a new toy",
+          "得到了新玩具"
+        ]
+      ],
+      "k": "use",
+      "m": "美式过去分词常用 gotten，表“有”仍用 got"
+    }
+  ],
+  "done": [
+    {
+      "for": [
+        "adj. 做完的"
+      ],
+      "en": "My homework is done.",
+      "zh": "我的作业做完了。",
+      "c": [
+        [
+          "well done",
+          "做得好"
+        ],
+        [
+          "all done",
+          "全都做完了"
+        ],
+        [
+          "get it done",
+          "把它做完"
+        ]
+      ]
+    }
+  ],
+  "robin": [
+    {
+      "for": [
+        "n. 知更鸟"
+      ],
+      "en": "The robin is looking for worms.",
+      "zh": "知更鸟正在找虫子吃。",
+      "tatoeba": {
+        "id": 8742999,
+        "author": "Solana",
+        "zhId": 8744820,
+        "zhAuthor": "slo_oth",
+        "edited": true
+      },
+      "c": [
+        [
+          "a robin's nest",
+          "知更鸟的窝"
+        ],
+        [
+          "a little robin",
+          "小知更鸟"
+        ]
+      ]
     }
   ]
 }

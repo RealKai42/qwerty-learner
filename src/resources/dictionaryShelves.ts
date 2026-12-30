@@ -59,6 +59,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         hint: TEXTBOOK_HINT,
         items: [
           'kebiao-2022-primary',
+          'dolch-sight-words',
           {
             name: '人教版 新教材',
             note: '三年级起点',

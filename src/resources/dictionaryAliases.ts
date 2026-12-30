@@ -102,6 +102,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['医学', '医学英语', '医护', '医学考博'], ids: ['medical-english', 'biomedical-terms'] },
   { words: ['商务英语', '剑桥商务英语'], tags: ['BEC'] },
   { words: ['猩际'], text: /xingji/ },
+  { words: ['幼儿英语', '启蒙', '英语启蒙', '高频词', '视觉词', 'sight words', 'dolch'], ids: ['dolch-sight-words'] },
   { words: ['剑桥少儿英语', '剑少', 'YLE', '少儿剑桥'], tags: ['剑桥少儿'] },
   { words: ['剑桥一级', '剑桥少儿一级', '少儿一级', '剑少一级', 'Pre A1'], ids: ['yle-starters'] },
   { words: ['剑桥二级', '剑桥少儿二级', '少儿二级', '剑少二级'], ids: ['yle-movers'] },
