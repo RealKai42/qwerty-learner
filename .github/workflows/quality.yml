@@ -42,3 +42,7 @@ jobs:
 
       - name: Build
         run: yarn build
+
+      # 备用网站在 GitHub Pages 上，最多 1 GB。超过 800 MB 提醒，超过 900 MB 不让过。
+      - name: Size of the site
+        run: node scripts/check-size.js

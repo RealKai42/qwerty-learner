@@ -160,6 +160,11 @@ function preloadSound({ src, fallback, replaced }: Sounds, isForVoice: boolean) 
 function takePreloadedSound(src: string): Howl | null {
   if (preloaded?.src !== src) return null
   const { howl } = preloaded
+  // It has just failed, and Howler is about to say so. The word would be too late to hear that, and stay silent for good.
+  if (getElements(howl).some(({ error }) => error)) {
+    discardPreloadedSound()
+    return null
+  }
   preloaded = null
   return howl
 }
