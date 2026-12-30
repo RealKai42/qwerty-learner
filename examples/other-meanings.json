@@ -235941,7 +235941,9 @@
         "author": "CK",
         "zhId": 399805,
         "zhAuthor": "GlossaMatik"
-      }
+      },
+      "k": "use",
+      "m": "形容词是 Japanese"
     }
   ],
   "foggy": [
@@ -237439,6 +237441,35 @@
       ],
       "k": "use",
       "m": "性别中立说法是 businessperson。"
+    }
+  ],
+  "Georgia": [
+    {
+      "for": [
+        "格鲁吉亚"
+      ],
+      "en": "Georgia is a mountainous country on the Black Sea.",
+      "zh": "格鲁吉亚是黑海边的一个多山国家。",
+      "k": "use",
+      "m": "形容词是 Georgian；也是美国的佐治亚州"
+    }
+  ],
+  "Georgetown": [
+    {
+      "for": [
+        "乔治敦（圭亚那首都）"
+      ],
+      "en": "Georgetown is the capital of Guyana, a country in South America.",
+      "zh": "乔治敦是圭亚那的首都，圭亚那位于南美洲。"
+    }
+  ],
+  "Victoria": [
+    {
+      "for": [
+        "维多利亚（塞舌尔首都）"
+      ],
+      "en": "Victoria is the capital of Seychelles.",
+      "zh": "维多利亚是塞舌尔的首都。"
     }
   ]
 }

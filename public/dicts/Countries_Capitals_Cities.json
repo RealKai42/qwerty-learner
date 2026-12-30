@@ -1,0 +1,4034 @@
+[
+  {
+    "name": "China",
+    "trans": [
+      "中国"
+    ],
+    "usphone": "ˈtʃaɪnə",
+    "ukphone": "ˈtʃaɪnə"
+  },
+  {
+    "name": "Beijing",
+    "trans": [
+      "北京（中国首都）"
+    ],
+    "usphone": "ˌbeɪˈdʒɪŋ",
+    "ukphone": "ˌbeɪˈdʒɪŋ"
+  },
+  {
+    "name": "Japan",
+    "trans": [
+      "日本"
+    ],
+    "usphone": "dʒəˈpæn",
+    "ukphone": "dʒəˈpæn"
+  },
+  {
+    "name": "Tokyo",
+    "trans": [
+      "东京（日本首都）"
+    ],
+    "usphone": "ˈtoʊkioʊ",
+    "ukphone": "ˈtəʊkiəʊ"
+  },
+  {
+    "name": "South Korea",
+    "trans": [
+      "韩国"
+    ],
+    "usphone": "ˌsaʊθ kəˈriə",
+    "ukphone": "ˌsaʊθ kəˈrɪə"
+  },
+  {
+    "name": "Seoul",
+    "trans": [
+      "首尔（韩国首都）"
+    ],
+    "usphone": "soʊl",
+    "ukphone": "səʊl"
+  },
+  {
+    "name": "North Korea",
+    "trans": [
+      "朝鲜"
+    ],
+    "usphone": "ˌnɔːrθ kəˈriə",
+    "ukphone": "ˌnɔːθ kəˈrɪə"
+  },
+  {
+    "name": "Pyongyang",
+    "trans": [
+      "平壤（朝鲜首都）"
+    ],
+    "usphone": "ˈpjʌŋjɑːŋ",
+    "ukphone": "ˈpjʌŋjɑːŋ"
+  },
+  {
+    "name": "Mongolia",
+    "trans": [
+      "蒙古国"
+    ],
+    "usphone": "mɑːŋˈɡoʊliə",
+    "ukphone": "mɒŋˈɡəʊliə"
+  },
+  {
+    "name": "Ulaanbaatar",
+    "trans": [
+      "乌兰巴托（蒙古国首都）"
+    ],
+    "usphone": "ˌuːlɑːnˈbɑːtɔːr",
+    "ukphone": "ˌuːlɑːnˈbɑːtɔː"
+  },
+  {
+    "name": "Vietnam",
+    "trans": [
+      "越南"
+    ],
+    "usphone": "ˌviːetˈnɑːm",
+    "ukphone": "ˌvjetˈnæm"
+  },
+  {
+    "name": "Hanoi",
+    "trans": [
+      "河内（越南首都）"
+    ],
+    "usphone": "hæˈnɔɪ",
+    "ukphone": "hæˈnɔɪ"
+  },
+  {
+    "name": "Laos",
+    "trans": [
+      "老挝"
+    ],
+    "usphone": "laʊs",
+    "ukphone": "laʊs"
+  },
+  {
+    "name": "Vientiane",
+    "trans": [
+      "万象（老挝首都）"
+    ],
+    "usphone": "ˌvjenˈtjɑːn",
+    "ukphone": "ˌvjenˈtjɑːn"
+  },
+  {
+    "name": "Cambodia",
+    "trans": [
+      "柬埔寨"
+    ],
+    "usphone": "kæmˈboʊdiə",
+    "ukphone": "kæmˈbəʊdiə"
+  },
+  {
+    "name": "Phnom Penh",
+    "trans": [
+      "金边（柬埔寨首都）"
+    ],
+    "usphone": "pəˌnɑːm ˈpen",
+    "ukphone": "pəˌnɒm ˈpen"
+  },
+  {
+    "name": "Thailand",
+    "trans": [
+      "泰国"
+    ],
+    "usphone": "ˈtaɪlænd",
+    "ukphone": "ˈtaɪlænd"
+  },
+  {
+    "name": "Bangkok",
+    "trans": [
+      "曼谷（泰国首都）"
+    ],
+    "usphone": "ˈbæŋkɑːk",
+    "ukphone": "bæŋˈkɒk"
+  },
+  {
+    "name": "Myanmar",
+    "trans": [
+      "缅甸"
+    ],
+    "usphone": "ˈmjɑːnmɑːr",
+    "ukphone": "ˈmjænmɑː"
+  },
+  {
+    "name": "Naypyidaw",
+    "trans": [
+      "内比都（缅甸首都）"
+    ],
+    "usphone": "ˌneɪpjiˈdɔː",
+    "ukphone": "ˌneɪpjiˈdɔː"
+  },
+  {
+    "name": "Malaysia",
+    "trans": [
+      "马来西亚"
+    ],
+    "usphone": "məˈleɪʒə",
+    "ukphone": "məˈleɪʒə"
+  },
+  {
+    "name": "Kuala Lumpur",
+    "trans": [
+      "吉隆坡（马来西亚首都）"
+    ],
+    "usphone": "ˌkwɑːlə lʊmˈpʊr",
+    "ukphone": "ˌkwɑːlə ˈlʊmpʊə"
+  },
+  {
+    "name": "Singapore",
+    "trans": [
+      "新加坡（国家，首都同名）"
+    ],
+    "usphone": "ˈsɪŋəpɔːr",
+    "ukphone": "ˌsɪŋəˈpɔː"
+  },
+  {
+    "name": "Indonesia",
+    "trans": [
+      "印度尼西亚"
+    ],
+    "usphone": "ˌɪndəˈniːʒə",
+    "ukphone": "ˌɪndəˈniːʒə"
+  },
+  {
+    "name": "Jakarta",
+    "trans": [
+      "雅加达（印度尼西亚首都）"
+    ],
+    "usphone": "dʒəˈkɑːrtə",
+    "ukphone": "dʒəˈkɑːtə"
+  },
+  {
+    "name": "Philippines",
+    "trans": [
+      "菲律宾"
+    ],
+    "usphone": "ˈfɪlɪpiːnz",
+    "ukphone": "ˈfɪlɪpiːnz"
+  },
+  {
+    "name": "Manila",
+    "trans": [
+      "马尼拉（菲律宾首都）"
+    ],
+    "usphone": "məˈnɪlə",
+    "ukphone": "məˈnɪlə"
+  },
+  {
+    "name": "Brunei",
+    "trans": [
+      "文莱"
+    ],
+    "usphone": "bruːˈnaɪ",
+    "ukphone": "bruːˈnaɪ"
+  },
+  {
+    "name": "Bandar Seri Begawan",
+    "trans": [
+      "斯里巴加湾市（文莱首都）"
+    ],
+    "usphone": "ˌbɑːndər ˌseri bəˈɡɑːwən",
+    "ukphone": "ˌbændə ˌseri bəˈɡɑːwən"
+  },
+  {
+    "name": "Timor-Leste",
+    "trans": [
+      "东帝汶"
+    ],
+    "usphone": "ˌtiːmɔːr ˈlesteɪ",
+    "ukphone": "ˌtiːmɔː ˈlesteɪ"
+  },
+  {
+    "name": "Dili",
+    "trans": [
+      "帝力（东帝汶首都）"
+    ],
+    "usphone": "ˈdɪli",
+    "ukphone": "ˈdɪli"
+  },
+  {
+    "name": "India",
+    "trans": [
+      "印度"
+    ],
+    "usphone": "ˈɪndiə",
+    "ukphone": "ˈɪndiə"
+  },
+  {
+    "name": "New Delhi",
+    "trans": [
+      "新德里（印度首都）"
+    ],
+    "usphone": "ˌnuː ˈdeli",
+    "ukphone": "ˌnjuː ˈdeli"
+  },
+  {
+    "name": "Pakistan",
+    "trans": [
+      "巴基斯坦"
+    ],
+    "usphone": "ˈpækɪstæn",
+    "ukphone": "ˌpɑːkɪˈstɑːn"
+  },
+  {
+    "name": "Islamabad",
+    "trans": [
+      "伊斯兰堡（巴基斯坦首都）"
+    ],
+    "usphone": "ɪzˈlɑːməbɑːd",
+    "ukphone": "ɪzˈlæməbæd"
+  },
+  {
+    "name": "Bangladesh",
+    "trans": [
+      "孟加拉国"
+    ],
+    "usphone": "ˌbæŋɡləˈdeʃ",
+    "ukphone": "ˌbæŋɡləˈdeʃ"
+  },
+  {
+    "name": "Dhaka",
+    "trans": [
+      "达卡（孟加拉国首都）"
+    ],
+    "usphone": "ˈdækə",
+    "ukphone": "ˈdækə"
+  },
+  {
+    "name": "Nepal",
+    "trans": [
+      "尼泊尔"
+    ],
+    "usphone": "nəˈpɔːl",
+    "ukphone": "nəˈpɔːl"
+  },
+  {
+    "name": "Kathmandu",
+    "trans": [
+      "加德满都（尼泊尔首都）"
+    ],
+    "usphone": "ˌkætmænˈduː",
+    "ukphone": "ˌkætmænˈduː"
+  },
+  {
+    "name": "Bhutan",
+    "trans": [
+      "不丹"
+    ],
+    "usphone": "buːˈtɑːn",
+    "ukphone": "buːˈtɑːn"
+  },
+  {
+    "name": "Thimphu",
+    "trans": [
+      "廷布（不丹首都）"
+    ],
+    "usphone": "ˈθɪmpuː",
+    "ukphone": "ˈθɪmpuː"
+  },
+  {
+    "name": "Sri Lanka",
+    "trans": [
+      "斯里兰卡"
+    ],
+    "usphone": "ˌsriː ˈlɑːŋkə",
+    "ukphone": "ˌsriː ˈlæŋkə"
+  },
+  {
+    "name": "Colombo",
+    "trans": [
+      "科伦坡（斯里兰卡首都）"
+    ],
+    "usphone": "kəˈlʌmboʊ",
+    "ukphone": "kəˈlʌmbəʊ"
+  },
+  {
+    "name": "Maldives",
+    "trans": [
+      "马尔代夫"
+    ],
+    "usphone": "ˈmɔːldiːvz",
+    "ukphone": "ˈmɔːldiːvz"
+  },
+  {
+    "name": "Male",
+    "trans": [
+      "马累（马尔代夫首都）"
+    ],
+    "usphone": "ˈmɑːleɪ",
+    "ukphone": "ˈmɑːleɪ"
+  },
+  {
+    "name": "Afghanistan",
+    "trans": [
+      "阿富汗"
+    ],
+    "usphone": "æfˈɡænɪstæn",
+    "ukphone": "æfˈɡænɪstɑːn"
+  },
+  {
+    "name": "Kabul",
+    "trans": [
+      "喀布尔（阿富汗首都）"
+    ],
+    "usphone": "ˈkɑːbʊl",
+    "ukphone": "ˈkɑːbʊl"
+  },
+  {
+    "name": "Kazakhstan",
+    "trans": [
+      "哈萨克斯坦"
+    ],
+    "usphone": "ˈkæzækstæn",
+    "ukphone": "ˌkæzækˈstɑːn"
+  },
+  {
+    "name": "Astana",
+    "trans": [
+      "阿斯塔纳（哈萨克斯坦首都）"
+    ],
+    "usphone": "əˈstɑːnə",
+    "ukphone": "əˈstɑːnə"
+  },
+  {
+    "name": "Uzbekistan",
+    "trans": [
+      "乌兹别克斯坦"
+    ],
+    "usphone": "ʊzˈbekɪstæn",
+    "ukphone": "ʊzˌbekɪˈstɑːn"
+  },
+  {
+    "name": "Tashkent",
+    "trans": [
+      "塔什干（乌兹别克斯坦首都）"
+    ],
+    "usphone": "ˌtæʃˈkent",
+    "ukphone": "ˌtæʃˈkent"
+  },
+  {
+    "name": "Kyrgyzstan",
+    "trans": [
+      "吉尔吉斯斯坦"
+    ],
+    "usphone": "ˈkɪrɡɪstæn",
+    "ukphone": "ˌkɜːɡɪˈstɑːn"
+  },
+  {
+    "name": "Bishkek",
+    "trans": [
+      "比什凯克（吉尔吉斯斯坦首都）"
+    ],
+    "usphone": "bɪʃˈkek",
+    "ukphone": "bɪʃˈkek"
+  },
+  {
+    "name": "Tajikistan",
+    "trans": [
+      "塔吉克斯坦"
+    ],
+    "usphone": "tɑːˈdʒiːkɪstæn",
+    "ukphone": "tɑːˌdʒiːkɪˈstɑːn"
+  },
+  {
+    "name": "Dushanbe",
+    "trans": [
+      "杜尚别（塔吉克斯坦首都）"
+    ],
+    "usphone": "duːˈʃɑːnbə",
+    "ukphone": "duːˈʃænbə"
+  },
+  {
+    "name": "Turkmenistan",
+    "trans": [
+      "土库曼斯坦"
+    ],
+    "usphone": "tɜːrkˈmenɪstæn",
+    "ukphone": "tɜːkˌmenɪˈstɑːn"
+  },
+  {
+    "name": "Ashgabat",
+    "trans": [
+      "阿什哈巴德（土库曼斯坦首都）"
+    ],
+    "usphone": "ˈæʃɡəbæt",
+    "ukphone": "ˈæʃɡəbæt"
+  },
+  {
+    "name": "Iran",
+    "trans": [
+      "伊朗"
+    ],
+    "usphone": "ɪˈrɑːn",
+    "ukphone": "ɪˈrɑːn"
+  },
+  {
+    "name": "Tehran",
+    "trans": [
+      "德黑兰（伊朗首都）"
+    ],
+    "usphone": "teˈrɑːn",
+    "ukphone": "ˌteəˈrɑːn"
+  },
+  {
+    "name": "Iraq",
+    "trans": [
+      "伊拉克"
+    ],
+    "usphone": "ɪˈræk",
+    "ukphone": "ɪˈrɑːk"
+  },
+  {
+    "name": "Baghdad",
+    "trans": [
+      "巴格达（伊拉克首都）"
+    ],
+    "usphone": "ˈbæɡdæd",
+    "ukphone": "ˌbæɡˈdæd"
+  },
+  {
+    "name": "Saudi Arabia",
+    "trans": [
+      "沙特阿拉伯"
+    ],
+    "usphone": "ˌsaʊdi əˈreɪbiə",
+    "ukphone": "ˌsaʊdi əˈreɪbiə"
+  },
+  {
+    "name": "Riyadh",
+    "trans": [
+      "利雅得（沙特阿拉伯首都）"
+    ],
+    "usphone": "riˈjɑːd",
+    "ukphone": "ˈriːæd"
+  },
+  {
+    "name": "United Arab Emirates",
+    "trans": [
+      "阿拉伯联合酋长国，阿联酋"
+    ],
+    "usphone": "juˌnaɪtɪd ˌærəb ˈemɪrəts",
+    "ukphone": "juˌnaɪtɪd ˌærəb ˈemɪrəts"
+  },
+  {
+    "name": "Abu Dhabi",
+    "trans": [
+      "阿布扎比（阿联酋首都）"
+    ],
+    "usphone": "ˌɑːbuː ˈdɑːbi",
+    "ukphone": "ˌæbuː ˈdɑːbi"
+  },
+  {
+    "name": "Qatar",
+    "trans": [
+      "卡塔尔"
+    ],
+    "usphone": "ˈkɑːtɑːr",
+    "ukphone": "ˈkætɑː"
+  },
+  {
+    "name": "Doha",
+    "trans": [
+      "多哈（卡塔尔首都）"
+    ],
+    "usphone": "ˈdoʊhə",
+    "ukphone": "ˈdəʊhə"
+  },
+  {
+    "name": "Kuwait",
+    "trans": [
+      "科威特"
+    ],
+    "usphone": "kuˈweɪt",
+    "ukphone": "kuˈweɪt"
+  },
+  {
+    "name": "Kuwait City",
+    "trans": [
+      "科威特城（科威特首都）"
+    ],
+    "usphone": "kuˌweɪt ˈsɪti",
+    "ukphone": "kuˌweɪt ˈsɪti"
+  },
+  {
+    "name": "Bahrain",
+    "trans": [
+      "巴林"
+    ],
+    "usphone": "bɑːˈreɪn",
+    "ukphone": "bɑːˈreɪn"
+  },
+  {
+    "name": "Manama",
+    "trans": [
+      "麦纳麦（巴林首都）"
+    ],
+    "usphone": "məˈnæmə",
+    "ukphone": "məˈnɑːmə"
+  },
+  {
+    "name": "Oman",
+    "trans": [
+      "阿曼"
+    ],
+    "usphone": "oʊˈmɑːn",
+    "ukphone": "əʊˈmɑːn"
+  },
+  {
+    "name": "Muscat",
+    "trans": [
+      "马斯喀特（阿曼首都）"
+    ],
+    "usphone": "ˈmʌskæt",
+    "ukphone": "ˈmʌskæt"
+  },
+  {
+    "name": "Yemen",
+    "trans": [
+      "也门"
+    ],
+    "usphone": "ˈjemən",
+    "ukphone": "ˈjemən"
+  },
+  {
+    "name": "Sana'a",
+    "trans": [
+      "萨那（也门首都）"
+    ],
+    "usphone": "sɑːˈnɑː",
+    "ukphone": "sɑːˈnɑː"
+  },
+  {
+    "name": "Israel",
+    "trans": [
+      "以色列"
+    ],
+    "usphone": "ˈɪzrɪəl",
+    "ukphone": "ˈɪzreɪəl"
+  },
+  {
+    "name": "Palestine",
+    "trans": [
+      "巴勒斯坦"
+    ],
+    "usphone": "ˈpæləstaɪn",
+    "ukphone": "ˈpæləstaɪn"
+  },
+  {
+    "name": "Jordan",
+    "trans": [
+      "约旦"
+    ],
+    "usphone": "ˈdʒɔːrdn",
+    "ukphone": "ˈdʒɔːdn"
+  },
+  {
+    "name": "Amman",
+    "trans": [
+      "安曼（约旦首都）"
+    ],
+    "usphone": "ɑːˈmɑːn",
+    "ukphone": "əˈmɑːn"
+  },
+  {
+    "name": "Lebanon",
+    "trans": [
+      "黎巴嫩"
+    ],
+    "usphone": "ˈlebənɑːn",
+    "ukphone": "ˈlebənən"
+  },
+  {
+    "name": "Beirut",
+    "trans": [
+      "贝鲁特（黎巴嫩首都）"
+    ],
+    "usphone": "beɪˈruːt",
+    "ukphone": "beɪˈruːt"
+  },
+  {
+    "name": "Syria",
+    "trans": [
+      "叙利亚"
+    ],
+    "usphone": "ˈsɪriə",
+    "ukphone": "ˈsɪriə"
+  },
+  {
+    "name": "Damascus",
+    "trans": [
+      "大马士革（叙利亚首都）"
+    ],
+    "usphone": "dəˈmæskəs",
+    "ukphone": "dəˈmæskəs"
+  },
+  {
+    "name": "Turkey",
+    "trans": [
+      "土耳其"
+    ],
+    "usphone": "ˈtɜːrki",
+    "ukphone": "ˈtɜːki"
+  },
+  {
+    "name": "Ankara",
+    "trans": [
+      "安卡拉（土耳其首都）"
+    ],
+    "usphone": "ˈæŋkərə",
+    "ukphone": "ˈæŋkərə"
+  },
+  {
+    "name": "Georgia",
+    "trans": [
+      "格鲁吉亚"
+    ],
+    "usphone": "ˈdʒɔːrdʒə",
+    "ukphone": "ˈdʒɔːdʒə"
+  },
+  {
+    "name": "Tbilisi",
+    "trans": [
+      "第比利斯（格鲁吉亚首都）"
+    ],
+    "usphone": "təbɪˈliːsi",
+    "ukphone": "təbɪˈliːsi"
+  },
+  {
+    "name": "Armenia",
+    "trans": [
+      "亚美尼亚"
+    ],
+    "usphone": "ɑːrˈmiːniə",
+    "ukphone": "ɑːˈmiːniə"
+  },
+  {
+    "name": "Yerevan",
+    "trans": [
+      "埃里温（亚美尼亚首都）"
+    ],
+    "usphone": "ˌjerəˈvɑːn",
+    "ukphone": "ˌjerəˈvɑːn"
+  },
+  {
+    "name": "Azerbaijan",
+    "trans": [
+      "阿塞拜疆"
+    ],
+    "usphone": "ˌæzərbaɪˈdʒɑːn",
+    "ukphone": "ˌæzəbaɪˈdʒɑːn"
+  },
+  {
+    "name": "Baku",
+    "trans": [
+      "巴库（阿塞拜疆首都）"
+    ],
+    "usphone": "bɑːˈkuː",
+    "ukphone": "bæˈkuː"
+  },
+  {
+    "name": "Cyprus",
+    "trans": [
+      "塞浦路斯"
+    ],
+    "usphone": "ˈsaɪprəs",
+    "ukphone": "ˈsaɪprəs"
+  },
+  {
+    "name": "Nicosia",
+    "trans": [
+      "尼科西亚（塞浦路斯首都）"
+    ],
+    "usphone": "ˌnɪkəˈsiːə",
+    "ukphone": "ˌnɪkəˈsiːə"
+  },
+  {
+    "name": "United Kingdom",
+    "trans": [
+      "英国"
+    ],
+    "usphone": "juˌnaɪtɪd ˈkɪŋdəm",
+    "ukphone": "juˌnaɪtɪd ˈkɪŋdəm"
+  },
+  {
+    "name": "London",
+    "trans": [
+      "伦敦（英国首都）"
+    ],
+    "usphone": "ˈlʌndn",
+    "ukphone": "ˈlʌndn"
+  },
+  {
+    "name": "Ireland",
+    "trans": [
+      "爱尔兰"
+    ],
+    "usphone": "ˈaɪrlənd",
+    "ukphone": "ˈaɪələnd"
+  },
+  {
+    "name": "Dublin",
+    "trans": [
+      "都柏林（爱尔兰首都）"
+    ],
+    "usphone": "ˈdʌblɪn",
+    "ukphone": "ˈdʌblɪn"
+  },
+  {
+    "name": "France",
+    "trans": [
+      "法国"
+    ],
+    "usphone": "fræns",
+    "ukphone": "frɑːns"
+  },
+  {
+    "name": "Paris",
+    "trans": [
+      "巴黎（法国首都）"
+    ],
+    "usphone": "ˈperɪs",
+    "ukphone": "ˈpærɪs"
+  },
+  {
+    "name": "Germany",
+    "trans": [
+      "德国"
+    ],
+    "usphone": "ˈdʒɜːrməni",
+    "ukphone": "ˈdʒɜːməni"
+  },
+  {
+    "name": "Berlin",
+    "trans": [
+      "柏林（德国首都）"
+    ],
+    "usphone": "bɜːrˈlɪn",
+    "ukphone": "bɜːˈlɪn"
+  },
+  {
+    "name": "Netherlands",
+    "trans": [
+      "荷兰"
+    ],
+    "usphone": "ˈneðərləndz",
+    "ukphone": "ˈneðələndz"
+  },
+  {
+    "name": "Amsterdam",
+    "trans": [
+      "阿姆斯特丹（荷兰首都）"
+    ],
+    "usphone": "ˈæmstərdæm",
+    "ukphone": "ˈæmstədæm"
+  },
+  {
+    "name": "Belgium",
+    "trans": [
+      "比利时"
+    ],
+    "usphone": "ˈbeldʒəm",
+    "ukphone": "ˈbeldʒəm"
+  },
+  {
+    "name": "Brussels",
+    "trans": [
+      "布鲁塞尔（比利时首都）"
+    ],
+    "usphone": "ˈbrʌslz",
+    "ukphone": "ˈbrʌslz"
+  },
+  {
+    "name": "Luxembourg",
+    "trans": [
+      "卢森堡（国家，首都同名）"
+    ],
+    "usphone": "ˈlʌksəmbɜːrɡ",
+    "ukphone": "ˈlʌksəmbɜːɡ"
+  },
+  {
+    "name": "Switzerland",
+    "trans": [
+      "瑞士"
+    ],
+    "usphone": "ˈswɪtsərlənd",
+    "ukphone": "ˈswɪtsələnd"
+  },
+  {
+    "name": "Bern",
+    "trans": [
+      "伯尔尼（瑞士首都）"
+    ],
+    "usphone": "bɜːrn",
+    "ukphone": "bɜːn"
+  },
+  {
+    "name": "Austria",
+    "trans": [
+      "奥地利"
+    ],
+    "usphone": "ˈɔːstriə",
+    "ukphone": "ˈɒstriə"
+  },
+  {
+    "name": "Vienna",
+    "trans": [
+      "维也纳（奥地利首都）"
+    ],
+    "usphone": "viˈenə",
+    "ukphone": "viˈenə"
+  },
+  {
+    "name": "Liechtenstein",
+    "trans": [
+      "列支敦士登"
+    ],
+    "usphone": "ˈlɪktənstaɪn",
+    "ukphone": "ˈlɪktənstaɪn"
+  },
+  {
+    "name": "Vaduz",
+    "trans": [
+      "瓦杜兹（列支敦士登首都）"
+    ],
+    "usphone": "vɑːˈduːts",
+    "ukphone": "væˈduːts"
+  },
+  {
+    "name": "Monaco",
+    "trans": [
+      "摩纳哥"
+    ],
+    "usphone": "ˈmɑːnəkoʊ",
+    "ukphone": "ˈmɒnəkəʊ"
+  },
+  {
+    "name": "Denmark",
+    "trans": [
+      "丹麦"
+    ],
+    "usphone": "ˈdenmɑːrk",
+    "ukphone": "ˈdenmɑːk"
+  },
+  {
+    "name": "Copenhagen",
+    "trans": [
+      "哥本哈根（丹麦首都）"
+    ],
+    "usphone": "ˈkoʊpənheɪɡən",
+    "ukphone": "ˌkəʊpənˈheɪɡən"
+  },
+  {
+    "name": "Norway",
+    "trans": [
+      "挪威"
+    ],
+    "usphone": "ˈnɔːrweɪ",
+    "ukphone": "ˈnɔːweɪ"
+  },
+  {
+    "name": "Oslo",
+    "trans": [
+      "奥斯陆（挪威首都）"
+    ],
+    "usphone": "ˈɑːzloʊ",
+    "ukphone": "ˈɒzləʊ"
+  },
+  {
+    "name": "Sweden",
+    "trans": [
+      "瑞典"
+    ],
+    "usphone": "ˈswiːdn",
+    "ukphone": "ˈswiːdn"
+  },
+  {
+    "name": "Stockholm",
+    "trans": [
+      "斯德哥尔摩（瑞典首都）"
+    ],
+    "usphone": "ˈstɑːkhoʊlm",
+    "ukphone": "ˈstɒkhəʊm"
+  },
+  {
+    "name": "Finland",
+    "trans": [
+      "芬兰"
+    ],
+    "usphone": "ˈfɪnlənd",
+    "ukphone": "ˈfɪnlənd"
+  },
+  {
+    "name": "Helsinki",
+    "trans": [
+      "赫尔辛基（芬兰首都）"
+    ],
+    "usphone": "ˈhelsɪŋki",
+    "ukphone": "helˈsɪŋki"
+  },
+  {
+    "name": "Iceland",
+    "trans": [
+      "冰岛"
+    ],
+    "usphone": "ˈaɪslənd",
+    "ukphone": "ˈaɪslənd"
+  },
+  {
+    "name": "Reykjavik",
+    "trans": [
+      "雷克雅未克（冰岛首都）"
+    ],
+    "usphone": "ˈreɪkjəvɪk",
+    "ukphone": "ˈreɪkjəvɪk"
+  },
+  {
+    "name": "Italy",
+    "trans": [
+      "意大利"
+    ],
+    "usphone": "ˈɪtəli",
+    "ukphone": "ˈɪtəli"
+  },
+  {
+    "name": "Rome",
+    "trans": [
+      "罗马（意大利首都）"
+    ],
+    "usphone": "roʊm",
+    "ukphone": "rəʊm"
+  },
+  {
+    "name": "Spain",
+    "trans": [
+      "西班牙"
+    ],
+    "usphone": "speɪn",
+    "ukphone": "speɪn"
+  },
+  {
+    "name": "Madrid",
+    "trans": [
+      "马德里（西班牙首都）"
+    ],
+    "usphone": "məˈdrɪd",
+    "ukphone": "məˈdrɪd"
+  },
+  {
+    "name": "Portugal",
+    "trans": [
+      "葡萄牙"
+    ],
+    "usphone": "ˈpɔːrtʃʊɡl",
+    "ukphone": "ˈpɔːtʃəɡəl"
+  },
+  {
+    "name": "Lisbon",
+    "trans": [
+      "里斯本（葡萄牙首都）"
+    ],
+    "usphone": "ˈlɪzbən",
+    "ukphone": "ˈlɪzbən"
+  },
+  {
+    "name": "Greece",
+    "trans": [
+      "希腊"
+    ],
+    "usphone": "ɡriːs",
+    "ukphone": "ɡriːs"
+  },
+  {
+    "name": "Athens",
+    "trans": [
+      "雅典（希腊首都）"
+    ],
+    "usphone": "ˈæθɪnz",
+    "ukphone": "ˈæθɪnz"
+  },
+  {
+    "name": "Vatican City",
+    "trans": [
+      "梵蒂冈"
+    ],
+    "usphone": "ˌvætɪkən ˈsɪti",
+    "ukphone": "ˌvætɪkən ˈsɪti"
+  },
+  {
+    "name": "San Marino",
+    "trans": [
+      "圣马力诺"
+    ],
+    "usphone": "ˌsæn məˈriːnoʊ",
+    "ukphone": "ˌsæn məˈriːnəʊ"
+  },
+  {
+    "name": "Malta",
+    "trans": [
+      "马耳他"
+    ],
+    "usphone": "ˈmɔːltə",
+    "ukphone": "ˈmɔːltə"
+  },
+  {
+    "name": "Valletta",
+    "trans": [
+      "瓦莱塔（马耳他首都）"
+    ],
+    "usphone": "vəˈletə",
+    "ukphone": "vəˈletə"
+  },
+  {
+    "name": "Andorra",
+    "trans": [
+      "安道尔"
+    ],
+    "usphone": "ænˈdɔːrə",
+    "ukphone": "ænˈdɔːrə"
+  },
+  {
+    "name": "Andorra la Vella",
+    "trans": [
+      "安道尔城（安道尔首都）"
+    ],
+    "usphone": "ænˌdɔːrə lə ˈveɪə",
+    "ukphone": "ænˌdɔːrə lə ˈveljə"
+  },
+  {
+    "name": "Slovenia",
+    "trans": [
+      "斯洛文尼亚"
+    ],
+    "usphone": "sloʊˈviːniə",
+    "ukphone": "sləʊˈviːniə"
+  },
+  {
+    "name": "Ljubljana",
+    "trans": [
+      "卢布尔雅那（斯洛文尼亚首都）"
+    ],
+    "usphone": "ljuːˈbljɑːnə",
+    "ukphone": "ˌluːbliˈɑːnə"
+  },
+  {
+    "name": "Croatia",
+    "trans": [
+      "克罗地亚"
+    ],
+    "usphone": "kroʊˈeɪʃə",
+    "ukphone": "krəʊˈeɪʃə"
+  },
+  {
+    "name": "Zagreb",
+    "trans": [
+      "萨格勒布（克罗地亚首都）"
+    ],
+    "usphone": "ˈzɑːɡreb",
+    "ukphone": "ˈzɑːɡreb"
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "trans": [
+      "波斯尼亚和黑塞哥维那，波黑"
+    ],
+    "usphone": "ˌbɑːzniə ən ˌhertsəɡoʊˈviːnə",
+    "ukphone": "ˌbɒzniə ən ˌhɜːtsəɡəˈviːnə"
+  },
+  {
+    "name": "Sarajevo",
+    "trans": [
+      "萨拉热窝（波黑首都）"
+    ],
+    "usphone": "ˌsærəˈjeɪvoʊ",
+    "ukphone": "ˌsærəˈjeɪvəʊ"
+  },
+  {
+    "name": "Serbia",
+    "trans": [
+      "塞尔维亚"
+    ],
+    "usphone": "ˈsɜːrbiə",
+    "ukphone": "ˈsɜːbiə"
+  },
+  {
+    "name": "Belgrade",
+    "trans": [
+      "贝尔格莱德（塞尔维亚首都）"
+    ],
+    "usphone": "ˈbelɡreɪd",
+    "ukphone": "ˌbelˈɡreɪd"
+  },
+  {
+    "name": "Montenegro",
+    "trans": [
+      "黑山"
+    ],
+    "usphone": "ˌmɑːntəˈneɡroʊ",
+    "ukphone": "ˌmɒntɪˈniːɡrəʊ"
+  },
+  {
+    "name": "Podgorica",
+    "trans": [
+      "波德戈里察（黑山首都）"
+    ],
+    "usphone": "ˈpɑːdɡɔːriːtsə",
+    "ukphone": "ˈpɒdɡɒrɪtsə"
+  },
+  {
+    "name": "North Macedonia",
+    "trans": [
+      "北马其顿"
+    ],
+    "usphone": "ˌnɔːrθ ˌmæsəˈdoʊniə",
+    "ukphone": "ˌnɔːθ ˌmæsəˈdəʊniə"
+  },
+  {
+    "name": "Skopje",
+    "trans": [
+      "斯科普里（北马其顿首都）"
+    ],
+    "usphone": "ˈskɔːpjeɪ",
+    "ukphone": "ˈskɒpjeɪ"
+  },
+  {
+    "name": "Albania",
+    "trans": [
+      "阿尔巴尼亚"
+    ],
+    "usphone": "ælˈbeɪniə",
+    "ukphone": "ælˈbeɪniə"
+  },
+  {
+    "name": "Tirana",
+    "trans": [
+      "地拉那（阿尔巴尼亚首都）"
+    ],
+    "usphone": "tɪˈrɑːnə",
+    "ukphone": "tɪˈrɑːnə"
+  },
+  {
+    "name": "Russia",
+    "trans": [
+      "俄罗斯"
+    ],
+    "usphone": "ˈrʌʃə",
+    "ukphone": "ˈrʌʃə"
+  },
+  {
+    "name": "Moscow",
+    "trans": [
+      "莫斯科（俄罗斯首都）"
+    ],
+    "usphone": "ˈmɑːskaʊ",
+    "ukphone": "ˈmɒskəʊ"
+  },
+  {
+    "name": "Ukraine",
+    "trans": [
+      "乌克兰"
+    ],
+    "usphone": "juːˈkreɪn",
+    "ukphone": "juːˈkreɪn"
+  },
+  {
+    "name": "Kyiv",
+    "trans": [
+      "基辅（乌克兰首都）"
+    ],
+    "usphone": "ˈkiːɪv",
+    "ukphone": "ˈkiːɪv"
+  },
+  {
+    "name": "Belarus",
+    "trans": [
+      "白俄罗斯"
+    ],
+    "usphone": "ˌbeləˈruːs",
+    "ukphone": "ˌbeləˈruːs"
+  },
+  {
+    "name": "Minsk",
+    "trans": [
+      "明斯克（白俄罗斯首都）"
+    ],
+    "usphone": "mɪnsk",
+    "ukphone": "mɪnsk"
+  },
+  {
+    "name": "Poland",
+    "trans": [
+      "波兰"
+    ],
+    "usphone": "ˈpoʊlənd",
+    "ukphone": "ˈpəʊlənd"
+  },
+  {
+    "name": "Warsaw",
+    "trans": [
+      "华沙（波兰首都）"
+    ],
+    "usphone": "ˈwɔːrsɔː",
+    "ukphone": "ˈwɔːsɔː"
+  },
+  {
+    "name": "Czech Republic",
+    "trans": [
+      "捷克"
+    ],
+    "usphone": "ˌtʃek rɪˈpʌblɪk",
+    "ukphone": "ˌtʃek rɪˈpʌblɪk"
+  },
+  {
+    "name": "Prague",
+    "trans": [
+      "布拉格（捷克首都）"
+    ],
+    "usphone": "prɑːɡ",
+    "ukphone": "prɑːɡ"
+  },
+  {
+    "name": "Slovakia",
+    "trans": [
+      "斯洛伐克"
+    ],
+    "usphone": "sloʊˈvɑːkiə",
+    "ukphone": "sləˈvækiə"
+  },
+  {
+    "name": "Bratislava",
+    "trans": [
+      "布拉迪斯拉发（斯洛伐克首都）"
+    ],
+    "usphone": "ˌbrætɪˈslɑːvə",
+    "ukphone": "ˌbrætɪˈslɑːvə"
+  },
+  {
+    "name": "Hungary",
+    "trans": [
+      "匈牙利"
+    ],
+    "usphone": "ˈhʌŋɡəri",
+    "ukphone": "ˈhʌŋɡəri"
+  },
+  {
+    "name": "Budapest",
+    "trans": [
+      "布达佩斯（匈牙利首都）"
+    ],
+    "usphone": "ˈbuːdəpest",
+    "ukphone": "ˌbuːdəˈpest"
+  },
+  {
+    "name": "Romania",
+    "trans": [
+      "罗马尼亚"
+    ],
+    "usphone": "roʊˈmeɪniə",
+    "ukphone": "ruˈmeɪniə"
+  },
+  {
+    "name": "Bucharest",
+    "trans": [
+      "布加勒斯特（罗马尼亚首都）"
+    ],
+    "usphone": "ˈbuːkərest",
+    "ukphone": "ˌbuːkəˈrest"
+  },
+  {
+    "name": "Bulgaria",
+    "trans": [
+      "保加利亚"
+    ],
+    "usphone": "bʌlˈɡeriə",
+    "ukphone": "bʌlˈɡeəriə"
+  },
+  {
+    "name": "Sofia",
+    "trans": [
+      "索非亚（保加利亚首都）"
+    ],
+    "usphone": "ˈsoʊfiə",
+    "ukphone": "ˈsəʊfiə"
+  },
+  {
+    "name": "Moldova",
+    "trans": [
+      "摩尔多瓦"
+    ],
+    "usphone": "mɑːlˈdoʊvə",
+    "ukphone": "mɒlˈdəʊvə"
+  },
+  {
+    "name": "Chisinau",
+    "trans": [
+      "基希讷乌（摩尔多瓦首都）"
+    ],
+    "usphone": "ˌkiːʃiˈnaʊ",
+    "ukphone": "ˌkɪʃɪˈnaʊ"
+  },
+  {
+    "name": "Estonia",
+    "trans": [
+      "爱沙尼亚"
+    ],
+    "usphone": "eˈstoʊniə",
+    "ukphone": "eˈstəʊniə"
+  },
+  {
+    "name": "Tallinn",
+    "trans": [
+      "塔林（爱沙尼亚首都）"
+    ],
+    "usphone": "ˈtælɪn",
+    "ukphone": "ˈtælɪn"
+  },
+  {
+    "name": "Latvia",
+    "trans": [
+      "拉脱维亚"
+    ],
+    "usphone": "ˈlætviə",
+    "ukphone": "ˈlætviə"
+  },
+  {
+    "name": "Riga",
+    "trans": [
+      "里加（拉脱维亚首都）"
+    ],
+    "usphone": "ˈriːɡə",
+    "ukphone": "ˈriːɡə"
+  },
+  {
+    "name": "Lithuania",
+    "trans": [
+      "立陶宛"
+    ],
+    "usphone": "ˌlɪθuˈeɪniə",
+    "ukphone": "ˌlɪθjuˈeɪniə"
+  },
+  {
+    "name": "Vilnius",
+    "trans": [
+      "维尔纽斯（立陶宛首都）"
+    ],
+    "usphone": "ˈvɪlniəs",
+    "ukphone": "ˈvɪlniəs"
+  },
+  {
+    "name": "United States",
+    "trans": [
+      "美国"
+    ],
+    "usphone": "juˌnaɪtɪd ˈsteɪts",
+    "ukphone": "juˌnaɪtɪd ˈsteɪts"
+  },
+  {
+    "name": "Washington D.C.",
+    "trans": [
+      "华盛顿（美国首都）"
+    ],
+    "usphone": "ˌwɑːʃɪŋtən ˌdiː ˈsiː",
+    "ukphone": "ˌwɒʃɪŋtən ˌdiː ˈsiː"
+  },
+  {
+    "name": "Canada",
+    "trans": [
+      "加拿大"
+    ],
+    "usphone": "ˈkænədə",
+    "ukphone": "ˈkænədə"
+  },
+  {
+    "name": "Ottawa",
+    "trans": [
+      "渥太华（加拿大首都）"
+    ],
+    "usphone": "ˈɑːtəwə",
+    "ukphone": "ˈɒtəwə"
+  },
+  {
+    "name": "Mexico",
+    "trans": [
+      "墨西哥"
+    ],
+    "usphone": "ˈmeksɪkoʊ",
+    "ukphone": "ˈmeksɪkəʊ"
+  },
+  {
+    "name": "Mexico City",
+    "trans": [
+      "墨西哥城（墨西哥首都）"
+    ],
+    "usphone": "ˌmeksɪkoʊ ˈsɪti",
+    "ukphone": "ˌmeksɪkəʊ ˈsɪti"
+  },
+  {
+    "name": "Cuba",
+    "trans": [
+      "古巴"
+    ],
+    "usphone": "ˈkjuːbə",
+    "ukphone": "ˈkjuːbə"
+  },
+  {
+    "name": "Havana",
+    "trans": [
+      "哈瓦那（古巴首都）"
+    ],
+    "usphone": "həˈvænə",
+    "ukphone": "həˈvænə"
+  },
+  {
+    "name": "Jamaica",
+    "trans": [
+      "牙买加"
+    ],
+    "usphone": "dʒəˈmeɪkə",
+    "ukphone": "dʒəˈmeɪkə"
+  },
+  {
+    "name": "Kingston",
+    "trans": [
+      "金斯敦（牙买加首都）"
+    ],
+    "usphone": "ˈkɪŋstən",
+    "ukphone": "ˈkɪŋstən"
+  },
+  {
+    "name": "Haiti",
+    "trans": [
+      "海地"
+    ],
+    "usphone": "ˈheɪti",
+    "ukphone": "ˈheɪti"
+  },
+  {
+    "name": "Port-au-Prince",
+    "trans": [
+      "太子港（海地首都）"
+    ],
+    "usphone": "ˌpɔːrt oʊ ˈprɪns",
+    "ukphone": "ˌpɔːt əʊ ˈprɪns"
+  },
+  {
+    "name": "Dominican Republic",
+    "trans": [
+      "多米尼加"
+    ],
+    "usphone": "dəˌmɪnɪkən rɪˈpʌblɪk",
+    "ukphone": "dəˌmɪnɪkən rɪˈpʌblɪk"
+  },
+  {
+    "name": "Santo Domingo",
+    "trans": [
+      "圣多明各（多米尼加首都）"
+    ],
+    "usphone": "ˌsæntoʊ dəˈmɪŋɡoʊ",
+    "ukphone": "ˌsæntəʊ dəˈmɪŋɡəʊ"
+  },
+  {
+    "name": "Bahamas",
+    "trans": [
+      "巴哈马"
+    ],
+    "usphone": "bəˈhɑːməz",
+    "ukphone": "bəˈhɑːməz"
+  },
+  {
+    "name": "Nassau",
+    "trans": [
+      "拿骚（巴哈马首都）"
+    ],
+    "usphone": "ˈnæsɔː",
+    "ukphone": "ˈnæsɔː"
+  },
+  {
+    "name": "Panama",
+    "trans": [
+      "巴拿马"
+    ],
+    "usphone": "ˈpænəmɑː",
+    "ukphone": "ˈpænəmɑː"
+  },
+  {
+    "name": "Panama City",
+    "trans": [
+      "巴拿马城（巴拿马首都）"
+    ],
+    "usphone": "ˌpænəmɑː ˈsɪti",
+    "ukphone": "ˌpænəmɑː ˈsɪti"
+  },
+  {
+    "name": "Costa Rica",
+    "trans": [
+      "哥斯达黎加"
+    ],
+    "usphone": "ˌkoʊstə ˈriːkə",
+    "ukphone": "ˌkɒstə ˈriːkə"
+  },
+  {
+    "name": "San Jose",
+    "trans": [
+      "圣何塞（哥斯达黎加首都）"
+    ],
+    "usphone": "ˌsæn hoʊˈzeɪ",
+    "ukphone": "ˌsæn həʊˈzeɪ"
+  },
+  {
+    "name": "Guatemala",
+    "trans": [
+      "危地马拉"
+    ],
+    "usphone": "ˌɡwɑːtəˈmɑːlə",
+    "ukphone": "ˌɡwɑːtəˈmɑːlə"
+  },
+  {
+    "name": "Guatemala City",
+    "trans": [
+      "危地马拉城（危地马拉首都）"
+    ],
+    "usphone": "ɡwɑːtəˌmɑːlə ˈsɪti",
+    "ukphone": "ɡwɑːtəˌmɑːlə ˈsɪti"
+  },
+  {
+    "name": "Honduras",
+    "trans": [
+      "洪都拉斯"
+    ],
+    "usphone": "hɑːnˈdʊrəs",
+    "ukphone": "hɒnˈdjʊərəs"
+  },
+  {
+    "name": "Tegucigalpa",
+    "trans": [
+      "特古西加尔巴（洪都拉斯首都）"
+    ],
+    "usphone": "təˌɡuːsɪˈɡælpə",
+    "ukphone": "teˌɡuːsɪˈɡælpə"
+  },
+  {
+    "name": "El Salvador",
+    "trans": [
+      "萨尔瓦多"
+    ],
+    "usphone": "el ˈsælvədɔːr",
+    "ukphone": "el ˈsælvədɔː"
+  },
+  {
+    "name": "San Salvador",
+    "trans": [
+      "圣萨尔瓦多（萨尔瓦多首都）"
+    ],
+    "usphone": "sæn ˈsælvədɔːr",
+    "ukphone": "sæn ˈsælvədɔː"
+  },
+  {
+    "name": "Nicaragua",
+    "trans": [
+      "尼加拉瓜"
+    ],
+    "usphone": "ˌnɪkəˈrɑːɡwə",
+    "ukphone": "ˌnɪkəˈræɡjuə"
+  },
+  {
+    "name": "Managua",
+    "trans": [
+      "马那瓜（尼加拉瓜首都）"
+    ],
+    "usphone": "məˈnɑːɡwə",
+    "ukphone": "məˈnæɡwə"
+  },
+  {
+    "name": "Belize",
+    "trans": [
+      "伯利兹"
+    ],
+    "usphone": "bəˈliːz",
+    "ukphone": "bəˈliːz"
+  },
+  {
+    "name": "Belmopan",
+    "trans": [
+      "贝尔莫潘（伯利兹首都）"
+    ],
+    "usphone": "ˌbelmoʊˈpæn",
+    "ukphone": "ˌbelməʊˈpæn"
+  },
+  {
+    "name": "Barbados",
+    "trans": [
+      "巴巴多斯"
+    ],
+    "usphone": "bɑːrˈbeɪdoʊs",
+    "ukphone": "bɑːˈbeɪdɒs"
+  },
+  {
+    "name": "Bridgetown",
+    "trans": [
+      "布里奇敦（巴巴多斯首都）"
+    ],
+    "usphone": "ˈbrɪdʒtaʊn",
+    "ukphone": "ˈbrɪdʒtaʊn"
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "trans": [
+      "特立尼达和多巴哥"
+    ],
+    "usphone": "ˌtrɪnɪdæd ən təˈbeɪɡoʊ",
+    "ukphone": "ˌtrɪnɪdæd ən təˈbeɪɡəʊ"
+  },
+  {
+    "name": "Port of Spain",
+    "trans": [
+      "西班牙港（特立尼达和多巴哥首都）"
+    ],
+    "usphone": "ˌpɔːrt əv ˈspeɪn",
+    "ukphone": "ˌpɔːt əv ˈspeɪn"
+  },
+  {
+    "name": "Dominica",
+    "trans": [
+      "多米尼克"
+    ],
+    "usphone": "ˌdɑːmɪˈniːkə",
+    "ukphone": "ˌdɒmɪˈniːkə"
+  },
+  {
+    "name": "Roseau",
+    "trans": [
+      "罗索（多米尼克首都）"
+    ],
+    "usphone": "roʊˈzoʊ",
+    "ukphone": "rəʊˈzəʊ"
+  },
+  {
+    "name": "Grenada",
+    "trans": [
+      "格林纳达"
+    ],
+    "usphone": "ɡrəˈneɪdə",
+    "ukphone": "ɡrəˈneɪdə"
+  },
+  {
+    "name": "St. George's",
+    "trans": [
+      "圣乔治（格林纳达首都）"
+    ],
+    "usphone": "ˌseɪnt ˈdʒɔːrdʒɪz",
+    "ukphone": "sənt ˈdʒɔːdʒɪz"
+  },
+  {
+    "name": "Saint Lucia",
+    "trans": [
+      "圣卢西亚"
+    ],
+    "usphone": "ˌseɪnt ˈluːʃə",
+    "ukphone": "sənt ˈluːʃə"
+  },
+  {
+    "name": "Castries",
+    "trans": [
+      "卡斯特里（圣卢西亚首都）"
+    ],
+    "usphone": "kæˈstriːz",
+    "ukphone": "kæˈstriːz"
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "trans": [
+      "安提瓜和巴布达"
+    ],
+    "usphone": "ænˌtiːɡə ən bɑːrˈbjuːdə",
+    "ukphone": "ænˌtiːɡə ən bɑːˈbjuːdə"
+  },
+  {
+    "name": "St. John's",
+    "trans": [
+      "圣约翰（安提瓜和巴布达首都）"
+    ],
+    "usphone": "ˌseɪnt ˈdʒɑːnz",
+    "ukphone": "sənt ˈdʒɒnz"
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "trans": [
+      "圣基茨和尼维斯"
+    ],
+    "usphone": "ˌseɪnt ˌkɪts ən ˈniːvɪs",
+    "ukphone": "sənt ˌkɪts ən ˈniːvɪs"
+  },
+  {
+    "name": "Basseterre",
+    "trans": [
+      "巴斯特尔（圣基茨和尼维斯首都）"
+    ],
+    "usphone": "bæsˈter",
+    "ukphone": "bæsˈteə"
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "trans": [
+      "圣文森特和格林纳丁斯"
+    ],
+    "usphone": "ˌseɪnt ˌvɪnsənt ən ðə ˌɡrenəˈdiːnz",
+    "ukphone": "sənt ˌvɪnsənt ən ðə ˌɡrenəˈdiːnz"
+  },
+  {
+    "name": "Kingstown",
+    "trans": [
+      "金斯敦（圣文森特和格林纳丁斯首都）"
+    ],
+    "usphone": "ˈkɪŋztaʊn",
+    "ukphone": "ˈkɪŋztaʊn"
+  },
+  {
+    "name": "Brazil",
+    "trans": [
+      "巴西"
+    ],
+    "usphone": "brəˈzɪl",
+    "ukphone": "brəˈzɪl"
+  },
+  {
+    "name": "Brasilia",
+    "trans": [
+      "巴西利亚（巴西首都）"
+    ],
+    "usphone": "brəˈzɪliə",
+    "ukphone": "brəˈzɪliə"
+  },
+  {
+    "name": "Argentina",
+    "trans": [
+      "阿根廷"
+    ],
+    "usphone": "ˌɑːrdʒənˈtiːnə",
+    "ukphone": "ˌɑːdʒənˈtiːnə"
+  },
+  {
+    "name": "Buenos Aires",
+    "trans": [
+      "布宜诺斯艾利斯（阿根廷首都）"
+    ],
+    "usphone": "ˌbweɪnəs ˈeriːz",
+    "ukphone": "ˌbweɪnəs ˈaɪrɪz"
+  },
+  {
+    "name": "Chile",
+    "trans": [
+      "智利"
+    ],
+    "usphone": "ˈtʃɪli",
+    "ukphone": "ˈtʃɪli"
+  },
+  {
+    "name": "Santiago",
+    "trans": [
+      "圣地亚哥（智利首都）"
+    ],
+    "usphone": "ˌsæntiˈɑːɡoʊ",
+    "ukphone": "ˌsæntiˈɑːɡəʊ"
+  },
+  {
+    "name": "Peru",
+    "trans": [
+      "秘鲁"
+    ],
+    "usphone": "pəˈruː",
+    "ukphone": "pəˈruː"
+  },
+  {
+    "name": "Lima",
+    "trans": [
+      "利马（秘鲁首都）"
+    ],
+    "usphone": "ˈliːmə",
+    "ukphone": "ˈliːmə"
+  },
+  {
+    "name": "Colombia",
+    "trans": [
+      "哥伦比亚"
+    ],
+    "usphone": "kəˈlʌmbiə",
+    "ukphone": "kəˈlʌmbiə"
+  },
+  {
+    "name": "Bogota",
+    "trans": [
+      "波哥大（哥伦比亚首都）"
+    ],
+    "usphone": "ˌboʊɡəˈtɑː",
+    "ukphone": "ˌbɒɡəˈtɑː"
+  },
+  {
+    "name": "Venezuela",
+    "trans": [
+      "委内瑞拉"
+    ],
+    "usphone": "ˌvenəˈzweɪlə",
+    "ukphone": "ˌvenəˈzweɪlə"
+  },
+  {
+    "name": "Caracas",
+    "trans": [
+      "加拉加斯（委内瑞拉首都）"
+    ],
+    "usphone": "kəˈrɑːkəs",
+    "ukphone": "kəˈrækəs"
+  },
+  {
+    "name": "Ecuador",
+    "trans": [
+      "厄瓜多尔"
+    ],
+    "usphone": "ˈekwədɔːr",
+    "ukphone": "ˈekwədɔː"
+  },
+  {
+    "name": "Quito",
+    "trans": [
+      "基多（厄瓜多尔首都）"
+    ],
+    "usphone": "ˈkiːtoʊ",
+    "ukphone": "ˈkiːtəʊ"
+  },
+  {
+    "name": "Bolivia",
+    "trans": [
+      "玻利维亚"
+    ],
+    "usphone": "bəˈlɪviə",
+    "ukphone": "bəˈlɪviə"
+  },
+  {
+    "name": "Sucre",
+    "trans": [
+      "苏克雷（玻利维亚法定首都）"
+    ],
+    "usphone": "ˈsuːkreɪ",
+    "ukphone": "ˈsuːkreɪ"
+  },
+  {
+    "name": "Uruguay",
+    "trans": [
+      "乌拉圭"
+    ],
+    "usphone": "ˈjʊrəɡwaɪ",
+    "ukphone": "ˈjʊərəɡwaɪ"
+  },
+  {
+    "name": "Montevideo",
+    "trans": [
+      "蒙得维的亚（乌拉圭首都）"
+    ],
+    "usphone": "ˌmɑːntəvɪˈdeɪoʊ",
+    "ukphone": "ˌmɒntɪvɪˈdeɪəʊ"
+  },
+  {
+    "name": "Paraguay",
+    "trans": [
+      "巴拉圭"
+    ],
+    "usphone": "ˈpærəɡwaɪ",
+    "ukphone": "ˈpærəɡwaɪ"
+  },
+  {
+    "name": "Asuncion",
+    "trans": [
+      "亚松森（巴拉圭首都）"
+    ],
+    "usphone": "ɑːˌsuːnsiˈoʊn",
+    "ukphone": "əˌsʊnsiˈɒn"
+  },
+  {
+    "name": "Guyana",
+    "trans": [
+      "圭亚那"
+    ],
+    "usphone": "ɡaɪˈænə",
+    "ukphone": "ɡaɪˈænə"
+  },
+  {
+    "name": "Georgetown",
+    "trans": [
+      "乔治敦（圭亚那首都）"
+    ],
+    "usphone": "ˈdʒɔːrdʒtaʊn",
+    "ukphone": "ˈdʒɔːdʒtaʊn"
+  },
+  {
+    "name": "Suriname",
+    "trans": [
+      "苏里南"
+    ],
+    "usphone": "ˈsʊrɪnæm",
+    "ukphone": "ˌsʊərɪˈnæm"
+  },
+  {
+    "name": "Paramaribo",
+    "trans": [
+      "帕拉马里博（苏里南首都）"
+    ],
+    "usphone": "ˌpærəˈmærɪboʊ",
+    "ukphone": "ˌpærəˈmærɪbəʊ"
+  },
+  {
+    "name": "Egypt",
+    "trans": [
+      "埃及"
+    ],
+    "usphone": "ˈiːdʒɪpt",
+    "ukphone": "ˈiːdʒɪpt"
+  },
+  {
+    "name": "Cairo",
+    "trans": [
+      "开罗（埃及首都）"
+    ],
+    "usphone": "ˈkaɪroʊ",
+    "ukphone": "ˈkaɪrəʊ"
+  },
+  {
+    "name": "Libya",
+    "trans": [
+      "利比亚"
+    ],
+    "usphone": "ˈlɪbiə",
+    "ukphone": "ˈlɪbiə"
+  },
+  {
+    "name": "Tripoli",
+    "trans": [
+      "的黎波里（利比亚首都）"
+    ],
+    "usphone": "ˈtrɪpəli",
+    "ukphone": "ˈtrɪpəli"
+  },
+  {
+    "name": "Tunisia",
+    "trans": [
+      "突尼斯"
+    ],
+    "usphone": "tuːˈniːʒə",
+    "ukphone": "tjuˈnɪziə"
+  },
+  {
+    "name": "Tunis",
+    "trans": [
+      "突尼斯市（突尼斯首都）"
+    ],
+    "usphone": "ˈtuːnɪs",
+    "ukphone": "ˈtjuːnɪs"
+  },
+  {
+    "name": "Algeria",
+    "trans": [
+      "阿尔及利亚"
+    ],
+    "usphone": "ælˈdʒɪriə",
+    "ukphone": "ælˈdʒɪəriə"
+  },
+  {
+    "name": "Algiers",
+    "trans": [
+      "阿尔及尔（阿尔及利亚首都）"
+    ],
+    "usphone": "ælˈdʒɪrz",
+    "ukphone": "ælˈdʒɪəz"
+  },
+  {
+    "name": "Morocco",
+    "trans": [
+      "摩洛哥"
+    ],
+    "usphone": "məˈrɑːkoʊ",
+    "ukphone": "məˈrɒkəʊ"
+  },
+  {
+    "name": "Rabat",
+    "trans": [
+      "拉巴特（摩洛哥首都）"
+    ],
+    "usphone": "rəˈbɑːt",
+    "ukphone": "rəˈbɑːt"
+  },
+  {
+    "name": "Sudan",
+    "trans": [
+      "苏丹"
+    ],
+    "usphone": "sʊˈdæn",
+    "ukphone": "suːˈdæn"
+  },
+  {
+    "name": "Khartoum",
+    "trans": [
+      "喀土穆（苏丹首都）"
+    ],
+    "usphone": "kɑːrˈtuːm",
+    "ukphone": "kɑːˈtuːm"
+  },
+  {
+    "name": "South Sudan",
+    "trans": [
+      "南苏丹"
+    ],
+    "usphone": "ˌsaʊθ sʊˈdæn",
+    "ukphone": "ˌsaʊθ suːˈdæn"
+  },
+  {
+    "name": "Juba",
+    "trans": [
+      "朱巴（南苏丹首都）"
+    ],
+    "usphone": "ˈdʒuːbə",
+    "ukphone": "ˈdʒuːbə"
+  },
+  {
+    "name": "Ethiopia",
+    "trans": [
+      "埃塞俄比亚"
+    ],
+    "usphone": "ˌiːθiˈoʊpiə",
+    "ukphone": "ˌiːθiˈəʊpiə"
+  },
+  {
+    "name": "Addis Ababa",
+    "trans": [
+      "亚的斯亚贝巴（埃塞俄比亚首都）"
+    ],
+    "usphone": "ˌædɪs ˈæbəbə",
+    "ukphone": "ˌædɪs ˈæbəbə"
+  },
+  {
+    "name": "Eritrea",
+    "trans": [
+      "厄立特里亚"
+    ],
+    "usphone": "ˌerɪˈtriːə",
+    "ukphone": "ˌerɪˈtreɪə"
+  },
+  {
+    "name": "Asmara",
+    "trans": [
+      "阿斯马拉（厄立特里亚首都）"
+    ],
+    "usphone": "æzˈmɑːrə",
+    "ukphone": "æsˈmɑːrə"
+  },
+  {
+    "name": "Djibouti",
+    "trans": [
+      "吉布提（国家，首都同名）"
+    ],
+    "usphone": "dʒɪˈbuːti",
+    "ukphone": "dʒɪˈbuːti"
+  },
+  {
+    "name": "Somalia",
+    "trans": [
+      "索马里"
+    ],
+    "usphone": "səˈmɑːliə",
+    "ukphone": "səˈmɑːliə"
+  },
+  {
+    "name": "Mogadishu",
+    "trans": [
+      "摩加迪沙（索马里首都）"
+    ],
+    "usphone": "ˌmoʊɡəˈdiːʃuː",
+    "ukphone": "ˌmɒɡəˈdɪʃuː"
+  },
+  {
+    "name": "Kenya",
+    "trans": [
+      "肯尼亚"
+    ],
+    "usphone": "ˈkenjə",
+    "ukphone": "ˈkenjə"
+  },
+  {
+    "name": "Nairobi",
+    "trans": [
+      "内罗毕（肯尼亚首都）"
+    ],
+    "usphone": "naɪˈroʊbi",
+    "ukphone": "naɪˈrəʊbi"
+  },
+  {
+    "name": "Uganda",
+    "trans": [
+      "乌干达"
+    ],
+    "usphone": "juːˈɡændə",
+    "ukphone": "juːˈɡændə"
+  },
+  {
+    "name": "Kampala",
+    "trans": [
+      "坎帕拉（乌干达首都）"
+    ],
+    "usphone": "kɑːmˈpɑːlə",
+    "ukphone": "kæmˈpɑːlə"
+  },
+  {
+    "name": "Tanzania",
+    "trans": [
+      "坦桑尼亚"
+    ],
+    "usphone": "ˌtænzəˈniːə",
+    "ukphone": "ˌtænzəˈniːə"
+  },
+  {
+    "name": "Dodoma",
+    "trans": [
+      "多多马（坦桑尼亚首都）"
+    ],
+    "usphone": "ˈdoʊdəmɑː",
+    "ukphone": "ˈdəʊdəmə"
+  },
+  {
+    "name": "Rwanda",
+    "trans": [
+      "卢旺达"
+    ],
+    "usphone": "ruˈɑːndə",
+    "ukphone": "ruˈændə"
+  },
+  {
+    "name": "Kigali",
+    "trans": [
+      "基加利（卢旺达首都）"
+    ],
+    "usphone": "kɪˈɡɑːli",
+    "ukphone": "kɪˈɡɑːli"
+  },
+  {
+    "name": "Burundi",
+    "trans": [
+      "布隆迪"
+    ],
+    "usphone": "bʊˈrʊndi",
+    "ukphone": "bʊˈrʊndi"
+  },
+  {
+    "name": "Gitega",
+    "trans": [
+      "基特加（布隆迪政治首都）"
+    ],
+    "usphone": "ɡiːˈteɪɡə",
+    "ukphone": "ɡiːˈteɪɡə"
+  },
+  {
+    "name": "Seychelles",
+    "trans": [
+      "塞舌尔"
+    ],
+    "usphone": "seɪˈʃelz",
+    "ukphone": "seɪˈʃelz"
+  },
+  {
+    "name": "Victoria",
+    "trans": [
+      "维多利亚（塞舌尔首都）"
+    ],
+    "usphone": "vɪkˈtɔːriə",
+    "ukphone": "vɪkˈtɔːriə"
+  },
+  {
+    "name": "Nigeria",
+    "trans": [
+      "尼日利亚"
+    ],
+    "usphone": "naɪˈdʒɪriə",
+    "ukphone": "naɪˈdʒɪəriə"
+  },
+  {
+    "name": "Abuja",
+    "trans": [
+      "阿布贾（尼日利亚首都）"
+    ],
+    "usphone": "əˈbuːdʒə",
+    "ukphone": "əˈbuːdʒə"
+  },
+  {
+    "name": "Ghana",
+    "trans": [
+      "加纳"
+    ],
+    "usphone": "ˈɡɑːnə",
+    "ukphone": "ˈɡɑːnə"
+  },
+  {
+    "name": "Accra",
+    "trans": [
+      "阿克拉（加纳首都）"
+    ],
+    "usphone": "əˈkrɑː",
+    "ukphone": "əˈkrɑː"
+  },
+  {
+    "name": "Ivory Coast",
+    "trans": [
+      "科特迪瓦"
+    ],
+    "usphone": "ˌaɪvəri ˈkoʊst",
+    "ukphone": "ˌaɪvəri ˈkəʊst"
+  },
+  {
+    "name": "Yamoussoukro",
+    "trans": [
+      "亚穆苏克罗（科特迪瓦首都）"
+    ],
+    "usphone": "ˌjæməˈsuːkroʊ",
+    "ukphone": "ˌjæmʊˈsuːkrəʊ"
+  },
+  {
+    "name": "Senegal",
+    "trans": [
+      "塞内加尔"
+    ],
+    "usphone": "ˌsenɪˈɡɔːl",
+    "ukphone": "ˌsenɪˈɡɔːl"
+  },
+  {
+    "name": "Dakar",
+    "trans": [
+      "达喀尔（塞内加尔首都）"
+    ],
+    "usphone": "dɑːˈkɑːr",
+    "ukphone": "ˈdækɑː"
+  },
+  {
+    "name": "Mali",
+    "trans": [
+      "马里"
+    ],
+    "usphone": "ˈmɑːli",
+    "ukphone": "ˈmɑːli"
+  },
+  {
+    "name": "Bamako",
+    "trans": [
+      "巴马科（马里首都）"
+    ],
+    "usphone": "ˈbɑːməkoʊ",
+    "ukphone": "ˈbæməkəʊ"
+  },
+  {
+    "name": "Niger",
+    "trans": [
+      "尼日尔"
+    ],
+    "usphone": "ˈnaɪdʒər",
+    "ukphone": "niːˈʒeə"
+  },
+  {
+    "name": "Niamey",
+    "trans": [
+      "尼亚美（尼日尔首都）"
+    ],
+    "usphone": "niˈɑːmeɪ",
+    "ukphone": "niˈɑːmeɪ"
+  },
+  {
+    "name": "Burkina Faso",
+    "trans": [
+      "布基纳法索"
+    ],
+    "usphone": "bərˌkiːnə ˈfɑːsoʊ",
+    "ukphone": "bɜːˌkiːnə ˈfæsəʊ"
+  },
+  {
+    "name": "Ouagadougou",
+    "trans": [
+      "瓦加杜古（布基纳法索首都）"
+    ],
+    "usphone": "ˌwɑːɡəˈduːɡuː",
+    "ukphone": "ˌwɑːɡəˈduːɡuː"
+  },
+  {
+    "name": "Mauritania",
+    "trans": [
+      "毛里塔尼亚"
+    ],
+    "usphone": "ˌmɔːrɪˈteɪniə",
+    "ukphone": "ˌmɒrɪˈteɪniə"
+  },
+  {
+    "name": "Nouakchott",
+    "trans": [
+      "努瓦克肖特（毛里塔尼亚首都）"
+    ],
+    "usphone": "nuˈɑːkʃɑːt",
+    "ukphone": "ˌnuːækˈʃɒt"
+  },
+  {
+    "name": "Guinea",
+    "trans": [
+      "几内亚"
+    ],
+    "usphone": "ˈɡɪni",
+    "ukphone": "ˈɡɪni"
+  },
+  {
+    "name": "Conakry",
+    "trans": [
+      "科纳克里（几内亚首都）"
+    ],
+    "usphone": "ˈkɑːnəkri",
+    "ukphone": "ˌkɒnəˈkriː"
+  },
+  {
+    "name": "Guinea-Bissau",
+    "trans": [
+      "几内亚比绍"
+    ],
+    "usphone": "ˌɡɪni bɪˈsaʊ",
+    "ukphone": "ˌɡɪni bɪˈsaʊ"
+  },
+  {
+    "name": "Bissau",
+    "trans": [
+      "比绍（几内亚比绍首都）"
+    ],
+    "usphone": "bɪˈsaʊ",
+    "ukphone": "bɪˈsaʊ"
+  },
+  {
+    "name": "Gambia",
+    "trans": [
+      "冈比亚"
+    ],
+    "usphone": "ˈɡæmbiə",
+    "ukphone": "ˈɡæmbiə"
+  },
+  {
+    "name": "Banjul",
+    "trans": [
+      "班珠尔（冈比亚首都）"
+    ],
+    "usphone": "ˈbɑːndʒuːl",
+    "ukphone": "bænˈdʒuːl"
+  },
+  {
+    "name": "Sierra Leone",
+    "trans": [
+      "塞拉利昂"
+    ],
+    "usphone": "siˌerə liˈoʊn",
+    "ukphone": "siˌerə liˈəʊn"
+  },
+  {
+    "name": "Freetown",
+    "trans": [
+      "弗里敦（塞拉利昂首都）"
+    ],
+    "usphone": "ˈfriːtaʊn",
+    "ukphone": "ˈfriːtaʊn"
+  },
+  {
+    "name": "Liberia",
+    "trans": [
+      "利比里亚"
+    ],
+    "usphone": "laɪˈbɪriə",
+    "ukphone": "laɪˈbɪəriə"
+  },
+  {
+    "name": "Monrovia",
+    "trans": [
+      "蒙罗维亚（利比里亚首都）"
+    ],
+    "usphone": "mənˈroʊviə",
+    "ukphone": "mɒnˈrəʊviə"
+  },
+  {
+    "name": "Togo",
+    "trans": [
+      "多哥"
+    ],
+    "usphone": "ˈtoʊɡoʊ",
+    "ukphone": "ˈtəʊɡəʊ"
+  },
+  {
+    "name": "Lome",
+    "trans": [
+      "洛美（多哥首都）"
+    ],
+    "usphone": "loʊˈmeɪ",
+    "ukphone": "ˈləʊmeɪ"
+  },
+  {
+    "name": "Benin",
+    "trans": [
+      "贝宁"
+    ],
+    "usphone": "bəˈniːn",
+    "ukphone": "beˈniːn"
+  },
+  {
+    "name": "Porto-Novo",
+    "trans": [
+      "波多诺伏（贝宁首都）"
+    ],
+    "usphone": "ˌpɔːrtoʊ ˈnoʊvoʊ",
+    "ukphone": "ˌpɔːtəʊ ˈnəʊvəʊ"
+  },
+  {
+    "name": "Cape Verde",
+    "trans": [
+      "佛得角"
+    ],
+    "usphone": "ˌkeɪp ˈvɜːrd",
+    "ukphone": "ˌkeɪp ˈvɜːd"
+  },
+  {
+    "name": "Praia",
+    "trans": [
+      "普拉亚（佛得角首都）"
+    ],
+    "usphone": "ˈpraɪə",
+    "ukphone": "ˈpraɪə"
+  },
+  {
+    "name": "South Africa",
+    "trans": [
+      "南非"
+    ],
+    "usphone": "ˌsaʊθ ˈæfrɪkə",
+    "ukphone": "ˌsaʊθ ˈæfrɪkə"
+  },
+  {
+    "name": "Pretoria",
+    "trans": [
+      "比勒陀利亚（南非行政首都）"
+    ],
+    "usphone": "prɪˈtɔːriə",
+    "ukphone": "prɪˈtɔːriə"
+  },
+  {
+    "name": "Democratic Republic of the Congo",
+    "trans": [
+      "刚果民主共和国，刚果（金）"
+    ],
+    "usphone": "ˌdeməˌkrætɪk rɪˌpʌblɪk əv ðə ˈkɑːŋɡoʊ",
+    "ukphone": "ˌdeməˌkrætɪk rɪˌpʌblɪk əv ðə ˈkɒŋɡəʊ"
+  },
+  {
+    "name": "Kinshasa",
+    "trans": [
+      "金沙萨（刚果民主共和国首都）"
+    ],
+    "usphone": "kɪnˈʃɑːsə",
+    "ukphone": "kɪnˈʃɑːsə"
+  },
+  {
+    "name": "Republic of the Congo",
+    "trans": [
+      "刚果共和国，刚果（布）"
+    ],
+    "usphone": "rɪˌpʌblɪk əv ðə ˈkɑːŋɡoʊ",
+    "ukphone": "rɪˌpʌblɪk əv ðə ˈkɒŋɡəʊ"
+  },
+  {
+    "name": "Brazzaville",
+    "trans": [
+      "布拉柴维尔（刚果共和国首都）"
+    ],
+    "usphone": "ˈbræzəvɪl",
+    "ukphone": "ˈbræzəvɪl"
+  },
+  {
+    "name": "Cameroon",
+    "trans": [
+      "喀麦隆"
+    ],
+    "usphone": "ˌkæməˈruːn",
+    "ukphone": "ˌkæməˈruːn"
+  },
+  {
+    "name": "Yaounde",
+    "trans": [
+      "雅温得（喀麦隆首都）"
+    ],
+    "usphone": "jaʊnˈdeɪ",
+    "ukphone": "jɑːˈʊndeɪ"
+  },
+  {
+    "name": "Chad",
+    "trans": [
+      "乍得"
+    ],
+    "usphone": "tʃæd",
+    "ukphone": "tʃæd"
+  },
+  {
+    "name": "N'Djamena",
+    "trans": [
+      "恩贾梅纳（乍得首都）"
+    ],
+    "usphone": "ˌəndʒəˈmeɪnə",
+    "ukphone": "ˌəndʒæˈmeɪnə"
+  },
+  {
+    "name": "Central African Republic",
+    "trans": [
+      "中非共和国"
+    ],
+    "usphone": "ˌsentrəl ˌæfrɪkən rɪˈpʌblɪk",
+    "ukphone": "ˌsentrəl ˌæfrɪkən rɪˈpʌblɪk"
+  },
+  {
+    "name": "Bangui",
+    "trans": [
+      "班吉（中非共和国首都）"
+    ],
+    "usphone": "bɑːŋˈɡiː",
+    "ukphone": "bɒŋˈɡiː"
+  },
+  {
+    "name": "Gabon",
+    "trans": [
+      "加蓬"
+    ],
+    "usphone": "ɡæˈboʊn",
+    "ukphone": "ɡæˈbɒn"
+  },
+  {
+    "name": "Libreville",
+    "trans": [
+      "利伯维尔（加蓬首都）"
+    ],
+    "usphone": "ˈliːbrəvɪl",
+    "ukphone": "ˈliːbrəvɪl"
+  },
+  {
+    "name": "Equatorial Guinea",
+    "trans": [
+      "赤道几内亚"
+    ],
+    "usphone": "ˌekwəˌtɔːriəl ˈɡɪni",
+    "ukphone": "ˌekwəˌtɔːriəl ˈɡɪni"
+  },
+  {
+    "name": "Ciudad de la Paz",
+    "trans": [
+      "和平之城（赤道几内亚首都，2026 年从马拉博迁来）"
+    ],
+    "usphone": "sjuːˌdɑːd deɪ lɑː ˈpɑːs",
+    "ukphone": "sjuːˌdæd deɪ lə ˈpæz"
+  },
+  {
+    "name": "Sao Tome and Principe",
+    "trans": [
+      "圣多美和普林西比"
+    ],
+    "usphone": "ˌsaʊ təˌmeɪ ən ˈprɪnsɪpeɪ",
+    "ukphone": "ˌsaʊ təˌmeɪ ən ˈprɪnsɪpeɪ"
+  },
+  {
+    "name": "Sao Tome",
+    "trans": [
+      "圣多美（圣多美和普林西比首都）"
+    ],
+    "usphone": "ˌsaʊ təˈmeɪ",
+    "ukphone": "ˌsaʊ təˈmeɪ"
+  },
+  {
+    "name": "Angola",
+    "trans": [
+      "安哥拉"
+    ],
+    "usphone": "æŋˈɡoʊlə",
+    "ukphone": "æŋˈɡəʊlə"
+  },
+  {
+    "name": "Luanda",
+    "trans": [
+      "罗安达（安哥拉首都）"
+    ],
+    "usphone": "luˈɑːndə",
+    "ukphone": "luˈændə"
+  },
+  {
+    "name": "Zambia",
+    "trans": [
+      "赞比亚"
+    ],
+    "usphone": "ˈzæmbiə",
+    "ukphone": "ˈzæmbiə"
+  },
+  {
+    "name": "Lusaka",
+    "trans": [
+      "卢萨卡（赞比亚首都）"
+    ],
+    "usphone": "luːˈsɑːkə",
+    "ukphone": "luːˈsɑːkə"
+  },
+  {
+    "name": "Zimbabwe",
+    "trans": [
+      "津巴布韦"
+    ],
+    "usphone": "zɪmˈbɑːbweɪ",
+    "ukphone": "zɪmˈbɑːbweɪ"
+  },
+  {
+    "name": "Harare",
+    "trans": [
+      "哈拉雷（津巴布韦首都）"
+    ],
+    "usphone": "həˈrɑːreɪ",
+    "ukphone": "həˈrɑːreɪ"
+  },
+  {
+    "name": "Malawi",
+    "trans": [
+      "马拉维"
+    ],
+    "usphone": "məˈlɑːwi",
+    "ukphone": "məˈlɑːwi"
+  },
+  {
+    "name": "Lilongwe",
+    "trans": [
+      "利隆圭（马拉维首都）"
+    ],
+    "usphone": "lɪˈlɔːŋweɪ",
+    "ukphone": "lɪˈlɒŋweɪ"
+  },
+  {
+    "name": "Mozambique",
+    "trans": [
+      "莫桑比克"
+    ],
+    "usphone": "ˌmoʊzæmˈbiːk",
+    "ukphone": "ˌməʊzæmˈbiːk"
+  },
+  {
+    "name": "Maputo",
+    "trans": [
+      "马普托（莫桑比克首都）"
+    ],
+    "usphone": "məˈpuːtoʊ",
+    "ukphone": "məˈpuːtəʊ"
+  },
+  {
+    "name": "Namibia",
+    "trans": [
+      "纳米比亚"
+    ],
+    "usphone": "nəˈmɪbiə",
+    "ukphone": "nəˈmɪbiə"
+  },
+  {
+    "name": "Windhoek",
+    "trans": [
+      "温得和克（纳米比亚首都）"
+    ],
+    "usphone": "ˈvɪnthʊk",
+    "ukphone": "ˈvɪnthʊk"
+  },
+  {
+    "name": "Botswana",
+    "trans": [
+      "博茨瓦纳"
+    ],
+    "usphone": "bɑːtˈswɑːnə",
+    "ukphone": "bɒtˈswɑːnə"
+  },
+  {
+    "name": "Gaborone",
+    "trans": [
+      "哈博罗内（博茨瓦纳首都）"
+    ],
+    "usphone": "ˌɡɑːbəˈroʊneɪ",
+    "ukphone": "ˌɡæbəˈrəʊni"
+  },
+  {
+    "name": "Lesotho",
+    "trans": [
+      "莱索托"
+    ],
+    "usphone": "ləˈsuːtuː",
+    "ukphone": "ləˈsuːtuː"
+  },
+  {
+    "name": "Maseru",
+    "trans": [
+      "马塞卢（莱索托首都）"
+    ],
+    "usphone": "ˈmæzəruː",
+    "ukphone": "məˈsɪəruː"
+  },
+  {
+    "name": "Eswatini",
+    "trans": [
+      "斯威士兰"
+    ],
+    "usphone": "ˌeswəˈtiːni",
+    "ukphone": "ˌeswəˈtiːni"
+  },
+  {
+    "name": "Mbabane",
+    "trans": [
+      "姆巴巴内（斯威士兰首都）"
+    ],
+    "usphone": "ˌəmbəˈbɑːn",
+    "ukphone": "ˌəmbəˈbɑːni"
+  },
+  {
+    "name": "Madagascar",
+    "trans": [
+      "马达加斯加"
+    ],
+    "usphone": "ˌmædəˈɡæskər",
+    "ukphone": "ˌmædəˈɡæskə"
+  },
+  {
+    "name": "Antananarivo",
+    "trans": [
+      "塔那那利佛（马达加斯加首都）"
+    ],
+    "usphone": "ˌæntəˌnænəˈriːvoʊ",
+    "ukphone": "ˌæntəˌnænəˈriːvəʊ"
+  },
+  {
+    "name": "Mauritius",
+    "trans": [
+      "毛里求斯"
+    ],
+    "usphone": "mɔːˈrɪʃəs",
+    "ukphone": "məˈrɪʃəs"
+  },
+  {
+    "name": "Port Louis",
+    "trans": [
+      "路易港（毛里求斯首都）"
+    ],
+    "usphone": "ˌpɔːrt ˈluːɪs",
+    "ukphone": "ˌpɔːt ˈluːɪs"
+  },
+  {
+    "name": "Comoros",
+    "trans": [
+      "科摩罗"
+    ],
+    "usphone": "ˈkɑːməroʊz",
+    "ukphone": "ˈkɒmərəʊz"
+  },
+  {
+    "name": "Moroni",
+    "trans": [
+      "莫罗尼（科摩罗首都）"
+    ],
+    "usphone": "məˈroʊni",
+    "ukphone": "məˈrəʊni"
+  },
+  {
+    "name": "Australia",
+    "trans": [
+      "澳大利亚"
+    ],
+    "usphone": "ɔːˈstreɪliə",
+    "ukphone": "ɒˈstreɪliə"
+  },
+  {
+    "name": "Canberra",
+    "trans": [
+      "堪培拉（澳大利亚首都）"
+    ],
+    "usphone": "ˈkænbərə",
+    "ukphone": "ˈkænbərə"
+  },
+  {
+    "name": "New Zealand",
+    "trans": [
+      "新西兰"
+    ],
+    "usphone": "ˌnuː ˈziːlənd",
+    "ukphone": "ˌnjuː ˈziːlənd"
+  },
+  {
+    "name": "Wellington",
+    "trans": [
+      "惠灵顿（新西兰首都）"
+    ],
+    "usphone": "ˈwelɪŋtn",
+    "ukphone": "ˈwelɪŋtn"
+  },
+  {
+    "name": "Fiji",
+    "trans": [
+      "斐济"
+    ],
+    "usphone": "ˈfiːdʒiː",
+    "ukphone": "ˈfiːdʒiː"
+  },
+  {
+    "name": "Suva",
+    "trans": [
+      "苏瓦（斐济首都）"
+    ],
+    "usphone": "ˈsuːvə",
+    "ukphone": "ˈsuːvə"
+  },
+  {
+    "name": "Papua New Guinea",
+    "trans": [
+      "巴布亚新几内亚"
+    ],
+    "usphone": "ˌpæpjuə nuː ˈɡɪni",
+    "ukphone": "ˌpæpjuə njuː ˈɡɪni"
+  },
+  {
+    "name": "Port Moresby",
+    "trans": [
+      "莫尔兹比港（巴布亚新几内亚首都）"
+    ],
+    "usphone": "ˌpɔːrt ˈmɔːrzbi",
+    "ukphone": "ˌpɔːt ˈmɔːzbi"
+  },
+  {
+    "name": "Solomon Islands",
+    "trans": [
+      "所罗门群岛"
+    ],
+    "usphone": "ˈsɑːləmən ˌaɪləndz",
+    "ukphone": "ˈsɒləmən ˌaɪləndz"
+  },
+  {
+    "name": "Honiara",
+    "trans": [
+      "霍尼亚拉（所罗门群岛首都）"
+    ],
+    "usphone": "ˌhoʊniˈɑːrə",
+    "ukphone": "ˌhɒniˈɑːrə"
+  },
+  {
+    "name": "Vanuatu",
+    "trans": [
+      "瓦努阿图"
+    ],
+    "usphone": "ˌvɑːnuˈɑːtuː",
+    "ukphone": "ˌvænuˈɑːtuː"
+  },
+  {
+    "name": "Port Vila",
+    "trans": [
+      "维拉港（瓦努阿图首都）"
+    ],
+    "usphone": "ˌpɔːrt ˈviːlə",
+    "ukphone": "ˌpɔːt ˈviːlə"
+  },
+  {
+    "name": "Samoa",
+    "trans": [
+      "萨摩亚"
+    ],
+    "usphone": "səˈmoʊə",
+    "ukphone": "səˈməʊə"
+  },
+  {
+    "name": "Apia",
+    "trans": [
+      "阿皮亚（萨摩亚首都）"
+    ],
+    "usphone": "ɑːˈpiːə",
+    "ukphone": "ˈæpiə"
+  },
+  {
+    "name": "Tonga",
+    "trans": [
+      "汤加"
+    ],
+    "usphone": "ˈtɑːŋɡə",
+    "ukphone": "ˈtɒŋə"
+  },
+  {
+    "name": "Nuku'alofa",
+    "trans": [
+      "努库阿洛法（汤加首都）"
+    ],
+    "usphone": "ˌnuːkuəˈlɔːfə",
+    "ukphone": "ˌnuːkuəˈləʊfə"
+  },
+  {
+    "name": "Kiribati",
+    "trans": [
+      "基里巴斯"
+    ],
+    "usphone": "ˌkɪrəˈbæs",
+    "ukphone": "ˈkɪrɪbæs"
+  },
+  {
+    "name": "Tarawa",
+    "trans": [
+      "塔拉瓦（基里巴斯首都）"
+    ],
+    "usphone": "təˈrɑːwə",
+    "ukphone": "təˈrɑːwə"
+  },
+  {
+    "name": "Tuvalu",
+    "trans": [
+      "图瓦卢"
+    ],
+    "usphone": "tuːˈvɑːluː",
+    "ukphone": "tuːˈvɑːluː"
+  },
+  {
+    "name": "Funafuti",
+    "trans": [
+      "富纳富提（图瓦卢首都）"
+    ],
+    "usphone": "ˌfuːnəˈfuːti",
+    "ukphone": "ˌfuːnəˈfuːti"
+  },
+  {
+    "name": "Micronesia",
+    "trans": [
+      "密克罗尼西亚"
+    ],
+    "usphone": "ˌmaɪkroʊˈniːʒə",
+    "ukphone": "ˌmaɪkrəˈniːziə"
+  },
+  {
+    "name": "Palikir",
+    "trans": [
+      "帕利基尔（密克罗尼西亚首都）"
+    ],
+    "usphone": "ˌpɑːlɪˈkɪr",
+    "ukphone": "ˌpælɪˈkɪə"
+  },
+  {
+    "name": "Marshall Islands",
+    "trans": [
+      "马绍尔群岛"
+    ],
+    "usphone": "ˈmɑːrʃl ˌaɪləndz",
+    "ukphone": "ˈmɑːʃl ˌaɪləndz"
+  },
+  {
+    "name": "Majuro",
+    "trans": [
+      "马朱罗（马绍尔群岛首都）"
+    ],
+    "usphone": "məˈdʒʊroʊ",
+    "ukphone": "məˈdʒʊərəʊ"
+  },
+  {
+    "name": "Palau",
+    "trans": [
+      "帕劳"
+    ],
+    "usphone": "pəˈlaʊ",
+    "ukphone": "pəˈlaʊ"
+  },
+  {
+    "name": "Ngerulmud",
+    "trans": [
+      "恩吉鲁穆德（帕劳首都）"
+    ],
+    "usphone": "əŋˈɡerəlmʊd",
+    "ukphone": "əŋˈɡerʊlmʊd"
+  },
+  {
+    "name": "Nauru",
+    "trans": [
+      "瑙鲁"
+    ],
+    "usphone": "nɑːˈuːruː",
+    "ukphone": "nɑːˈuːruː"
+  },
+  {
+    "name": "Shanghai",
+    "trans": [
+      "上海（中国直辖市）"
+    ],
+    "usphone": "ˌʃæŋˈhaɪ",
+    "ukphone": "ˌʃæŋˈhaɪ"
+  },
+  {
+    "name": "Hong Kong",
+    "trans": [
+      "香港（中国特别行政区）"
+    ],
+    "usphone": "ˌhɑːŋ ˈkɑːŋ",
+    "ukphone": "ˌhɒŋ ˈkɒŋ"
+  },
+  {
+    "name": "Macao",
+    "trans": [
+      "澳门（中国特别行政区）"
+    ],
+    "usphone": "məˈkaʊ",
+    "ukphone": "məˈkaʊ"
+  },
+  {
+    "name": "Osaka",
+    "trans": [
+      "大阪（日本城市）"
+    ],
+    "usphone": "oʊˈsɑːkə",
+    "ukphone": "əʊˈsɑːkə"
+  },
+  {
+    "name": "Kyoto",
+    "trans": [
+      "京都（日本古都）"
+    ],
+    "usphone": "kiˈoʊtoʊ",
+    "ukphone": "kiˈəʊtəʊ"
+  },
+  {
+    "name": "Yokohama",
+    "trans": [
+      "横滨（日本港口城市）"
+    ],
+    "usphone": "ˌjoʊkəˈhɑːmə",
+    "ukphone": "ˌjəʊkəˈhɑːmə"
+  },
+  {
+    "name": "Nagoya",
+    "trans": [
+      "名古屋（日本城市）"
+    ],
+    "usphone": "nəˈɡɔɪə",
+    "ukphone": "nəˈɡɔɪə"
+  },
+  {
+    "name": "Sapporo",
+    "trans": [
+      "札幌（日本北海道城市）"
+    ],
+    "usphone": "səˈpɔːroʊ",
+    "ukphone": "səˈpɔːrəʊ"
+  },
+  {
+    "name": "Hiroshima",
+    "trans": [
+      "广岛（日本城市）"
+    ],
+    "usphone": "ˌhɪrəˈʃiːmə",
+    "ukphone": "ˌhɪrəˈʃiːmə"
+  },
+  {
+    "name": "Nagasaki",
+    "trans": [
+      "长崎（日本港口城市）"
+    ],
+    "usphone": "ˌnɑːɡəˈsɑːki",
+    "ukphone": "ˌnæɡəˈsɑːki"
+  },
+  {
+    "name": "Busan",
+    "trans": [
+      "釜山（韩国港口城市）"
+    ],
+    "usphone": "ˌbuːˈsɑːn",
+    "ukphone": "ˌbuːˈsæn"
+  },
+  {
+    "name": "Incheon",
+    "trans": [
+      "仁川（韩国港口城市）"
+    ],
+    "usphone": "ˈɪntʃɑːn",
+    "ukphone": "ˈɪntʃɒn"
+  },
+  {
+    "name": "Ho Chi Minh City",
+    "trans": [
+      "胡志明市（越南最大城市）"
+    ],
+    "usphone": "ˌhoʊ tʃiː mɪn ˈsɪti",
+    "ukphone": "ˌhəʊ tʃiː mɪn ˈsɪti"
+  },
+  {
+    "name": "Chiang Mai",
+    "trans": [
+      "清迈（泰国北部城市）"
+    ],
+    "usphone": "tʃiˌɑːŋ ˈmaɪ",
+    "ukphone": "tʃiˌæŋ ˈmaɪ"
+  },
+  {
+    "name": "Phuket",
+    "trans": [
+      "普吉（泰国海岛城市）"
+    ],
+    "usphone": "ˌpuːˈket",
+    "ukphone": "ˌpuːˈket"
+  },
+  {
+    "name": "Yangon",
+    "trans": [
+      "仰光（缅甸最大城市）"
+    ],
+    "usphone": "ˌjɑːŋˈɡoʊn",
+    "ukphone": "ˌjæŋˈɡɒn"
+  },
+  {
+    "name": "Penang",
+    "trans": [
+      "槟城（马来西亚州名）"
+    ],
+    "usphone": "pəˈnæŋ",
+    "ukphone": "pɪˈnæŋ"
+  },
+  {
+    "name": "Cebu",
+    "trans": [
+      "宿务（菲律宾城市）"
+    ],
+    "usphone": "seɪˈbuː",
+    "ukphone": "seɪˈbuː"
+  },
+  {
+    "name": "Bali",
+    "trans": [
+      "巴厘岛（印度尼西亚岛屿）"
+    ],
+    "usphone": "ˈbɑːli",
+    "ukphone": "ˈbɑːli"
+  },
+  {
+    "name": "Mumbai",
+    "trans": [
+      "孟买（印度最大城市）"
+    ],
+    "usphone": "mʊmˈbaɪ",
+    "ukphone": "mʊmˈbaɪ"
+  },
+  {
+    "name": "Kolkata",
+    "trans": [
+      "加尔各答（印度东部城市）"
+    ],
+    "usphone": "koʊlˈkɑːtə",
+    "ukphone": "kɒlˈkɑːtə"
+  },
+  {
+    "name": "Bangalore",
+    "trans": [
+      "班加罗尔（印度科技中心城市）"
+    ],
+    "usphone": "ˌbæŋɡəˈlɔːr",
+    "ukphone": "ˌbæŋɡəˈlɔː"
+  },
+  {
+    "name": "Chennai",
+    "trans": [
+      "金奈（印度南部港口城市）"
+    ],
+    "usphone": "ˈtʃenaɪ",
+    "ukphone": "tʃɪˈnaɪ"
+  },
+  {
+    "name": "Karachi",
+    "trans": [
+      "卡拉奇（巴基斯坦最大城市）"
+    ],
+    "usphone": "kəˈrɑːtʃi",
+    "ukphone": "kəˈrɑːtʃi"
+  },
+  {
+    "name": "Lahore",
+    "trans": [
+      "拉合尔（巴基斯坦城市）"
+    ],
+    "usphone": "ləˈhɔːr",
+    "ukphone": "ləˈhɔː"
+  },
+  {
+    "name": "Almaty",
+    "trans": [
+      "阿拉木图（哈萨克斯坦最大城市）"
+    ],
+    "usphone": "ælˈmɑːti",
+    "ukphone": "ælˈmɑːti"
+  },
+  {
+    "name": "Dubai",
+    "trans": [
+      "迪拜（阿联酋最大城市）"
+    ],
+    "usphone": "duːˈbaɪ",
+    "ukphone": "duːˈbaɪ"
+  },
+  {
+    "name": "Mecca",
+    "trans": [
+      "麦加（沙特阿拉伯城市，伊斯兰教圣地）"
+    ],
+    "usphone": "ˈmekə",
+    "ukphone": "ˈmekə"
+  },
+  {
+    "name": "Medina",
+    "trans": [
+      "麦地那（沙特阿拉伯城市）"
+    ],
+    "usphone": "məˈdiːnə",
+    "ukphone": "meˈdiːnə"
+  },
+  {
+    "name": "Istanbul",
+    "trans": [
+      "伊斯坦布尔（土耳其最大城市）"
+    ],
+    "usphone": "ˌɪstænˈbʊl",
+    "ukphone": "ˌɪstænˈbʊl"
+  },
+  {
+    "name": "Jerusalem",
+    "trans": [
+      "耶路撒冷（中东古城）"
+    ],
+    "usphone": "dʒəˈruːsələm",
+    "ukphone": "dʒəˈruːsələm"
+  },
+  {
+    "name": "Tel Aviv",
+    "trans": [
+      "特拉维夫（以色列城市）"
+    ],
+    "usphone": "ˌtel əˈviːv",
+    "ukphone": "ˌtel əˈviːv"
+  },
+  {
+    "name": "Manchester",
+    "trans": [
+      "曼彻斯特（英国城市）"
+    ],
+    "usphone": "ˈmæntʃestər",
+    "ukphone": "ˈmæntʃɪstə"
+  },
+  {
+    "name": "Liverpool",
+    "trans": [
+      "利物浦（英国港口城市）"
+    ],
+    "usphone": "ˈlɪvərpuːl",
+    "ukphone": "ˈlɪvəpuːl"
+  },
+  {
+    "name": "Birmingham",
+    "trans": [
+      "伯明翰（英国城市）"
+    ],
+    "usphone": "ˈbɜːrmɪŋhæm",
+    "ukphone": "ˈbɜːmɪŋəm"
+  },
+  {
+    "name": "Edinburgh",
+    "trans": [
+      "爱丁堡（苏格兰首府）"
+    ],
+    "usphone": "ˈednbərə",
+    "ukphone": "ˈedɪnbərə"
+  },
+  {
+    "name": "Glasgow",
+    "trans": [
+      "格拉斯哥（苏格兰最大城市）"
+    ],
+    "usphone": "ˈɡlæzɡoʊ",
+    "ukphone": "ˈɡlɑːzɡəʊ"
+  },
+  {
+    "name": "Cardiff",
+    "trans": [
+      "加的夫（威尔士首府）"
+    ],
+    "usphone": "ˈkɑːrdɪf",
+    "ukphone": "ˈkɑːdɪf"
+  },
+  {
+    "name": "Belfast",
+    "trans": [
+      "贝尔法斯特（北爱尔兰首府）"
+    ],
+    "usphone": "ˈbelfæst",
+    "ukphone": "ˈbelfɑːst"
+  },
+  {
+    "name": "Oxford",
+    "trans": [
+      "牛津（英国大学城）"
+    ],
+    "usphone": "ˈɑːksfərd",
+    "ukphone": "ˈɒksfəd"
+  },
+  {
+    "name": "Cambridge",
+    "trans": [
+      "剑桥（英国大学城）"
+    ],
+    "usphone": "ˈkeɪmbrɪdʒ",
+    "ukphone": "ˈkeɪmbrɪdʒ"
+  },
+  {
+    "name": "Marseille",
+    "trans": [
+      "马赛（法国港口城市）"
+    ],
+    "usphone": "mɑːrˈseɪ",
+    "ukphone": "mɑːˈseɪ"
+  },
+  {
+    "name": "Lyon",
+    "trans": [
+      "里昂（法国城市）"
+    ],
+    "usphone": "liˈoʊn",
+    "ukphone": "ˈliːɒn"
+  },
+  {
+    "name": "Cannes",
+    "trans": [
+      "戛纳（法国海滨城市）"
+    ],
+    "usphone": "kæn",
+    "ukphone": "kæn"
+  },
+  {
+    "name": "Munich",
+    "trans": [
+      "慕尼黑（德国城市）"
+    ],
+    "usphone": "ˈmjuːnik",
+    "ukphone": "ˈmjuːnik"
+  },
+  {
+    "name": "Frankfurt",
+    "trans": [
+      "法兰克福（德国城市）"
+    ],
+    "usphone": "ˈfræŋkfərt",
+    "ukphone": "ˈfræŋkfɜːt"
+  },
+  {
+    "name": "Hamburg",
+    "trans": [
+      "汉堡（德国港口城市）"
+    ],
+    "usphone": "ˈhæmbɜːrɡ",
+    "ukphone": "ˈhæmbɜːɡ"
+  },
+  {
+    "name": "Cologne",
+    "trans": [
+      "科隆（德国城市）"
+    ],
+    "usphone": "kəˈloʊn",
+    "ukphone": "kəˈləʊn"
+  },
+  {
+    "name": "Geneva",
+    "trans": [
+      "日内瓦（瑞士城市）"
+    ],
+    "usphone": "dʒiˈniːvə",
+    "ukphone": "dʒɪˈniːvə"
+  },
+  {
+    "name": "Zurich",
+    "trans": [
+      "苏黎世（瑞士最大城市）"
+    ],
+    "usphone": "ˈzʊrɪk",
+    "ukphone": "ˈzjʊərɪk"
+  },
+  {
+    "name": "Salzburg",
+    "trans": [
+      "萨尔茨堡（奥地利城市）"
+    ],
+    "usphone": "ˈsɔːlzbɜːrɡ",
+    "ukphone": "ˈsæltsbɜːɡ"
+  },
+  {
+    "name": "Rotterdam",
+    "trans": [
+      "鹿特丹（荷兰港口城市）"
+    ],
+    "usphone": "ˈrɑːtərdæm",
+    "ukphone": "ˈrɒtədæm"
+  },
+  {
+    "name": "The Hague",
+    "trans": [
+      "海牙（荷兰城市）"
+    ],
+    "usphone": "ðə ˈheɪɡ",
+    "ukphone": "ðə ˈheɪɡ"
+  },
+  {
+    "name": "Milan",
+    "trans": [
+      "米兰（意大利城市）"
+    ],
+    "usphone": "mɪˈlɑːn",
+    "ukphone": "mɪˈlæn"
+  },
+  {
+    "name": "Venice",
+    "trans": [
+      "威尼斯（意大利水城）"
+    ],
+    "usphone": "ˈvenɪs",
+    "ukphone": "ˈvenɪs"
+  },
+  {
+    "name": "Florence",
+    "trans": [
+      "佛罗伦萨（意大利城市）"
+    ],
+    "usphone": "ˈflɔːrəns",
+    "ukphone": "ˈflɒrəns"
+  },
+  {
+    "name": "Naples",
+    "trans": [
+      "那不勒斯（意大利城市）"
+    ],
+    "usphone": "ˈneɪplz",
+    "ukphone": "ˈneɪplz"
+  },
+  {
+    "name": "Turin",
+    "trans": [
+      "都灵（意大利城市）"
+    ],
+    "usphone": "tʊˈrɪn",
+    "ukphone": "tjʊˈrɪn"
+  },
+  {
+    "name": "Barcelona",
+    "trans": [
+      "巴塞罗那（西班牙城市）"
+    ],
+    "usphone": "ˌbɑːrsəˈloʊnə",
+    "ukphone": "ˌbɑːsəˈləʊnə"
+  },
+  {
+    "name": "Seville",
+    "trans": [
+      "塞维利亚（西班牙城市）"
+    ],
+    "usphone": "səˈvɪl",
+    "ukphone": "səˈvɪl"
+  },
+  {
+    "name": "Porto",
+    "trans": [
+      "波尔图（葡萄牙城市）"
+    ],
+    "usphone": "ˈpɔːrtoʊ",
+    "ukphone": "ˈpɔːtəʊ"
+  },
+  {
+    "name": "Krakow",
+    "trans": [
+      "克拉科夫（波兰城市）"
+    ],
+    "usphone": "ˈkrækaʊ",
+    "ukphone": "ˈkrækaʊ"
+  },
+  {
+    "name": "Saint Petersburg",
+    "trans": [
+      "圣彼得堡（俄罗斯城市）"
+    ],
+    "usphone": "ˌseɪnt ˈpiːtərzbɜːrɡ",
+    "ukphone": "sənt ˈpiːtəzbɜːɡ"
+  },
+  {
+    "name": "New York",
+    "trans": [
+      "纽约（美国最大城市）"
+    ],
+    "usphone": "ˌnuː ˈjɔːrk",
+    "ukphone": "ˌnjuː ˈjɔːk"
+  },
+  {
+    "name": "Los Angeles",
+    "trans": [
+      "洛杉矶（美国城市）"
+    ],
+    "usphone": "lɔːs ˈændʒələs",
+    "ukphone": "lɒs ˈændʒəliːz"
+  },
+  {
+    "name": "Chicago",
+    "trans": [
+      "芝加哥（美国城市）"
+    ],
+    "usphone": "ʃɪˈkɑːɡoʊ",
+    "ukphone": "ʃɪˈkɑːɡəʊ"
+  },
+  {
+    "name": "San Francisco",
+    "trans": [
+      "旧金山（美国城市）"
+    ],
+    "usphone": "ˌsæn frənˈsɪskoʊ",
+    "ukphone": "ˌsæn frənˈsɪskəʊ"
+  },
+  {
+    "name": "Seattle",
+    "trans": [
+      "西雅图（美国城市）"
+    ],
+    "usphone": "siˈætl",
+    "ukphone": "sɪˈætl"
+  },
+  {
+    "name": "Boston",
+    "trans": [
+      "波士顿（美国城市）"
+    ],
+    "usphone": "ˈbɔːstn",
+    "ukphone": "ˈbɒstn"
+  },
+  {
+    "name": "Houston",
+    "trans": [
+      "休斯敦（美国城市）"
+    ],
+    "usphone": "ˈhjuːstn",
+    "ukphone": "ˈhjuːstn"
+  },
+  {
+    "name": "Dallas",
+    "trans": [
+      "达拉斯（美国城市）"
+    ],
+    "usphone": "ˈdæləs",
+    "ukphone": "ˈdæləs"
+  },
+  {
+    "name": "Philadelphia",
+    "trans": [
+      "费城（美国城市）"
+    ],
+    "usphone": "ˌfɪləˈdelfiə",
+    "ukphone": "ˌfɪləˈdelfiə"
+  },
+  {
+    "name": "Atlanta",
+    "trans": [
+      "亚特兰大（美国城市）"
+    ],
+    "usphone": "ætˈlæntə",
+    "ukphone": "ætˈlæntə"
+  },
+  {
+    "name": "Miami",
+    "trans": [
+      "迈阿密（美国海滨城市）"
+    ],
+    "usphone": "maɪˈæmi",
+    "ukphone": "maɪˈæmi"
+  },
+  {
+    "name": "Las Vegas",
+    "trans": [
+      "拉斯维加斯（美国城市）"
+    ],
+    "usphone": "lɑːs ˈveɪɡəs",
+    "ukphone": "læs ˈveɪɡəs"
+  },
+  {
+    "name": "Detroit",
+    "trans": [
+      "底特律（美国城市）"
+    ],
+    "usphone": "dɪˈtrɔɪt",
+    "ukphone": "dɪˈtrɔɪt"
+  },
+  {
+    "name": "Denver",
+    "trans": [
+      "丹佛（美国城市）"
+    ],
+    "usphone": "ˈdenvər",
+    "ukphone": "ˈdenvə"
+  },
+  {
+    "name": "San Diego",
+    "trans": [
+      "圣迭戈（美国城市）"
+    ],
+    "usphone": "ˌsæn diˈeɪɡoʊ",
+    "ukphone": "ˌsæn diˈeɪɡəʊ"
+  },
+  {
+    "name": "New Orleans",
+    "trans": [
+      "新奥尔良（美国城市）"
+    ],
+    "usphone": "ˌnuː ˈɔːrlɪnz",
+    "ukphone": "ˌnjuː ɔːˈliːnz"
+  },
+  {
+    "name": "Honolulu",
+    "trans": [
+      "檀香山，火奴鲁鲁（美国夏威夷州首府）"
+    ],
+    "usphone": "ˌhɑːnəˈluːluː",
+    "ukphone": "ˌhɒnəˈluːluː"
+  },
+  {
+    "name": "Toronto",
+    "trans": [
+      "多伦多（加拿大最大城市）"
+    ],
+    "usphone": "təˈrɑːntoʊ",
+    "ukphone": "təˈrɒntəʊ"
+  },
+  {
+    "name": "Vancouver",
+    "trans": [
+      "温哥华（加拿大城市）"
+    ],
+    "usphone": "vænˈkuːvər",
+    "ukphone": "vænˈkuːvə"
+  },
+  {
+    "name": "Montreal",
+    "trans": [
+      "蒙特利尔（加拿大城市）"
+    ],
+    "usphone": "ˌmɑːntriˈɔːl",
+    "ukphone": "ˌmɒntriˈɔːl"
+  },
+  {
+    "name": "Quebec City",
+    "trans": [
+      "魁北克市（加拿大城市）"
+    ],
+    "usphone": "kwəˌbek ˈsɪti",
+    "ukphone": "kwɪˌbek ˈsɪti"
+  },
+  {
+    "name": "Calgary",
+    "trans": [
+      "卡尔加里（加拿大城市）"
+    ],
+    "usphone": "ˈkælɡəri",
+    "ukphone": "ˈkælɡəri"
+  },
+  {
+    "name": "Cancun",
+    "trans": [
+      "坎昆（墨西哥海滨城市）"
+    ],
+    "usphone": "kænˈkuːn",
+    "ukphone": "kænˈkuːn"
+  },
+  {
+    "name": "Sao Paulo",
+    "trans": [
+      "圣保罗（巴西最大城市）"
+    ],
+    "usphone": "ˌsaʊ ˈpaʊloʊ",
+    "ukphone": "ˌsaʊ ˈpaʊləʊ"
+  },
+  {
+    "name": "Rio de Janeiro",
+    "trans": [
+      "里约热内卢（巴西城市）"
+    ],
+    "usphone": "ˌriːoʊ deɪ ʒəˈneroʊ",
+    "ukphone": "ˌriːəʊ də dʒəˈnɪərəʊ"
+  },
+  {
+    "name": "La Paz",
+    "trans": [
+      "拉巴斯（玻利维亚政府所在地）"
+    ],
+    "usphone": "lə ˈpɑːz",
+    "ukphone": "lə ˈpæz"
+  },
+  {
+    "name": "Medellin",
+    "trans": [
+      "麦德林（哥伦比亚城市）"
+    ],
+    "usphone": "ˌmedeɪˈjiːn",
+    "ukphone": "ˌmedeɪˈjiːn"
+  },
+  {
+    "name": "Cusco",
+    "trans": [
+      "库斯科（秘鲁古城）"
+    ],
+    "usphone": "ˈkuːskoʊ",
+    "ukphone": "ˈkuːskəʊ"
+  },
+  {
+    "name": "Cape Town",
+    "trans": [
+      "开普敦（南非城市）"
+    ],
+    "usphone": "ˌkeɪp ˈtaʊn",
+    "ukphone": "ˌkeɪp ˈtaʊn"
+  },
+  {
+    "name": "Johannesburg",
+    "trans": [
+      "约翰内斯堡（南非最大城市）"
+    ],
+    "usphone": "dʒoʊˈhænɪsbɜːrɡ",
+    "ukphone": "dʒəʊˈhænɪsbɜːɡ"
+  },
+  {
+    "name": "Durban",
+    "trans": [
+      "德班（南非港口城市）"
+    ],
+    "usphone": "ˈdɜːrbən",
+    "ukphone": "ˈdɜːbən"
+  },
+  {
+    "name": "Lagos",
+    "trans": [
+      "拉各斯（尼日利亚最大城市）"
+    ],
+    "usphone": "ˈleɪɡɑːs",
+    "ukphone": "ˈleɪɡɒs"
+  },
+  {
+    "name": "Casablanca",
+    "trans": [
+      "卡萨布兰卡（摩洛哥最大城市）"
+    ],
+    "usphone": "ˌkæsəˈblæŋkə",
+    "ukphone": "ˌkæsəˈblæŋkə"
+  },
+  {
+    "name": "Marrakesh",
+    "trans": [
+      "马拉喀什（摩洛哥古城）"
+    ],
+    "usphone": "ˌmærəˈkeʃ",
+    "ukphone": "ˌmærəˈkeʃ"
+  },
+  {
+    "name": "Alexandria",
+    "trans": [
+      "亚历山大（埃及港口城市）"
+    ],
+    "usphone": "ˌælɪɡˈzændriə",
+    "ukphone": "ˌælɪɡˈzɑːndriə"
+  },
+  {
+    "name": "Luxor",
+    "trans": [
+      "卢克索（埃及古城）"
+    ],
+    "usphone": "ˈlʌksɔːr",
+    "ukphone": "ˈlʌksɔː"
+  },
+  {
+    "name": "Mombasa",
+    "trans": [
+      "蒙巴萨（肯尼亚港口城市）"
+    ],
+    "usphone": "mɑːmˈbæsə",
+    "ukphone": "mɒmˈbæsə"
+  },
+  {
+    "name": "Dar es Salaam",
+    "trans": [
+      "达累斯萨拉姆（坦桑尼亚最大城市）"
+    ],
+    "usphone": "ˌdɑːr es səˈlɑːm",
+    "ukphone": "ˌdɑːr es səˈlɑːm"
+  },
+  {
+    "name": "Abidjan",
+    "trans": [
+      "阿比让（科特迪瓦最大城市）"
+    ],
+    "usphone": "ˌæbɪˈdʒɑːn",
+    "ukphone": "ˌæbɪˈdʒɑːn"
+  },
+  {
+    "name": "Sydney",
+    "trans": [
+      "悉尼（澳大利亚最大城市）"
+    ],
+    "usphone": "ˈsɪdni",
+    "ukphone": "ˈsɪdni"
+  },
+  {
+    "name": "Melbourne",
+    "trans": [
+      "墨尔本（澳大利亚城市）"
+    ],
+    "usphone": "ˈmelbərn",
+    "ukphone": "ˈmelbən"
+  },
+  {
+    "name": "Brisbane",
+    "trans": [
+      "布里斯班（澳大利亚城市）"
+    ],
+    "usphone": "ˈbrɪzbən",
+    "ukphone": "ˈbrɪzbən"
+  },
+  {
+    "name": "Perth",
+    "trans": [
+      "珀斯（澳大利亚城市）"
+    ],
+    "usphone": "pɜːrθ",
+    "ukphone": "pɜːθ"
+  },
+  {
+    "name": "Adelaide",
+    "trans": [
+      "阿德莱德（澳大利亚城市）"
+    ],
+    "usphone": "ˈædəleɪd",
+    "ukphone": "ˈædəleɪd"
+  },
+  {
+    "name": "Gold Coast",
+    "trans": [
+      "黄金海岸（澳大利亚海滨城市）"
+    ],
+    "usphone": "ˌɡoʊld ˈkoʊst",
+    "ukphone": "ˌɡəʊld ˈkəʊst"
+  },
+  {
+    "name": "Hobart",
+    "trans": [
+      "霍巴特（澳大利亚城市）"
+    ],
+    "usphone": "ˈhoʊbɑːrt",
+    "ukphone": "ˈhəʊbɑːt"
+  },
+  {
+    "name": "Auckland",
+    "trans": [
+      "奥克兰（新西兰最大城市）"
+    ],
+    "usphone": "ˈɔːklənd",
+    "ukphone": "ˈɔːklənd"
+  },
+  {
+    "name": "Christchurch",
+    "trans": [
+      "克赖斯特彻奇，基督城（新西兰城市）"
+    ],
+    "usphone": "ˈkraɪsttʃɜːrtʃ",
+    "ukphone": "ˈkraɪsttʃɜːtʃ"
+  },
+  {
+    "name": "Queenstown",
+    "trans": [
+      "皇后镇（新西兰旅游城市）"
+    ],
+    "usphone": "ˈkwiːnztaʊn",
+    "ukphone": "ˈkwiːnztaʊn"
+  },
+  {
+    "name": "Asia",
+    "trans": [
+      "亚洲"
+    ],
+    "usphone": "ˈeɪʒə",
+    "ukphone": "ˈeɪʒə"
+  },
+  {
+    "name": "Europe",
+    "trans": [
+      "欧洲"
+    ],
+    "usphone": "ˈjʊrəp",
+    "ukphone": "ˈjʊərəp"
+  },
+  {
+    "name": "Africa",
+    "trans": [
+      "非洲"
+    ],
+    "usphone": "ˈæfrɪkə",
+    "ukphone": "ˈæfrɪkə"
+  },
+  {
+    "name": "North America",
+    "trans": [
+      "北美洲"
+    ],
+    "usphone": "ˌnɔːrθ əˈmerɪkə",
+    "ukphone": "ˌnɔːθ əˈmerɪkə"
+  },
+  {
+    "name": "South America",
+    "trans": [
+      "南美洲"
+    ],
+    "usphone": "ˌsaʊθ əˈmerɪkə",
+    "ukphone": "ˌsaʊθ əˈmerɪkə"
+  },
+  {
+    "name": "Oceania",
+    "trans": [
+      "大洋洲"
+    ],
+    "usphone": "ˌoʊʃiˈɑːniə",
+    "ukphone": "ˌəʊsiˈɑːniə"
+  },
+  {
+    "name": "Antarctica",
+    "trans": [
+      "南极洲"
+    ],
+    "usphone": "ænˈtɑːrktɪkə",
+    "ukphone": "ænˈtɑːktɪkə"
+  },
+  {
+    "name": "Pacific Ocean",
+    "trans": [
+      "太平洋"
+    ],
+    "usphone": "pəˌsɪfɪk ˈoʊʃn",
+    "ukphone": "pəˌsɪfɪk ˈəʊʃn"
+  },
+  {
+    "name": "Atlantic Ocean",
+    "trans": [
+      "大西洋"
+    ],
+    "usphone": "ətˌlæntɪk ˈoʊʃn",
+    "ukphone": "ətˌlæntɪk ˈəʊʃn"
+  },
+  {
+    "name": "Indian Ocean",
+    "trans": [
+      "印度洋"
+    ],
+    "usphone": "ˌɪndiən ˈoʊʃn",
+    "ukphone": "ˌɪndiən ˈəʊʃn"
+  },
+  {
+    "name": "Arctic Ocean",
+    "trans": [
+      "北冰洋"
+    ],
+    "usphone": "ˌɑːrktɪk ˈoʊʃn",
+    "ukphone": "ˌɑːktɪk ˈəʊʃn"
+  }
+]

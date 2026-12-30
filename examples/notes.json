@@ -667665,5 +667665,757 @@
         "环游了世界"
       ]
     ]
+  },
+  "Male": {
+    "k": "diff",
+    "m": "大写指马累，读 /ˈmɑːleɪ/；小写 male 指男性"
+  },
+  "Cologne": {
+    "k": "diff",
+    "m": "大写指城市科隆；小写 cologne 指古龙水"
+  },
+  "Japan": {
+    "k": "use",
+    "m": "形容词是 Japanese"
+  },
+  "South Korea": {
+    "k": "use",
+    "m": "形容词是 South Korean"
+  },
+  "North Korea": {
+    "k": "use",
+    "m": "形容词是 North Korean"
+  },
+  "Mongolia": {
+    "k": "use",
+    "m": "形容词是 Mongolian"
+  },
+  "Vietnam": {
+    "k": "use",
+    "m": "形容词是 Vietnamese"
+  },
+  "Laos": {
+    "k": "use",
+    "m": "形容词是 Laotian"
+  },
+  "Cambodia": {
+    "k": "use",
+    "m": "形容词是 Cambodian"
+  },
+  "Thailand": {
+    "k": "use",
+    "m": "形容词是 Thai"
+  },
+  "Myanmar": {
+    "k": "use",
+    "m": "形容词是 Burmese"
+  },
+  "Malaysia": {
+    "k": "use",
+    "m": "形容词是 Malaysian"
+  },
+  "Singapore": {
+    "k": "use",
+    "m": "形容词是 Singaporean"
+  },
+  "Indonesia": {
+    "k": "use",
+    "m": "形容词是 Indonesian"
+  },
+  "Philippines": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Philippine"
+  },
+  "Brunei": {
+    "k": "use",
+    "m": "形容词是 Bruneian"
+  },
+  "Timor-Leste": {
+    "k": "use",
+    "m": "形容词是 Timorese"
+  },
+  "India": {
+    "k": "use",
+    "m": "形容词是 Indian"
+  },
+  "Pakistan": {
+    "k": "use",
+    "m": "形容词是 Pakistani"
+  },
+  "Bangladesh": {
+    "k": "use",
+    "m": "形容词是 Bangladeshi"
+  },
+  "Nepal": {
+    "k": "use",
+    "m": "形容词是 Nepalese"
+  },
+  "Bhutan": {
+    "k": "use",
+    "m": "形容词是 Bhutanese"
+  },
+  "Sri Lanka": {
+    "k": "use",
+    "m": "形容词是 Sri Lankan"
+  },
+  "Maldives": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Maldivian"
+  },
+  "Afghanistan": {
+    "k": "use",
+    "m": "形容词是 Afghan"
+  },
+  "Kazakhstan": {
+    "k": "use",
+    "m": "形容词是 Kazakh"
+  },
+  "Uzbekistan": {
+    "k": "use",
+    "m": "形容词是 Uzbek"
+  },
+  "Kyrgyzstan": {
+    "k": "use",
+    "m": "形容词是 Kyrgyz"
+  },
+  "Tajikistan": {
+    "k": "use",
+    "m": "形容词是 Tajik"
+  },
+  "Turkmenistan": {
+    "k": "use",
+    "m": "形容词是 Turkmen"
+  },
+  "Iran": {
+    "k": "use",
+    "m": "形容词是 Iranian"
+  },
+  "Iraq": {
+    "k": "use",
+    "m": "形容词是 Iraqi"
+  },
+  "Saudi Arabia": {
+    "k": "use",
+    "m": "形容词是 Saudi"
+  },
+  "United Arab Emirates": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Emirati"
+  },
+  "Qatar": {
+    "k": "use",
+    "m": "形容词是 Qatari"
+  },
+  "Kuwait": {
+    "k": "use",
+    "m": "形容词是 Kuwaiti"
+  },
+  "Bahrain": {
+    "k": "use",
+    "m": "形容词是 Bahraini"
+  },
+  "Oman": {
+    "k": "use",
+    "m": "形容词是 Omani"
+  },
+  "Yemen": {
+    "k": "use",
+    "m": "形容词是 Yemeni"
+  },
+  "Israel": {
+    "k": "use",
+    "m": "形容词是 Israeli"
+  },
+  "Palestine": {
+    "k": "use",
+    "m": "形容词是 Palestinian"
+  },
+  "Jordan": {
+    "k": "use",
+    "m": "形容词是 Jordanian"
+  },
+  "Lebanon": {
+    "k": "use",
+    "m": "形容词是 Lebanese"
+  },
+  "Syria": {
+    "k": "use",
+    "m": "形容词是 Syrian"
+  },
+  "Georgia": {
+    "k": "use",
+    "m": "形容词是 Georgian；也是美国的佐治亚州"
+  },
+  "Armenia": {
+    "k": "use",
+    "m": "形容词是 Armenian"
+  },
+  "Azerbaijan": {
+    "k": "use",
+    "m": "形容词是 Azerbaijani"
+  },
+  "Cyprus": {
+    "k": "use",
+    "m": "形容词是 Cypriot"
+  },
+  "United Kingdom": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 British"
+  },
+  "Ireland": {
+    "k": "use",
+    "m": "形容词是 Irish"
+  },
+  "France": {
+    "k": "use",
+    "m": "形容词是 French"
+  },
+  "Germany": {
+    "k": "use",
+    "m": "形容词是 German"
+  },
+  "Netherlands": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Dutch"
+  },
+  "Belgium": {
+    "k": "use",
+    "m": "形容词是 Belgian"
+  },
+  "Luxembourg": {
+    "k": "use",
+    "m": "形容词是 Luxembourgish"
+  },
+  "Switzerland": {
+    "k": "use",
+    "m": "形容词是 Swiss"
+  },
+  "Austria": {
+    "k": "use",
+    "m": "形容词是 Austrian；别和 Australia（澳大利亚）混淆"
+  },
+  "Monaco": {
+    "k": "use",
+    "m": "形容词是 Monacan"
+  },
+  "Denmark": {
+    "k": "use",
+    "m": "形容词是 Danish"
+  },
+  "Norway": {
+    "k": "use",
+    "m": "形容词是 Norwegian"
+  },
+  "Sweden": {
+    "k": "use",
+    "m": "形容词是 Swedish"
+  },
+  "Finland": {
+    "k": "use",
+    "m": "形容词是 Finnish"
+  },
+  "Iceland": {
+    "k": "use",
+    "m": "形容词是 Icelandic"
+  },
+  "Italy": {
+    "k": "use",
+    "m": "形容词是 Italian"
+  },
+  "Spain": {
+    "k": "use",
+    "m": "形容词是 Spanish"
+  },
+  "Portugal": {
+    "k": "use",
+    "m": "形容词是 Portuguese"
+  },
+  "Greece": {
+    "k": "use",
+    "m": "形容词是 Greek"
+  },
+  "Malta": {
+    "k": "use",
+    "m": "形容词是 Maltese"
+  },
+  "Andorra": {
+    "k": "use",
+    "m": "形容词是 Andorran"
+  },
+  "Slovenia": {
+    "k": "use",
+    "m": "形容词是 Slovenian；别和 Slovakia（斯洛伐克）混淆"
+  },
+  "Croatia": {
+    "k": "use",
+    "m": "形容词是 Croatian"
+  },
+  "Bosnia and Herzegovina": {
+    "k": "use",
+    "m": "形容词是 Bosnian"
+  },
+  "Serbia": {
+    "k": "use",
+    "m": "形容词是 Serbian"
+  },
+  "Montenegro": {
+    "k": "use",
+    "m": "形容词是 Montenegrin"
+  },
+  "North Macedonia": {
+    "k": "use",
+    "m": "形容词是 Macedonian"
+  },
+  "Albania": {
+    "k": "use",
+    "m": "形容词是 Albanian"
+  },
+  "Russia": {
+    "k": "use",
+    "m": "形容词是 Russian"
+  },
+  "Ukraine": {
+    "k": "use",
+    "m": "形容词是 Ukrainian"
+  },
+  "Belarus": {
+    "k": "use",
+    "m": "形容词是 Belarusian"
+  },
+  "Poland": {
+    "k": "use",
+    "m": "形容词是 Polish"
+  },
+  "Czech Republic": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Czech"
+  },
+  "Slovakia": {
+    "k": "use",
+    "m": "形容词是 Slovak；别和 Slovenia（斯洛文尼亚）混淆"
+  },
+  "Hungary": {
+    "k": "use",
+    "m": "形容词是 Hungarian"
+  },
+  "Romania": {
+    "k": "use",
+    "m": "形容词是 Romanian"
+  },
+  "Bulgaria": {
+    "k": "use",
+    "m": "形容词是 Bulgarian"
+  },
+  "Moldova": {
+    "k": "use",
+    "m": "形容词是 Moldovan"
+  },
+  "Estonia": {
+    "k": "use",
+    "m": "形容词是 Estonian"
+  },
+  "Latvia": {
+    "k": "use",
+    "m": "形容词是 Latvian"
+  },
+  "Lithuania": {
+    "k": "use",
+    "m": "形容词是 Lithuanian"
+  },
+  "United States": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 American"
+  },
+  "Canada": {
+    "k": "use",
+    "m": "形容词是 Canadian"
+  },
+  "Mexico": {
+    "k": "use",
+    "m": "形容词是 Mexican"
+  },
+  "Cuba": {
+    "k": "use",
+    "m": "形容词是 Cuban"
+  },
+  "Jamaica": {
+    "k": "use",
+    "m": "形容词是 Jamaican"
+  },
+  "Haiti": {
+    "k": "use",
+    "m": "形容词是 Haitian"
+  },
+  "Dominican Republic": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Dominican"
+  },
+  "Bahamas": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Bahamian"
+  },
+  "Panama": {
+    "k": "use",
+    "m": "形容词是 Panamanian"
+  },
+  "Costa Rica": {
+    "k": "use",
+    "m": "形容词是 Costa Rican"
+  },
+  "Guatemala": {
+    "k": "use",
+    "m": "形容词是 Guatemalan"
+  },
+  "Honduras": {
+    "k": "use",
+    "m": "形容词是 Honduran"
+  },
+  "El Salvador": {
+    "k": "use",
+    "m": "形容词是 Salvadoran"
+  },
+  "Nicaragua": {
+    "k": "use",
+    "m": "形容词是 Nicaraguan"
+  },
+  "Belize": {
+    "k": "use",
+    "m": "形容词是 Belizean"
+  },
+  "Barbados": {
+    "k": "use",
+    "m": "形容词是 Barbadian"
+  },
+  "Trinidad and Tobago": {
+    "k": "use",
+    "m": "形容词是 Trinidadian"
+  },
+  "Dominica": {
+    "k": "use",
+    "m": "形容词是 Dominican；别和 Dominican Republic（多米尼加）混淆"
+  },
+  "Grenada": {
+    "k": "use",
+    "m": "形容词是 Grenadian"
+  },
+  "Saint Lucia": {
+    "k": "use",
+    "m": "形容词是 Saint Lucian"
+  },
+  "Antigua and Barbuda": {
+    "k": "use",
+    "m": "形容词是 Antiguan"
+  },
+  "Saint Vincent and the Grenadines": {
+    "k": "use",
+    "m": "形容词是 Vincentian"
+  },
+  "Brazil": {
+    "k": "use",
+    "m": "形容词是 Brazilian"
+  },
+  "Argentina": {
+    "k": "use",
+    "m": "形容词是 Argentine"
+  },
+  "Peru": {
+    "k": "use",
+    "m": "形容词是 Peruvian"
+  },
+  "Colombia": {
+    "k": "use",
+    "m": "形容词是 Colombian；中间是 o，不是 Columbia"
+  },
+  "Venezuela": {
+    "k": "use",
+    "m": "形容词是 Venezuelan"
+  },
+  "Ecuador": {
+    "k": "use",
+    "m": "形容词是 Ecuadorian"
+  },
+  "Bolivia": {
+    "k": "use",
+    "m": "形容词是 Bolivian"
+  },
+  "Uruguay": {
+    "k": "use",
+    "m": "形容词是 Uruguayan"
+  },
+  "Paraguay": {
+    "k": "use",
+    "m": "形容词是 Paraguayan"
+  },
+  "Guyana": {
+    "k": "use",
+    "m": "形容词是 Guyanese"
+  },
+  "Suriname": {
+    "k": "use",
+    "m": "形容词是 Surinamese"
+  },
+  "Egypt": {
+    "k": "use",
+    "m": "形容词是 Egyptian"
+  },
+  "Libya": {
+    "k": "use",
+    "m": "形容词是 Libyan"
+  },
+  "Tunisia": {
+    "k": "use",
+    "m": "形容词是 Tunisian"
+  },
+  "Algeria": {
+    "k": "use",
+    "m": "形容词是 Algerian"
+  },
+  "Morocco": {
+    "k": "use",
+    "m": "形容词是 Moroccan"
+  },
+  "Sudan": {
+    "k": "use",
+    "m": "形容词是 Sudanese"
+  },
+  "South Sudan": {
+    "k": "use",
+    "m": "形容词是 South Sudanese"
+  },
+  "Ethiopia": {
+    "k": "use",
+    "m": "形容词是 Ethiopian"
+  },
+  "Eritrea": {
+    "k": "use",
+    "m": "形容词是 Eritrean"
+  },
+  "Djibouti": {
+    "k": "use",
+    "m": "形容词是 Djiboutian"
+  },
+  "Somalia": {
+    "k": "use",
+    "m": "形容词是 Somali"
+  },
+  "Kenya": {
+    "k": "use",
+    "m": "形容词是 Kenyan"
+  },
+  "Uganda": {
+    "k": "use",
+    "m": "形容词是 Ugandan"
+  },
+  "Tanzania": {
+    "k": "use",
+    "m": "形容词是 Tanzanian"
+  },
+  "Rwanda": {
+    "k": "use",
+    "m": "形容词是 Rwandan"
+  },
+  "Burundi": {
+    "k": "use",
+    "m": "形容词是 Burundian"
+  },
+  "Nigeria": {
+    "k": "use",
+    "m": "形容词是 Nigerian；别和 Niger（尼日尔）混淆"
+  },
+  "Ghana": {
+    "k": "use",
+    "m": "形容词是 Ghanaian"
+  },
+  "Ivory Coast": {
+    "k": "use",
+    "m": "形容词是 Ivorian；法语名 Côte d'Ivoire 也常用"
+  },
+  "Senegal": {
+    "k": "use",
+    "m": "形容词是 Senegalese"
+  },
+  "Mali": {
+    "k": "use",
+    "m": "形容词是 Malian"
+  },
+  "Niger": {
+    "k": "use",
+    "m": "形容词是 Nigerien；别和 Nigeria（尼日利亚）混淆"
+  },
+  "Burkina Faso": {
+    "k": "use",
+    "m": "形容词是 Burkinabe"
+  },
+  "Mauritania": {
+    "k": "use",
+    "m": "形容词是 Mauritanian"
+  },
+  "Guinea": {
+    "k": "use",
+    "m": "形容词是 Guinean"
+  },
+  "Gambia": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Gambian"
+  },
+  "Sierra Leone": {
+    "k": "use",
+    "m": "形容词是 Sierra Leonean"
+  },
+  "Liberia": {
+    "k": "use",
+    "m": "形容词是 Liberian"
+  },
+  "Togo": {
+    "k": "use",
+    "m": "形容词是 Togolese"
+  },
+  "Benin": {
+    "k": "use",
+    "m": "形容词是 Beninese"
+  },
+  "Cape Verde": {
+    "k": "use",
+    "m": "形容词是 Cape Verdean"
+  },
+  "South Africa": {
+    "k": "use",
+    "m": "形容词是 South African"
+  },
+  "Democratic Republic of the Congo": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Congolese"
+  },
+  "Republic of the Congo": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Congolese"
+  },
+  "Cameroon": {
+    "k": "use",
+    "m": "形容词是 Cameroonian"
+  },
+  "Chad": {
+    "k": "use",
+    "m": "形容词是 Chadian"
+  },
+  "Central African Republic": {
+    "k": "use",
+    "m": "前面要加 the"
+  },
+  "Gabon": {
+    "k": "use",
+    "m": "形容词是 Gabonese"
+  },
+  "Angola": {
+    "k": "use",
+    "m": "形容词是 Angolan"
+  },
+  "Zambia": {
+    "k": "use",
+    "m": "形容词是 Zambian"
+  },
+  "Zimbabwe": {
+    "k": "use",
+    "m": "形容词是 Zimbabwean"
+  },
+  "Malawi": {
+    "k": "use",
+    "m": "形容词是 Malawian"
+  },
+  "Mozambique": {
+    "k": "use",
+    "m": "形容词是 Mozambican"
+  },
+  "Namibia": {
+    "k": "use",
+    "m": "形容词是 Namibian"
+  },
+  "Botswana": {
+    "k": "use",
+    "m": "形容词是 Botswanan"
+  },
+  "Eswatini": {
+    "k": "use",
+    "m": "形容词是 Swazi"
+  },
+  "Madagascar": {
+    "k": "use",
+    "m": "形容词是 Malagasy"
+  },
+  "Mauritius": {
+    "k": "use",
+    "m": "形容词是 Mauritian"
+  },
+  "Comoros": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Comorian"
+  },
+  "Australia": {
+    "k": "use",
+    "m": "形容词是 Australian"
+  },
+  "Fiji": {
+    "k": "use",
+    "m": "形容词是 Fijian"
+  },
+  "Solomon Islands": {
+    "k": "use",
+    "m": "前面要加 the"
+  },
+  "Samoa": {
+    "k": "use",
+    "m": "形容词是 Samoan"
+  },
+  "Tonga": {
+    "k": "use",
+    "m": "形容词是 Tongan"
+  },
+  "Tuvalu": {
+    "k": "use",
+    "m": "形容词是 Tuvaluan"
+  },
+  "Micronesia": {
+    "k": "use",
+    "m": "形容词是 Micronesian"
+  },
+  "Marshall Islands": {
+    "k": "use",
+    "m": "前面要加 the；形容词是 Marshallese"
+  },
+  "Palau": {
+    "k": "use",
+    "m": "形容词是 Palauan"
+  },
+  "Nauru": {
+    "k": "use",
+    "m": "形容词是 Nauruan"
+  },
+  "Asia": {
+    "k": "use",
+    "m": "形容词是 Asian"
+  },
+  "Europe": {
+    "k": "use",
+    "m": "形容词是 European"
+  },
+  "Africa": {
+    "k": "use",
+    "m": "形容词是 African"
+  },
+  "North America": {
+    "k": "use",
+    "m": "形容词是 North American"
+  },
+  "South America": {
+    "k": "use",
+    "m": "形容词是 South American"
+  },
+  "Oceania": {
+    "k": "use",
+    "m": "形容词是 Oceanian"
+  },
+  "Antarctica": {
+    "k": "use",
+    "m": "形容词是 Antarctic"
   }
 }

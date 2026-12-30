@@ -423,6 +423,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   },
   { words: ['看病英语', '就医', '健身英语', '诊所', '医保'], ids: ['health-clinic-fitness'] },
   { words: ['易错词', '拼写', '易拼错', '拼错', '错别字', '单词拼写', 'spelling'], ids: ['commonly-misspelled-words'] },
+  { words: ['国家', '首都', '国名', '城市', '地名', '世界地理', '地理', 'countries', 'capitals'], ids: ['countries-capitals-cities'] },
   { words: ['游戏英语', '方块', '沙盒游戏', '我的世界', 'minecraft', 'MC', '生存游戏', '泰拉瑞亚'], ids: ['game-block-building'] },
   { words: ['游戏英语', '农场', '种田', '钓鱼', '星露谷', '星露谷物语', 'stardew', '牧场物语', '动森'], ids: ['game-farm-life'] },
   {
