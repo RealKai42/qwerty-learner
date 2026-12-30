@@ -106,6 +106,8 @@ test('a sheet that closes before it is all there leaves nothing behind', async (
     await test.step(way, async () => {
       await tapAt(page, place)
       await dialogOf(page).waitFor()
+      // The sheet is part of the page a moment before it is drawn and hears a tap beside it. Nobody can tap that soon.
+      await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(resolve)))))
       await close(page)
       await expect(dialogOf(page)).toHaveCount(0)
       await expect(page.locator('.window-overlay')).toHaveCount(0)

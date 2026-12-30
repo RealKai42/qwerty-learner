@@ -7,6 +7,8 @@
     "上海版": "Shanghai",
     "专业英语": "Professional English",
     "基础": "Basic",
+    "标准日本语": "Standard Japanese (Biaori)",
+    "高考日语": "Gaokao Japanese",
     "五十音": "Kana",
     "平假名": "Hiragana",
     "片假名": "Katakana",
@@ -33,6 +35,7 @@
     "沪外教版": "Shanghai Foreign Language",
     "英语写作": "Writing",
     "CEFR": "CEFR",
+    "剑桥少儿": "Young Learners",
     "湘少版": "Xiangshao",
     "闽教版": "Minjiao",
     "人教精通版": "PEP Jingtong",
@@ -41,6 +44,7 @@
     "职场实战": "Workplace",
     "CLI": "CLI",
     "TypeScript": "TypeScript",
+    "动词变化": "Verb forms",
     "短语搭配": "Phrases & collocations",
     "口语": "Spoken English",
     "易混辨析": "Confusable words",
@@ -304,6 +308,10 @@
       "name": "CET phrases",
       "description": "Common phrases and collocations in CET-4 and CET-6"
     },
+    "cet-translation-china": {
+      "name": "CET translation: Chinese culture and society",
+      "description": "Festivals, food, arts, history, places and social development for the CET translation task, by topic"
+    },
     "cet6-sub": {
       "description": "Vocabulary by Subtraction: CET-6, a short list with the most common words first"
     },
@@ -513,7 +521,7 @@
       "description": "Everyday English for study and work"
     },
     "pet-2024": {
-      "description": "Cambridge English, 2024"
+      "description": "B1 Preliminary words: the first 1871 by topic, then the rest of the official 2025 list"
     },
     "gmat": {
       "description": "GMAT vocabulary"
@@ -808,7 +816,19 @@
       "description": "IELTS Listening in 18 days, day 18"
     },
     "ket": {
-      "description": "KET 2021 words"
+      "description": "A2 Key words: the first 1147 by topic, then the rest of the official 2025 list"
+    },
+    "yle-starters": {
+      "name": "Pre A1 Starters",
+      "description": "Cambridge Young Learners Starters word list, with the numbers 1 to 20"
+    },
+    "yle-movers": {
+      "name": "A1 Movers",
+      "description": "Words new in Cambridge Young Learners Movers, with 21 to 100 and fourth to twentieth"
+    },
+    "yle-flyers": {
+      "name": "A2 Flyers",
+      "description": "Words new in Cambridge Young Learners Flyers"
     },
     "act-words": {
       "name": "ACT",
@@ -959,6 +979,10 @@
     "gaokaozhentihexin": {
       "name": "Gaokao past paper words",
       "description": "Core high-frequency words from past Gaokao papers"
+    },
+    "zhongzhi-2020": {
+      "name": "Vocational high school words",
+      "description": "The word list of China's 2020 English standard for vocational high schools"
     },
     "gaokao-yuedu-gaopin": {
       "name": "Gaokao Reading words",
@@ -2375,6 +2399,10 @@
       "name": "Modern TypeScript & React APIs",
       "description": "TypeScript utility types, React 18/19 hooks, and modern Web/ECMAScript built-in APIs"
     },
+    "irregular-verbs": {
+      "name": "Irregular verbs",
+      "description": "Base form, past simple and past participle typed together, grouped by pattern"
+    },
     "phrasal-verbs-core": {
       "name": "Essential English phrasal verbs",
       "description": "High-frequency phrasal verbs organized by theme and core verb, with definitions and phonetics"
@@ -2423,6 +2451,10 @@
       "name": "Travel survival English",
       "description": "473 high-frequency travel terms for airports, hotels, dining, transit, and emergencies"
     },
+    "home-daily-life": {
+      "name": "Home & daily life",
+      "description": "560 everyday words for cooking, kitchens, cleaning, laundry, small repairs, and clothes; basic words like fork and pillow are left out"
+    },
     "study-abroad-campus-life": {
       "name": "Study abroad & campus life",
       "description": "478 practical terms for courses, housing, banking, campus life, and internships"
@@ -2430,6 +2462,10 @@
     "health-clinic-fitness": {
       "name": "Health, clinic & fitness",
       "description": "393 practical terms for symptoms, clinics, pharmacy, insurance, nutrition, and workouts"
+    },
+    "parenting-childcare": {
+      "name": "Raising kids",
+      "description": "261 everyday words for pregnancy, feeding, sleep, illness, toys, and preschool"
     },
     "global-media-idioms": {
       "name": "Global media & idioms",
@@ -2450,6 +2486,10 @@
     "job-interview-career": {
       "name": "Job interviews & career growth",
       "description": "307 workplace expressions for self-introductions, STAR interviews, leadership, executive updates, and compensation"
+    },
+    "office-daily-english": {
+      "name": "Everyday office English",
+      "description": "389 everyday words for meetings, email, phone calls, leave, expenses, and HR"
     },
     "cross-border-ecommerce": {
       "name": "Cross-border e-commerce & DTC",
@@ -2478,6 +2518,10 @@
     "hardware-semiconductor-ev": {
       "name": "Semiconductors, hardware & EV engineering",
       "description": "332 core hardware terms covering wafer fab, IC design, embedded PCB, EV batteries/BMS, ADAS, and robotics"
+    },
+    "mechanical-automotive": {
+      "name": "Mechanical engineering & automotive",
+      "description": "514 common terms for parts, machine tools, machining, measuring, drawings, production, and cars"
     },
     "biotech-pharma-clinical": {
       "name": "Biotech, pharma & clinical trials",
@@ -2518,6 +2562,30 @@
     "ja-compound-verbs-idioms": {
       "name": "Japanese compound verbs & everyday idioms",
       "description": "312 practical Japanese compound verbs (~komu/~dasu/~kiru/~au) and high-frequency body/daily idioms"
+    },
+    "biaori-chuji-1": {
+      "name": "Biaori Elementary 1",
+      "description": "Words of Standard Japanese (2nd ed.) Elementary, lessons 1–24, with Chinese translations"
+    },
+    "biaori-chuji-2": {
+      "name": "Biaori Elementary 2",
+      "description": "Words of Standard Japanese (2nd ed.) Elementary, lessons 25–48, with Chinese translations"
+    },
+    "biaori-zhongji-1": {
+      "name": "Biaori Intermediate 1",
+      "description": "Words of Standard Japanese (2nd ed.) Intermediate, lessons 1–16, with Chinese translations"
+    },
+    "biaori-zhongji-2": {
+      "name": "Biaori Intermediate 2",
+      "description": "Words of Standard Japanese (2nd ed.) Intermediate, lessons 17–32, with Chinese translations"
+    },
+    "gaokao-japanese-1": {
+      "name": "Gaokao Japanese: basic words",
+      "description": "Words of the junior high Japanese curriculum (2022), with Chinese translations"
+    },
+    "gaokao-japanese-2": {
+      "name": "Gaokao Japanese: senior high words",
+      "description": "Words of the senior high Japanese curriculum (2017), with Chinese translations"
     }
   },
   "shelves": {
@@ -2598,6 +2666,11 @@
     "多邻国": "Duolingo",
     "多邻国分级词汇": "Duolingo by level",
     "CEFR 词汇": "CEFR words",
+    "剑桥少儿 · KET · PET · FCE": "Cambridge exams",
+    "剑桥少儿英语": "Cambridge Young Learners",
+    "一级 Starters": "Starters",
+    "二级 Movers": "Movers",
+    "三级 Flyers": "Flyers",
     "日常英语": "Everyday English",
     "常用词": "Common words",
     "超频单词": "Very common words",
@@ -2659,6 +2732,14 @@
     "八下": "8B",
     "九上": "9A",
     "九下": "9B",
+    "标准日本语": "Standard Japanese (Biaori)",
+    "高考日语": "Gaokao Japanese",
+    "初级上": "Elementary 1",
+    "初级下": "Elementary 2",
+    "中级上": "Intermediate 1",
+    "中级下": "Intermediate 2",
+    "基础词": "Basic words",
+    "高中词": "Senior high words",
     "日语单词": "Japanese words",
     "日语高频单词": "Frequent Japanese words",
     "译林版 旧版": "Yilin, old edition",
@@ -2669,7 +2750,7 @@
     "湘少版 新教材": "Xiangshao, new edition",
     "闽教版 新教材": "Minjiao, new edition",
     "人教精通版 新教材": "PEP Jingtong, new edition",
-    "短语 · 句型": "Phrases & sentences",
+    "动词变化 · 短语 · 句型": "Verb forms, phrases & sentences",
     "生活 · 场景": "Everyday scenes"
   }
 }
