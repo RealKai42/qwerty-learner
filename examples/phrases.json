@@ -79920,7 +79920,28 @@
   },
   "soil erosion": {
     "en": "Cover crops reduce soil erosion during heavy spring rains.",
-    "zh": "覆盖作物能减少春季强降雨期间的土壤侵蚀。"
+    "zh": "覆盖作物能减少春季强降雨期间的土壤侵蚀。",
+    "other": [
+      {
+        "for": [
+          "水土流失"
+        ],
+        "en": "Planting trees helps prevent soil erosion.",
+        "zh": "植树有助于防止水土流失。",
+        "c": [
+          [
+            "prevent soil erosion",
+            "防止水土流失"
+          ],
+          [
+            "control soil erosion",
+            "治理水土流失"
+          ]
+        ],
+        "k": "split",
+        "m": "soil（土壤）+ erosion（侵蚀）"
+      }
+    ]
   },
   "climate resilience": {
     "en": "The city invested in drainage upgrades to strengthen climate resilience.",

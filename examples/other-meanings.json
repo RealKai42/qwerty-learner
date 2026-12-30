@@ -73489,6 +73489,25 @@
           "（危险）逼近"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 织布机"
+      ],
+      "en": "He made a banner on the loom.",
+      "zh": "他用织布机做了一面旗帜。",
+      "c": [
+        [
+          "a weaving loom",
+          "织布机"
+        ],
+        [
+          "a wooden loom",
+          "木制织布机"
+        ]
+      ],
+      "k": "use",
+      "m": "作动词是“隐约出现、逼近”"
     }
   ],
   "loop": [
@@ -159115,6 +159134,25 @@
       ],
       "k": "use",
       "m": "英式英语里也指手电筒"
+    },
+    {
+      "for": [
+        "n. 火把，点燃的木棍"
+      ],
+      "en": "She lit a torch to see inside the cave.",
+      "zh": "她点燃火把，看清了山洞里面。",
+      "c": [
+        [
+          "light a torch",
+          "点燃火把"
+        ],
+        [
+          "the Olympic torch",
+          "奥运火炬"
+        ]
+      ],
+      "k": "use",
+      "m": "英式英语里也指手电筒"
     }
   ],
   "undercharge": [
@@ -168978,27 +169016,6 @@
       ]
     }
   ],
-  "bass": [
-    {
-      "for": [
-        "n. 鲈鱼；低音"
-      ],
-      "en": "He caught a large bass in the lake.",
-      "zh": "他在湖里钓到一条大鲈鱼。",
-      "c": [
-        [
-          "sea bass",
-          "海鲈鱼"
-        ],
-        [
-          "catch a bass",
-          "钓到鲈鱼"
-        ]
-      ],
-      "k": "diff",
-      "m": "鲈鱼读 /bæs/，低音读 /beɪs/"
-    }
-  ],
   "pike": [
     {
       "for": [
@@ -169071,6 +169088,71 @@
           "村里的补鞋匠"
         ]
       ]
+    }
+  ],
+  "bass": [
+    {
+      "for": [
+        "n. 鲈鱼"
+      ],
+      "en": "He caught a large bass in the lake.",
+      "zh": "他在湖里钓到一条大鲈鱼。",
+      "c": [
+        [
+          "sea bass",
+          "海鲈鱼"
+        ],
+        [
+          "catch a bass",
+          "钓到鲈鱼"
+        ]
+      ],
+      "k": "diff",
+      "m": "鲈鱼读 /bæs/；作“低音”讲读 /beɪs/"
+    }
+  ],
+  "daffodil": [
+    {
+      "for": [
+        "n. 黄水仙"
+      ],
+      "en": "The garden was full of daffodils.",
+      "zh": "花园里满是水仙花。",
+      "form": "daffodils",
+      "c": [
+        [
+          "a bunch of daffodils",
+          "一束黄水仙"
+        ],
+        [
+          "daffodil bulb",
+          "水仙球茎"
+        ]
+      ],
+      "k": "spell",
+      "m": "双写 f，中间的 d 不双写，结尾一个 l"
+    }
+  ],
+  "leek": [
+    {
+      "for": [
+        "n. 韭葱，大葱"
+      ],
+      "en": "I added some leeks to the soup for extra flavor.",
+      "zh": "我在汤里加了些韭葱，增加风味。",
+      "form": "leeks",
+      "c": [
+        [
+          "leek and potato soup",
+          "韭葱土豆汤"
+        ],
+        [
+          "sliced leeks",
+          "切片韭葱"
+        ]
+      ],
+      "k": "diff",
+      "m": "与 leak（泄漏）同音，拼写别混"
     }
   ],
   "pickaxe": [
@@ -170072,7 +170154,7 @@
         ]
       ],
       "k": "spell",
-      "m": "一个 r，两个 e：ca-reer，不写 carreer。"
+      "m": "中间的 r 不双写：ca-reer，不写 carreer。"
     }
   ],
   "apology": [
@@ -170252,7 +170334,7 @@
         "n. 神父；祭司"
       ],
       "en": "My brother has become a priest.",
-      "zh": "我的兄弟当上了牧师。",
+      "zh": "我的兄弟当上了神父。",
       "c": [
         [
           "a Catholic priest",
@@ -170489,7 +170571,7 @@
         ]
       ],
       "k": "spell",
-      "m": "e-lig-ible：只有一个 l，结尾是 -ible。"
+      "m": "开头的 l 不双写，结尾是 -ible。"
     }
   ],
   "horrible": [
@@ -170865,7 +170947,7 @@
         ]
       ],
       "k": "spell",
-      "m": "两个元音都是 i：op-ti-mis-tic。"
+      "m": "开头是 o，后面三个元音都是 i。"
     }
   ],
   "sacrifice": [
@@ -171228,10 +171310,6 @@
         [
           "tea leaves",
           "茶叶"
-        ],
-        [
-          "leaves for work",
-          "动身去上班"
         ]
       ],
       "k": "spell",
@@ -171631,6 +171709,27 @@
       ],
       "k": "spell",
       "m": "没有 r：虽然；through 是“穿过”。"
+    }
+  ],
+  "perseverance": [
+    {
+      "for": [
+        "n. 毅力，坚持不懈"
+      ],
+      "en": "Her perseverance paid off, and she finally passed the exam.",
+      "zh": "她坚持不懈，终于通过了考试。",
+      "c": [
+        [
+          "sheer perseverance",
+          "纯粹的毅力"
+        ],
+        [
+          "show perseverance",
+          "展现毅力"
+        ]
+      ],
+      "k": "spell",
+      "m": "per-se-ver-ance，v 前面没有 r"
     }
   ]
 }
