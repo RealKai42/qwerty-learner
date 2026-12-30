@@ -4350,6 +4350,25 @@
       ],
       "k": "diff",
       "m": "allowance 是专项补贴，salary 是薪水"
+    },
+    {
+      "for": [
+        "n. 津贴，补贴"
+      ],
+      "en": "We get a meal allowance when we work late.",
+      "zh": "加班到很晚时，我们有餐补。",
+      "c": [
+        [
+          "a meal allowance",
+          "餐补"
+        ],
+        [
+          "a travel allowance",
+          "差旅补贴"
+        ]
+      ],
+      "k": "use",
+      "m": "美式还指孩子的零花钱"
     }
   ],
   "allure": [
@@ -14788,6 +14807,25 @@
       ],
       "k": "diff",
       "m": "burnout 是长期耗竭，比 fatigue 疲劳更深。"
+    },
+    {
+      "for": [
+        "n. 职业倦怠，心力交瘁"
+      ],
+      "en": "Working every weekend can lead to burnout.",
+      "zh": "每个周末都工作，可能会让人心力交瘁。",
+      "c": [
+        [
+          "suffer from burnout",
+          "职业倦怠"
+        ],
+        [
+          "avoid burnout",
+          "避免过度疲惫"
+        ]
+      ],
+      "k": "diff",
+      "m": "名词连写 burnout，动词分写 burn out"
     }
   ],
   "bus": [
@@ -17898,6 +17936,25 @@
       ],
       "k": "diff",
       "m": "chair 指主席时不分性别；chairman 带男性色彩"
+    },
+    {
+      "for": [
+        "v. 主持（会议） n. 主席；椅子"
+      ],
+      "en": "Who is going to chair the meeting today?",
+      "zh": "今天谁来主持会议？",
+      "c": [
+        [
+          "chair a meeting",
+          "主持会议"
+        ],
+        [
+          "an office chair",
+          "办公椅"
+        ]
+      ],
+      "k": "use",
+      "m": "the chair 可指主席，不分男女"
     }
   ],
   "challenge": [
@@ -22608,6 +22665,25 @@
       ],
       "k": "diff",
       "m": "commission按业绩提成，salary是固定薪水"
+    },
+    {
+      "for": [
+        "n. 提成，佣金；委员会"
+      ],
+      "en": "She gets a five percent commission on every sale.",
+      "zh": "每卖出一单，她能拿百分之五的提成。",
+      "c": [
+        [
+          "earn commission",
+          "赚提成"
+        ],
+        [
+          "the European Commission",
+          "欧盟委员会"
+        ]
+      ],
+      "k": "spell",
+      "m": "双写 m 和 s"
     }
   ],
   "commit": [
@@ -24862,6 +24938,25 @@
       ],
       "k": "spell",
       "m": "名词重音在前，动词重音在后。"
+    },
+    {
+      "for": [
+        "n. （时间上的）冲突；矛盾"
+      ],
+      "en": "I have a conflict at ten, so I can't join.",
+      "zh": "我十点有别的安排，时间冲突，参加不了。",
+      "c": [
+        [
+          "a schedule conflict",
+          "时间冲突"
+        ],
+        [
+          "resolve a conflict",
+          "解决矛盾"
+        ]
+      ],
+      "k": "spell",
+      "m": "名词重音在前，动词重音在后"
     }
   ],
   "congruent": [
@@ -31982,6 +32077,25 @@
       ],
       "k": "use",
       "m": "结构：delegate 任务 to 某人"
+    },
+    {
+      "for": [
+        "v. 委派，把（任务）交给别人 n. 代表"
+      ],
+      "en": "A good manager knows how to delegate work.",
+      "zh": "好的管理者懂得把工作交给别人做。",
+      "c": [
+        [
+          "delegate tasks",
+          "分派任务"
+        ],
+        [
+          "delegate to",
+          "委派给"
+        ]
+      ],
+      "k": "use",
+      "m": "作名词是“代表”"
     }
   ],
   "delete": [
@@ -37826,6 +37940,25 @@
       ],
       "k": "diff",
       "m": "due to常作表语，owing to多作状语。"
+    },
+    {
+      "for": [
+        "adj. 到期的，应交的；由于"
+      ],
+      "en": "The report is due on Friday.",
+      "zh": "报告周五要交。",
+      "c": [
+        [
+          "due on Friday",
+          "周五到期"
+        ],
+        [
+          "the due date",
+          "截止日期"
+        ]
+      ],
+      "k": "use",
+      "m": "due to 是“由于”"
     }
   ],
   "dugout": [
@@ -39006,6 +39139,25 @@
       ],
       "k": "spell",
       "m": "动词尾音/reɪt/，形容词尾音/rət/"
+    },
+    {
+      "for": [
+        "v. 详细说明 adj. 精心制作的"
+      ],
+      "en": "Could you elaborate on your second point?",
+      "zh": "你能详细说说第二点吗？",
+      "c": [
+        [
+          "elaborate on",
+          "详细说明"
+        ],
+        [
+          "an elaborate plan",
+          "周密的计划"
+        ]
+      ],
+      "k": "spell",
+      "m": "动词尾音 /eɪt/，形容词尾音 /ət/"
     }
   ],
   "elbow": [
@@ -41974,6 +42126,26 @@
       ],
       "k": "spell",
       "m": "重音在第二音节：ig-ZEK-yə-tiv"
+    },
+    {
+      "for": [
+        "n. 高管，管理人员 adj. 行政的"
+      ],
+      "en": "The company's top executives met on Monday.",
+      "zh": "公司高管周一开了会。",
+      "form": "executives",
+      "c": [
+        [
+          "a senior executive",
+          "高级主管"
+        ],
+        [
+          "the chief executive",
+          "首席执行官"
+        ]
+      ],
+      "k": "spell",
+      "m": "重音在第二音节 /ɪɡˈzekjətɪv/"
     }
   ],
   "exercise": [
@@ -43043,6 +43215,25 @@
           "延长线"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 分机，分机号；延期"
+      ],
+      "en": "Call me at extension 205.",
+      "zh": "打我的分机 205。",
+      "c": [
+        [
+          "an extension number",
+          "分机号"
+        ],
+        [
+          "ask for an extension",
+          "申请延期"
+        ]
+      ],
+      "k": "use",
+      "m": "extension cord 是电源延长线"
     }
   ],
   "exterior": [
@@ -48861,6 +49052,23 @@
           "前向声明"
         ]
       ]
+    },
+    {
+      "for": [
+        "v. 转发 adv. 向前"
+      ],
+      "en": "I'll forward the email to you.",
+      "zh": "我把邮件转发给你。",
+      "c": [
+        [
+          "forward an email",
+          "转发邮件"
+        ],
+        [
+          "move forward",
+          "向前推进"
+        ]
+      ]
     }
   ],
   "fossilize": [
@@ -49328,6 +49536,26 @@
       ],
       "k": "use",
       "m": "code freeze指发布前暂停修改代码。"
+    },
+    {
+      "for": [
+        "v. （画面）卡住；结冰，冷冻"
+      ],
+      "en": "Your screen has frozen. Can you hear me?",
+      "zh": "你的画面卡住了，能听见我说话吗？",
+      "form": "frozen",
+      "c": [
+        [
+          "the screen freezes",
+          "画面卡住"
+        ],
+        [
+          "freeze to death",
+          "冻死"
+        ]
+      ],
+      "k": "spell",
+      "m": "不规则变化：froze, frozen"
     }
   ],
   "frequent": [
@@ -51649,6 +51877,23 @@
       ],
       "k": "use",
       "m": "口语词，指不严重的小差错。"
+    },
+    {
+      "for": [
+        "n. 小故障"
+      ],
+      "en": "The meeting started late because of a glitch with the sound.",
+      "zh": "声音出了点小故障，会议推迟开始了。",
+      "c": [
+        [
+          "a technical glitch",
+          "技术故障"
+        ],
+        [
+          "a minor glitch",
+          "小毛病"
+        ]
+      ]
     }
   ],
   "glitter": [
@@ -63928,6 +64173,25 @@
       ],
       "k": "use",
       "m": "表示落后于某人用lag behind sb。"
+    },
+    {
+      "for": [
+        "n. 延迟，卡顿 v. 落后"
+      ],
+      "en": "There's a lag, so I can't hear you clearly.",
+      "zh": "有延迟，我听不清你说话。",
+      "c": [
+        [
+          "a lag in the video",
+          "视频卡顿"
+        ],
+        [
+          "lag behind",
+          "落后"
+        ]
+      ],
+      "k": "spell",
+      "m": "过去式双写 g：lagged"
     }
   ],
   "lame": [
@@ -74272,6 +74536,24 @@
           "彩色显示器"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 显示器，屏幕 v. 监控"
+      ],
+      "en": "I use two monitors so I can compare documents.",
+      "zh": "我用两台显示器，方便对照文件。",
+      "form": "monitors",
+      "c": [
+        [
+          "a computer monitor",
+          "电脑显示器"
+        ],
+        [
+          "monitor progress",
+          "跟踪进展"
+        ]
+      ]
     }
   ],
   "monochrome": [
@@ -75395,6 +75677,23 @@
       ],
       "k": "diff",
       "m": "mute 是静音、消音；lower 只是调低"
+    },
+    {
+      "for": [
+        "v. 静音"
+      ],
+      "en": "Please mute your microphone when you're not talking.",
+      "zh": "不说话时，请把麦克风静音。",
+      "c": [
+        [
+          "mute your mic",
+          "把麦克风静音"
+        ],
+        [
+          "on mute",
+          "处于静音状态"
+        ]
+      ]
     }
   ],
   "myth": [
@@ -80043,6 +80342,23 @@
       ],
       "k": "split",
       "m": "orient（东方；定方向）+ -ation。"
+    },
+    {
+      "for": [
+        "n. 入职培训，迎新介绍；方向"
+      ],
+      "en": "New employees have a half-day orientation on Monday.",
+      "zh": "新员工周一有半天的入职培训。",
+      "c": [
+        [
+          "an orientation session",
+          "入职培训会"
+        ],
+        [
+          "screen orientation",
+          "屏幕方向"
+        ]
+      ]
     }
   ],
   "original": [
@@ -90800,6 +91116,25 @@
       ],
       "k": "use",
       "m": "on probation可指试用中或缓刑中"
+    },
+    {
+      "for": [
+        "n. 试用期；缓刑"
+      ],
+      "en": "New staff are on probation for three months.",
+      "zh": "新员工有三个月试用期。",
+      "c": [
+        [
+          "on probation",
+          "在试用期"
+        ],
+        [
+          "pass probation",
+          "通过试用期"
+        ]
+      ],
+      "k": "use",
+      "m": "法律上指“缓刑”"
     }
   ],
   "procedural": [
@@ -91773,6 +92108,25 @@
       ],
       "k": "diff",
       "m": "也指“促销”，此处指职位晋升"
+    },
+    {
+      "for": [
+        "n. 晋升；促销"
+      ],
+      "en": "She got a promotion after two years.",
+      "zh": "两年后，她升职了。",
+      "c": [
+        [
+          "get a promotion",
+          "获得晋升"
+        ],
+        [
+          "a sales promotion",
+          "促销活动"
+        ]
+      ],
+      "k": "diff",
+      "m": "promotion 升职，demotion 降职"
     }
   ],
   "prompt": [
@@ -95870,6 +96224,23 @@
       ],
       "k": "spell",
       "m": "动词 recognize，名词变为 recognition"
+    },
+    {
+      "for": [
+        "n. 认可，表彰；认出"
+      ],
+      "en": "She got an award in recognition of her hard work.",
+      "zh": "公司表彰她工作努力，给她颁了奖。",
+      "c": [
+        [
+          "in recognition of",
+          "以表彰"
+        ],
+        [
+          "gain recognition",
+          "获得认可"
+        ]
+      ]
     }
   ],
   "recognize": [
@@ -96789,6 +97160,23 @@
         [
           "pass by reference",
           "按引用传递"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 推荐人，推荐信；参考"
+      ],
+      "en": "My old boss agreed to be a reference for me.",
+      "zh": "我以前的老板答应做我的推荐人。",
+      "c": [
+        [
+          "a reference letter",
+          "推荐信"
+        ],
+        [
+          "for reference",
+          "供参考"
         ]
       ]
     }
@@ -108329,6 +108717,25 @@
           "左移"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 轮班，班次 v. 移动，转变"
+      ],
+      "en": "I'm on the early shift this week.",
+      "zh": "我这周上早班。",
+      "c": [
+        [
+          "the early shift",
+          "早班"
+        ],
+        [
+          "work in shifts",
+          "轮班工作"
+        ]
+      ],
+      "k": "use",
+      "m": "键盘上的 Shift 键也是它"
     }
   ],
   "shimmer": [
@@ -114778,6 +115185,25 @@
       ],
       "k": "use",
       "m": "rubber-stamp作动词指不审查就批准"
+    },
+    {
+      "for": [
+        "n. 印章；邮票 v. 盖章"
+      ],
+      "en": "The contract needs the company stamp to be official.",
+      "zh": "合同要盖上公司印章才正式有效。",
+      "c": [
+        [
+          "a company stamp",
+          "公司印章"
+        ],
+        [
+          "stamp a form",
+          "在表上盖章"
+        ]
+      ],
+      "k": "use",
+      "m": "也指“邮票”"
     }
   ],
   "stand": [
@@ -115013,6 +115439,25 @@
       ],
       "k": "diff",
       "m": "staple是订书钉；stapler是订书机"
+    },
+    {
+      "for": [
+        "n. 订书钉 v. 用订书钉装订"
+      ],
+      "en": "Please staple these pages together.",
+      "zh": "请把这几页订在一起。",
+      "c": [
+        [
+          "staple the pages",
+          "把几页订起来"
+        ],
+        [
+          "a box of staples",
+          "一盒订书钉"
+        ]
+      ],
+      "k": "diff",
+      "m": "staple 是订书钉，stapler 是订书机"
     }
   ],
   "star": [
@@ -118844,6 +119289,26 @@
       ],
       "k": "diff",
       "m": "subsidiary是附属的，subsidy是补贴"
+    },
+    {
+      "for": [
+        "n. 子公司"
+      ],
+      "en": "The firm has subsidiaries in ten countries.",
+      "zh": "这家公司在十个国家设有子公司。",
+      "form": "subsidiaries",
+      "c": [
+        [
+          "an overseas subsidiary",
+          "海外子公司"
+        ],
+        [
+          "a wholly owned subsidiary",
+          "全资子公司"
+        ]
+      ],
+      "k": "diff",
+      "m": "subsidiary 子公司，branch 分公司"
     }
   ],
   "substantial": [
@@ -126499,6 +126964,26 @@
           "转到；调往"
         ]
       ]
+    },
+    {
+      "for": [
+        "v. 调动，转岗 n. 调动"
+      ],
+      "en": "He was transferred to the Shanghai office.",
+      "zh": "他被调到了上海办公室。",
+      "form": "transferred",
+      "c": [
+        [
+          "transfer to",
+          "调到"
+        ],
+        [
+          "ask for a transfer",
+          "申请调岗"
+        ]
+      ],
+      "k": "spell",
+      "m": "过去式双写 r：transferred"
     }
   ],
   "transfix": [
@@ -139387,6 +139872,25 @@
       ],
       "k": "use",
       "m": "作名词指面谈，也写作 1:1"
+    },
+    {
+      "for": [
+        "n. 一对一面谈 adj. 一对一的"
+      ],
+      "en": "I have a one-on-one with my manager every Friday.",
+      "zh": "我每周五和经理有一次一对一面谈。",
+      "c": [
+        [
+          "a one-on-one meeting",
+          "一对一面谈"
+        ],
+        [
+          "one-on-one training",
+          "一对一培训"
+        ]
+      ],
+      "k": "use",
+      "m": "英式也说 one-to-one"
     }
   ],
   "bandwidth": [
@@ -140032,6 +140536,25 @@
       ],
       "k": "use",
       "m": "本指人数；招聘语境指编制名额"
+    },
+    {
+      "for": [
+        "n. 员工人数，人员编制"
+      ],
+      "en": "We don't have the headcount to hire anyone this year.",
+      "zh": "我们今年没有招人的编制。",
+      "c": [
+        [
+          "increase headcount",
+          "增加编制"
+        ],
+        [
+          "do a headcount",
+          "清点人数"
+        ]
+      ],
+      "k": "split",
+      "m": "head（人头）+ count（数）"
     }
   ],
   "onboarding": [
@@ -140053,6 +140576,25 @@
       ],
       "k": "split",
       "m": "on board（上船）引申为加入团队"
+    },
+    {
+      "for": [
+        "n. 入职流程，入职引导"
+      ],
+      "en": "Onboarding takes about a week for new staff.",
+      "zh": "新员工的入职流程大约要一周。",
+      "c": [
+        [
+          "the onboarding process",
+          "入职流程"
+        ],
+        [
+          "employee onboarding",
+          "员工入职引导"
+        ]
+      ],
+      "k": "split",
+      "m": "on board 本义是“上船、上飞机”"
     }
   ],
   "shortlist": [
@@ -140897,6 +141439,25 @@
       ],
       "k": "diff",
       "m": "quotation是确定报价；estimate是估价"
+    },
+    {
+      "for": [
+        "n. 报价，报价单；引文"
+      ],
+      "en": "Please send us a quotation for fifty chairs.",
+      "zh": "请给我们报一下五十把椅子的价格。",
+      "c": [
+        [
+          "ask for a quotation",
+          "要求报价"
+        ],
+        [
+          "quotation marks",
+          "引号"
+        ]
+      ],
+      "k": "use",
+      "m": "“报价”口语常简说 quote"
     }
   ],
   "racket": [
@@ -141885,6 +142446,25 @@
       ],
       "k": "diff",
       "m": "benefits 员工福利；salary 工资"
+    },
+    {
+      "for": [
+        "n. 福利；好处"
+      ],
+      "en": "The pay is average, but the benefits are good.",
+      "zh": "工资一般，但福利不错。",
+      "c": [
+        [
+          "employee benefits",
+          "员工福利"
+        ],
+        [
+          "health benefits",
+          "对健康的好处"
+        ]
+      ],
+      "k": "use",
+      "m": "作“福利”讲时用复数"
     }
   ],
   "dominant": [
@@ -153181,6 +153761,432 @@
           "安全带"
         ]
       ]
+    }
+  ],
+  "CC": [
+    {
+      "for": [
+        "v. 抄送"
+      ],
+      "en": "Please CC me on that email.",
+      "zh": "那封邮件请抄送给我。",
+      "c": [
+        [
+          "CC your manager",
+          "抄送给你的经理"
+        ],
+        [
+          "keep me CC'd",
+          "继续抄送给我"
+        ]
+      ],
+      "k": "use",
+      "m": "源自 carbon copy（复写件）"
+    }
+  ],
+  "intern": [
+    {
+      "for": [
+        "n. 实习生 v. 实习"
+      ],
+      "en": "She worked as an intern here last summer.",
+      "zh": "她去年夏天在这里实习过。",
+      "c": [
+        [
+          "a summer intern",
+          "暑期实习生"
+        ],
+        [
+          "intern at a bank",
+          "在银行实习"
+        ]
+      ],
+      "k": "spell",
+      "m": "名词重音在前 /ˈɪntɜːrn/"
+    }
+  ],
+  "contractor": [
+    {
+      "for": [
+        "n. 合同工，外包人员；承包商"
+      ],
+      "en": "He is a contractor, not a full-time employee.",
+      "zh": "他是外包人员，不是全职员工。",
+      "c": [
+        [
+          "an outside contractor",
+          "外包人员"
+        ],
+        [
+          "hire a contractor",
+          "雇用外包人员"
+        ]
+      ],
+      "k": "use",
+      "m": "也指装修、建筑承包商"
+    }
+  ],
+  "availability": [
+    {
+      "for": [
+        "n. （有空的）时间；可用性"
+      ],
+      "en": "Please send me your availability for next week.",
+      "zh": "请告诉我你下周哪些时间有空。",
+      "c": [
+        [
+          "check your availability",
+          "看你何时有空"
+        ],
+        [
+          "subject to availability",
+          "视供应情况而定"
+        ]
+      ]
+    }
+  ],
+  "vote": [
+    {
+      "for": [
+        "v. 投票，表决 n. 投票"
+      ],
+      "en": "Let's vote on the new logo.",
+      "zh": "我们来投票表决新标志吧。",
+      "c": [
+        [
+          "vote on",
+          "就……表决"
+        ],
+        [
+          "vote for",
+          "投票赞成"
+        ]
+      ]
+    }
+  ],
+  "proposal": [
+    {
+      "for": [
+        "n. 提案，方案"
+      ],
+      "en": "The client accepted our proposal.",
+      "zh": "客户接受了我们的方案。",
+      "c": [
+        [
+          "submit a proposal",
+          "提交方案"
+        ],
+        [
+          "a project proposal",
+          "项目方案"
+        ]
+      ],
+      "k": "use",
+      "m": "还可指“求婚”"
+    }
+  ],
+  "takeaway": [
+    {
+      "for": [
+        "n. （会议、讲座的）要点；（英式）外卖"
+      ],
+      "en": "What are the key takeaways from the meeting?",
+      "zh": "这次会议有哪些要点？",
+      "form": "takeaways",
+      "c": [
+        [
+          "a key takeaway",
+          "关键要点"
+        ],
+        [
+          "a Chinese takeaway",
+          "中餐外卖"
+        ]
+      ],
+      "k": "use",
+      "m": "“外卖”是英式用法，美式说 takeout"
+    }
+  ],
+  "transcript": [
+    {
+      "for": [
+        "n. 文字记录，文字稿；（学校的）成绩单"
+      ],
+      "en": "I'll send you the transcript of the meeting.",
+      "zh": "我会把会议的文字记录发给你。",
+      "c": [
+        [
+          "a meeting transcript",
+          "会议文字记录"
+        ],
+        [
+          "read the transcript",
+          "看文字稿"
+        ]
+      ],
+      "k": "use",
+      "m": "也指学校的成绩单"
+    }
+  ],
+  "attach": [
+    {
+      "for": [
+        "v. 附上，添加（附件）；贴上"
+      ],
+      "en": "I forgot to attach the file. Here it is.",
+      "zh": "我忘了添加附件，现在补上。",
+      "c": [
+        [
+          "attach a file",
+          "添加附件"
+        ],
+        [
+          "attach a label",
+          "贴上标签"
+        ]
+      ],
+      "k": "spell",
+      "m": "没有 t：attach，不写 attatch"
+    }
+  ],
+  "walk-in": [
+    {
+      "for": [
+        "adj. 无需预约的 n. 没有预约的来访者"
+      ],
+      "en": "We don't take walk-in visitors, so please book first.",
+      "zh": "我们不接待没有预约的访客，请先预约。",
+      "c": [
+        [
+          "walk-in customers",
+          "没预约的顾客"
+        ],
+        [
+          "a walk-in clinic",
+          "免预约诊所"
+        ]
+      ],
+      "k": "use",
+      "m": "walk-in closet 是步入式衣帽间"
+    }
+  ],
+  "escort": [
+    {
+      "for": [
+        "v. 陪同，护送 n. 护送者"
+      ],
+      "en": "Someone will escort you to the meeting room.",
+      "zh": "会有人陪您去会议室。",
+      "c": [
+        [
+          "escort a visitor",
+          "陪同访客"
+        ],
+        [
+          "under escort",
+          "在护送下"
+        ]
+      ],
+      "k": "spell",
+      "m": "动词重音在后，名词重音在前"
+    }
+  ],
+  "attendance": [
+    {
+      "for": [
+        "n. 出勤"
+      ],
+      "en": "Attendance is checked every morning.",
+      "zh": "每天早上都要查考勤。",
+      "c": [
+        [
+          "an attendance record",
+          "考勤记录"
+        ],
+        [
+          "poor attendance",
+          "出勤率低"
+        ]
+      ]
+    }
+  ],
+  "mileage": [
+    {
+      "for": [
+        "n. （按里程算的）车补；行驶里程"
+      ],
+      "en": "You can claim mileage if you use your own car for work.",
+      "zh": "用自己的车办公事，可以申请按里程报销的车补。",
+      "c": [
+        [
+          "claim mileage",
+          "报销里程车补"
+        ],
+        [
+          "low mileage",
+          "行驶里程少"
+        ]
+      ]
+    }
+  ],
+  "vendor": [
+    {
+      "for": [
+        "n. 供应商；小贩"
+      ],
+      "en": "We are comparing prices from three vendors.",
+      "zh": "我们正在比较三家供应商的价格。",
+      "form": "vendors",
+      "c": [
+        [
+          "a software vendor",
+          "软件供应商"
+        ],
+        [
+          "a street vendor",
+          "街头小贩"
+        ]
+      ]
+    }
+  ],
+  "candidate": [
+    {
+      "for": [
+        "n. 候选人，求职者"
+      ],
+      "en": "We interviewed five candidates for the job.",
+      "zh": "这个岗位我们面试了五位候选人。",
+      "form": "candidates",
+      "c": [
+        [
+          "a job candidate",
+          "求职者"
+        ],
+        [
+          "a strong candidate",
+          "有力的人选"
+        ]
+      ]
+    }
+  ],
+  "referral": [
+    {
+      "for": [
+        "n. （内部）推荐，介绍；（看病的）转诊"
+      ],
+      "en": "I got this job through a referral from a friend.",
+      "zh": "我是靠朋友内推得到这份工作的。",
+      "c": [
+        [
+          "a referral bonus",
+          "内推奖金"
+        ],
+        [
+          "an employee referral",
+          "员工内推"
+        ]
+      ],
+      "k": "spell",
+      "m": "双写 r，refer 加 -al"
+    }
+  ],
+  "recruit": [
+    {
+      "for": [
+        "v. 招聘 n. 新成员"
+      ],
+      "en": "We need to recruit two more engineers.",
+      "zh": "我们还需要招两名工程师。",
+      "c": [
+        [
+          "recruit staff",
+          "招聘员工"
+        ],
+        [
+          "a new recruit",
+          "新成员"
+        ]
+      ]
+    }
+  ],
+  "self-assessment": [
+    {
+      "for": [
+        "n. 自我评价，自评"
+      ],
+      "en": "Everyone writes a self-assessment before the review.",
+      "zh": "考核前，每个人都要写自评。",
+      "c": [
+        [
+          "a self-assessment form",
+          "自评表"
+        ],
+        [
+          "write a self-assessment",
+          "填写自评"
+        ]
+      ]
+    }
+  ],
+  "motivated": [
+    {
+      "for": [
+        "adj. 有干劲的，积极的"
+      ],
+      "en": "The whole team is highly motivated.",
+      "zh": "整个团队都很有干劲。",
+      "c": [
+        [
+          "highly motivated",
+          "干劲十足"
+        ],
+        [
+          "stay motivated",
+          "保持动力"
+        ]
+      ]
+    }
+  ],
+  "ASAP": [
+    {
+      "for": [
+        "abbr. 尽快"
+      ],
+      "en": "I need the file ASAP.",
+      "zh": "我急需这份文件，请尽快给我。",
+      "c": [
+        [
+          "reply ASAP",
+          "尽快回复"
+        ],
+        [
+          "need it ASAP",
+          "急需"
+        ]
+      ],
+      "k": "use",
+      "m": "as soon as possible 的缩写"
+    }
+  ],
+  "RSVP": [
+    {
+      "for": [
+        "abbr. 请回复（是否参加）"
+      ],
+      "en": "Please RSVP by Friday.",
+      "zh": "请在周五前回复是否参加。",
+      "c": [
+        [
+          "RSVP by Friday",
+          "周五前回复"
+        ],
+        [
+          "RSVP to an invite",
+          "回复邀请"
+        ]
+      ],
+      "k": "use",
+      "m": "源自法语“请回复”"
     }
   ]
 }

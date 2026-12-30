@@ -5190,7 +5190,19 @@
   },
   "bounce back": {
     "en": "Tourism is expected to bounce back quickly this summer.",
-    "zh": "预计今年夏天旅游业将迅速恢复。"
+    "zh": "预计今年夏天旅游业将迅速恢复。",
+    "other": [
+      {
+        "for": [
+          "（邮件）被退回；恢复过来"
+        ],
+        "en": "My email bounced back because the address was wrong.",
+        "zh": "地址写错了，我的邮件被退了回来。",
+        "form": "bounced back",
+        "k": "use",
+        "m": "也指挫折后“恢复过来”"
+      }
+    ]
   },
   "bounce back from failure": {
     "en": "Good coaches teach young players to bounce back from failure.",
@@ -6463,7 +6475,19 @@
   "call off": {
     "en": "The organizers called off the match because of heavy rain.",
     "zh": "由于大雨，主办方取消了比赛。",
-    "form": "called off"
+    "form": "called off",
+    "other": [
+      {
+        "for": [
+          "取消"
+        ],
+        "en": "They called off the meeting because the boss was sick.",
+        "zh": "老板病了，会议就取消了。",
+        "form": "called off",
+        "k": "diff",
+        "m": "call off 是取消；put off 是推迟"
+      }
+    ]
   },
   "call on": {
     "en": "The chairman called on Ms. Lee to present her report.",
@@ -10490,6 +10514,16 @@
         "zh": "为了缩短文章，编辑删掉了两个段落。",
         "k": "use",
         "m": "代词居中：cut it out；该句另指“住手”"
+      },
+      {
+        "for": [
+          "（声音、信号）断断续续，中断；剪下，删去"
+        ],
+        "en": "Your voice keeps cutting out. Can you say that again?",
+        "zh": "你的声音断断续续的，能再说一遍吗？",
+        "form": "cutting out",
+        "k": "use",
+        "m": "声音断断续续也说 break up"
       }
     ]
   },
@@ -15290,6 +15324,15 @@
         "form": "getting along with",
         "k": "use",
         "m": "get along with+工作：进展"
+      },
+      {
+        "for": [
+          "和……相处得好"
+        ],
+        "en": "I get along with everyone on my team.",
+        "zh": "我和团队里的每个人都相处得很好。",
+        "k": "use",
+        "m": "英式常说 get on with"
       }
     ]
   },
@@ -32932,7 +32975,19 @@
   "run over": {
     "en": "A truck nearly ran over the dog in the narrow street.",
     "zh": "一辆卡车在狭窄的街道上差点轧到那条狗。",
-    "form": "ran over"
+    "form": "ran over",
+    "other": [
+      {
+        "for": [
+          "超时；（车）碾过"
+        ],
+        "en": "The meeting ran over by twenty minutes.",
+        "zh": "会议超时了二十分钟。",
+        "form": "ran over",
+        "k": "use",
+        "m": "说时间超了，也可说 run long"
+      }
+    ]
   },
   "run rate": {
     "en": "Based on March sales, our annual run rate is two million dollars.",
@@ -37400,7 +37455,18 @@
   },
   "take notes": {
     "en": "Remember to take notes during the lecture.",
-    "zh": "记得在听课时记笔记。"
+    "zh": "记得在听课时记笔记。",
+    "other": [
+      {
+        "for": [
+          "记笔记，做记录"
+        ],
+        "en": "Can you take notes while I talk to the client?",
+        "zh": "我跟客户谈的时候，你能做一下记录吗？",
+        "k": "diff",
+        "m": "take notes 做笔记；take minutes 做会议记录"
+      }
+    ]
   },
   "take notice of": {
     "en": "Drivers should take notice of the warning signs on this road.",
@@ -64551,7 +64617,17 @@
   },
   "training session": {
     "en": "The team held an extra training session before the final.",
-    "zh": "决赛前，球队加练了一场。"
+    "zh": "决赛前，球队加练了一场。",
+    "other": [
+      {
+        "for": [
+          "培训课"
+        ],
+        "en": "All new staff must attend the training session on safety.",
+        "zh": "所有新员工都要参加安全培训课。",
+        "none": "直观短语"
+      }
+    ]
   },
   "transport company": {
     "en": "A local transport company delivers our goods across the country.",
@@ -120427,5 +120503,399 @@
   "housewarming party": {
     "en": "They are having a housewarming party in their new apartment.",
     "zh": "他们要在新公寓里办乔迁聚会。"
+  },
+  "open-plan office": {
+    "en": "It's hard to focus in an open-plan office because everyone can hear you.",
+    "zh": "在开放式办公室里很难专心，谁说话大家都听得见。"
+  },
+  "conference room": {
+    "en": "The conference room is booked until three.",
+    "zh": "会议室已经被预订到三点了。"
+  },
+  "break room": {
+    "en": "There is free coffee in the break room.",
+    "zh": "茶水间有免费咖啡。"
+  },
+  "docking station": {
+    "en": "I plug my laptop into a docking station when I get to the office.",
+    "zh": "我到办公室后，就把笔记本电脑接到扩展坞上。"
+  },
+  "ergonomic chair": {
+    "en": "My back stopped hurting after I got an ergonomic chair.",
+    "zh": "换了人体工学椅后，我的背就不疼了。"
+  },
+  "standing desk": {
+    "en": "She works at a standing desk in the afternoon.",
+    "zh": "她下午会站着在升降桌前办公。"
+  },
+  "filing cabinet": {
+    "en": "The contracts are in the top drawer of the filing cabinet.",
+    "zh": "合同在文件柜最上面的抽屉里。"
+  },
+  "water cooler": {
+    "en": "He refilled his bottle at the water cooler.",
+    "zh": "他在饮水机旁把水瓶接满了。"
+  },
+  "ID badge": {
+    "en": "You need to show your ID badge to get into the building.",
+    "zh": "进大楼要出示工牌。"
+  },
+  "access card": {
+    "en": "I left my access card at home and couldn't open the door.",
+    "zh": "我把门禁卡落在家里了，打不开门。"
+  },
+  "visitor pass": {
+    "en": "Please wear your visitor pass at all times.",
+    "zh": "请全程佩戴访客证。"
+  },
+  "office supplies": {
+    "en": "We order office supplies once a month.",
+    "zh": "我们每个月订购一次办公用品。"
+  },
+  "binder clip": {
+    "en": "Use a binder clip. There are too many pages for a paper clip.",
+    "zh": "用长尾夹吧，页数太多，回形针夹不住。"
+  },
+  "sticky note": {
+    "en": "I put a sticky note on your monitor with the phone number.",
+    "zh": "我在你显示器上贴了张便利贴，写着电话号码。"
+  },
+  "hard copy": {
+    "en": "Can you print me a hard copy of the contract?",
+    "zh": "能帮我打印一份纸质版合同吗？"
+  },
+  "soft copy": {
+    "en": "I'll email you a soft copy of the slides.",
+    "zh": "我会把幻灯片的电子版发到你邮箱。"
+  },
+  "branch office": {
+    "en": "She was sent to run the branch office in Chengdu.",
+    "zh": "她被派去管理成都分公司。"
+  },
+  "finance department": {
+    "en": "Send your receipts to the finance department by Friday.",
+    "zh": "请在周五前把收据交给财务部。"
+  },
+  "tech support": {
+    "en": "My laptop won't start, so I called tech support.",
+    "zh": "我的笔记本电脑开不了机，我就打给了技术支持。"
+  },
+  "line manager": {
+    "en": "You should talk to your line manager about your holiday.",
+    "zh": "休假的事你应该跟直属上司说。"
+  },
+  "team leader": {
+    "en": "Our team leader checks in with everyone on Monday.",
+    "zh": "组长每周一都会跟每个人了解情况。"
+  },
+  "executive assistant": {
+    "en": "The executive assistant plans all of the CEO's trips.",
+    "zh": "行政助理负责安排首席执行官的所有行程。"
+  },
+  "org chart": {
+    "en": "According to the org chart, her team reports to the sales director.",
+    "zh": "按组织架构图，她的团队向销售总监汇报。"
+  },
+  "schedule a meeting": {
+    "en": "Let's schedule a meeting for next Tuesday.",
+    "zh": "我们把会安排在下周二吧。"
+  },
+  "calendar invite": {
+    "en": "I'll send everyone a calendar invite.",
+    "zh": "我会给大家发日历邀请。"
+  },
+  "time slot": {
+    "en": "The only free time slot is at four.",
+    "zh": "唯一空着的时间段是四点。"
+  },
+  "weekly meeting": {
+    "en": "We share our progress at the weekly meeting.",
+    "zh": "我们在周会上汇报进度。"
+  },
+  "kickoff meeting": {
+    "en": "Everyone on the project came to the kickoff meeting.",
+    "zh": "项目组所有人都参加了启动会。"
+  },
+  "stand-up meeting": {
+    "en": "Our stand-up meeting only takes ten minutes.",
+    "zh": "我们的站会只开十分钟。"
+  },
+  "all-hands meeting": {
+    "en": "The CEO announced the news at the all-hands meeting.",
+    "zh": "首席执行官在全员大会上宣布了这个消息。"
+  },
+  "conference call": {
+    "en": "I have a conference call with London at five.",
+    "zh": "我五点要和伦敦那边开电话会议。"
+  },
+  "sit in on": {
+    "en": "Do you mind if I sit in on your meeting?",
+    "zh": "我旁听一下你们的会，可以吗？"
+  },
+  "hybrid work": {
+    "en": "With hybrid work, I go to the office three days a week.",
+    "zh": "实行混合办公后，我每周到公司三天。"
+  },
+  "meeting link": {
+    "en": "Can you send me the meeting link again?",
+    "zh": "能再发一下会议链接吗？"
+  },
+  "dial in": {
+    "en": "You can dial in from your phone if you don't have a computer.",
+    "zh": "没有电脑的话，可以用手机拨号接入。"
+  },
+  "share your screen": {
+    "en": "Could you share your screen so we can see the chart?",
+    "zh": "你能共享一下屏幕，让我们看看图表吗？"
+  },
+  "turn on your camera": {
+    "en": "Please turn on your camera during the interview.",
+    "zh": "面试时请打开摄像头。"
+  },
+  "virtual background": {
+    "en": "He uses a virtual background to hide his messy room.",
+    "zh": "他用虚拟背景来遮住乱糟糟的房间。"
+  },
+  "background noise": {
+    "en": "There's a lot of background noise. Are you in a cafe?",
+    "zh": "背景噪音好大，你在咖啡馆吗？"
+  },
+  "breakout room": {
+    "en": "We were put into breakout rooms of four people.",
+    "zh": "我们被分到四人一组的讨论室。",
+    "form": "breakout rooms"
+  },
+  "get disconnected": {
+    "en": "Sorry, I got disconnected. What did I miss?",
+    "zh": "抱歉，我刚才掉线了，错过了什么？",
+    "form": "got disconnected"
+  },
+  "unstable connection": {
+    "en": "My video keeps freezing because of an unstable connection.",
+    "zh": "网络不稳定，我的画面老是卡住。"
+  },
+  "group chat": {
+    "en": "I'll post the time in the group chat.",
+    "zh": "我会把时间发到群里。"
+  },
+  "direct message": {
+    "en": "Send me a direct message if you have questions.",
+    "zh": "有问题就私信我。"
+  },
+  "subject line": {
+    "en": "Put the date in the subject line so people don't miss it.",
+    "zh": "把日期写在邮件标题里，免得大家漏看。"
+  },
+  "reply all": {
+    "en": "Don't hit reply all unless everyone needs to know.",
+    "zh": "除非每个人都需要知道，否则别点“回复所有人”。"
+  },
+  "email thread": {
+    "en": "I've read the whole email thread, but I'm still confused.",
+    "zh": "整串往来邮件我都看了，还是没弄明白。"
+  },
+  "out of office": {
+    "en": "I'll be out of office until Monday.",
+    "zh": "我周一之前都不在办公室。"
+  },
+  "gentle reminder": {
+    "en": "Just a gentle reminder that the form is due today.",
+    "zh": "温馨提醒，表格今天要交。"
+  },
+  "for your reference": {
+    "en": "I've attached last year's report for your reference.",
+    "zh": "随信附上去年的报告，供您参考。"
+  },
+  "as discussed": {
+    "en": "As discussed, I'm sending you the new price list.",
+    "zh": "如之前所谈，现将新价目表发给您。"
+  },
+  "as requested": {
+    "en": "Here is the file, as requested.",
+    "zh": "按您的要求，文件在此。"
+  },
+  "at your earliest convenience": {
+    "en": "Please reply at your earliest convenience.",
+    "zh": "请在您方便时尽早回复。"
+  },
+  "please find attached": {
+    "en": "Please find attached our invoice for June.",
+    "zh": "附件是我们六月份的账单，请查收。"
+  },
+  "best regards": {
+    "en": "She ended the email with \"Best regards\" and her name.",
+    "zh": "她在邮件结尾写了“此致”和自己的名字。"
+  },
+  "return a call": {
+    "en": "I need to return a call from a client.",
+    "zh": "我得给一位客户回个电话。"
+  },
+  "missed call": {
+    "en": "I have three missed calls from my boss.",
+    "zh": "我有三个老板打来的未接来电。",
+    "form": "missed calls"
+  },
+  "wrong number": {
+    "en": "I'm afraid you have the wrong number.",
+    "zh": "恐怕您打错电话了。"
+  },
+  "miss the deadline": {
+    "en": "If we miss the deadline, we'll lose the client.",
+    "zh": "如果错过截止日期，我们会失去这个客户。"
+  },
+  "tied up": {
+    "en": "Sorry I'm late. I was tied up in a meeting.",
+    "zh": "抱歉来晚了，我刚才开会走不开。"
+  },
+  "final version": {
+    "en": "This is the final version, so please don't change anything.",
+    "zh": "这是定稿，请不要再改了。"
+  },
+  "clock in": {
+    "en": "We have to clock in before nine.",
+    "zh": "我们必须在九点前打卡上班。"
+  },
+  "clock out": {
+    "en": "I forgot to clock out yesterday.",
+    "zh": "我昨天下班忘了打卡。"
+  },
+  "lunch break": {
+    "en": "I usually take a walk during my lunch break.",
+    "zh": "午休时我通常会去散散步。"
+  },
+  "comp time": {
+    "en": "She worked on Saturday and took Monday off as comp time.",
+    "zh": "她周六加了班，周一就调休了。"
+  },
+  "take time off": {
+    "en": "He took time off to look after his mother.",
+    "zh": "他请假去照顾母亲。",
+    "form": "took time off"
+  },
+  "leave request": {
+    "en": "My leave request was approved this morning.",
+    "zh": "我的请假申请今天早上批下来了。"
+  },
+  "unpaid leave": {
+    "en": "She took three months of unpaid leave to travel.",
+    "zh": "她休了三个月无薪假去旅行。"
+  },
+  "call in sick": {
+    "en": "I had a fever, so I called in sick.",
+    "zh": "我发烧了，就打电话请了病假。",
+    "form": "called in sick"
+  },
+  "doctor's note": {
+    "en": "You need a doctor's note if you are sick for more than two days.",
+    "zh": "病假超过两天，需要提供医生证明。"
+  },
+  "personal leave": {
+    "en": "He asked for a day of personal leave to move house.",
+    "zh": "他请了一天事假搬家。"
+  },
+  "marriage leave": {
+    "en": "They used their marriage leave to go to Yunnan.",
+    "zh": "他们用婚假去了云南。"
+  },
+  "maternity leave": {
+    "en": "She is on maternity leave until October.",
+    "zh": "她休产假到十月。"
+  },
+  "paternity leave": {
+    "en": "He took two weeks of paternity leave when his son was born.",
+    "zh": "儿子出生时，他休了两周陪产假。"
+  },
+  "bereavement leave": {
+    "en": "The company gave him three days of bereavement leave.",
+    "zh": "公司给了他三天丧假。"
+  },
+  "travel expenses": {
+    "en": "The company pays for all travel expenses.",
+    "zh": "公司承担全部差旅费。"
+  },
+  "expense report": {
+    "en": "I have to hand in my expense report by the end of the month.",
+    "zh": "我得在月底前交报销单。"
+  },
+  "cash advance": {
+    "en": "He asked for a cash advance before the trip.",
+    "zh": "出差前，他申请了一笔预支款。"
+  },
+  "corporate card": {
+    "en": "I paid for the hotel with my corporate card.",
+    "zh": "我用公司信用卡付了酒店费用。"
+  },
+  "over budget": {
+    "en": "The project is already ten percent over budget.",
+    "zh": "这个项目已经超出预算百分之十了。"
+  },
+  "employment contract": {
+    "en": "Read the employment contract carefully before you sign it.",
+    "zh": "签字前要仔细看劳动合同。"
+  },
+  "employee handbook": {
+    "en": "The rules on leave are in the employee handbook.",
+    "zh": "休假规定写在员工手册里。"
+  },
+  "fill in for": {
+    "en": "Can you fill in for Amy while she is away?",
+    "zh": "艾米不在的时候，你能替一下她吗？"
+  },
+  "year-end bonus": {
+    "en": "Her year-end bonus was two months' pay.",
+    "zh": "她的年终奖是两个月的工资。"
+  },
+  "social insurance": {
+    "en": "Social insurance is taken out of my pay every month.",
+    "zh": "每个月都会从我的工资里扣社保。"
+  },
+  "housing fund": {
+    "en": "He used his housing fund to pay for the apartment.",
+    "zh": "他用住房公积金付了买房款。"
+  },
+  "performance appraisal": {
+    "en": "Bonuses depend on the yearly performance appraisal.",
+    "zh": "奖金多少取决于年度绩效评估。"
+  },
+  "exit interview": {
+    "en": "In his exit interview, he said the pay was too low.",
+    "zh": "离职面谈时，他说工资太低了。"
+  },
+  "turnover rate": {
+    "en": "The company has a high turnover rate among young staff.",
+    "zh": "这家公司年轻员工的离职率很高。"
+  },
+  "non-compete agreement": {
+    "en": "He can't join a rival company because of his non-compete agreement.",
+    "zh": "因为签了竞业限制协议，他不能去对手公司。"
+  },
+  "disciplinary action": {
+    "en": "Being late too often can lead to disciplinary action.",
+    "zh": "经常迟到可能会受到纪律处分。"
+  },
+  "company outing": {
+    "en": "We went hiking for our company outing this year.",
+    "zh": "今年公司集体出游，我们去爬山了。"
+  },
+  "holiday party": {
+    "en": "Everyone got a small gift at the office holiday party.",
+    "zh": "在公司年会上，每人都收到一份小礼物。"
+  },
+  "business casual": {
+    "en": "The dress code is business casual, so you don't need a tie.",
+    "zh": "着装要求是商务休闲，不用打领带。"
+  },
+  "small talk": {
+    "en": "He is not good at small talk.",
+    "zh": "他不擅长跟人寒暄。"
+  },
+  "office politics": {
+    "en": "She left because she was tired of office politics.",
+    "zh": "她受够了办公室政治，就离开了。"
+  },
+  "slack off": {
+    "en": "He slacks off when the boss is away.",
+    "zh": "老板一不在，他就摸鱼。",
+    "form": "slacks off"
   }
 }

@@ -186832,5 +186832,53 @@
   "wrinkle-free": {
     "en": "I pack wrinkle-free shirts when I travel for work.",
     "zh": "出差时，我会带免熨的衬衫。"
+  },
+  "toner": {
+    "en": "The printer is low on toner.",
+    "zh": "打印机的墨粉快用完了。"
+  },
+  "double-sided": {
+    "en": "Please make double-sided copies to save paper.",
+    "zh": "请双面复印，节约用纸。"
+  },
+  "double-booked": {
+    "en": "I'm double-booked at two. Can we meet at three?",
+    "zh": "我两点撞了两个会，能改到三点吗？"
+  },
+  "unmute": {
+    "en": "You're on mute. Please unmute yourself.",
+    "zh": "你静音了，请打开麦克风。"
+  },
+  "BCC": {
+    "en": "I'll BCC you so the client doesn't see your address.",
+    "zh": "我会密送给你，这样客户看不到你的邮箱。"
+  },
+  "auto-reply": {
+    "en": "I got an auto-reply saying she was on vacation.",
+    "zh": "我收到一封自动回复，说她在休假。"
+  },
+  "speakerphone": {
+    "en": "I'll put you on speakerphone so everyone can hear.",
+    "zh": "我开一下免提，让大家都能听见。"
+  },
+  "handover": {
+    "en": "We did a two-day handover before she left.",
+    "zh": "她离开前，我们用两天做了工作交接。"
+  },
+  "swamped": {
+    "en": "I'm swamped this week. Can it wait until Monday?",
+    "zh": "我这周忙得不可开交，能等到周一吗？"
+  },
+  "timesheet": {
+    "en": "Please fill in your timesheet every Friday.",
+    "zh": "请每周五填好工时表。"
+  },
+  "itemized": {
+    "en": "Please give me an itemized bill.",
+    "zh": "请给我一份列明明细的账单。"
+  },
+  "micromanage": {
+    "en": "Good managers trust their team and don't micromanage.",
+    "zh": "好的管理者信任团队，不会事事都管。"
   }
 }

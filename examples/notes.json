@@ -659560,5 +659560,493 @@
   },
   "housewarming party": {
     "none": "直观短语"
+  },
+  "open-plan office": {
+    "k": "use",
+    "m": "也可以说 open office"
+  },
+  "conference room": {
+    "k": "use",
+    "m": "也说 meeting room，更口语"
+  },
+  "break room": {
+    "none": "直观短语"
+  },
+  "docking station": {
+    "none": "直观短语"
+  },
+  "ergonomic chair": {
+    "none": "直观短语"
+  },
+  "standing desk": {
+    "none": "直观短语"
+  },
+  "filing cabinet": {
+    "none": "直观短语"
+  },
+  "water cooler": {
+    "k": "use",
+    "m": "water cooler talk 指同事间的闲聊"
+  },
+  "ID badge": {
+    "none": "直观短语"
+  },
+  "access card": {
+    "none": "直观短语"
+  },
+  "visitor pass": {
+    "none": "直观短语"
+  },
+  "office supplies": {
+    "none": "直观短语"
+  },
+  "binder clip": {
+    "none": "直观短语"
+  },
+  "sticky note": {
+    "k": "use",
+    "m": "也常说商标名 Post-it"
+  },
+  "toner": {
+    "c": [
+      [
+        "a toner cartridge",
+        "墨粉盒"
+      ],
+      [
+        "low on toner",
+        "墨粉不足"
+      ]
+    ],
+    "k": "diff",
+    "m": "toner 是激光打印机用的粉，ink 是墨水"
+  },
+  "hard copy": {
+    "k": "diff",
+    "m": "hard copy 纸质版，soft copy 电子版"
+  },
+  "soft copy": {
+    "k": "diff",
+    "m": "soft copy 电子版，hard copy 纸质版"
+  },
+  "double-sided": {
+    "c": [
+      [
+        "double-sided printing",
+        "双面打印"
+      ],
+      [
+        "double-sided tape",
+        "双面胶"
+      ]
+    ],
+    "k": "use",
+    "m": "print double-sided 双面打印"
+  },
+  "branch office": {
+    "none": "直观短语"
+  },
+  "finance department": {
+    "none": "直观短语"
+  },
+  "tech support": {
+    "none": "直观短语"
+  },
+  "line manager": {
+    "k": "use",
+    "m": "英式常用，美式多说 manager 或 boss"
+  },
+  "team leader": {
+    "none": "直观短语"
+  },
+  "executive assistant": {
+    "none": "直观短语"
+  },
+  "org chart": {
+    "k": "split",
+    "m": "org 是 organization 的缩写"
+  },
+  "schedule a meeting": {
+    "k": "use",
+    "m": "也说 set up a meeting"
+  },
+  "calendar invite": {
+    "k": "use",
+    "m": "invite 作名词是口语，重音在前"
+  },
+  "time slot": {
+    "none": "直观短语"
+  },
+  "double-booked": {
+    "c": [
+      [
+        "be double-booked",
+        "时间撞了"
+      ],
+      [
+        "a double-booked room",
+        "被重复预订的房间"
+      ]
+    ],
+    "k": "split",
+    "m": "double（双重）+ booked（已预订）"
+  },
+  "weekly meeting": {
+    "none": "直观短语"
+  },
+  "kickoff meeting": {
+    "k": "use",
+    "m": "kickoff 源自足球开球"
+  },
+  "stand-up meeting": {
+    "k": "use",
+    "m": "常简称 stand-up"
+  },
+  "all-hands meeting": {
+    "k": "use",
+    "m": "源自航海用语 all hands（全体船员）"
+  },
+  "conference call": {
+    "none": "直观短语"
+  },
+  "sit in on": {
+    "k": "use",
+    "m": "只听不主持，后面接会议、课等"
+  },
+  "hybrid work": {
+    "none": "直观短语"
+  },
+  "meeting link": {
+    "none": "直观短语"
+  },
+  "dial in": {
+    "none": "直观短语"
+  },
+  "unmute": {
+    "c": [
+      [
+        "unmute yourself",
+        "取消自己的静音"
+      ],
+      [
+        "unmute the mic",
+        "打开麦克风"
+      ]
+    ],
+    "k": "split",
+    "m": "un-（解除）+ mute（静音）"
+  },
+  "share your screen": {
+    "none": "直观短语"
+  },
+  "turn on your camera": {
+    "none": "直观短语"
+  },
+  "virtual background": {
+    "none": "直观短语"
+  },
+  "background noise": {
+    "none": "直观短语"
+  },
+  "breakout room": {
+    "none": "直观短语"
+  },
+  "get disconnected": {
+    "none": "直观短语"
+  },
+  "unstable connection": {
+    "none": "直观短语"
+  },
+  "group chat": {
+    "none": "直观短语"
+  },
+  "direct message": {
+    "k": "use",
+    "m": "常缩写为 DM"
+  },
+  "subject line": {
+    "none": "直观短语"
+  },
+  "BCC": {
+    "c": [
+      [
+        "BCC the team",
+        "密送给团队"
+      ],
+      [
+        "use BCC",
+        "使用密送"
+      ]
+    ],
+    "k": "use",
+    "m": "全称 blind carbon copy"
+  },
+  "reply all": {
+    "none": "直观短语"
+  },
+  "email thread": {
+    "none": "直观短语"
+  },
+  "out of office": {
+    "k": "use",
+    "m": "自动回复里常见，缩写 OOO"
+  },
+  "auto-reply": {
+    "c": [
+      [
+        "set up an auto-reply",
+        "设置自动回复"
+      ],
+      [
+        "an auto-reply message",
+        "自动回复邮件"
+      ]
+    ],
+    "k": "split",
+    "m": "auto（自动）+ reply（回复）"
+  },
+  "gentle reminder": {
+    "k": "use",
+    "m": "也常说 friendly reminder"
+  },
+  "for your reference": {
+    "none": "直观短语"
+  },
+  "as discussed": {
+    "none": "直观短语"
+  },
+  "as requested": {
+    "none": "直观短语"
+  },
+  "at your earliest convenience": {
+    "k": "use",
+    "m": "较正式，很急时直接写明时间"
+  },
+  "please find attached": {
+    "none": "直观短语"
+  },
+  "best regards": {
+    "none": "直观短语"
+  },
+  "return a call": {
+    "none": "直观短语"
+  },
+  "missed call": {
+    "none": "直观短语"
+  },
+  "wrong number": {
+    "none": "直观短语"
+  },
+  "speakerphone": {
+    "c": [
+      [
+        "on speakerphone",
+        "开着免提"
+      ],
+      [
+        "turn off speakerphone",
+        "关掉免提"
+      ]
+    ],
+    "k": "split",
+    "m": "speaker（扬声器）+ phone（电话）"
+  },
+  "miss the deadline": {
+    "none": "直观短语"
+  },
+  "handover": {
+    "c": [
+      [
+        "a handover document",
+        "交接文档"
+      ],
+      [
+        "a smooth handover",
+        "顺利交接"
+      ]
+    ],
+    "k": "diff",
+    "m": "名词连写 handover，动词分写 hand over"
+  },
+  "swamped": {
+    "c": [
+      [
+        "swamped with work",
+        "忙得不可开交"
+      ],
+      [
+        "totally swamped",
+        "忙翻了"
+      ]
+    ],
+    "k": "use",
+    "m": "swamp 是沼泽，像陷在沼泽里"
+  },
+  "tied up": {
+    "none": "直观短语"
+  },
+  "final version": {
+    "none": "直观短语"
+  },
+  "clock in": {
+    "k": "use",
+    "m": "美式也说 punch in"
+  },
+  "clock out": {
+    "k": "use",
+    "m": "美式也说 punch out"
+  },
+  "timesheet": {
+    "c": [
+      [
+        "fill in a timesheet",
+        "填写工时表"
+      ],
+      [
+        "submit a timesheet",
+        "提交工时表"
+      ]
+    ],
+    "k": "split",
+    "m": "time（时间）+ sheet（表格）"
+  },
+  "lunch break": {
+    "none": "直观短语"
+  },
+  "comp time": {
+    "k": "split",
+    "m": "comp 是 compensatory（补偿的）的缩写"
+  },
+  "take time off": {
+    "none": "直观短语"
+  },
+  "leave request": {
+    "none": "直观短语"
+  },
+  "unpaid leave": {
+    "none": "直观短语"
+  },
+  "call in sick": {
+    "none": "直观短语"
+  },
+  "doctor's note": {
+    "none": "直观短语"
+  },
+  "personal leave": {
+    "none": "直观短语"
+  },
+  "marriage leave": {
+    "none": "直观短语"
+  },
+  "maternity leave": {
+    "k": "diff",
+    "m": "maternity 母亲的，paternity 父亲的"
+  },
+  "paternity leave": {
+    "k": "diff",
+    "m": "paternity 父亲的，maternity 母亲的"
+  },
+  "bereavement leave": {
+    "k": "split",
+    "m": "bereave 指死亡使人失去亲人"
+  },
+  "travel expenses": {
+    "none": "直观短语"
+  },
+  "expense report": {
+    "none": "直观短语"
+  },
+  "itemized": {
+    "c": [
+      [
+        "an itemized bill",
+        "明细账单"
+      ],
+      [
+        "an itemized receipt",
+        "明细收据"
+      ]
+    ],
+    "k": "split",
+    "m": "item（项目）+ -ize + -d"
+  },
+  "cash advance": {
+    "none": "直观短语"
+  },
+  "corporate card": {
+    "none": "直观短语"
+  },
+  "over budget": {
+    "k": "diff",
+    "m": "反义 under budget 低于预算"
+  },
+  "employment contract": {
+    "none": "直观短语"
+  },
+  "employee handbook": {
+    "none": "直观短语"
+  },
+  "fill in for": {
+    "none": "直观短语"
+  },
+  "year-end bonus": {
+    "none": "直观短语"
+  },
+  "social insurance": {
+    "none": "直观短语"
+  },
+  "housing fund": {
+    "k": "use",
+    "m": "国内的公积金，全称 housing provident fund"
+  },
+  "performance appraisal": {
+    "k": "use",
+    "m": "美式更常说 performance review"
+  },
+  "exit interview": {
+    "none": "直观短语"
+  },
+  "turnover rate": {
+    "none": "直观短语"
+  },
+  "non-compete agreement": {
+    "none": "直观短语"
+  },
+  "disciplinary action": {
+    "none": "直观短语"
+  },
+  "company outing": {
+    "none": "直观短语"
+  },
+  "holiday party": {
+    "k": "use",
+    "m": "多指圣诞、新年前后办的聚会"
+  },
+  "business casual": {
+    "none": "直观短语"
+  },
+  "small talk": {
+    "k": "use",
+    "m": "常说 make small talk"
+  },
+  "office politics": {
+    "none": "直观短语"
+  },
+  "micromanage": {
+    "c": [
+      [
+        "micromanage people",
+        "事事都管着人"
+      ],
+      [
+        "stop micromanaging",
+        "别管得太细"
+      ]
+    ],
+    "k": "split",
+    "m": "micro（微小）+ manage（管理）"
+  },
+  "slack off": {
+    "none": "直观短语"
   }
 }
