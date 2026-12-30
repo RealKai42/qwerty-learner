@@ -1,3 +1,4 @@
+import { findTargets } from '../findTargets'
 import { useTextLanguage } from '../textLanguage'
 import PhoneFlowWord from './PhoneFlowWord'
 import type { PhoneTyper } from './PhoneTyper'
@@ -222,17 +223,13 @@ type WordsProps = { typer: PhoneTyper; words: PhoneTyper['words']; targets?: str
 
 const Words = memo(function Words({ typer, words, targets, isPast }: WordsProps) {
   const language = useTextLanguage()
+  const found = findTargets(words, targets)
   return (
     <p lang={language} translate="no" data-sentence className={styles.sentence}>
       {words.map((word, index) => (
         <span key={index}>
           {index > 0 && ' '}
-          <PhoneFlowWord
-            typer={typer}
-            word={word}
-            isTarget={!!targets?.includes(word.characters.slice(word.start, word.end).join('').toLowerCase())}
-            isPast={isPast}
-          />
+          <PhoneFlowWord typer={typer} word={word} isTarget={found.has(index)} isPast={isPast} />
         </span>
       ))}
     </p>
