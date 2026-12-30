@@ -9970,7 +9970,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-a2',
     name: '意大利语 A2 词汇',
-    description: '接着入门那本往下学：办事、出行、家务、看病、上学要用的约九百个词，两本不重复，每个词有例句',
+    description: '接着入门那本学：办事、出行、家务、上学的约九百个词，不和入门重复，每个词有例句',
     category: '意大利语学习',
     tags: ['考试'],
     url: '/dicts/Italian_A2.json',
