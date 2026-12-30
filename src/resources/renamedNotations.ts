@@ -24,6 +24,8 @@ const japanese002: RenamedNotation[] = [
   ['nijuunichi', '二(に)十(じゅう)日(にち)', 'hatsuka', '二十日(はつか)'],
   ['najiranai', '詰(なじ)らない', 'tsumaranai', '詰(つま)らない'],
   ['nijuusai', '二(に)十(じゅう)歳(さい)', 'hatachi', '二十歳(はたち)'],
+  ['ichinin', '一(いち)人(にん)', 'hitori', '一人(ひとり)'],
+  ['ninin', '二(に)人(にん)', 'futari', '二人(ふたり)'],
 ]
 
 const japanese003: RenamedNotation[] = [
@@ -296,6 +298,8 @@ const japanese006: RenamedNotation[] = [
   ['sonosoto', 'その外(そと)', 'sonohoka', 'その外(ほか)'],
   ['keiku', '佳(けい)句(く)', 'kaku', '佳句(かく)'],
   ['warui', '悪(わる)い', 'nikui', '悪(にく)い'],
+  ['ichinin', '一(いち)人(にん)', 'hitori', '一人(ひとり)'],
+  ['ninin', '二(に)人(にん)', 'futari', '二人(ふたり)'],
 ]
 
 const japanese007: RenamedNotation[] = [
