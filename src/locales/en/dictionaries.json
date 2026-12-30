@@ -2631,6 +2631,74 @@
       "name": "Goethe B1",
       "description": "Words that the German B1 exam adds to A1 and A2, with Chinese translations"
     },
+    "german-b2": {
+      "name": "German B2",
+      "description": "Words for level B2 that are not in the B1 word list, with Chinese translations and an example sentence for each"
+    },
+    "german-academic": {
+      "name": "Academic German and TestDaF",
+      "description": "Words for lectures, charts, papers and the TestDaF exam, with Chinese translations and an example sentence for each"
+    },
+    "german-irregular-verbs": {
+      "name": "German Irregular Verbs",
+      "description": "Type the infinitive, the past tense and the past participle together, with Chinese translations and an example sentence for each"
+    },
+    "german-verb-prepositions": {
+      "name": "German Verbs with Prepositions",
+      "description": "Verbs with the prepositions that belong to them, and the case that follows, with Chinese translations and an example sentence for each"
+    },
+    "german-adjective-noun-prepositions": {
+      "name": "German Adjectives and Nouns with Prepositions",
+      "description": "Adjectives and nouns with the prepositions that belong to them, and the case that follows, with Chinese translations and an example sentence for each"
+    },
+    "german-noun-verb-phrases": {
+      "name": "German Noun-Verb Phrases",
+      "description": "Fixed phrases of a noun and a verb, common in writing and in exams, with Chinese translations and an example sentence for each"
+    },
+    "german-verb-families": {
+      "name": "German Verb Families",
+      "description": "Verbs that differ only in their prefix, side by side, with Chinese translations and an example sentence for each"
+    },
+    "german-idioms": {
+      "name": "Common German Idioms",
+      "description": "Idioms of everyday speech, with Chinese translations and an example sentence for each"
+    },
+    "german-office-visits": {
+      "name": "German Offices and Paperwork",
+      "description": "Words for registration, visas, renting, banks, insurance and taxes, with Chinese translations and an example sentence for each"
+    },
+    "german-doctor": {
+      "name": "At the Doctor in Germany",
+      "description": "Words for appointments, symptoms, examinations, medicines and insurance, with Chinese translations and an example sentence for each"
+    },
+    "german-food": {
+      "name": "German Food and Restaurants",
+      "description": "Words for shopping, labels, cooking and eating out, with Chinese translations and an example sentence for each"
+    },
+    "german-driving": {
+      "name": "Driving in Germany",
+      "description": "Words for driving lessons, the theory test, road signs, repairs and accidents, with Chinese translations and an example sentence for each"
+    },
+    "german-work": {
+      "name": "German at Work",
+      "description": "Words for applications, interviews, contracts, meetings and emails, with Chinese translations and an example sentence for each"
+    },
+    "german-nursing": {
+      "name": "German for Nursing",
+      "description": "Words for care on the ward, vital signs, medicines and handovers, with Chinese translations and an example sentence for each"
+    },
+    "german-engineering": {
+      "name": "German for Engineering",
+      "description": "Words for machines, cars, electrical work and factories, with Chinese translations and an example sentence for each"
+    },
+    "german-business": {
+      "name": "German for Business and Trade",
+      "description": "Words for economic news, companies, finance, contracts and foreign trade, with Chinese translations and an example sentence for each"
+    },
+    "german-studienkolleg": {
+      "name": "German for the Studienkolleg",
+      "description": "Words for mathematics, physics, chemistry, computing and economics in preparatory courses, with Chinese translations and an example sentence for each"
+    },
     "german-gaozhong": {
       "name": "German for High School",
       "description": "Words that the German curriculum of Chinese high schools requires, with Chinese translations and an example sentence for each"

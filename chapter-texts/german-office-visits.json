@@ -1,0 +1,658 @@
+[
+  {
+    "id": "de-office-der-tropfende-wasserhahn",
+    "language": "de",
+    "dict": "german-office-visits",
+    "from": "die Wohnungssuche",
+    "to": "tropfen",
+    "title": "Der tropfende Wasserhahn",
+    "titleZh": "滴水的水龙头",
+    "words": {
+      "die Wohnungssuche": "找房子，找住处（一般不用复数）",
+      "der Wohnheimplatz": "宿舍床位、宿舍名额，拿到录取后要尽早申请（复数 -e，元音变音）",
+      "die Warteliste": "等候名单（复数 -n）",
+      "das Inserat": "（报纸或网站上的）分类广告（复数 -e）",
+      "das Dachgeschoss": "顶楼，屋顶下面带斜顶的那一层（复数 -e）",
+      "die Kaltmiete": "净房租，不含暖气、水和公摊费用的租金，广告上写的常是这个价（复数 -n）",
+      "die Einbauküche": "整体厨房，带灶台、水槽和橱柜；德国很多出租房不带，要自己买（复数 -n）",
+      "der Besichtigungstermin": "约好的看房时间（复数 -e）",
+      "die Selbstauskunft": "（租房申请人填的）个人情况表，写明职业、收入和同住人数（复数 -e，元音变音）",
+      "die Gehaltsabrechnung": "工资单，租房时常要交最近三个月的（复数 -en）",
+      "die Schufa-Auskunft": "信用记录证明，由德国的信用机构出具，租房时房东几乎都要看（复数 -e，元音变音）",
+      "die Bonität": "信用状况，付款能力（一般不用复数）",
+      "der Wasserhahn": "水龙头（复数 -e，元音变音）",
+      "tropfen": "滴水，漏水",
+      "der Vermieter": "房东（复数同形；女性 -in）",
+      "der Heizkörper": "暖气片（复数同形）",
+      "entlüften": "给（暖气片）放气，暖气不热、有咕噜声时要做",
+      "der Mietvertrag": "租房合同（复数 -e，元音变音）",
+      "unbefristet": "无固定期限的（合同、居留、工作）",
+      "die Kaution": "押金，租房时最多收三个月的净房租，搬走并结清后退还（复数 -en）",
+      "die Schlüsselübergabe": "交接钥匙，入住和搬走时和房东当面进行（复数 -n）",
+      "das Treppenhaus": "楼梯间，楼道（复数 -er，元音变音）",
+      "der Rauchmelder": "烟雾报警器，德国的住房必须安装（复数同形）",
+      "der Hausmeister": "楼房管理员，负责小修小补和打扫（复数同形；女性 -in）"
+    },
+    "text": [
+      [
+        {
+          "en": "Die Wohnungssuche in Köln macht Wei langsam müde.",
+          "zh": "在科隆找房子，小伟找得越来越累。"
+        },
+        {
+          "en": "Auch für einen Wohnheimplatz steht er seit Monaten auf der Warteliste.",
+          "zh": "宿舍床位他也排了好几个月的队。"
+        },
+        {
+          "en": "Dann entdeckt er ein Inserat für eine kleine Wohnung im Dachgeschoss.",
+          "zh": "后来他看到一条广告，是顶楼的一套小房子。"
+        },
+        {
+          "en": "Die Kaltmiete ist niedrig, und sogar eine Einbauküche gibt es.",
+          "zh": "净房租不高，居然还带整体厨房。"
+        }
+      ],
+      [
+        {
+          "en": "Zum Besichtigungstermin kommen leider noch zwanzig andere Leute.",
+          "zh": "可惜看房那天还来了另外二十个人。"
+        },
+        {
+          "en": "Fast alle haben Selbstauskunft, Gehaltsabrechnung und Schufa-Auskunft dabei.",
+          "zh": "几乎人人都带着个人情况表、工资单和信用记录证明。"
+        },
+        {
+          "en": "Ein Mann im Anzug redet laut über seine gute Bonität.",
+          "zh": "一个穿西装的男人大声说自己信用有多好。"
+        },
+        {
+          "en": "Wei hört in der Küche etwas anderes: Der Wasserhahn tropft.",
+          "zh": "小伟在厨房里听到的却是别的声音：水龙头在滴水。"
+        },
+        {
+          "en": "Er fragt den Vermieter, holt Werkzeug aus dem Rucksack und repariert ihn.",
+          "zh": "他问过房东，就从背包里拿出工具把它修好了。"
+        },
+        {
+          "en": "\"Und den Heizkörper im Bad sollte man entlüften\", sagt er noch.",
+          "zh": "“还有，浴室的暖气片该放放气了。”他又说了一句。"
+        }
+      ],
+      [
+        {
+          "en": "Am Abend ruft der Vermieter an: \"Sie bekommen die Wohnung!\"",
+          "zh": "晚上房东打来电话：“房子给您了！”"
+        },
+        {
+          "en": "Der Mietvertrag ist unbefristet, und die Kaution darf Wei in drei Raten zahlen.",
+          "zh": "租房合同是无固定期限的，押金小伟可以分三期付。"
+        },
+        {
+          "en": "\"Aber bringen Sie zur Schlüsselübergabe bitte Ihr Werkzeug mit.\"",
+          "zh": "“不过交钥匙那天，请把您的工具带上。”"
+        },
+        {
+          "en": "\"Im Treppenhaus klemmt ein Fenster, und ein Rauchmelder piept seit Tagen.\"",
+          "zh": "“楼道里有扇窗户卡住了，还有个烟雾报警器响了好几天。”"
+        },
+        {
+          "en": "\"Unser Hausmeister ist nämlich seit gestern in Rente.\"",
+          "zh": "“因为我们的楼房管理员昨天退休了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "wohnungssuche": "die Wohnungssuche",
+      "wohnheimplatz": "der Wohnheimplatz",
+      "warteliste": "die Warteliste",
+      "inserat": "das Inserat",
+      "dachgeschoss": "das Dachgeschoss",
+      "kaltmiete": "die Kaltmiete",
+      "einbauküche": "die Einbauküche",
+      "besichtigungstermin": "der Besichtigungstermin",
+      "selbstauskunft": "die Selbstauskunft",
+      "gehaltsabrechnung": "die Gehaltsabrechnung",
+      "schufa-auskunft": "die Schufa-Auskunft",
+      "bonität": "die Bonität",
+      "wasserhahn": "der Wasserhahn",
+      "tropft": "tropfen",
+      "vermieter": "der Vermieter",
+      "heizkörper": "der Heizkörper",
+      "entlüften": "entlüften",
+      "mietvertrag": "der Mietvertrag",
+      "unbefristet": "unbefristet",
+      "kaution": "die Kaution",
+      "schlüsselübergabe": "die Schlüsselübergabe",
+      "treppenhaus": "das Treppenhaus",
+      "rauchmelder": "der Rauchmelder",
+      "hausmeister": "der Hausmeister"
+    }
+  },
+  {
+    "id": "de-office-die-unterschrift",
+    "language": "de",
+    "dict": "german-office-visits",
+    "from": "der Schlüsseldienst",
+    "to": "ablaufen",
+    "title": "Die fehlende Unterschrift",
+    "titleZh": "少了一个签名",
+    "words": {
+      "die Meldepflicht": "登记住址的义务，在德国搬家后两周内必须办（复数 -en）",
+      "ummelden": "（sich）搬家后变更住址登记；（把汽车等）过户登记（可分）",
+      "das Bußgeld": "（违反规定的）罚款（复数 -er）",
+      "der Termin": "预约；约定的时间（复数 -e）",
+      "das Bürgeramt": "市民办事处，办住址登记、证件等，要预约（复数 -er，元音变音）",
+      "ausfüllen": "填写（表格）（可分）",
+      "das Formular": "表格（复数 -e）",
+      "in Druckbuchstaben": "用印刷体（填写），字母不连写",
+      "der Vorname": "名（不含姓），表格栏目（第二格加 -ns，第三、四格加 -n；复数 -n）",
+      "der Geburtsort": "出生地（复数 -e）",
+      "die Staatsangehörigkeit": "国籍（复数 -en）",
+      "ankreuzen": "（在方框里）打叉选中，德国表格用叉表示选择（可分）",
+      "ledig": "单身的，未婚的",
+      "die Anschrift": "地址，通信地址（复数 -en；正式用语）",
+      "die Wartenummer": "排队号，在取号机上领（复数 -n）",
+      "die Wohnungsgeberbestätigung": "房东（或其代理人）签字的入住证明，登记住址时必须交，租房合同不能代替（复数 -en）",
+      "der Sachbearbeiter": "经办人，负责你这件事的办事员（复数同形；女性 -in）",
+      "die Anmeldung": "登记（住址）；报名，注册（复数 -en）",
+      "ablaufen": "到期；进行（可分；现在时 au 变 äu；完成时用 sein）",
+      "die Meldebescheinigung": "住址登记证明，开户、签证、办手机卡都可能要用（复数 -en）",
+      "zuständig": "主管的，负责的（für +A）",
+      "das Merkblatt": "（机关发的）须知，说明单（复数 -er，元音变音）",
+      "die Öffnungszeiten": "办公时间，营业时间（多用复数）",
+      "die Terminvereinbarung": "预约时间，约定时间（复数 -en）"
+    },
+    "text": [
+      [
+        {
+          "en": "Vor zehn Tagen ist Mei in eine neue Wohnung gezogen.",
+          "zh": "十天前，小梅搬进了新家。"
+        },
+        {
+          "en": "Wegen der Meldepflicht muss sie sich bald ummelden, sonst droht ein Bußgeld.",
+          "zh": "按规定必须登记住址，她得尽快去改，不然可能被罚款。"
+        },
+        {
+          "en": "Zum Glück hat sie heute einen Termin beim Bürgeramt.",
+          "zh": "还好她今天在市民办事处约到了号。"
+        }
+      ],
+      [
+        {
+          "en": "Im Flur füllt sie das Formular in Druckbuchstaben aus.",
+          "zh": "她在走廊里用印刷体填表。"
+        },
+        {
+          "en": "Vorname, Geburtsort, Staatsangehörigkeit: Das ist einfach.",
+          "zh": "名字、出生地、国籍：这些很简单。"
+        },
+        {
+          "en": "Dann kreuzt sie \"ledig\" an und schreibt stolz die neue Anschrift.",
+          "zh": "然后她在“未婚”上打了叉，又得意地写上新地址。"
+        },
+        {
+          "en": "Bald erscheint ihre Wartenummer auf dem Bildschirm.",
+          "zh": "不久，屏幕上出现了她的排队号。"
+        }
+      ],
+      [
+        {
+          "en": "\"Auf der Wohnungsgeberbestätigung fehlt die Unterschrift\", sagt der Sachbearbeiter.",
+          "zh": "“入住证明上少了签名。”经办人说。"
+        },
+        {
+          "en": "\"So ist leider keine Anmeldung möglich.\"",
+          "zh": "“这样很遗憾，没法登记。”"
+        },
+        {
+          "en": "Da ruft jemand an der offenen Tür: \"Moment, ich unterschreibe sofort!\"",
+          "zh": "这时，开着的门口有人喊：“等一下，我马上签！”"
+        },
+        {
+          "en": "Es ist Herr Vogt, ihr Vermieter, und sein Ausweis ist gestern abgelaufen.",
+          "zh": "是她的房东福格特先生，他的身份证昨天到期了。"
+        }
+      ],
+      [
+        {
+          "en": "Fünf Minuten später hält Mei ihre Meldebescheinigung in der Hand.",
+          "zh": "五分钟后，小梅拿到了住址登记证明。"
+        },
+        {
+          "en": "Für Ausweise ist der Sachbearbeiter auch zuständig, aber Herr Vogt hat keinen Termin.",
+          "zh": "身份证也归这位经办人管，可是福格特先生没有预约。"
+        },
+        {
+          "en": "Er bekommt nur ein Merkblatt mit den Öffnungszeiten.",
+          "zh": "他只拿到一张写着办公时间的须知。"
+        },
+        {
+          "en": "Darauf steht ganz groß: \"Bitte denken Sie an die Terminvereinbarung!\"",
+          "zh": "上面写着很大的字：“请记得预约！”"
+        }
+      ]
+    ],
+    "forms": {
+      "meldepflicht": "die Meldepflicht",
+      "ummelden": "ummelden",
+      "bußgeld": "das Bußgeld",
+      "termin": "der Termin",
+      "bürgeramt": "das Bürgeramt",
+      "füllt": "ausfüllen",
+      "formular": "das Formular",
+      "druckbuchstaben": "in Druckbuchstaben",
+      "vorname": "der Vorname",
+      "geburtsort": "der Geburtsort",
+      "staatsangehörigkeit": "die Staatsangehörigkeit",
+      "kreuzt": "ankreuzen",
+      "ledig": "ledig",
+      "anschrift": "die Anschrift",
+      "wartenummer": "die Wartenummer",
+      "wohnungsgeberbestätigung": "die Wohnungsgeberbestätigung",
+      "sachbearbeiter": "der Sachbearbeiter",
+      "anmeldung": "die Anmeldung",
+      "abgelaufen": "ablaufen",
+      "meldebescheinigung": "die Meldebescheinigung",
+      "zuständig": "zuständig",
+      "merkblatt": "das Merkblatt",
+      "öffnungszeiten": "die Öffnungszeiten",
+      "terminvereinbarung": "die Terminvereinbarung"
+    }
+  },
+  {
+    "id": "de-office-anruf-von-der-bank",
+    "language": "de",
+    "dict": "german-office-visits",
+    "from": "die Fachkraft",
+    "to": "die Filiale",
+    "title": "Ein Anruf von der Bank",
+    "titleZh": "银行来电",
+    "words": {
+      "der Geldautomat": "自动取款机（第二、三、四格加 -en；复数 -en）",
+      "das Girokonto": "活期账户，收工资、付房租都用它（复数 -o 变 -en）",
+      "abheben": "取（钱）；接（电话）；（飞机）起飞（可分；作「起飞」时完成时用 sein）",
+      "die Girokarte": "（德国银行的）借记卡，本地商店大多能刷，国外和网上常用不了（复数 -n）",
+      "die Kreditkarte": "信用卡（复数 -n）",
+      "sperren": "冻结，挂失（卡、账户、手机号）；封锁",
+      "die IBAN": "国际银行账号，德国的以国家代码开头，共 22 位（复数 -s）",
+      "die Geheimzahl": "（银行卡的）密码，四位数字（复数 -en）",
+      "das Online-Banking": "网上银行（无复数）",
+      "der Kontostand": "账户余额（复数 -e，元音变音）",
+      "abbuchen": "（从账户）扣款（可分）",
+      "der Dauerauftrag": "定期自动转账，自己设定每月固定转出多少，常用来交房租（复数 -e，元音变音）",
+      "die Lastschrift": "（经你同意后由对方从账户）自动扣款（复数 -en）",
+      "das Tagesgeldkonto": "随存随取的储蓄账户，有利息（复数 -o 变 -en）",
+      "die Zinsen": "利息（复数形式）",
+      "die Echtzeitüberweisung": "实时转账，几秒钟到账，节假日也行（复数 -en）",
+      "der Empfänger": "收款人，收件人（复数同形；女性 -in）",
+      "der Verwendungszweck": "（转账单上的）附言，用途，写账单号、学号等（复数 -e）",
+      "die Gebühr": "手续费，规费（复数 -en）",
+      "rückgängig machen": "撤销，取消（已经做了的操作、预订）",
+      "der Kontoinhaber": "账户持有人，开户人（复数同形；女性 -in）",
+      "freigeben": "确认放行（付款、操作）；公开，开放（可分；现在时 e 变 i）",
+      "die Filiale": "分行，分店，网点（复数 -n）",
+      "der Betrug": "诈骗，欺诈（一般不用复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Jing trinkt am Schreibtisch Tee, als ihr Handy klingelt.",
+          "zh": "小静正在办公桌前喝茶，手机响了。"
+        },
+        {
+          "en": "\"Hier ist Ihre Bank\", sagt ein Mann, \"jemand will am Geldautomaten Geld von Ihrem Girokonto abheben!\"",
+          "zh": "“这里是您的银行，”一个男人说，“有人要在取款机上取您活期账户里的钱！”"
+        },
+        {
+          "en": "\"Wir müssen sofort Ihre Girokarte und Ihre Kreditkarte sperren.\"",
+          "zh": "“我们必须马上冻结您的借记卡和信用卡。”"
+        },
+        {
+          "en": "\"Dafür brauche ich nur Ihre IBAN und die Geheimzahl.\"",
+          "zh": "“为此我只需要您的银行账号和密码。”"
+        }
+      ],
+      [
+        {
+          "en": "Jing öffnet das Online-Banking und prüft den Kontostand.",
+          "zh": "小静打开网上银行，查了余额。"
+        },
+        {
+          "en": "Abgebucht wurden nur die Miete per Dauerauftrag und der Strom per Lastschrift.",
+          "zh": "扣掉的只有定期转账的房租和自动扣款的电费。"
+        },
+        {
+          "en": "Auf dem Tagesgeldkonto gibt es sogar ein paar Cent Zinsen.",
+          "zh": "储蓄账户上甚至还有几分钱利息。"
+        }
+      ],
+      [
+        {
+          "en": "\"Machen Sie schnell eine Echtzeitüberweisung auf ein sicheres Konto\", sagt der Mann.",
+          "zh": "“赶快做一笔实时转账，转到一个安全的账户。”男人说。"
+        },
+        {
+          "en": "\"Als Empfänger nehmen Sie meinen Namen, als Verwendungszweck schreiben Sie 'Rettung'.\"",
+          "zh": "“收款人写我的名字，附言写‘救援’。”"
+        },
+        {
+          "en": "\"Kostet das eine Gebühr, und kann ich es rückgängig machen?\", fragt Jing.",
+          "zh": "“这要手续费吗？能撤销吗？”小静问。"
+        },
+        {
+          "en": "\"Für Kontoinhaber ist alles kostenlos, geben Sie es einfach frei!\"",
+          "zh": "“对账户持有人全部免费，您直接确认就行！”"
+        }
+      ],
+      [
+        {
+          "en": "\"In welcher Filiale arbeiten Sie denn?\", fragt sie freundlich.",
+          "zh": "“那您在哪家分行上班呢？”她客气地问。"
+        },
+        {
+          "en": "\"Am Marktplatz\", antwortet er.",
+          "zh": "“集市广场那家。”他回答。"
+        },
+        {
+          "en": "\"Komisch, da arbeite ich seit acht Jahren.\"",
+          "zh": "“奇怪，我在那儿都上了八年班了。”"
+        },
+        {
+          "en": "Da legt er auf, und Jing meldet den Betrug der Polizei.",
+          "zh": "他一下挂了电话，小静向警察报告了这起诈骗。"
+        }
+      ]
+    ],
+    "forms": {
+      "geldautomaten": "der Geldautomat",
+      "girokonto": "das Girokonto",
+      "abheben": "abheben",
+      "girokarte": "die Girokarte",
+      "kreditkarte": "die Kreditkarte",
+      "sperren": "sperren",
+      "iban": "die IBAN",
+      "geheimzahl": "die Geheimzahl",
+      "online-banking": "das Online-Banking",
+      "kontostand": "der Kontostand",
+      "abgebucht": "abbuchen",
+      "dauerauftrag": "der Dauerauftrag",
+      "lastschrift": "die Lastschrift",
+      "tagesgeldkonto": "das Tagesgeldkonto",
+      "zinsen": "die Zinsen",
+      "echtzeitüberweisung": "die Echtzeitüberweisung",
+      "empfänger": "der Empfänger",
+      "verwendungszweck": "der Verwendungszweck",
+      "gebühr": "die Gebühr",
+      "rückgängig": "rückgängig machen",
+      "machen": "rückgängig machen",
+      "kontoinhaber": "der Kontoinhaber",
+      "geben": "freigeben",
+      "frei": "freigeben",
+      "filiale": "die Filiale",
+      "betrug": "der Betrug"
+    }
+  },
+  {
+    "id": "de-office-die-kuendigung",
+    "language": "de",
+    "dict": "german-office-visits",
+    "from": "der Briefkasten",
+    "to": "die Abholkarte",
+    "title": "Die Kündigung",
+    "titleZh": "解约",
+    "words": {
+      "der Internetanschluss": "上网线路，宽带接入（复数 -e，元音变音）",
+      "die Störung": "（网络、线路、设备的）故障；打扰（复数 -en）",
+      "der Techniker": "技术员，上门装机的人（复数同形；女性 -in）",
+      "die Reklamation": "投诉，（对商品、账单）提出异议（复数 -en）",
+      "der Empfang": "（手机、电视的）信号；接待；接收（复数 -e，元音变音）",
+      "das Datenvolumen": "手机流量（复数同形）",
+      "die Preiserhöhung": "涨价（复数 -en）",
+      "das Sonderkündigungsrecht": "特别解约权，涨价等情况下可以提前解约（复数 -e）",
+      "der Anbieterwechsel": "换供应商（电、网、手机）（复数同形）",
+      "die Mindestlaufzeit": "（合同）最短期限，这段时间内不能普通解约（复数 -en）",
+      "das Kündigungsschreiben": "解约信，辞职信（复数同形）",
+      "der Umschlag": "信封；书皮（复数 -e，元音变音）",
+      "der Absender": "寄件人（姓名和地址）（复数同形；女性 -in）",
+      "die Postfiliale": "邮局网点，常开在小店、超市里（复数 -n）",
+      "das Einschreiben": "挂号信，能证明寄出和送达，解约时最稳妥（复数同形）",
+      "der Rückschein": "（挂号信的）回执，收件人签字后寄回给你（复数 -e）",
+      "die Sendungsnummer": "快递单号，用来查包裹到哪儿了（复数 -n）",
+      "zustellen": "投递，送达（可分）",
+      "die Abholkarte": "取件通知单，没人在家时邮递员留下，凭它去取包裹（复数 -n）",
+      "der Briefkasten": "信箱，要贴上自己的姓；邮筒（复数只有元音变音）",
+      "die Kündigungsbestätigung": "解约确认信，收到后要留好（复数 -en）",
+      "das Paket": "包裹（复数 -e）",
+      "der Tarifwechsel": "换套餐（复数同形）",
+      "kündigen": "解约，退订；辞职，解雇（+D）"
+    },
+    "text": [
+      [
+        {
+          "en": "Der Internetanschluss von Rui hat seit Wochen eine Störung.",
+          "zh": "小锐家的宽带出故障已经好几个星期了。"
+        },
+        {
+          "en": "Der Techniker war zweimal da, und auf seine Reklamation antwortet niemand.",
+          "zh": "技术员来过两次，他投诉也没人回。"
+        },
+        {
+          "en": "Am Handy ist der Empfang schlecht und das Datenvolumen verbraucht.",
+          "zh": "手机信号不好，流量也用完了。"
+        },
+        {
+          "en": "Dann kommt noch ein Brief über eine Preiserhöhung.",
+          "zh": "偏偏这时又来了一封涨价通知。"
+        }
+      ],
+      [
+        {
+          "en": "Jetzt reicht es Rui: Er hat ein Sonderkündigungsrecht und plant einen Anbieterwechsel.",
+          "zh": "这下小锐受够了：他有特别解约权，打算换一家公司。"
+        },
+        {
+          "en": "Die Mindestlaufzeit spielt dann keine Rolle.",
+          "zh": "这种情况下，最短合同期限就不起作用了。"
+        },
+        {
+          "en": "Er steckt sein Kündigungsschreiben in einen Umschlag und schreibt den Absender darauf.",
+          "zh": "他把解约信装进信封，写上寄件人。"
+        },
+        {
+          "en": "In der Postfiliale schickt er es als Einschreiben mit Rückschein.",
+          "zh": "他在邮局寄了挂号信，还要了回执。"
+        },
+        {
+          "en": "Mit der Sendungsnummer sieht er, wann der Brief zugestellt wird.",
+          "zh": "凭单号他能查到信什么时候送到。"
+        }
+      ],
+      [
+        {
+          "en": "Eine Woche später liegt eine Abholkarte im Briefkasten.",
+          "zh": "一周后，信箱里有一张取件通知单。"
+        },
+        {
+          "en": "Rui hofft auf die Kündigungsbestätigung, doch auf der Post bekommt er ein Paket mit einem Router.",
+          "zh": "小锐盼着解约确认信，在邮局拿到的却是一个包裹，里面是路由器。"
+        },
+        {
+          "en": "Auf dem Zettel darin steht: \"Vielen Dank für Ihren Tarifwechsel!\"",
+          "zh": "里面的纸条上写着：“感谢您更换套餐！”"
+        }
+      ],
+      [
+        {
+          "en": "Neugierig schließt er das Gerät an, und plötzlich ist das Internet schnell.",
+          "zh": "他好奇地接上机器，网速一下子快了起来。"
+        },
+        {
+          "en": "Rui ruft an und fragt, ob er doch nicht kündigen muss.",
+          "zh": "小锐打电话去问，能不能不解约了。"
+        },
+        {
+          "en": "\"Gern\", sagt die Frau, \"aber bitte per Einschreiben.\"",
+          "zh": "“好啊，”那位女士说，“不过请用挂号信。”"
+        }
+      ]
+    ],
+    "forms": {
+      "internetanschluss": "der Internetanschluss",
+      "störung": "die Störung",
+      "techniker": "der Techniker",
+      "reklamation": "die Reklamation",
+      "empfang": "der Empfang",
+      "datenvolumen": "das Datenvolumen",
+      "preiserhöhung": "die Preiserhöhung",
+      "sonderkündigungsrecht": "das Sonderkündigungsrecht",
+      "anbieterwechsel": "der Anbieterwechsel",
+      "mindestlaufzeit": "die Mindestlaufzeit",
+      "kündigungsschreiben": "das Kündigungsschreiben",
+      "umschlag": "der Umschlag",
+      "absender": "der Absender",
+      "postfiliale": "die Postfiliale",
+      "einschreiben": "das Einschreiben",
+      "rückschein": "der Rückschein",
+      "sendungsnummer": "die Sendungsnummer",
+      "zugestellt": "zustellen",
+      "abholkarte": "die Abholkarte",
+      "briefkasten": "der Briefkasten",
+      "kündigungsbestätigung": "die Kündigungsbestätigung",
+      "paket": "das Paket",
+      "tarifwechsel": "der Tarifwechsel",
+      "kündigen": "kündigen"
+    }
+  },
+  {
+    "id": "de-office-zu-spaet-zur-klausur",
+    "language": "de",
+    "dict": "german-office-visits",
+    "from": "der Fahrausweis",
+    "to": "die Begründung",
+    "title": "Zu spät zur Klausur",
+    "titleZh": "考试迟到",
+    "words": {
+      "die Klausur": "笔试，大考（复数 -en）",
+      "das Pflichtmodul": "必修课模块（复数 -e）",
+      "der Zugausfall": "列车停运，车次取消（复数 -e，元音变音）",
+      "der Schienenersatzverkehr": "（修路、故障时）代替火车、地铁的公交车（一般不用复数）",
+      "der Anschlusszug": "接下来要换乘的那班火车（复数 -e，元音变音）",
+      "die Verspätung": "晚点，迟到（复数 -en）",
+      "der Fahrgast": "乘客（复数 -e，元音变音）",
+      "das Prüfungsamt": "考试办公室，管报名、成绩和病假条（复数 -er，元音变音）",
+      "das Anliegen": "（来办的）事情，请求（复数同形）",
+      "unverzüglich": "立即的，毫不拖延的（公文用语，看到这个词就要马上办）",
+      "formlos": "不用专门表格的，自己写几句就行的（申请）",
+      "der Antrag": "申请（书）（auf +A；复数 -e，元音变音）",
+      "die Begründung": "理由，说明（复数 -en）",
+      "beifügen": "随信附上（可分）",
+      "der Nachweis": "证明，凭证（复数 -e）",
+      "sehr geehrte Damen und Herren": "尊敬的女士们、先生们（正式信件开头，不知道收信人姓名时用）",
+      "hiermit": "特此，以此（公文用语）",
+      "beantragen": "申请",
+      "die Matrikelnummer": "学号，考试、写邮件给学校都要写（复数 -n）",
+      "einreichen": "提交，递交（申请、材料）（可分）",
+      "die Bearbeitungszeit": "办理时间，审批要等多久（复数 -en）",
+      "die Sprechstunde": "（教授、机关的）答疑时间，接待时间；（医生的）门诊时间（复数 -n）",
+      "versäumen": "错过，耽误",
+      "genehmigen": "批准，许可"
+    },
+    "text": [
+      [
+        {
+          "en": "Heute schreibt Fang eine wichtige Klausur in einem Pflichtmodul.",
+          "zh": "今天小芳有一门必修课的重要笔试。"
+        },
+        {
+          "en": "Doch am Bahnhof liest sie das Wort \"Zugausfall\".",
+          "zh": "可她在车站看到了“列车停运”几个字。"
+        },
+        {
+          "en": "Der Bus vom Schienenersatzverkehr steht im Stau, und der Anschlusszug ist weg.",
+          "zh": "替代火车的公交车堵在路上，要换乘的火车也开走了。"
+        },
+        {
+          "en": "\"Und der nächste hat Verspätung\", schimpft ein älterer Fahrgast neben ihr.",
+          "zh": "“下一班还晚点。”她旁边一位年纪大的乘客抱怨道。"
+        },
+        {
+          "en": "Als Fang endlich die Uni erreicht, ist der Raum leer.",
+          "zh": "小芳终于赶到大学时，教室里已经没人了。"
+        }
+      ],
+      [
+        {
+          "en": "Im Prüfungsamt erklärt sie ihr Anliegen.",
+          "zh": "她到考试办公室说明了来意。"
+        },
+        {
+          "en": "\"Schreiben Sie unverzüglich einen formlosen Antrag mit Begründung\", rät die Mitarbeiterin.",
+          "zh": "“请您马上写一份申请，不用专门的表格，但要说明理由。”工作人员建议道。"
+        },
+        {
+          "en": "\"Und fügen Sie einen Nachweis von der Bahn bei.\"",
+          "zh": "“再附上一份铁路公司的证明。”"
+        },
+        {
+          "en": "Fang beginnt: \"Sehr geehrte Damen und Herren, hiermit beantrage ich einen neuen Prüfungstermin.\"",
+          "zh": "小芳开头写道：“尊敬的女士们、先生们，我特此申请新的考试时间。”"
+        },
+        {
+          "en": "Sie ergänzt ihre Matrikelnummer und reicht alles noch am selben Tag ein.",
+          "zh": "她补上学号，当天就把材料都交了。"
+        }
+      ],
+      [
+        {
+          "en": "Nach kurzer Bearbeitungszeit soll sie in die Sprechstunde von Professor Haas kommen.",
+          "zh": "没过多久就有了回音，让她在哈斯教授的答疑时间过去一趟。"
+        },
+        {
+          "en": "Dort sitzt der ältere Herr aus dem Bus.",
+          "zh": "坐在那儿的，正是公交车上那位老先生。"
+        },
+        {
+          "en": "\"Ich habe an dem Tag selbst eine Sitzung versäumt\", sagt er, \"Ihr Antrag ist genehmigt.\"",
+          "zh": "“那天我自己也误了一个会，”他说，“您的申请批准了。”"
+        },
+        {
+          "en": "Dann lächelt er: \"Nehmen Sie beim nächsten Mal einen Zug früher.\"",
+          "zh": "然后他微微一笑：“下次您早坐一班车吧。”"
+        },
+        {
+          "en": "\"Sie auch\", sagt Fang.",
+          "zh": "“您也是。”小芳说。"
+        }
+      ]
+    ],
+    "forms": {
+      "klausur": "die Klausur",
+      "pflichtmodul": "das Pflichtmodul",
+      "zugausfall": "der Zugausfall",
+      "schienenersatzverkehr": "der Schienenersatzverkehr",
+      "anschlusszug": "der Anschlusszug",
+      "verspätung": "die Verspätung",
+      "fahrgast": "der Fahrgast",
+      "prüfungsamt": "das Prüfungsamt",
+      "anliegen": "das Anliegen",
+      "unverzüglich": "unverzüglich",
+      "formlosen": "formlos",
+      "antrag": "der Antrag",
+      "begründung": "die Begründung",
+      "fügen": "beifügen",
+      "nachweis": "der Nachweis",
+      "sehr": "sehr geehrte Damen und Herren",
+      "geehrte": "sehr geehrte Damen und Herren",
+      "damen": "sehr geehrte Damen und Herren",
+      "herren": "sehr geehrte Damen und Herren",
+      "hiermit": "hiermit",
+      "beantrage": "beantragen",
+      "matrikelnummer": "die Matrikelnummer",
+      "reicht": "einreichen",
+      "bearbeitungszeit": "die Bearbeitungszeit",
+      "sprechstunde": "die Sprechstunde",
+      "versäumt": "versäumen",
+      "genehmigt": "genehmigen"
+    }
+  }
+]

@@ -1,0 +1,2762 @@
+[
+  {
+    "name": "der Einkaufswagen",
+    "trans": [
+      "名. （超市的）购物推车，常要投一枚硬币解锁（复数同形）"
+    ]
+  },
+  {
+    "name": "der Einkaufszettel",
+    "trans": [
+      "名. 购物清单（复数同形）"
+    ]
+  },
+  {
+    "name": "das Kühlregal",
+    "trans": [
+      "名. （超市的）冷藏货架，放牛奶、酸奶、鲜肉（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Tiefkühltruhe",
+    "trans": [
+      "名. （卧式）冰柜，放速冻食品（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Fleischtheke",
+    "trans": [
+      "名. （超市的）鲜肉柜台，可以让店员现切（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Sonderangebot",
+    "trans": [
+      "名. 特价，特价商品（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Grundpreis",
+    "trans": [
+      "名. （价签上小字标的）单位价格，每公斤或每升多少钱，比价时看它；基本费（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Preisschild",
+    "trans": [
+      "名. 价签（复数 -er）"
+    ]
+  },
+  {
+    "name": "die Eigenmarke",
+    "trans": [
+      "名. 超市自有品牌，通常比大牌便宜（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Wochenmarkt",
+    "trans": [
+      "名. 每周固定日子开的露天集市，卖菜、肉、奶酪（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "ausverkauft",
+    "trans": [
+      "形. 卖完了的，售罄的"
+    ]
+  },
+  {
+    "name": "reduziert",
+    "trans": [
+      "形. 降价的，打折的（常见于快到期的食品）"
+    ]
+  },
+  {
+    "name": "der Prospekt",
+    "trans": [
+      "名. （超市每周的）促销广告单；宣传册（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Selbstbedienungskasse",
+    "trans": [
+      "名. 自助收银台，自己扫码付款（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Warentrenner",
+    "trans": [
+      "名. （收银传送带上）隔开前后两位顾客商品的小隔板（复数同形）"
+    ]
+  },
+  {
+    "name": "der Kassenbon",
+    "trans": [
+      "名. 购物小票，退换货时要用（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Wechselgeld",
+    "trans": [
+      "名. 找回的零钱（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Tragetasche",
+    "trans": [
+      "名. （收银台买的）购物袋，手提袋（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Leergut",
+    "trans": [
+      "名. 可退的空瓶、空箱（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Pfandautomat",
+    "trans": [
+      "名. （超市里的）退瓶机（第二、三、四格加 -en；复数 -en）"
+    ]
+  },
+  {
+    "name": "abwiegen",
+    "trans": [
+      "动. （自己把散装蔬果）称重（可分）"
+    ]
+  },
+  {
+    "name": "festkochend",
+    "trans": [
+      "形. （土豆）煮后不散的，脆口的，适合做沙拉、炒土豆丝"
+    ]
+  },
+  {
+    "name": "mehligkochend",
+    "trans": [
+      "形. （土豆）煮后软面的，适合做土豆泥、炖汤"
+    ]
+  },
+  {
+    "name": "der Kopfsalat",
+    "trans": [
+      "名. 圆头奶油生菜，叶子软（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Feldsalat",
+    "trans": [
+      "名. 野苣，小叶生吃的冬季沙拉菜（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Chinakohl",
+    "trans": [
+      "名. 大白菜（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Weißkohl",
+    "trans": [
+      "名. 圆白菜，卷心菜（一般不用复数；南德和奥地利叫 Kraut）"
+    ]
+  },
+  {
+    "name": "der Rotkohl",
+    "trans": [
+      "名. 紫甘蓝，常炖成酸甜的配菜（一般不用复数；南方叫 Blaukraut）"
+    ]
+  },
+  {
+    "name": "der Blumenkohl",
+    "trans": [
+      "名. 花菜，菜花（一般不用复数；奥地利叫 Karfiol）"
+    ]
+  },
+  {
+    "name": "der Rosenkohl",
+    "trans": [
+      "名. 抱子甘蓝，像迷你卷心菜，略苦（无复数）"
+    ]
+  },
+  {
+    "name": "der Kohlrabi",
+    "trans": [
+      "名. 苤蓝，球茎甘蓝，可生吃、清炒（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Grünkohl",
+    "trans": [
+      "名. 羽衣甘蓝，北德冬天炖着配香肠吃（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Spinat",
+    "trans": [
+      "名. 菠菜（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Mangold",
+    "trans": [
+      "名. 莙荙菜，叶子像菠菜，梗粗，可清炒（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Frühlingszwiebel",
+    "trans": [
+      "名. 小葱，最接近中国的葱（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Knoblauch",
+    "trans": [
+      "名. 大蒜（无复数）"
+    ]
+  },
+  {
+    "name": "der Ingwer",
+    "trans": [
+      "名. 姜（无复数）"
+    ]
+  },
+  {
+    "name": "kernlos",
+    "trans": [
+      "形. 无籽的，无核的"
+    ]
+  },
+  {
+    "name": "die Mandarine",
+    "trans": [
+      "名. 橘子（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Hackfleisch",
+    "trans": [
+      "名. 肉末，绞肉（无复数）"
+    ]
+  },
+  {
+    "name": "der Lauch",
+    "trans": [
+      "名. 大葱似的粗韭葱，煮汤、炒着吃（复数 -e；也叫 Porree）"
+    ]
+  },
+  {
+    "name": "der Staudensellerie",
+    "trans": [
+      "名. 西芹，吃茎的芹菜（复数同形或 -s）"
+    ]
+  },
+  {
+    "name": "das Suppengrün",
+    "trans": [
+      "名. 煲汤用的一小捆菜，有胡萝卜、韭葱、根芹等（无复数）"
+    ]
+  },
+  {
+    "name": "die Knoblauchzehe",
+    "trans": [
+      "名. 蒜瓣（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Gurke",
+    "trans": [
+      "名. 黄瓜（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Paprika",
+    "trans": [
+      "名. 甜椒，不辣（复数 -s 或同形）"
+    ]
+  },
+  {
+    "name": "die Chilischote",
+    "trans": [
+      "名. 辣椒（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Aubergine",
+    "trans": [
+      "名. 茄子，多是圆胖的紫茄（复数 -n；奥地利叫 Melanzani）"
+    ]
+  },
+  {
+    "name": "die Zucchini",
+    "trans": [
+      "名. 西葫芦（复数同形）"
+    ]
+  },
+  {
+    "name": "der Kürbis",
+    "trans": [
+      "名. 南瓜（复数 -se）"
+    ]
+  },
+  {
+    "name": "der Mais",
+    "trans": [
+      "名. 玉米（无复数）"
+    ]
+  },
+  {
+    "name": "die Erbse",
+    "trans": [
+      "名. 豌豆（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Süßkartoffel",
+    "trans": [
+      "名. 红薯，地瓜（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Sellerie",
+    "trans": [
+      "名. 根芹，圆球状的芹菜根，煮汤提味（复数同形或 -s）"
+    ]
+  },
+  {
+    "name": "der Rettich",
+    "trans": [
+      "名. 白萝卜（复数 -e；巴伐利亚叫 Radi）"
+    ]
+  },
+  {
+    "name": "das Radieschen",
+    "trans": [
+      "名. 樱桃萝卜，红皮小萝卜，生吃微辣（复数同形）"
+    ]
+  },
+  {
+    "name": "die Rote Bete",
+    "trans": [
+      "名. 红菜头，甜菜根，常卖煮熟真空装的（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Spargel",
+    "trans": [
+      "名. 芦笋，德国春天的时令菜，多吃白的（复数同形）"
+    ]
+  },
+  {
+    "name": "der Champignon",
+    "trans": [
+      "名. 口蘑，白蘑菇（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Austernpilz",
+    "trans": [
+      "名. 平菇（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Kräuterseitling",
+    "trans": [
+      "名. 杏鲍菇（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Pfifferling",
+    "trans": [
+      "名. 鸡油菌，夏秋的黄色野菌（复数 -e；奥地利叫 Eierschwammerl）"
+    ]
+  },
+  {
+    "name": "die Sojasprosse",
+    "trans": [
+      "名. 豆芽，在德国多是绿豆芽（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Erdbeere",
+    "trans": [
+      "名. 草莓（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Himbeere",
+    "trans": [
+      "名. 树莓，覆盆子（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Heidelbeere",
+    "trans": [
+      "名. 蓝莓（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Brombeere",
+    "trans": [
+      "名. 黑莓（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Johannisbeere",
+    "trans": [
+      "名. 醋栗，成串的小酸果，有红的和黑的（复数 -n；奥地利叫 Ribisel）"
+    ]
+  },
+  {
+    "name": "die Kirsche",
+    "trans": [
+      "名. 樱桃，车厘子（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Pfirsich",
+    "trans": [
+      "名. 桃子（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Zwetschge",
+    "trans": [
+      "名. 西梅，长圆形的紫李子，适合烤蛋糕（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Weintraube",
+    "trans": [
+      "名. 葡萄（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Wassermelone",
+    "trans": [
+      "名. 西瓜（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Honigmelone",
+    "trans": [
+      "名. 黄皮的白肉甜瓜（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Limette",
+    "trans": [
+      "名. 青柠（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Ananas",
+    "trans": [
+      "名. 菠萝（复数同形或 -se）"
+    ]
+  },
+  {
+    "name": "die Avocado",
+    "trans": [
+      "名. 牛油果（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Granatapfel",
+    "trans": [
+      "名. 石榴（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "die Kaki",
+    "trans": [
+      "名. 柿子（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Rhabarber",
+    "trans": [
+      "名. 大黄茎，粉红色酸茎，加糖做蛋糕、糖水，叶子不能吃（一般不用复数）"
+    ]
+  },
+  {
+    "name": "reif",
+    "trans": [
+      "形. 成熟的"
+    ]
+  },
+  {
+    "name": "das Schweinefleisch",
+    "trans": [
+      "名. 猪肉（无复数）"
+    ]
+  },
+  {
+    "name": "das Rindfleisch",
+    "trans": [
+      "名. 牛肉（无复数）"
+    ]
+  },
+  {
+    "name": "das Kalbfleisch",
+    "trans": [
+      "名. 小牛肉，肉质嫩、价格高（无复数）"
+    ]
+  },
+  {
+    "name": "das Lammfleisch",
+    "trans": [
+      "名. 羔羊肉，超市里多是冷冻的（无复数）"
+    ]
+  },
+  {
+    "name": "die Metzgerei",
+    "trans": [
+      "名. 肉店，可以要求切法（复数 -en；北德叫 Fleischerei）"
+    ]
+  },
+  {
+    "name": "der Schweinebauch",
+    "trans": [
+      "名. 五花肉（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Schweinenacken",
+    "trans": [
+      "名. 梅花肉，猪颈后肉，肥瘦相间，适合叉烧、烧烤（复数同形）"
+    ]
+  },
+  {
+    "name": "die Schweineschulter",
+    "trans": [
+      "名. 猪前腿肉，适合红烧、炖（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Schweinefilet",
+    "trans": [
+      "名. 猪小里脊，最嫩，适合切丝滑炒（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Kotelett",
+    "trans": [
+      "名. 带骨大排（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Rippchen",
+    "trans": [
+      "名. 排骨，肋排（超市也写 Spareribs）；（黑森一带）腌煮的带骨猪排（复数同形）"
+    ]
+  },
+  {
+    "name": "die Schwarte",
+    "trans": [
+      "名. （猪肉的）肉皮（复数 -n）"
+    ]
+  },
+  {
+    "name": "durchwachsen",
+    "trans": [
+      "形. （肉）肥瘦相间的；（成绩、天气）时好时坏的"
+    ]
+  },
+  {
+    "name": "das Eisbein",
+    "trans": [
+      "名. 腌过的猪肘，柏林煮着吃（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Rollbraten",
+    "trans": [
+      "名. 用绳捆成卷的整块肉，回家烤或卤（复数同形）"
+    ]
+  },
+  {
+    "name": "der Aufschnitt",
+    "trans": [
+      "名. 切成薄片的冷肉肠，夹面包吃（无复数）"
+    ]
+  },
+  {
+    "name": "der Kochschinken",
+    "trans": [
+      "名. 熟火腿，粉色，味道淡（复数同形）"
+    ]
+  },
+  {
+    "name": "geräuchert",
+    "trans": [
+      "形. 烟熏的"
+    ]
+  },
+  {
+    "name": "die Fleischwurst",
+    "trans": [
+      "名. 细腻的粉色熟肉肠，接近国内的火腿肠，可直接吃（复数 -e，元音变音；也叫 Lyoner）"
+    ]
+  },
+  {
+    "name": "die Leberwurst",
+    "trans": [
+      "名. 猪肝肠，软的，涂面包吃（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Mett",
+    "trans": [
+      "名. 调好味、可以生吃的猪肉末，抹在小面包上，当天就要吃完（无复数）"
+    ]
+  },
+  {
+    "name": "der Lachs",
+    "trans": [
+      "名. 三文鱼，鲑鱼（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Matjes",
+    "trans": [
+      "名. 盐渍的嫩鲱鱼，生吃，配洋葱和面包（复数同形）"
+    ]
+  },
+  {
+    "name": "die Vollmilch",
+    "trans": [
+      "名. 全脂牛奶（无复数）"
+    ]
+  },
+  {
+    "name": "laktosefrei",
+    "trans": [
+      "形. 不含乳糖的，喝牛奶肚子不舒服的人可以买"
+    ]
+  },
+  {
+    "name": "der Haferdrink",
+    "trans": [
+      "名. 燕麦奶（包装上不能写“奶”，所以用这个名字；复数 -s）"
+    ]
+  },
+  {
+    "name": "der Naturjoghurt",
+    "trans": [
+      "名. 不加糖的原味酸奶（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Quark",
+    "trans": [
+      "名. 新鲜软白奶酪，像很稠的酸奶，可配果酱吃、做蛋糕（无复数；奥地利叫 Topfen）"
+    ]
+  },
+  {
+    "name": "der Frischkäse",
+    "trans": [
+      "名. 奶油奶酪，抹面包、做芝士蛋糕（复数同形）"
+    ]
+  },
+  {
+    "name": "der Schnittkäse",
+    "trans": [
+      "名. 切片吃的半硬奶酪，味道较温和（复数同形）"
+    ]
+  },
+  {
+    "name": "das Eigelb",
+    "trans": [
+      "名. 蛋黄（复数 -e；奥地利叫 Dotter）"
+    ]
+  },
+  {
+    "name": "das Eiweiß",
+    "trans": [
+      "名. 蛋清；（营养表上的）蛋白质（复数 -e；奥地利蛋清叫 Eiklar）"
+    ]
+  },
+  {
+    "name": "das Vollkornbrot",
+    "trans": [
+      "名. 全麦面包，扎实、颜色深，切片卖（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Roggenbrot",
+    "trans": [
+      "名. 黑麦面包，味道偏酸，能放好几天（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Kruste",
+    "trans": [
+      "名. （面包、烤肉的）硬脆外皮（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Brezel",
+    "trans": [
+      "名. 碱水扭结面包，外面撒粗盐（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Streuselkuchen",
+    "trans": [
+      "名. 表面撒满酥粒的发面蛋糕（复数同形）"
+    ]
+  },
+  {
+    "name": "der Käsekuchen",
+    "trans": [
+      "名. 德式芝士蛋糕，用鲜奶酪做，不太甜（复数同形）"
+    ]
+  },
+  {
+    "name": "aufbacken",
+    "trans": [
+      "动. （把半成品或放凉的小面包）放进烤箱再烤热、烤脆（可分）"
+    ]
+  },
+  {
+    "name": "das Schmalz",
+    "trans": [
+      "名. （炼好的）猪油，也有鹅油（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Knochen",
+    "trans": [
+      "名. 骨头（复数同形）"
+    ]
+  },
+  {
+    "name": "die Leber",
+    "trans": [
+      "名. 肝（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Geschnetzelte",
+    "trans": [
+      "名. 切成条片的肉，可直接下锅炒；奶油酱汁肉片（按形容词变化；无复数）"
+    ]
+  },
+  {
+    "name": "der Rinderbraten",
+    "trans": [
+      "名. 整块的烤焖用牛肉；焖牛肉（复数同形）"
+    ]
+  },
+  {
+    "name": "das Suppenfleisch",
+    "trans": [
+      "名. 煲汤、慢炖用的牛肉，较便宜，炖久了才烂（无复数）"
+    ]
+  },
+  {
+    "name": "der Suppenknochen",
+    "trans": [
+      "名. 熬汤用的牛骨（复数同形）"
+    ]
+  },
+  {
+    "name": "die Beinscheibe",
+    "trans": [
+      "名. 横切的带骨牛腱，中间有骨髓，适合红烧、炖汤（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Ochsenschwanz",
+    "trans": [
+      "名. 牛尾（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Rinderbrust",
+    "trans": [
+      "名. 牛胸肉，有肥有筋，可代替牛腩（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Rinderroulade",
+    "trans": [
+      "名. 做肉卷的大薄片牛肉；酸黄瓜芥末牛肉卷（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Gulasch",
+    "trans": [
+      "名. 炖肉块（菜名）；柜台上切好的炖肉用方块肉（复数 -s 或 -e）"
+    ]
+  },
+  {
+    "name": "das Rinderfilet",
+    "trans": [
+      "名. 牛里脊，菲力，最嫩也最贵（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Rumpsteak",
+    "trans": [
+      "名. 西冷牛排，一侧带一条肥边（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Geflügel",
+    "trans": [
+      "名. 禽肉，鸡鸭鹅火鸡的总称（无复数）"
+    ]
+  },
+  {
+    "name": "das Suppenhuhn",
+    "trans": [
+      "名. 炖汤用的老母鸡，多是冷冻的（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Hähnchenbrust",
+    "trans": [
+      "名. 鸡胸肉（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Hähnchenschenkel",
+    "trans": [
+      "名. 鸡腿，多是大腿连小腿带骨（复数同形）"
+    ]
+  },
+  {
+    "name": "der Hähnchenflügel",
+    "trans": [
+      "名. 鸡翅（复数同形）"
+    ]
+  },
+  {
+    "name": "die Pute",
+    "trans": [
+      "名. 火鸡，火鸡肉，脂肪少（复数 -n；也叫 Truthahn）"
+    ]
+  },
+  {
+    "name": "die Ente",
+    "trans": [
+      "名. 鸭子（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Gans",
+    "trans": [
+      "名. 鹅（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Kaninchen",
+    "trans": [
+      "名. 兔子，兔肉（复数同形）"
+    ]
+  },
+  {
+    "name": "die Innereien",
+    "trans": [
+      "名. 内脏，下水（肝、肾、肚等；复数形式）"
+    ]
+  },
+  {
+    "name": "am Stück",
+    "trans": [
+      "短. （肉、肠、奶酪）整块的，不切片；连续不断地"
+    ]
+  },
+  {
+    "name": "der Speck",
+    "trans": [
+      "名. 培根，熏肥肉，常切丁煸香（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Bratwurst",
+    "trans": [
+      "名. 煎烤用的香肠，多数是生的，要做熟（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Bockwurst",
+    "trans": [
+      "名. 放在热水里烫热吃的熟香肠（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Weißwurst",
+    "trans": [
+      "名. 巴伐利亚白香肠，烫热去皮，蘸甜芥末（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Leberkäse",
+    "trans": [
+      "名. 烤熟的肉糜糕，切厚片夹小面包，南德常见（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Fischfilet",
+    "trans": [
+      "名. 去骨鱼片，鱼柳（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Kabeljau",
+    "trans": [
+      "名. 大西洋鳕鱼，肉白、刺少（复数 -e 或 -s；也叫 Dorsch）"
+    ]
+  },
+  {
+    "name": "der Seelachs",
+    "trans": [
+      "名. 绿青鳕，便宜的白肉海鱼，不是三文鱼（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Forelle",
+    "trans": [
+      "名. 鳟鱼，常见的整条淡水鱼，可清蒸（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Karpfen",
+    "trans": [
+      "名. 鲤鱼，多在冬天和圣诞节前后有卖（复数同形）"
+    ]
+  },
+  {
+    "name": "der Zander",
+    "trans": [
+      "名. 梭鲈，肉紧刺少的淡水鱼，适合清蒸、红烧（复数同形）"
+    ]
+  },
+  {
+    "name": "die Makrele",
+    "trans": [
+      "名. 鲭鱼，常见烟熏的和罐头（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Hering",
+    "trans": [
+      "名. 鲱鱼，多腌成酸的或做罐头（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Thunfisch",
+    "trans": [
+      "名. 金枪鱼（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Garnele",
+    "trans": [
+      "名. 虾（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Krabbe",
+    "trans": [
+      "名. 北海小虾，多是剥好的熟虾仁；螃蟹（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Miesmuschel",
+    "trans": [
+      "名. 青口，贻贝（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Tintenfisch",
+    "trans": [
+      "名. 鱿鱼、墨鱼一类的总称（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Gräte",
+    "trans": [
+      "名. 鱼刺（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Frischmilch",
+    "trans": [
+      "名. 冷藏卖的鲜奶，开封后要尽快喝完（无复数）"
+    ]
+  },
+  {
+    "name": "die H-Milch",
+    "trans": [
+      "名. 常温奶，没开封不用冷藏，能放几个月（无复数）"
+    ]
+  },
+  {
+    "name": "fettarm",
+    "trans": [
+      "形. 低脂的"
+    ]
+  },
+  {
+    "name": "die Buttermilch",
+    "trans": [
+      "名. 做黄油剩下的酸奶状饮品，清爽低脂，不是黄油味的奶（无复数）"
+    ]
+  },
+  {
+    "name": "die Schlagsahne",
+    "trans": [
+      "名. 可打发的鲜奶油，含脂三成以上，也用来做酱汁（无复数）"
+    ]
+  },
+  {
+    "name": "die saure Sahne",
+    "trans": [
+      "名. 酸奶油，含脂约一成，拌沙拉、蘸酱（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Schmand",
+    "trans": [
+      "名. 稠的酸奶油，含脂两成以上，做酱、抹薄饼，加热不易结块（无复数）"
+    ]
+  },
+  {
+    "name": "der Reibekäse",
+    "trans": [
+      "名. 擦成细丝的奶酪，撒在披萨、焗菜上（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Schafskäse",
+    "trans": [
+      "名. 羊奶酪，白色、咸，掰碎拌沙拉（复数同形）"
+    ]
+  },
+  {
+    "name": "das Mischbrot",
+    "trans": [
+      "名. 小麦黑麦混合面包，德国最普通的一种，不太酸（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Toastbrot",
+    "trans": [
+      "名. 吐司，切片软白面包（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Fladenbrot",
+    "trans": [
+      "名. 土耳其式大圆饼，类似馕，土耳其店有卖（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Laib",
+    "trans": [
+      "名. （一整个没切的）大面包；（一整块）圆奶酪（复数 -e）"
+    ]
+  },
+  {
+    "name": "belegtes Brötchen",
+    "trans": [
+      "短. 夹奶酪、火腿、鸡蛋等的小圆面包，面包房现做的早餐或简餐"
+    ]
+  },
+  {
+    "name": "der Krapfen",
+    "trans": [
+      "名. 油炸的果酱夹心面包，外面撒糖，狂欢节常吃（复数同形；南德和奥地利的说法，别处叫 Berliner）"
+    ]
+  },
+  {
+    "name": "der Duftreis",
+    "trans": [
+      "名. 泰国香米（无复数）"
+    ]
+  },
+  {
+    "name": "der Rundkornreis",
+    "trans": [
+      "名. 圆粒米，黏一点，可代替东北大米、寿司米（无复数）"
+    ]
+  },
+  {
+    "name": "der Klebreis",
+    "trans": [
+      "名. 糯米，亚洲超市才有（无复数）"
+    ]
+  },
+  {
+    "name": "die Glasnudeln",
+    "trans": [
+      "名. 粉丝（只用复数）"
+    ]
+  },
+  {
+    "name": "das Fertiggericht",
+    "trans": [
+      "名. 加热就能吃的速食、速冻菜（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Brühwürfel",
+    "trans": [
+      "名. 浓汤块，一块兑半升水左右，可以代替高汤（复数同形）"
+    ]
+  },
+  {
+    "name": "die Haferflocken",
+    "trans": [
+      "名. 燕麦片（只用复数）"
+    ]
+  },
+  {
+    "name": "der Grieß",
+    "trans": [
+      "名. 粗粒小麦粉，煮甜糊、做团子，不是面粉（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Linse",
+    "trans": [
+      "名. 小扁豆，煮汤、配香肠；镜片（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kichererbse",
+    "trans": [
+      "名. 鹰嘴豆（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Tomatenmark",
+    "trans": [
+      "名. 番茄膏，很浓，炒一下提味上色，不是番茄酱蘸料（无复数）"
+    ]
+  },
+  {
+    "name": "das Sauerkraut",
+    "trans": [
+      "名. 德国酸菜，用圆白菜丝发酵，可代替东北酸菜（无复数）"
+    ]
+  },
+  {
+    "name": "die Essiggurke",
+    "trans": [
+      "名. 玻璃罐里的酸黄瓜（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kokosmilch",
+    "trans": [
+      "名. 椰浆，煮咖喱用（无复数）"
+    ]
+  },
+  {
+    "name": "das Weizenmehl",
+    "trans": [
+      "名. 普通白面粉；405 号细，做蛋糕，550 号筋度高些，做面包、饺子（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Dinkelmehl",
+    "trans": [
+      "名. 斯佩耳特小麦粉，古老的小麦品种，略带坚果香，仍含麸质（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Paniermehl",
+    "trans": [
+      "名. 面包糠，裹炸肉排用（无复数；南方叫 Semmelbrösel）"
+    ]
+  },
+  {
+    "name": "die Speisestärke",
+    "trans": [
+      "名. 食用淀粉，多是玉米淀粉，勾芡、腌肉用（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Hefe",
+    "trans": [
+      "名. 酵母，新鲜的是冷藏柜里的小方块（复数 -n；奥地利叫 Germ）"
+    ]
+  },
+  {
+    "name": "brauner Zucker",
+    "trans": [
+      "短. 黄糖，红糖的近似替代，味道较淡"
+    ]
+  },
+  {
+    "name": "der Kümmel",
+    "trans": [
+      "名. 葛缕子，德国人放在酸菜、烤肉、面包里，样子像孜然但味道不同（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Kreuzkümmel",
+    "trans": [
+      "名. 孜然（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Paprikapulver",
+    "trans": [
+      "名. 红甜椒粉，分不辣和辣两种（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Koriander",
+    "trans": [
+      "名. 香菜，盆栽或小把卖；（香料）芫荽籽（无复数）"
+    ]
+  },
+  {
+    "name": "der Szechuanpfeffer",
+    "trans": [
+      "名. 花椒，亚洲超市最便宜（无复数）"
+    ]
+  },
+  {
+    "name": "die Petersilie",
+    "trans": [
+      "名. 欧芹，西餐最常用的香草，看着像香菜，不是一回事（一般不用复数）"
+    ]
+  },
+  {
+    "name": "gemahlen",
+    "trans": [
+      "形. 磨成粉的"
+    ]
+  },
+  {
+    "name": "die Prise",
+    "trans": [
+      "名. （盐、糖等的）一小撮（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Reisessig",
+    "trans": [
+      "名. 米醋，味道淡，凉拌、做寿司用（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Sojasoße",
+    "trans": [
+      "名. 酱油，分深色和浅色，接近老抽和生抽（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Sesamöl",
+    "trans": [
+      "名. 芝麻油，深色的是香油，出锅前滴几滴（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Rapsöl",
+    "trans": [
+      "名. 菜籽油，味淡，炒中餐很合适（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Senf",
+    "trans": [
+      "名. 芥末酱，黄色，不像绿芥末那么冲，配香肠（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Honig",
+    "trans": [
+      "名. 蜂蜜（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Sprudel",
+    "trans": [
+      "名. 气泡水，带气矿泉水（复数同形；南德说法）"
+    ]
+  },
+  {
+    "name": "die Apfelschorle",
+    "trans": [
+      "名. 苹果汁兑气泡水，德国最常见的清爽饮料（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Kasten",
+    "trans": [
+      "名. （装啤酒、水的）塑料箱，整箱买，箱子也收押金；盒子（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "das Weizenbier",
+    "trans": [
+      "名. 小麦啤酒，浑浊、有果香，用高杯喝（复数 -e）"
+    ]
+  },
+  {
+    "name": "alkoholfrei",
+    "trans": [
+      "形. 不含酒精的（啤酒可能仍有极少量）"
+    ]
+  },
+  {
+    "name": "der Schnaps",
+    "trans": [
+      "名. 烈酒，如水果蒸馏酒，常饭后喝一小杯（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Keks",
+    "trans": [
+      "名. 饼干（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Trockenhefe",
+    "trans": [
+      "名. 干酵母，小袋装，一袋约配一斤面粉（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Backpulver",
+    "trans": [
+      "名. 泡打粉，小袋装，做蛋糕用（复数同形）"
+    ]
+  },
+  {
+    "name": "das Natron",
+    "trans": [
+      "名. 小苏打（无复数）"
+    ]
+  },
+  {
+    "name": "der Puderzucker",
+    "trans": [
+      "名. 糖粉，撒在糕点上或调糖霜（无复数）"
+    ]
+  },
+  {
+    "name": "der Vanillezucker",
+    "trans": [
+      "名. 香草味的糖，小袋装，烤蛋糕时加一袋去蛋腥（无复数）"
+    ]
+  },
+  {
+    "name": "die Gelatine",
+    "trans": [
+      "名. 吉利丁，明胶，来自猪或牛（无复数）"
+    ]
+  },
+  {
+    "name": "der Blätterteig",
+    "trans": [
+      "名. 千层酥皮，冷藏柜里有成卷的现成品（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Backpapier",
+    "trans": [
+      "名. 烘焙油纸，垫在烤盘上防粘（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Sternanis",
+    "trans": [
+      "名. 八角，大料（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Lorbeerblatt",
+    "trans": [
+      "名. 香叶，月桂叶，炖肉用，吃前捞出（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Gewürznelke",
+    "trans": [
+      "名. 丁香，钉子形状的香料，味重，几粒就够（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Zimt",
+    "trans": [
+      "名. 肉桂，多是磨成粉的，桂皮买整根的（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Muskatnuss",
+    "trans": [
+      "名. 肉豆蔻，整颗现磨，放土豆泥、白酱（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Kurkuma",
+    "trans": [
+      "名. 姜黄粉，把菜染成黄色（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Schnittlauch",
+    "trans": [
+      "名. 细香葱，生的切碎撒在鸡蛋、面包上（无复数）"
+    ]
+  },
+  {
+    "name": "der Dill",
+    "trans": [
+      "名. 莳萝，茴香似的细叶，配鱼和黄瓜；北方人可拿来包饺子（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Basilikum",
+    "trans": [
+      "名. 罗勒，配番茄；做三杯鸡可用它代替九层塔（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Rosmarin",
+    "trans": [
+      "名. 迷迭香，烤土豆、羊肉用（无复数）"
+    ]
+  },
+  {
+    "name": "der Thymian",
+    "trans": [
+      "名. 百里香，炖肉、煎蘑菇用，也泡茶治咳嗽（无复数）"
+    ]
+  },
+  {
+    "name": "die Kräuter",
+    "trans": [
+      "名. （做菜用的）香草，新鲜或冷冻（复数形式）"
+    ]
+  },
+  {
+    "name": "der Essig",
+    "trans": [
+      "名. 醋（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Austernsoße",
+    "trans": [
+      "名. 蚝油（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Sonnenblumenöl",
+    "trans": [
+      "名. 葵花籽油，便宜，炒菜油炸都行（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Meerrettich",
+    "trans": [
+      "名. 辣根，冲鼻，配熏鱼和牛肉（一般不用复数；奥地利叫 Kren）"
+    ]
+  },
+  {
+    "name": "die Bratensoße",
+    "trans": [
+      "名. 配烤肉的棕色浓酱汁，也有冲泡的粉（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Glutamat",
+    "trans": [
+      "名. 味精，也写在配料表里（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Leitungswasser",
+    "trans": [
+      "名. 自来水，在德国可以直接喝，餐馆里不一定免费给（无复数）"
+    ]
+  },
+  {
+    "name": "still",
+    "trans": [
+      "形. （矿泉水）不含气的；安静的"
+    ]
+  },
+  {
+    "name": "die Kohlensäure",
+    "trans": [
+      "名. （饮料里的）气，二氧化碳气泡（无复数）"
+    ]
+  },
+  {
+    "name": "der Direktsaft",
+    "trans": [
+      "名. 鲜榨后直接灌装的果汁，不是浓缩汁还原的（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Nektar",
+    "trans": [
+      "名. 果汁饮料，兑了水和糖，不是纯果汁；花蜜（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Filterkaffee",
+    "trans": [
+      "名. 滴滤咖啡，最普通的黑咖啡（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Kondensmilch",
+    "trans": [
+      "名. 淡奶，咖啡里加的浓缩奶；炼乳（要写明加糖的才是甜的）（无复数）"
+    ]
+  },
+  {
+    "name": "entkoffeiniert",
+    "trans": [
+      "形. 脱因的，不含咖啡因的"
+    ]
+  },
+  {
+    "name": "der Kräutertee",
+    "trans": [
+      "名. 草本茶，不含茶叶和咖啡因（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Kamillentee",
+    "trans": [
+      "名. 洋甘菊茶，德国人肚子不舒服、感冒时喝（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Teebeutel",
+    "trans": [
+      "名. 茶包，袋泡茶（复数同形）"
+    ]
+  },
+  {
+    "name": "das Pils",
+    "trans": [
+      "名. 味道较苦的淡色啤酒，北德最常喝（复数同形）"
+    ]
+  },
+  {
+    "name": "das Helle",
+    "trans": [
+      "名. 巴伐利亚淡色啤酒，不太苦（按形容词变化）"
+    ]
+  },
+  {
+    "name": "das Radler",
+    "trans": [
+      "名. 啤酒兑柠檬汽水，度数低（复数同形；北德叫 Alster）"
+    ]
+  },
+  {
+    "name": "der Sauerteig",
+    "trans": [
+      "名. 酸面种，老面，让面包发酵、带酸味（复数 -e）"
+    ]
+  },
+  {
+    "name": "vom Fass",
+    "trans": [
+      "短. （啤酒）桶装现打的，扎啤"
+    ]
+  },
+  {
+    "name": "die Weinschorle",
+    "trans": [
+      "名. 葡萄酒兑气泡水（复数 -n；奥地利叫 Gspritzter）"
+    ]
+  },
+  {
+    "name": "trocken",
+    "trans": [
+      "形. （葡萄酒）干型的，不甜的；干的，干燥的"
+    ]
+  },
+  {
+    "name": "halbtrocken",
+    "trans": [
+      "形. （葡萄酒）半干的，微甜的"
+    ]
+  },
+  {
+    "name": "lieblich",
+    "trans": [
+      "形. （葡萄酒）偏甜的；（风景、香气）宜人的"
+    ]
+  },
+  {
+    "name": "der Sekt",
+    "trans": [
+      "名. 德国起泡酒，庆祝时喝（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Glühwein",
+    "trans": [
+      "名. 圣诞市场上加香料的热红酒，杯子要付押金（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Likör",
+    "trans": [
+      "名. 甜味利口酒，也用来做甜点（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Zartbitterschokolade",
+    "trans": [
+      "名. 黑巧克力，半苦（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Plätzchen",
+    "trans": [
+      "名. 圣诞节前家里烤的小甜饼（复数同形）"
+    ]
+  },
+  {
+    "name": "der Lebkuchen",
+    "trans": [
+      "名. 德式姜饼，加很多香料，圣诞季才大量卖（复数同形）"
+    ]
+  },
+  {
+    "name": "der Stollen",
+    "trans": [
+      "名. 圣诞长条干果面包，外面裹厚厚的糖粉（复数同形）"
+    ]
+  },
+  {
+    "name": "das Gummibärchen",
+    "trans": [
+      "名. 小熊软糖，多数含动物明胶（复数同形）"
+    ]
+  },
+  {
+    "name": "der Lutscher",
+    "trans": [
+      "名. 棒棒糖（复数同形）"
+    ]
+  },
+  {
+    "name": "die Salzstange",
+    "trans": [
+      "名. 细棍咸饼干，看电视时吃，肚子不舒服时也吃（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Erdnuss",
+    "trans": [
+      "名. 花生，多是烤过加盐的（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Walnuss",
+    "trans": [
+      "名. 核桃（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Mindesthaltbarkeitsdatum",
+    "trans": [
+      "名. 最佳赏味期，过了这天不一定坏，看、闻、尝没问题就能吃（复数 -um 变 -en）"
+    ]
+  },
+  {
+    "name": "das Verbrauchsdatum",
+    "trans": [
+      "名. 最后食用日期，印在鲜肉末、生鱼上，过了就不能再吃（复数 -um 变 -en）"
+    ]
+  },
+  {
+    "name": "abgelaufen",
+    "trans": [
+      "形. 过期的（食品、证件都能说）"
+    ]
+  },
+  {
+    "name": "haltbar",
+    "trans": [
+      "形. 能保存的；耐用的"
+    ]
+  },
+  {
+    "name": "ungeöffnet",
+    "trans": [
+      "形. 未开封的"
+    ]
+  },
+  {
+    "name": "tiefgekühlt",
+    "trans": [
+      "形. 速冻的，深度冷冻的"
+    ]
+  },
+  {
+    "name": "die Folie",
+    "trans": [
+      "名. 塑料膜，包装膜（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Konservierungsstoff",
+    "trans": [
+      "名. 防腐剂（复数 -e）"
+    ]
+  },
+  {
+    "name": "vegan",
+    "trans": [
+      "形. 纯素的，不含肉、蛋、奶、蜂蜜"
+    ]
+  },
+  {
+    "name": "das Spülmittel",
+    "trans": [
+      "名. 洗洁精（复数同形）"
+    ]
+  },
+  {
+    "name": "der Schwamm",
+    "trans": [
+      "名. 海绵（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Geschirrtuch",
+    "trans": [
+      "名. 擦餐具的干布（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Putzlappen",
+    "trans": [
+      "名. 抹布（复数同形）"
+    ]
+  },
+  {
+    "name": "der Müllbeutel",
+    "trans": [
+      "名. 垃圾袋，买时看多少升（复数同形）"
+    ]
+  },
+  {
+    "name": "der Entkalker",
+    "trans": [
+      "名. 除垢剂，德国水硬，水壶、咖啡机要定期用（复数同形）"
+    ]
+  },
+  {
+    "name": "der Allzweckreiniger",
+    "trans": [
+      "名. 多用途清洁剂，擦地、擦台面都行（复数同形）"
+    ]
+  },
+  {
+    "name": "die Herdplatte",
+    "trans": [
+      "名. 灶眼，炉盘，德国多是电的（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Backofen",
+    "trans": [
+      "名. 烤箱（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "der Wasserkocher",
+    "trans": [
+      "名. 电热水壶（复数同形）"
+    ]
+  },
+  {
+    "name": "der Reiskocher",
+    "trans": [
+      "名. 电饭锅（复数同形）"
+    ]
+  },
+  {
+    "name": "der Deckel",
+    "trans": [
+      "名. 盖子（复数同形）"
+    ]
+  },
+  {
+    "name": "der Teelöffel",
+    "trans": [
+      "名. 茶匙，小勺；（菜谱量词）一小勺，约 5 毫升（复数同形）"
+    ]
+  },
+  {
+    "name": "das Studentenfutter",
+    "trans": [
+      "名. 混合坚果加葡萄干，出门当零食（无复数）"
+    ]
+  },
+  {
+    "name": "der Brotaufstrich",
+    "trans": [
+      "名. 抹面包的酱，甜的咸的都有，也有纯素的（复数 -e）"
+    ]
+  },
+  {
+    "name": "mindestens haltbar bis",
+    "trans": [
+      "短. （包装用语）最佳赏味期至……"
+    ]
+  },
+  {
+    "name": "kühl lagern",
+    "trans": [
+      "短. （包装用语）冷藏保存，放阴凉处"
+    ]
+  },
+  {
+    "name": "trocken lagern",
+    "trans": [
+      "短. （包装用语）干燥处保存，防潮"
+    ]
+  },
+  {
+    "name": "nach dem Öffnen",
+    "trans": [
+      "短. （包装用语）开封后"
+    ]
+  },
+  {
+    "name": "auftauen",
+    "trans": [
+      "动. 解冻，化冻；（冰雪）融化（可分；作“融化”讲时完成时用 sein）"
+    ]
+  },
+  {
+    "name": "erhitzen",
+    "trans": [
+      "动. （用高温）加热"
+    ]
+  },
+  {
+    "name": "die Zubereitung",
+    "trans": [
+      "名. 做法，烹调步骤（印在包装背面、菜谱里）（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Verzehr",
+    "trans": [
+      "名. 食用（正式用语，如“加热后食用”；无复数）"
+    ]
+  },
+  {
+    "name": "die Füllmenge",
+    "trans": [
+      "名. 净含量（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Abtropfgewicht",
+    "trans": [
+      "名. 沥干后的重量，罐头里真正能吃的部分（复数 -e）"
+    ]
+  },
+  {
+    "name": "wiederverschließbar",
+    "trans": [
+      "形. （包装）可重新封口的"
+    ]
+  },
+  {
+    "name": "die Herkunft",
+    "trans": [
+      "名. 来源，产地；出身（一般不用复数）"
+    ]
+  },
+  {
+    "name": "vor Gebrauch schütteln",
+    "trans": [
+      "短. （包装用语）用前摇匀"
+    ]
+  },
+  {
+    "name": "die Zutaten",
+    "trans": [
+      "名. 配料，食材（复数形式）"
+    ]
+  },
+  {
+    "name": "der Nährwert",
+    "trans": [
+      "名. 营养成分含量，营养价值（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Brennwert",
+    "trans": [
+      "名. 热量，营养表的第一行，用千焦和千卡表示（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Kohlenhydrat",
+    "trans": [
+      "名. 碳水化合物（复数 -e）"
+    ]
+  },
+  {
+    "name": "gesättigte Fettsäuren",
+    "trans": [
+      "短. 饱和脂肪酸，营养表上列在脂肪下面，不宜吃多"
+    ]
+  },
+  {
+    "name": "der Ballaststoff",
+    "trans": [
+      "名. 膳食纤维（多用复数；复数 -e）"
+    ]
+  },
+  {
+    "name": "das Aroma",
+    "trans": [
+      "名. 香味；（配料表上的）香精，香料成分（复数 -a 变 -en 或 -s）"
+    ]
+  },
+  {
+    "name": "der Zusatzstoff",
+    "trans": [
+      "名. （食品等的）添加剂（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Farbstoff",
+    "trans": [
+      "名. 色素，染料（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Süßstoff",
+    "trans": [
+      "名. 甜味剂，代糖（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Spur",
+    "trans": [
+      "名. 微量（常见于食品包装）；痕迹；车道（复数 -en）"
+    ]
+  },
+  {
+    "name": "glutenfrei",
+    "trans": [
+      "形. 无麸质的，不含面筋蛋白的"
+    ]
+  },
+  {
+    "name": "ungesüßt",
+    "trans": [
+      "形. 没加糖的"
+    ]
+  },
+  {
+    "name": "ohne Gentechnik",
+    "trans": [
+      "短. （包装标志）非转基因的，奶和蛋上表示饲料也不用转基因作物"
+    ]
+  },
+  {
+    "name": "das Biosiegel",
+    "trans": [
+      "名. 有机食品标志，欧盟的是绿底白星拼成的叶子（复数同形）"
+    ]
+  },
+  {
+    "name": "die Haltungsform",
+    "trans": [
+      "名. （肉类包装上的）动物饲养方式等级，数字越大条件越好（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bodenhaltung",
+    "trans": [
+      "名. 室内平养，鸡不关笼但不出户外，蛋上编码以 2 开头（无复数）"
+    ]
+  },
+  {
+    "name": "die Freilandhaltung",
+    "trans": [
+      "名. 户外散养，鸡能到外面活动，蛋上编码以 1 开头（无复数）"
+    ]
+  },
+  {
+    "name": "die Küchenrolle",
+    "trans": [
+      "名. 厨房纸，卷纸（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Serviette",
+    "trans": [
+      "名. 餐巾，餐巾纸（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Alufolie",
+    "trans": [
+      "名. 铝箔纸，锡纸（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Frischhaltefolie",
+    "trans": [
+      "名. 保鲜膜（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Gefrierbeutel",
+    "trans": [
+      "名. 冷冻袋，密封袋（复数同形）"
+    ]
+  },
+  {
+    "name": "das Waschpulver",
+    "trans": [
+      "名. 洗衣粉，分白色衣物用和彩色衣物用（复数同形）"
+    ]
+  },
+  {
+    "name": "der Weichspüler",
+    "trans": [
+      "名. 衣物柔顺剂（复数同形）"
+    ]
+  },
+  {
+    "name": "der Klarspüler",
+    "trans": [
+      "名. 洗碗机用的光亮剂，让杯子不留水痕（复数同形）"
+    ]
+  },
+  {
+    "name": "das Toilettenpapier",
+    "trans": [
+      "名. 卫生纸，厕纸（无复数）"
+    ]
+  },
+  {
+    "name": "die Umluft",
+    "trans": [
+      "名. （烤箱的）热风循环模式，温度比上下火调低 20 度左右（无复数）"
+    ]
+  },
+  {
+    "name": "die Dunstabzugshaube",
+    "trans": [
+      "名. 抽油烟机，出租房里的常常只过滤、不排到室外（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Schnellkochtopf",
+    "trans": [
+      "名. 高压锅（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Auflaufform",
+    "trans": [
+      "名. 焗烤用的深盘，陶瓷或玻璃的（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Backblech",
+    "trans": [
+      "名. （烤箱的）烤盘（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Schneidebrett",
+    "trans": [
+      "名. 案板，切菜板（复数 -er）"
+    ]
+  },
+  {
+    "name": "das Hackbeil",
+    "trans": [
+      "名. 剁骨刀，砍骨头用的厚刀（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Sparschäler",
+    "trans": [
+      "名. 削皮刀（复数同形）"
+    ]
+  },
+  {
+    "name": "die Reibe",
+    "trans": [
+      "名. 擦丝器，擦板（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Kochlöffel",
+    "trans": [
+      "名. （做饭搅拌用的）长柄木勺（复数同形）"
+    ]
+  },
+  {
+    "name": "der Pfannenwender",
+    "trans": [
+      "名. 锅铲（复数同形）"
+    ]
+  },
+  {
+    "name": "die Suppenkelle",
+    "trans": [
+      "名. 汤勺，盛汤的大勺（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Schneebesen",
+    "trans": [
+      "名. 打蛋器，手动的（复数同形）"
+    ]
+  },
+  {
+    "name": "das Sieb",
+    "trans": [
+      "名. 漏勺，沥水篮；筛子（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Nudelholz",
+    "trans": [
+      "名. 擀面杖（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Messbecher",
+    "trans": [
+      "名. 量杯，有毫升刻度（复数同形）"
+    ]
+  },
+  {
+    "name": "der Dosenöffner",
+    "trans": [
+      "名. 开罐器（复数同形）"
+    ]
+  },
+  {
+    "name": "der Esslöffel",
+    "trans": [
+      "名. 汤匙，大勺；（菜谱量词）一大勺，约 15 毫升（复数同形）"
+    ]
+  },
+  {
+    "name": "schälen",
+    "trans": [
+      "动. 削皮，剥皮"
+    ]
+  },
+  {
+    "name": "entkernen",
+    "trans": [
+      "动. 去核，去籽"
+    ]
+  },
+  {
+    "name": "würfeln",
+    "trans": [
+      "动. 切成丁，切块；掷骰子"
+    ]
+  },
+  {
+    "name": "hacken",
+    "trans": [
+      "动. 切碎，剁碎；劈（柴）；黑（电脑）"
+    ]
+  },
+  {
+    "name": "reiben",
+    "trans": [
+      "动. 擦碎（奶酪等）；擦，揉"
+    ]
+  },
+  {
+    "name": "einweichen",
+    "trans": [
+      "动. 浸泡，泡发（可分）"
+    ]
+  },
+  {
+    "name": "abtropfen",
+    "trans": [
+      "动. 沥干，控水（可分；完成时用 sein；菜谱里多和 lassen 连用）"
+    ]
+  },
+  {
+    "name": "marinieren",
+    "trans": [
+      "动. 腌（肉、鱼），放调料入味"
+    ]
+  },
+  {
+    "name": "würzen",
+    "trans": [
+      "动. 加调料，调味"
+    ]
+  },
+  {
+    "name": "panieren",
+    "trans": [
+      "动. 裹上面粉、蛋液和面包糠"
+    ]
+  },
+  {
+    "name": "kneten",
+    "trans": [
+      "动. 揉（面）"
+    ]
+  },
+  {
+    "name": "gehen lassen",
+    "trans": [
+      "短. 让（面团）发酵，醒发"
+    ]
+  },
+  {
+    "name": "bestreuen",
+    "trans": [
+      "动. 往……上撒（糖、香草等）（mit +D）"
+    ]
+  },
+  {
+    "name": "vorheizen",
+    "trans": [
+      "动. 预热（烤箱）（可分）"
+    ]
+  },
+  {
+    "name": "anbraten",
+    "trans": [
+      "动. 大火快煎，煎到上色（可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "andünsten",
+    "trans": [
+      "动. 用少量油小火炒软，不上色（可分）"
+    ]
+  },
+  {
+    "name": "knusprig",
+    "trans": [
+      "形. 脆的，外皮酥脆的"
+    ]
+  },
+  {
+    "name": "saftig",
+    "trans": [
+      "形. 多汁的；（价格、罚款）高得离谱的"
+    ]
+  },
+  {
+    "name": "zart",
+    "trans": [
+      "形. （肉）嫩的；娇嫩的，轻柔的"
+    ]
+  },
+  {
+    "name": "die Vorspeise",
+    "trans": [
+      "名. 前菜，开胃菜（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Hauptgericht",
+    "trans": [
+      "名. 主菜（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Nachtisch",
+    "trans": [
+      "名. 饭后甜点（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Beilage",
+    "trans": [
+      "名. 配菜，如土豆、米饭、蔬菜；（报纸）附页（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Getränkekarte",
+    "trans": [
+      "名. 酒水单（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Empfehlung",
+    "trans": [
+      "名. 推荐，建议（复数 -en）"
+    ]
+  },
+  {
+    "name": "hausgemacht",
+    "trans": [
+      "形. 自家做的，本店手工的"
+    ]
+  },
+  {
+    "name": "die Spezialität",
+    "trans": [
+      "名. 特色菜，特产（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bedienung",
+    "trans": [
+      "名. 服务员，服务；（机器的）操作（复数 -en）"
+    ]
+  },
+  {
+    "name": "Guten Appetit",
+    "trans": [
+      "短. 祝好胃口，慢用（开吃前大家互相说）"
+    ]
+  },
+  {
+    "name": "getrennt zahlen",
+    "trans": [
+      "短. 各付各的，AA 制，在德国很平常"
+    ]
+  },
+  {
+    "name": "zusammen zahlen",
+    "trans": [
+      "短. 一起结账，一个人付全部"
+    ]
+  },
+  {
+    "name": "das Trinkgeld",
+    "trans": [
+      "名. 小费（复数 -er）"
+    ]
+  },
+  {
+    "name": "die Schweinshaxe",
+    "trans": [
+      "名. 巴伐利亚烤猪肘，皮脆，份量大（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Spätzle",
+    "trans": [
+      "名. 施瓦本鸡蛋面疙瘩，配肉汁或奶酪（复数形式）"
+    ]
+  },
+  {
+    "name": "der Knödel",
+    "trans": [
+      "名. （德国南部、奥地利的）团子（复数同形）"
+    ]
+  },
+  {
+    "name": "der Kartoffelpuffer",
+    "trans": [
+      "名. 土豆丝煎饼，配苹果泥（复数同形；莱茵地区叫 Reibekuchen）"
+    ]
+  },
+  {
+    "name": "der Kaiserschmarrn",
+    "trans": [
+      "名. 奥地利的撕碎松饼，撒糖粉，配李子酱，能当主食（复数同形）"
+    ]
+  },
+  {
+    "name": "das Besteck",
+    "trans": [
+      "名. （一套）刀叉勺（复数 -e）"
+    ]
+  },
+  {
+    "name": "zum Mitnehmen",
+    "trans": [
+      "短. （食物）打包带走，外带"
+    ]
+  },
+  {
+    "name": "der Vegetarier",
+    "trans": [
+      "名. 吃素的人，多数仍吃蛋和奶（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "dämpfen",
+    "trans": [
+      "动. 蒸（用水蒸气）；减弱（声音、光线）"
+    ]
+  },
+  {
+    "name": "aufkochen",
+    "trans": [
+      "动. 煮开，烧开（可分）"
+    ]
+  },
+  {
+    "name": "köcheln",
+    "trans": [
+      "动. 小火慢煮，微微冒泡"
+    ]
+  },
+  {
+    "name": "ablöschen",
+    "trans": [
+      "动. （煎炒后）倒入酒、高汤或醋，煮起锅底焦香；扑灭（可分）"
+    ]
+  },
+  {
+    "name": "schmoren",
+    "trans": [
+      "动. 先煎后加少量汤汁焖，红烧就是这种做法"
+    ]
+  },
+  {
+    "name": "überbacken",
+    "trans": [
+      "动. 撒上奶酪放烤箱焗（不可分）"
+    ]
+  },
+  {
+    "name": "umrühren",
+    "trans": [
+      "动. 搅拌，搅动（可分）"
+    ]
+  },
+  {
+    "name": "unterrühren",
+    "trans": [
+      "动. 把……搅进去，拌匀（可分）"
+    ]
+  },
+  {
+    "name": "unterheben",
+    "trans": [
+      "动. 轻轻翻拌进去，不消泡（可分）"
+    ]
+  },
+  {
+    "name": "steif schlagen",
+    "trans": [
+      "短. 打发（蛋清、奶油）到硬挺"
+    ]
+  },
+  {
+    "name": "abgießen",
+    "trans": [
+      "动. 倒掉（煮东西的）水（可分）"
+    ]
+  },
+  {
+    "name": "abschmecken",
+    "trans": [
+      "动. 出锅前尝味道，再补盐、补调料（可分）"
+    ]
+  },
+  {
+    "name": "würzig",
+    "trans": [
+      "形. 味道浓香的，香料味足的，不等于辣"
+    ]
+  },
+  {
+    "name": "säuerlich",
+    "trans": [
+      "形. 微酸的"
+    ]
+  },
+  {
+    "name": "herb",
+    "trans": [
+      "形. （酒、巧克力）微苦的，涩的，不甜的"
+    ]
+  },
+  {
+    "name": "fade",
+    "trans": [
+      "形. 没味道的，淡而无味的；乏味的"
+    ]
+  },
+  {
+    "name": "versalzen",
+    "trans": [
+      "形. 太咸的，盐放多了的；动. 把……做咸"
+    ]
+  },
+  {
+    "name": "bissfest",
+    "trans": [
+      "形. （面、菜）有嚼劲的，不软烂的"
+    ]
+  },
+  {
+    "name": "zäh",
+    "trans": [
+      "形. （肉）咬不动的，老的；顽强的；进展缓慢的"
+    ]
+  },
+  {
+    "name": "angebrannt",
+    "trans": [
+      "形. 烧糊的，粘锅糊了的"
+    ]
+  },
+  {
+    "name": "schimmlig",
+    "trans": [
+      "形. 发霉的"
+    ]
+  },
+  {
+    "name": "das Tagesgericht",
+    "trans": [
+      "名. 当日特色菜，常写在黑板上，上得快又便宜（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Mittagstisch",
+    "trans": [
+      "名. （餐馆工作日的）午市优惠餐（一般不用复数）"
+    ]
+  },
+  {
+    "name": "blutig",
+    "trans": [
+      "形. （牛排）一到三分熟的，里面还红；带血的"
+    ]
+  },
+  {
+    "name": "medium",
+    "trans": [
+      "形. （牛排）五分熟的，中间粉红（不变化）"
+    ]
+  },
+  {
+    "name": "durchgebraten",
+    "trans": [
+      "形. （肉）全熟的，煎透的"
+    ]
+  },
+  {
+    "name": "Zum Wohl",
+    "trans": [
+      "短. 干杯，祝健康（多用于葡萄酒，比啤酒桌上的说法文雅）"
+    ]
+  },
+  {
+    "name": "stimmt so",
+    "trans": [
+      "短. 不用找了（付现金时，多出来的当小费）"
+    ]
+  },
+  {
+    "name": "das Wiener Schnitzel",
+    "trans": [
+      "名. 小牛肉炸肉排；用猪肉做的，菜单上会写明是猪肉（复数同形）"
+    ]
+  },
+  {
+    "name": "das Jägerschnitzel",
+    "trans": [
+      "名. 配蘑菇酱汁的猎人肉排（复数同形）"
+    ]
+  },
+  {
+    "name": "der Schweinebraten",
+    "trans": [
+      "名. 德式烤猪肉，切厚片浇肉汁，配团子（复数同形）"
+    ]
+  },
+  {
+    "name": "der Sauerbraten",
+    "trans": [
+      "名. 醋焖牛肉，牛肉先用醋和香料腌几天，酸甜口（复数同形）"
+    ]
+  },
+  {
+    "name": "die Frikadelle",
+    "trans": [
+      "名. 煎肉饼，冷热都能吃（复数 -n；柏林叫 Bulette，南方叫 Fleischpflanzerl）"
+    ]
+  },
+  {
+    "name": "die Königsberger Klopse",
+    "trans": [
+      "名. 配刺山柑白酱汁的水煮肉丸（复数形式）"
+    ]
+  },
+  {
+    "name": "die Kohlroulade",
+    "trans": [
+      "名. 圆白菜叶包肉末卷，焖熟（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Maultasche",
+    "trans": [
+      "名. 施瓦本方形大馄饨，肉和菠菜馅，煮汤或煎着吃（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Bratkartoffeln",
+    "trans": [
+      "名. 煎土豆片，常加培根和洋葱（只用复数）"
+    ]
+  },
+  {
+    "name": "die Salzkartoffeln",
+    "trans": [
+      "名. 去皮盐水煮土豆，最普通的配菜（只用复数）"
+    ]
+  },
+  {
+    "name": "das Kartoffelpüree",
+    "trans": [
+      "名. 土豆泥（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Eintopf",
+    "trans": [
+      "名. 一锅炖，豆子、土豆、肉一起煮的稠汤，能当一顿饭（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Auflauf",
+    "trans": [
+      "名. 焗烤菜，面或土豆铺奶酪进烤箱；（街上的）人群（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Flammkuchen",
+    "trans": [
+      "名. 阿尔萨斯薄饼，抹酸奶油，放培根和洋葱，像极薄的披萨（复数同形）"
+    ]
+  },
+  {
+    "name": "das Rührei",
+    "trans": [
+      "名. 炒鸡蛋（复数 -er）"
+    ]
+  },
+  {
+    "name": "das Spiegelei",
+    "trans": [
+      "名. 单面煎的荷包蛋（复数 -er）"
+    ]
+  },
+  {
+    "name": "die Rote Grütze",
+    "trans": [
+      "名. 红色莓果羹，冷吃，浇香草酱（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Kantine",
+    "trans": [
+      "名. （单位）食堂（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Tablett",
+    "trans": [
+      "名. （端饭菜的）托盘（复数 -s 或 -e）"
+    ]
+  },
+  {
+    "name": "die Geschirrrückgabe",
+    "trans": [
+      "名. （食堂的）餐具回收处（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Nachschlag",
+    "trans": [
+      "名. 再添的一份饭菜（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Lieferdienst",
+    "trans": [
+      "名. 外卖，送餐服务（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Mindestbestellwert",
+    "trans": [
+      "名. （外卖的）起送价（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Selbstabholer",
+    "trans": [
+      "名. 到店自取的顾客，常能打折（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Mehrwegbecher",
+    "trans": [
+      "名. 可重复使用的外带杯，交押金，用完退还（复数同形）"
+    ]
+  },
+  {
+    "name": "der Allergiker",
+    "trans": [
+      "名. 过敏的人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Nussallergie",
+    "trans": [
+      "名. 坚果过敏（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Unverträglichkeit",
+    "trans": [
+      "名. （对食物、药物的）不耐受（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Zöliakie",
+    "trans": [
+      "名. 乳糜泻，一吃面筋蛋白就伤小肠的病，要终身忌口（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Krustentier",
+    "trans": [
+      "名. 虾蟹类，甲壳类（菜单过敏原里常见；复数 -e）"
+    ]
+  },
+  {
+    "name": "halal",
+    "trans": [
+      "形. 清真的（多不变化）"
+    ]
+  },
+  {
+    "name": "fasten",
+    "trans": [
+      "动. 斋戒，禁食；断食减肥"
+    ]
+  }
+]

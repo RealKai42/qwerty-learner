@@ -1,0 +1,322 @@
+[
+  {
+    "id": "de-families-gut-umgekommen",
+    "language": "de",
+    "dict": "german-verb-families",
+    "from": "ankommen",
+    "to": "zugeben",
+    "title": "Gut umgekommen",
+    "titleZh": "平安“遇难”",
+    "words": {
+      "ankommen": "到达（人或东西到了目的地）；取决于（auf +A）（可分；完成时用 sein）",
+      "versprechen": "答应，许诺（向人保证会做；+D +A）；（sich）说错（不可分；现在时 e 变 i）",
+      "umkommen": "丧生，遇难（死于事故或灾难，不用于病死；可分；完成时用 sein）",
+      "zugeben": "承认（不情愿地说「是我」或「没错」；可分；现在时 e 变 i）",
+      "losgehen": "开始（从静到动，也指活动开场）；出发（可分；完成时用 sein）",
+      "abnehmen": "减少；减肥；取下（往少、往下走；可分；现在时 e 变 i，去掉 h，写两个 m）",
+      "teilnehmen": "参加（成为活动的一员；an +D；可分；现在时 e 变 i，去掉 h，写两个 m）",
+      "aufgeben": "放弃（不再坚持）；寄（邮件）；布置（作业）（可分；现在时 e 变 i）",
+      "vorkommen": "发生，出现（指这种事会有、见得到）；觉得，显得（+D）（可分；完成时用 sein）",
+      "vornehmen": "（sich）打算，下决心做（给自己定目标；sich 用第三格）；进行（可分；现在时 e 变 i，去掉 h，写两个 m）",
+      "vergehen": "（时间）过去（自己慢慢没有了）；（疼痛等）消失（不可分；完成时用 sein）",
+      "bekommen": "得到，收到（东西到了自己手里，和「来」无关；不可分）"
+    },
+    "text": [
+      [
+        {
+          "en": "Minh arbeitet in einer Bäckerei und lernt seit einem Jahr Deutsch.",
+          "zh": "阿明在一家面包店工作，学德语一年了。"
+        },
+        {
+          "en": "Heute fährt er zu einem Backkurs nach Köln.",
+          "zh": "今天他要去科隆上一个烘焙班。"
+        },
+        {
+          "en": "\"Schreiben Sie mir bitte, wenn Sie angekommen sind\", sagt die Chefin.",
+          "zh": "“到了请给我写个消息。”老板娘说。"
+        },
+        {
+          "en": "Das hat er ihr versprochen.",
+          "zh": "他答应了。"
+        }
+      ],
+      [
+        {
+          "en": "Im Hotel schreibt er: \"Ich bin gut umgekommen!\"",
+          "zh": "到了酒店，他写道：“我已平安遇难！”"
+        },
+        {
+          "en": "Sofort klingelt sein Handy. \"Minh, leben Sie noch?\"",
+          "zh": "他的手机马上响了。“阿明，您还活着吗？”"
+        },
+        {
+          "en": "Er versteht seinen Fehler und gibt ihn lachend zu.",
+          "zh": "他明白自己写错了，笑着承认了。"
+        },
+        {
+          "en": "\"Morgen geht der Kurs los. Ich freue mich, dass ich abnehmen darf!\"",
+          "zh": "“明天就开课了。真高兴我可以减肥！”"
+        },
+        {
+          "en": "\"In einem Backkurs? Sie wollen wohl teilnehmen!\"",
+          "zh": "“在烘焙班上减肥？您是想说参加吧！”"
+        }
+      ],
+      [
+        {
+          "en": "Minh ist traurig und will fast aufgeben.",
+          "zh": "阿明很难过，差点想放弃。"
+        },
+        {
+          "en": "\"Solche Fehler können vorkommen\", sagt die Chefin.",
+          "zh": "“这种错误难免会有。”老板娘说。"
+        },
+        {
+          "en": "Also nimmt er sich fünf Verben pro Tag vor.",
+          "zh": "于是，他下决心每天学五个动词。"
+        },
+        {
+          "en": "Die Woche vergeht schnell.",
+          "zh": "一周很快就过去了。"
+        },
+        {
+          "en": "Am Montag bekommt er in der Bäckerei eine kleine Torte.",
+          "zh": "星期一，他在面包店收到了一个小蛋糕。"
+        },
+        {
+          "en": "Darauf steht: \"Willkommen zurück bei den Lebenden!\"",
+          "zh": "上面写着：“欢迎回到人间！”"
+        }
+      ]
+    ],
+    "forms": {
+      "angekommen": "ankommen",
+      "versprochen": "versprechen",
+      "umgekommen": "umkommen",
+      "gibt": "zugeben",
+      "geht": "losgehen",
+      "abnehmen": "abnehmen",
+      "teilnehmen": "teilnehmen",
+      "aufgeben": "aufgeben",
+      "vorkommen": "vorkommen",
+      "nimmt": "vornehmen",
+      "vergeht": "vergehen",
+      "bekommt": "bekommen"
+    }
+  },
+  {
+    "id": "de-families-die-kalte-heizung",
+    "language": "de",
+    "dict": "german-verb-families",
+    "from": "bestellen",
+    "to": "einfallen",
+    "title": "Die kalte Heizung",
+    "titleZh": "冰冷的暖气",
+    "words": {
+      "anstellen": "打开（电器；让机器、暖气工作起来）；雇用；（sich）排队（可分）",
+      "aufschreiben": "写下，记下（怕忘，记在纸上；可分）",
+      "überlegen": "考虑，思考（在脑子里反复想；常带 sich（第三格）；不可分）",
+      "einfallen": "（突然）想起来（主语是想到的事，不是人；+D；可分；现在时 a 变 ä；完成时用 sein）",
+      "abstellen": "停放（暂时放在一边）；关掉（可分）",
+      "hinlegen": "（sich）躺下（到床上、沙发上休息）；放下（可分）",
+      "aufstehen": "起床（离开床，不再躺着）；站起来（可分；完成时用 sein）",
+      "aushalten": "忍受（撑得住、受得了；+A；可分；现在时 a 变 ä）",
+      "verstehen": "理解，听懂（脑子里明白了；不可分）",
+      "gestehen": "承认，坦白（说出自己做的坏事或秘密，语气比较重；+D +A；不可分）",
+      "hinsetzen": "（sich）坐下（往那边坐，不再站着）；放下（可分）",
+      "bestellen": "点菜（向店家要东西）；订购（不可分）",
+      "unterhalten": "（sich）聊天（mit +D；两个以上的人轻松地说话）；使开心（不可分；现在时 a 变 ä）"
+    },
+    "text": [
+      [
+        {
+          "en": "Lucía ist Au-pair bei Familie Koch.",
+          "zh": "露西娅在科赫家做互惠生。"
+        },
+        {
+          "en": "Heute kommt Tante Gerda zu Besuch, und draußen schneit es.",
+          "zh": "今天格尔达姑姑要来做客，外面下着雪。"
+        },
+        {
+          "en": "\"Stell bitte im Gästezimmer die Heizung an!\", ruft Frau Koch am Morgen.",
+          "zh": "“请把客房的暖气打开！”早上，科赫太太喊道。"
+        },
+        {
+          "en": "Leider hat Lucía das nicht aufgeschrieben.",
+          "zh": "可惜露西娅没有记下来。"
+        }
+      ],
+      [
+        {
+          "en": "Am Nachmittag überlegt sie lange: an oder ab?",
+          "zh": "下午，她想了很久：是开还是关？"
+        },
+        {
+          "en": "Das richtige Wort fällt ihr nicht mehr ein.",
+          "zh": "她怎么也想不起是哪个词了。"
+        },
+        {
+          "en": "Am Ende stellt sie die Heizung ab.",
+          "zh": "最后，她把暖气关了。"
+        }
+      ],
+      [
+        {
+          "en": "Um zehn Uhr will Tante Gerda sich hinlegen.",
+          "zh": "十点钟，格尔达姑姑想躺下睡觉。"
+        },
+        {
+          "en": "Um elf steht sie wieder auf und kommt im Mantel in die Küche.",
+          "zh": "十一点，她又起来了，穿着大衣走进厨房。"
+        },
+        {
+          "en": "\"Diese Kälte hält ja kein Mensch aus!\"",
+          "zh": "“冷成这样，谁受得了啊！”"
+        },
+        {
+          "en": "Da versteht Lucía ihren Fehler und gesteht alles.",
+          "zh": "露西娅这才明白自己弄错了，把事情全都坦白了。"
+        }
+      ],
+      [
+        {
+          "en": "Tante Gerda setzt sich neben sie hin und lacht.",
+          "zh": "格尔达姑姑在她身边坐下，笑了起来。"
+        },
+        {
+          "en": "\"In Spanien wollte ich einmal Zwiebeln bestellen\", sagt sie.",
+          "zh": "“在西班牙，我有一次想点洋葱，”她说，"
+        },
+        {
+          "en": "\"Leider habe ich 'caballo' statt 'cebolla' gesagt, also Pferd!\"",
+          "zh": "“可惜我把 cebolla 说成了 caballo，也就是马！”"
+        },
+        {
+          "en": "Bis Mitternacht unterhalten sie sich in der warmen Küche.",
+          "zh": "她们在暖和的厨房里一直聊到半夜。"
+        }
+      ]
+    ],
+    "forms": {
+      "stell": "anstellen",
+      "aufgeschrieben": "aufschreiben",
+      "überlegt": "überlegen",
+      "fällt": "einfallen",
+      "stellt": "abstellen",
+      "hinlegen": "hinlegen",
+      "steht": "aufstehen",
+      "hält": "aushalten",
+      "versteht": "verstehen",
+      "gesteht": "gestehen",
+      "setzt": "hinsetzen",
+      "bestellen": "bestellen",
+      "unterhalten": "unterhalten"
+    }
+  },
+  {
+    "id": "de-families-ein-kleines-wort",
+    "language": "de",
+    "dict": "german-verb-families",
+    "from": "anziehen",
+    "to": "erfahren",
+    "title": "Ein kleines Wort fehlt",
+    "titleZh": "少了一个小词",
+    "words": {
+      "fernsehen": "看电视（不用再加「电视」一词；可分；现在时 e 变 ie）",
+      "anziehen": "穿上（衣服到身上）；吸引（可分）",
+      "umziehen": "搬家（从旧住处到新住处）；（sich）换衣服（作「换衣服」时完成时用 haben；可分；完成时用 sein）",
+      "ansehen": "看，观看（有目的地仔细看；常带 sich（第三格），+A；可分；现在时 e 变 ie）",
+      "ausziehen": "脱下（衣服离开身体）；搬出去（作「搬出去」时完成时用 sein；可分）",
+      "erfahren": "得知（消息从别人那里来，和车无关）；经历（不可分；现在时 a 变 ä）",
+      "vorschlagen": "建议（提出主意；+D +A；可分；现在时 a 变 ä）",
+      "heraussuchen": "（从一堆里）找出来（东西就在里面，翻出需要的那个；可分）",
+      "losfahren": "出发，开动（从停着到动起来；可分；现在时 a 变 ä；完成时用 sein）",
+      "mitbringen": "带来（来的时候手里带着；+D +A；可分）",
+      "umsehen": "（sich）四处看看（向各个方向看，也指逛店；可分；现在时 e 变 ie）",
+      "aussehen": "看起来（说的是外表给人的印象；可分；现在时 e 变 ie）",
+      "verbringen": "度过（后面跟时间，说在哪里、和谁；不可分）"
+    },
+    "text": [
+      [
+        {
+          "en": "Pedro will heute Abend mit Tobias und Lena fernsehen.",
+          "zh": "佩德罗今晚想和托比亚斯、莱娜一起看电视。"
+        },
+        {
+          "en": "Um fünf kleckert er Suppe auf sein Hemd und muss ein neues anziehen.",
+          "zh": "五点钟，他把汤洒在了衬衫上，得换一件新的穿。"
+        },
+        {
+          "en": "Schnell schreibt er: \"Ich komme später, ich muss noch umziehen.\"",
+          "zh": "他赶紧写道：“我晚点来，我还得搬家。”"
+        }
+      ],
+      [
+        {
+          "en": "Tobias muss sich die Nachricht dreimal ansehen.",
+          "zh": "这条消息，托比亚斯得看上三遍。"
+        },
+        {
+          "en": "\"Pedro zieht heute aus? Warum erfahren wir das erst jetzt?\"",
+          "zh": "“佩德罗今天搬走？怎么我们现在才知道？”"
+        },
+        {
+          "en": "\"Er braucht bestimmt Hilfe\", sagt Lena und schlägt einen Transporter vor.",
+          "zh": "“他肯定需要帮忙。”莱娜说，还提议弄辆货车。"
+        },
+        {
+          "en": "Sie suchen im Keller zwanzig Kartons heraus und fahren sofort los.",
+          "zh": "他们从地下室里翻出二十个纸箱，马上开车出发。"
+        }
+      ],
+      [
+        {
+          "en": "Pedro öffnet in einem frischen Hemd die Tür.",
+          "zh": "佩德罗穿着干净的衬衫打开了门。"
+        },
+        {
+          "en": "\"Was habt ihr denn mitgebracht?\", fragt er.",
+          "zh": "“你们带什么来了？”他问。"
+        },
+        {
+          "en": "Tobias hat sich inzwischen verwirrt umgesehen: \"Hier sieht ja alles ganz normal aus!\"",
+          "zh": "托比亚斯这时已经一脸疑惑地四下看过了：“这儿看着跟平时一样啊！”"
+        },
+        {
+          "en": "Da lacht Lena laut: \"In deiner Nachricht fehlt das Wort 'mich'!\"",
+          "zh": "莱娜哈哈大笑：“你的消息里少了 mich 这个词！”"
+        },
+        {
+          "en": "Den Abend verbringen sie fröhlich zwischen den Kartons.",
+          "zh": "他们在纸箱堆里开开心心地度过了这个晚上。"
+        }
+      ],
+      [
+        {
+          "en": "Drei Monate später zieht Pedro wirklich um und schreibt das seinen Freunden.",
+          "zh": "三个月后，佩德罗真的要搬家了，也写消息告诉了朋友们。"
+        },
+        {
+          "en": "Aber niemand kommt, denn alle denken nur an ein Hemd.",
+          "zh": "可是谁也没来，因为大家都以为他只是换件衬衫。"
+        }
+      ]
+    ],
+    "forms": {
+      "fernsehen": "fernsehen",
+      "anziehen": "anziehen",
+      "umziehen": "umziehen",
+      "ansehen": "ansehen",
+      "zieht": "ausziehen",
+      "erfahren": "erfahren",
+      "schlägt": "vorschlagen",
+      "suchen": "heraussuchen",
+      "heraus": "heraussuchen",
+      "fahren": "losfahren",
+      "mitgebracht": "mitbringen",
+      "umgesehen": "umsehen",
+      "sieht": "aussehen",
+      "verbringen": "verbringen"
+    }
+  }
+]

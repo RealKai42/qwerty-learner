@@ -1,0 +1,768 @@
+[
+  {
+    "id": "de-engineering-das-linke-pedal",
+    "language": "de",
+    "dict": "german-engineering",
+    "from": "die Werkhalle",
+    "to": "das Lager",
+    "title": "Das linke Pedal",
+    "titleZh": "左边的脚踏",
+    "words": {
+      "der Auszubildende": "学徒，培训生（正式用语；按形容词变化）",
+      "die Lehrwerkstatt": "（工厂里的）培训车间，实训车间（复数 -en，元音变音）",
+      "die Frühschicht": "早班（复数 -en）",
+      "die Schutzbrille": "护目镜，防护眼镜（复数 -n）",
+      "der Gehörschutz": "护耳用品（耳塞、耳罩；一般不用复数）",
+      "der Spind": "（更衣室里能上锁的）更衣柜，储物柜（复数 -e）",
+      "der Schichtleiter": "班长，当班负责人（复数同形；女性 -in）",
+      "das Lager": "轴承；仓库（复数同形）",
+      "die Werkbank": "工作台，钳工台（复数 -e，元音变音）",
+      "der Maulschlüssel": "开口扳手，呆扳手（复数同形）",
+      "die Schlüsselweite": "对边宽度（决定用几号扳手；复数 -n）",
+      "der Schraubenschlüssel": "扳手（总称；复数同形）",
+      "die Wasserpumpenzange": "水泵钳（钳口能调大小；复数 -n）",
+      "der Hammer": "锤子（复数只有元音变音）",
+      "der Facharbeiter": "技术工人（学完一门职业、有证书的；复数同形；女性 -in）",
+      "der Schraubstock": "台虎钳，虎钳（复数 -e，元音变音）",
+      "der Kran": "起重机，吊车，行车（复数 -e，元音变音）",
+      "der Gabelstapler": "叉车（复数同形）",
+      "das Gewinde": "螺纹（复数同形）",
+      "das Linksgewinde": "左旋螺纹（往反方向拧才紧；复数同形）",
+      "anziehen": "拧紧（螺丝）（可分）",
+      "lösen": "松开，拧松（螺丝）",
+      "das Berichtsheft": "培训日志（学徒记录每天学了什么，毕业考试前要交；复数 -e）"
+    },
+    "text": [
+      [
+        {
+          "en": "Ben ist Auszubildender in der Lehrwerkstatt.",
+          "zh": "本是培训车间的学徒。"
+        },
+        {
+          "en": "Nach der Frühschicht legt er Schutzbrille und Gehörschutz in seinen Spind.",
+          "zh": "早班结束后，他把护目镜和护耳放进更衣柜。"
+        },
+        {
+          "en": "Da bittet ihn der Schichtleiter um Hilfe mit seinem Fahrrad.",
+          "zh": "这时，班长请他帮忙弄一下自己的自行车。"
+        },
+        {
+          "en": "\"Das linke Pedal muss ab, das Lager ist kaputt.\"",
+          "zh": "“左边的脚踏得拆下来，轴承坏了。”"
+        }
+      ],
+      [
+        {
+          "en": "Ben stellt das Rad neben die Werkbank und holt einen Maulschlüssel.",
+          "zh": "本把车推到工作台旁边，拿来一把开口扳手。"
+        },
+        {
+          "en": "Die Schlüsselweite passt, aber das Pedal bewegt sich keinen Millimeter.",
+          "zh": "扳手大小正合适，可脚踏纹丝不动。"
+        },
+        {
+          "en": "Er versucht es mit einem längeren Schraubenschlüssel und sogar mit einer Wasserpumpenzange.",
+          "zh": "他换了一把更长的扳手，连水泵钳都用上了。"
+        },
+        {
+          "en": "Am Ende nimmt er wütend den Hammer in die Hand.",
+          "zh": "最后，他气呼呼地抄起了锤子。"
+        }
+      ],
+      [
+        {
+          "en": "Ein alter Facharbeiter am Schraubstock sieht ihm lächelnd zu.",
+          "zh": "台虎钳旁边，一位老技工笑眯眯地看着他。"
+        },
+        {
+          "en": "\"Brauchst du vielleicht noch den Kran oder den Gabelstapler?\", fragt er.",
+          "zh": "“要不要把行车和叉车也给你找来？”他问。"
+        },
+        {
+          "en": "\"Das Gewinde ist bestimmt verrostet\", sagt Ben.",
+          "zh": "“肯定是螺纹锈住了。”本说。"
+        },
+        {
+          "en": "\"Nein, links haben Pedale ein Linksgewinde, du ziehst es immer fester an!\"",
+          "zh": "“不对，左边的脚踏是左旋螺纹，你是越拧越紧！”"
+        }
+      ],
+      [
+        {
+          "en": "Ben dreht in die andere Richtung und kann das Pedal leicht lösen.",
+          "zh": "本往反方向一拧，轻轻松松就把脚踏松开了。"
+        },
+        {
+          "en": "Abends schreibt er in sein Berichtsheft: \"Kraft ist nicht alles.\"",
+          "zh": "晚上，他在培训日志里写道：“光靠力气不行。”"
+        },
+        {
+          "en": "Der Schichtleiter liest es und schreibt darunter: \"Mein Fahrrad dankt.\"",
+          "zh": "班长看了，在下面写了一句：“我的自行车谢谢你。”"
+        }
+      ]
+    ],
+    "forms": {
+      "auszubildender": "der Auszubildende",
+      "lehrwerkstatt": "die Lehrwerkstatt",
+      "frühschicht": "die Frühschicht",
+      "schutzbrille": "die Schutzbrille",
+      "gehörschutz": "der Gehörschutz",
+      "spind": "der Spind",
+      "schichtleiter": "der Schichtleiter",
+      "lager": "das Lager",
+      "werkbank": "die Werkbank",
+      "maulschlüssel": "der Maulschlüssel",
+      "schlüsselweite": "die Schlüsselweite",
+      "schraubenschlüssel": "der Schraubenschlüssel",
+      "wasserpumpenzange": "die Wasserpumpenzange",
+      "hammer": "der Hammer",
+      "facharbeiter": "der Facharbeiter",
+      "schraubstock": "der Schraubstock",
+      "kran": "der Kran",
+      "gabelstapler": "der Gabelstapler",
+      "gewinde": "das Gewinde",
+      "linksgewinde": "das Linksgewinde",
+      "ziehst": "anziehen",
+      "lösen": "lösen",
+      "berichtsheft": "das Berichtsheft"
+    }
+  },
+  {
+    "id": "de-engineering-der-hohe-deckel",
+    "language": "de",
+    "dict": "german-engineering",
+    "from": "kontern",
+    "to": "der Durchmesser",
+    "title": "Der hohe Deckel",
+    "titleZh": "高得出奇的盖子",
+    "words": {
+      "der Konstrukteur": "设计工程师（复数 -e；女性 -in）",
+      "der Deckel": "盖子（复数同形）",
+      "der Edelstahl": "不锈钢，优质钢（复数 -e，元音变音）",
+      "das Gehäuse": "外壳，壳体，箱体（复数同形）",
+      "die Bohrung": "（钻出来的）孔（复数 -en）",
+      "die Nut": "槽，键槽（复数 -en）",
+      "die technische Zeichnung": "工程图，机械图纸（复数 -en）",
+      "die Draufsicht": "俯视图（复数 -en）",
+      "der Schnitt": "剖视图，剖面；切口；平均（复数 -e）",
+      "der Durchmesser": "直径（复数同形）",
+      "die Toleranz": "公差（允许的尺寸误差范围）；宽容（复数 -en）",
+      "bemaßen": "（在图上）标注尺寸",
+      "das Bauteil": "零件，构件（复数 -e）",
+      "der Maßstab": "比例，比例尺；标准（复数 -e，元音变音）",
+      "das Schriftfeld": "标题栏（图纸右下角写名称、材料、比例的表格；复数 -er）",
+      "die Fase": "倒角（把锋利的棱边削成斜面；复数 -n）",
+      "das Istmaß": "实际尺寸（量出来的；复数 -e）",
+      "das Mindestmaß": "下极限尺寸，最小允许尺寸；最低限度（复数 -e）",
+      "das Höchstmaß": "上极限尺寸，最大允许尺寸；最高限度（复数 -e）",
+      "die Abweichung": "偏差，偏离（复数 -en）",
+      "das CAD-Programm": "计算机绘图软件，制图软件（复数 -e）",
+      "maßhaltig": "尺寸合格的，在公差范围内的",
+      "der Werkstoff": "材料（做零件用的，如钢、塑料；复数 -e）",
+      "rostfrei": "不生锈的，不锈的"
+    },
+    "text": [
+      [
+        {
+          "en": "Ina ist Konstrukteurin und entwirft einen flachen Deckel aus Edelstahl.",
+          "zh": "伊娜是设计工程师，正在设计一个扁平的不锈钢盖子。"
+        },
+        {
+          "en": "Er schließt ein Gehäuse und hat eine Bohrung und eine Nut.",
+          "zh": "它用来盖住一个壳体，上面有一个孔和一条槽。"
+        },
+        {
+          "en": "Auf der technischen Zeichnung zeigt sie die Draufsicht und einen Schnitt.",
+          "zh": "在图纸上，她画了俯视图和一个剖视图。"
+        },
+        {
+          "en": "Durchmesser und Toleranzen stimmen, nur die Höhe hat sie nicht bemaßt.",
+          "zh": "直径和公差都没错，她只是漏标了高度。"
+        }
+      ],
+      [
+        {
+          "en": "Am Abend soll Praktikant Leo das erste Bauteil herstellen.",
+          "zh": "晚上，实习生莱奥要做出第一个零件。"
+        },
+        {
+          "en": "Er merkt das, aber Ina ist schon zu Hause.",
+          "zh": "他发现了，可伊娜已经回家了。"
+        },
+        {
+          "en": "Also misst er die Höhe mit dem Lineal auf dem Papier.",
+          "zh": "于是他拿尺子在图纸上量了高度。"
+        },
+        {
+          "en": "Den Maßstab zehn zu eins im Schriftfeld übersieht er.",
+          "zh": "标题栏里写着十比一的比例，他没看见。"
+        }
+      ],
+      [
+        {
+          "en": "Am Morgen steht auf Inas Tisch ein kleiner Turm.",
+          "zh": "早上，伊娜的桌上立着一座小塔。"
+        },
+        {
+          "en": "Die Fase ist sauber, und das Istmaß der Bohrung liegt zwischen Mindestmaß und Höchstmaß.",
+          "zh": "倒角很漂亮，孔的实际尺寸也在上下极限尺寸之间。"
+        },
+        {
+          "en": "Nur bei der Höhe ist die Abweichung riesig.",
+          "zh": "只有高度，偏差大得吓人。"
+        },
+        {
+          "en": "\"Mein Fehler, aber ruf mich nächstes Mal bitte an\", sagt sie lachend.",
+          "zh": "“是我的错，不过下次请给我打个电话。”她笑着说。"
+        }
+      ],
+      [
+        {
+          "en": "Sie korrigiert alles im CAD-Programm, und Leos zweiter Deckel ist maßhaltig.",
+          "zh": "她在制图软件里改好了图，莱奥做的第二个盖子尺寸合格。"
+        },
+        {
+          "en": "Den ersten benutzt Ina als Kerzenhalter.",
+          "zh": "第一个盖子，伊娜拿来当烛台。"
+        },
+        {
+          "en": "\"Der Werkstoff ist ideal\", sagt sie, \"stabil und rostfrei!\"",
+          "zh": "“这材料正合适，”她说，“又结实又不生锈！”"
+        }
+      ]
+    ],
+    "forms": {
+      "konstrukteurin": "der Konstrukteur",
+      "deckel": "der Deckel",
+      "edelstahl": "der Edelstahl",
+      "gehäuse": "das Gehäuse",
+      "bohrung": "die Bohrung",
+      "nut": "die Nut",
+      "technischen": "die technische Zeichnung",
+      "zeichnung": "die technische Zeichnung",
+      "draufsicht": "die Draufsicht",
+      "schnitt": "der Schnitt",
+      "durchmesser": "der Durchmesser",
+      "toleranzen": "die Toleranz",
+      "bemaßt": "bemaßen",
+      "bauteil": "das Bauteil",
+      "maßstab": "der Maßstab",
+      "schriftfeld": "das Schriftfeld",
+      "fase": "die Fase",
+      "istmaß": "das Istmaß",
+      "mindestmaß": "das Mindestmaß",
+      "höchstmaß": "das Höchstmaß",
+      "abweichung": "die Abweichung",
+      "cad-programm": "das CAD-Programm",
+      "maßhaltig": "maßhaltig",
+      "werkstoff": "der Werkstoff",
+      "rostfrei": "rostfrei"
+    }
+  },
+  {
+    "id": "de-engineering-zu-warm-gemessen",
+    "language": "de",
+    "dict": "german-engineering",
+    "from": "die Drehmaschine",
+    "to": "die Wärmeausdehnung",
+    "title": "Zu warm gemessen",
+    "titleZh": "趁热量的尺寸",
+    "words": {
+      "die Drehmaschine": "车床（复数 -n）",
+      "die Stückzahl": "件数，产量（复数 -en）",
+      "einspannen": "装夹，夹紧；（人）使忙得脱不开身（可分）",
+      "das Werkstück": "工件（正在加工的零件；复数 -e）",
+      "das Spannfutter": "卡盘（车床上夹工件的装置；复数同形）",
+      "schruppen": "粗加工（先快速切掉大部分材料）",
+      "schlichten": "精加工（最后切薄薄一层，让表面光滑）；调解（争端）",
+      "der Span": "切屑，铁屑（复数 -e，元音变音）",
+      "entgraten": "去毛刺（把加工后锋利的边清理掉）",
+      "die Qualitätssicherung": "质量保证；质保部，质检部（一般不用复数）",
+      "die Stichprobe": "抽样检查，抽样样本（复数 -n）",
+      "die Charge": "（同一批生产的）批次（复数 -n）",
+      "sperren": "封存，冻结（禁止使用或发货）；封锁，封闭",
+      "die Drehzahl": "转速（每分钟转多少圈；复数 -en）",
+      "der Vorschub": "进给，进给量（刀具往前走的快慢；复数 -e，元音变音）",
+      "die Fehlerursache": "出错原因，故障原因（复数 -n）",
+      "drehen": "车削（在车床上加工）；转动；拍摄（电影）",
+      "die Wärmeausdehnung": "热膨胀（一般不用复数）",
+      "der Kühlschmierstoff": "切削液，冷却润滑液（复数 -e）",
+      "die Nacharbeit": "返工，返修（复数 -en）",
+      "der Ausschuss": "废品，次品（一般不用复数）；委员会（复数 -e，元音变音）",
+      "das Prüfprotokoll": "检验记录，检测报告（复数 -e）",
+      "die Freigabe": "放行，批准（复数 -n）"
+    },
+    "text": [
+      [
+        {
+          "en": "Selin soll an der Drehmaschine eine kleine Stückzahl Wellen fertigen.",
+          "zh": "塞琳要在车床上加工一小批轴。"
+        },
+        {
+          "en": "Sie spannt das erste Werkstück ins Spannfutter ein und startet das Programm.",
+          "zh": "她把第一个工件夹进卡盘，启动程序。"
+        },
+        {
+          "en": "Die Maschine schruppt und schlichtet, und die Späne fliegen.",
+          "zh": "机床先粗车，再精车，铁屑飞溅。"
+        },
+        {
+          "en": "Danach entgratet Selin die Welle, misst sofort und ist zufrieden.",
+          "zh": "然后塞琳给轴去了毛刺，马上量尺寸，觉得很满意。"
+        }
+      ],
+      [
+        {
+          "en": "Am Nachmittag kommt Herr Adam aus der Qualitätssicherung.",
+          "zh": "下午，质保部的亚当先生来了。"
+        },
+        {
+          "en": "\"In der Stichprobe waren alle Wellen zu dünn, die Charge ist gesperrt.\"",
+          "zh": "“抽检的轴全都偏细，这一批已经封存了。”"
+        },
+        {
+          "en": "Selin prüft Drehzahl und Vorschub, findet aber keine Fehlerursache.",
+          "zh": "塞琳检查了转速和进给量，却找不到原因。"
+        }
+      ],
+      [
+        {
+          "en": "Da fasst Herr Adam eine frisch gedrehte Welle an.",
+          "zh": "这时，亚当先生摸了摸一根刚车好的轴。"
+        },
+        {
+          "en": "\"Die ist ja richtig warm!\", ruft er.",
+          "zh": "“这还是热的呢！”他叫道。"
+        },
+        {
+          "en": "\"Das ist die Wärmeausdehnung: Kalt ist die Welle zu klein.\"",
+          "zh": "“这就是热膨胀：凉了以后，轴就小了。”"
+        },
+        {
+          "en": "Außerdem ist kaum noch Kühlschmierstoff da, deshalb wird alles so heiß.",
+          "zh": "而且切削液也快没了，所以什么都这么烫。"
+        }
+      ],
+      [
+        {
+          "en": "Bei zu dünnen Wellen hilft keine Nacharbeit, sie sind Ausschuss.",
+          "zh": "轴车细了，返工也没用，只能报废。"
+        },
+        {
+          "en": "Selin füllt den Tank auf und misst ab jetzt nur noch kalte Teile.",
+          "zh": "塞琳把切削液加满，从此只量凉透的零件。"
+        },
+        {
+          "en": "Diesmal ist das Prüfprotokoll perfekt, und sie bekommt die Freigabe.",
+          "zh": "这次检验记录完美无缺，她拿到了放行。"
+        },
+        {
+          "en": "\"Bei meinem Kuchen warte ich doch auch\", sagt sie lachend.",
+          "zh": "“我烤蛋糕也知道等它凉嘛。”她笑着说。"
+        }
+      ]
+    ],
+    "forms": {
+      "drehmaschine": "die Drehmaschine",
+      "stückzahl": "die Stückzahl",
+      "spannt": "einspannen",
+      "werkstück": "das Werkstück",
+      "spannfutter": "das Spannfutter",
+      "schruppt": "schruppen",
+      "schlichtet": "schlichten",
+      "späne": "der Span",
+      "entgratet": "entgraten",
+      "qualitätssicherung": "die Qualitätssicherung",
+      "stichprobe": "die Stichprobe",
+      "charge": "die Charge",
+      "gesperrt": "sperren",
+      "drehzahl": "die Drehzahl",
+      "vorschub": "der Vorschub",
+      "fehlerursache": "die Fehlerursache",
+      "gedrehte": "drehen",
+      "wärmeausdehnung": "die Wärmeausdehnung",
+      "kühlschmierstoff": "der Kühlschmierstoff",
+      "nacharbeit": "die Nacharbeit",
+      "ausschuss": "der Ausschuss",
+      "prüfprotokoll": "das Prüfprotokoll",
+      "freigabe": "die Freigabe"
+    }
+  },
+  {
+    "id": "de-engineering-es-klappert",
+    "language": "de",
+    "dict": "german-engineering",
+    "from": "die Reibung",
+    "to": "der Auspuff",
+    "title": "Es klappert",
+    "titleZh": "车里有响声",
+    "words": {
+      "die Hebebühne": "（修车用的）举升机；升降平台（复数 -n）",
+      "der Unterboden": "（汽车）底板，车底（复数只有元音变音）",
+      "die Bremsscheibe": "制动盘，刹车盘（复数 -n）",
+      "der Bremsbelag": "制动摩擦片，刹车片（复数 -e，元音变音）",
+      "der Bremssattel": "制动卡钳（复数只有元音变音）",
+      "der Stoßdämpfer": "减振器，避震器（复数同形）",
+      "der Querlenker": "（悬架的）横向控制臂，下摆臂（复数同形）",
+      "das Radlager": "轮毂轴承（复数同形）",
+      "der Auspuff": "排气管，排气装置（复数 -e）",
+      "die Radmutter": "车轮螺母（复数 -n）",
+      "der Reifendruck": "胎压（一般不用复数）",
+      "das Profil": "（轮胎的）花纹；（金属、塑料的）型材；侧面轮廓（复数 -e）",
+      "die Motorhaube": "引擎盖，发动机舱盖（复数 -n）",
+      "der Ölstand": "机油液位（复数 -e，元音变音）",
+      "die Kühlflüssigkeit": "冷却液，防冻液（复数 -en）",
+      "anspringen": "（发动机）发动起来，打着火（可分；完成时用 sein）",
+      "der Leerlauf": "怠速；空挡；空转（一般不用复数）",
+      "der Sicherheitsgurt": "（汽车、飞机上的）安全带（复数 -e）",
+      "die Heckklappe": "尾门，后备箱盖（复数 -n）",
+      "das Rücklicht": "（车的）尾灯，后位灯（复数 -er）",
+      "der Blinker": "（汽车）转向灯（复数同形）",
+      "der Scheibenwischer": "雨刮器（复数同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "Frau Kern bringt ihr Auto in die Werkstatt, weil es beim Bremsen klappert.",
+          "zh": "克恩太太把车开到修理厂，因为一刹车就哐当响。"
+        },
+        {
+          "en": "Mechaniker Toni fährt es auf die Hebebühne und untersucht den Unterboden.",
+          "zh": "修车师傅托尼把车开上举升机，检查车底。"
+        },
+        {
+          "en": "Die Bremsscheiben sind fast neu, die Bremsbeläge dick genug, und kein Bremssattel ist locker.",
+          "zh": "刹车盘几乎是新的，刹车片够厚，卡钳也没有松的。"
+        },
+        {
+          "en": "Auch Stoßdämpfer, Querlenker und Radlager sind in Ordnung.",
+          "zh": "减振器、下摆臂和轮毂轴承也都没问题。"
+        }
+      ],
+      [
+        {
+          "en": "Der Auspuff hängt richtig, und jede Radmutter ist fest.",
+          "zh": "排气管挂得好好的，车轮螺母个个都拧得很紧。"
+        },
+        {
+          "en": "Toni kontrolliert sogar Reifendruck und Profil.",
+          "zh": "托尼连胎压和轮胎花纹都查了。"
+        },
+        {
+          "en": "Dann öffnet er die Motorhaube und prüft Ölstand und Kühlflüssigkeit.",
+          "zh": "接着他打开引擎盖，检查机油液位和冷却液。"
+        },
+        {
+          "en": "Der Motor springt sofort an und läuft im Leerlauf ruhig.",
+          "zh": "发动机一打就着，怠速时也很平稳。"
+        }
+      ],
+      [
+        {
+          "en": "\"Dann machen wir eine Probefahrt\", sagt Toni und legt den Sicherheitsgurt an.",
+          "zh": "“那就开出去试试吧。”托尼说着系上了安全带。"
+        },
+        {
+          "en": "An der ersten Ampel bremst er, und hinten klappert es.",
+          "zh": "到第一个红绿灯，他一刹车，后面就哐当响。"
+        },
+        {
+          "en": "Er parkt, öffnet die Heckklappe und sieht zwanzig leere Flaschen.",
+          "zh": "他停好车，打开后备箱盖，看到二十个空瓶子。"
+        },
+        {
+          "en": "\"Die wollte ich seit Weihnachten wegbringen\", sagt Frau Kern und wird rot wie ein Rücklicht.",
+          "zh": "“从圣诞节起我就想拿去退了。”克恩太太说，脸红得像尾灯。"
+        }
+      ],
+      [
+        {
+          "en": "Toni wechselt nur einen Blinker und die alten Scheibenwischer.",
+          "zh": "托尼只换了一个转向灯和旧雨刮器。"
+        },
+        {
+          "en": "Am nächsten Tag bringt Frau Kern ihm einen Kasten Limonade, diesmal volle Flaschen.",
+          "zh": "第二天，克恩太太给他送来一箱汽水，这回瓶子都是满的。"
+        }
+      ]
+    ],
+    "forms": {
+      "hebebühne": "die Hebebühne",
+      "unterboden": "der Unterboden",
+      "bremsscheiben": "die Bremsscheibe",
+      "bremsbeläge": "der Bremsbelag",
+      "bremssattel": "der Bremssattel",
+      "stoßdämpfer": "der Stoßdämpfer",
+      "querlenker": "der Querlenker",
+      "radlager": "das Radlager",
+      "auspuff": "der Auspuff",
+      "radmutter": "die Radmutter",
+      "reifendruck": "der Reifendruck",
+      "profil": "das Profil",
+      "motorhaube": "die Motorhaube",
+      "ölstand": "der Ölstand",
+      "kühlflüssigkeit": "die Kühlflüssigkeit",
+      "springt": "anspringen",
+      "leerlauf": "der Leerlauf",
+      "sicherheitsgurt": "der Sicherheitsgurt",
+      "heckklappe": "die Heckklappe",
+      "rücklicht": "das Rücklicht",
+      "blinker": "der Blinker",
+      "scheibenwischer": "der Scheibenwischer"
+    }
+  },
+  {
+    "id": "de-engineering-jeden-tag-um-zehn",
+    "language": "de",
+    "dict": "german-engineering",
+    "from": "der Widerstand",
+    "to": "der Grenzwert",
+    "title": "Jeden Tag um zehn",
+    "titleZh": "每天十点",
+    "words": {
+      "die Elektrofachkraft": "电气专业人员，有资质的电工（男女通用；复数 -e，元音变音）",
+      "der Schaltschrank": "电气控制柜，配电柜（复数 -e，元音变音）",
+      "der Fehlerstromschutzschalter": "漏电保护器（有人触电、设备漏电时断电；复数同形）",
+      "der Leitungsschutzschalter": "小型断路器，空气开关（线路过载、短路时跳闸；复数同形）",
+      "die Überlastung": "过载，超负荷（复数 -en）",
+      "der Kurzschluss": "短路（复数 -e，元音变音）",
+      "freischalten": "断开电源，使与电网隔离（电工作业第一步）；开通（账号等）（可分）",
+      "der Stromkreis": "电路，回路（复数 -e）",
+      "der Spannungsprüfer": "验电器，测电笔（复数同形）",
+      "spannungsfrei": "无电压的，不带电的",
+      "die Abzweigdose": "（电线分路用的）接线盒（复数 -n）",
+      "die Klemme": "接线端子；夹子（复数 -n）",
+      "die Isolierung": "绝缘层，绝缘；保温（层）（复数 -en）",
+      "das Kabel": "电线，电缆，数据线（复数同形）",
+      "der Schutzleiter": "保护导体，地线（黄绿双色；复数同形）",
+      "die Verdrahtung": "布线，接线（复数 -en）",
+      "der Schaltplan": "电路图，接线图（复数 -e，元音变音）",
+      "der Schalter": "开关；（银行、车站的）窗口，柜台（复数同形）",
+      "der Widerstand": "电阻，电阻器；阻力；反抗（复数 -e，元音变音）",
+      "der Grenzwert": "极限值，限值（复数 -e）",
+      "der Stromschlag": "触电，电击（复数 -e，元音变音）"
+    },
+    "text": [
+      [
+        {
+          "en": "Jeden Tag um zehn wird es im Pausenraum dunkel.",
+          "zh": "每天一到十点，休息室就一片漆黑。"
+        },
+        {
+          "en": "Marta ist Elektrofachkraft und öffnet den Schaltschrank.",
+          "zh": "玛尔塔是有资质的电工，她打开了配电柜。"
+        },
+        {
+          "en": "Der Fehlerstromschutzschalter hat ausgelöst, der Leitungsschutzschalter aber nicht.",
+          "zh": "漏电保护器跳了，空气开关却没跳。"
+        },
+        {
+          "en": "\"Also keine Überlastung und kein Kurzschluss\", denkt sie.",
+          "zh": "“那就不是过载，也不是短路。”她想。"
+        }
+      ],
+      [
+        {
+          "en": "Zuerst schaltet sie den Stromkreis frei und sichert ihn gegen Wiedereinschalten.",
+          "zh": "她先断开这条电路的电源，并做好防止别人重新合闸的措施。"
+        },
+        {
+          "en": "Mit dem Spannungsprüfer stellt sie fest, dass alles spannungsfrei ist.",
+          "zh": "她用验电器确认，全都不带电了。"
+        },
+        {
+          "en": "Dann prüft sie jede Abzweigdose, jede Klemme und die Isolierung der Kabel.",
+          "zh": "然后她检查了每个接线盒、每个接线端子和电线的绝缘层。"
+        },
+        {
+          "en": "Der Schutzleiter ist in Ordnung, und die Verdrahtung entspricht dem Schaltplan.",
+          "zh": "地线没问题，布线也和电路图一致。"
+        }
+      ],
+      [
+        {
+          "en": "Am nächsten Tag wartet Marta kurz vor zehn im Pausenraum.",
+          "zh": "第二天，快到十点时，玛尔塔在休息室里等着。"
+        },
+        {
+          "en": "Da kommt der Chef mit seiner uralten Kaffeemaschine unter dem Arm.",
+          "zh": "这时，老板夹着他那台老掉牙的咖啡机进来了。"
+        },
+        {
+          "en": "Er steckt den Stecker ein, drückt auf den Schalter, und das Licht geht aus.",
+          "zh": "他插上插头，一按开关，灯就灭了。"
+        }
+      ],
+      [
+        {
+          "en": "Marta misst das Gerät: Der Widerstand der Isolierung liegt unter dem Grenzwert.",
+          "zh": "玛尔塔测了这台机器：绝缘电阻低于限值。"
+        },
+        {
+          "en": "\"Ohne die Schutzeinrichtung hätten Sie einen Stromschlag bekommen können\", sagt sie.",
+          "zh": "“要是没有这个保护装置，您可能就触电了。”她说。"
+        },
+        {
+          "en": "Am nächsten Morgen steht eine neue, geprüfte Maschine da, und die erste Tasse bekommt Marta.",
+          "zh": "第二天早上，那儿摆上了一台检验合格的新机器，第一杯咖啡归玛尔塔。"
+        }
+      ]
+    ],
+    "forms": {
+      "elektrofachkraft": "die Elektrofachkraft",
+      "schaltschrank": "der Schaltschrank",
+      "fehlerstromschutzschalter": "der Fehlerstromschutzschalter",
+      "leitungsschutzschalter": "der Leitungsschutzschalter",
+      "überlastung": "die Überlastung",
+      "kurzschluss": "der Kurzschluss",
+      "schaltet": "freischalten",
+      "stromkreis": "der Stromkreis",
+      "frei": "freischalten",
+      "spannungsprüfer": "der Spannungsprüfer",
+      "spannungsfrei": "spannungsfrei",
+      "abzweigdose": "die Abzweigdose",
+      "klemme": "die Klemme",
+      "isolierung": "die Isolierung",
+      "kabel": "das Kabel",
+      "schutzleiter": "der Schutzleiter",
+      "verdrahtung": "die Verdrahtung",
+      "schaltplan": "der Schaltplan",
+      "schalter": "der Schalter",
+      "widerstand": "der Widerstand",
+      "grenzwert": "der Grenzwert",
+      "stromschlag": "der Stromschlag"
+    }
+  },
+  {
+    "id": "de-engineering-acht-beine",
+    "language": "de",
+    "dict": "german-engineering",
+    "from": "das Bedienfeld",
+    "to": "die Sofortmaßnahme",
+    "title": "Acht Beine",
+    "titleZh": "八条腿",
+    "words": {
+      "der Serienanlauf": "批量投产，量产启动（复数 -e，元音变音）",
+      "die Fertigungslinie": "生产线（复数 -n）",
+      "der Industrieroboter": "工业机器人（复数同形）",
+      "das Förderband": "传送带，输送带（复数 -er，元音变音）",
+      "der Drehtisch": "转台，回转工作台（复数 -e）",
+      "die Grundstellung": "初始位置，原位（复数 -en）",
+      "das Bedienfeld": "操作面板（复数 -er）",
+      "die Kontrollleuchte": "指示灯，警示灯（复数 -n）",
+      "der Lieferverzug": "逾期交货，交货延误（一般不用复数）",
+      "der Autohersteller": "汽车制造商，整车厂（复数同形）",
+      "die Instandhaltung": "设备维护（包括保养、检查和维修；也指维修部门；一般不用复数）",
+      "die Fehlersuche": "查找故障，排查（一般不用复数）",
+      "die Druckluft": "压缩空气（无复数）",
+      "der Schlauch": "软管；（自行车）内胎（复数 -e，元音变音）",
+      "das Ventil": "阀，阀门；（发动机的）气门；气门嘴（复数 -e）",
+      "undicht": "漏的，不严密的（漏水、漏气、漏风）",
+      "der Handbetrieb": "手动操作，手动模式（一般不用复数）",
+      "der Roboterarm": "机械臂（复数 -e）",
+      "der Greifer": "（机器人的）抓手，夹爪（复数同形）",
+      "quittieren": "确认（报警、故障信息）；签收",
+      "die Störung": "（机器的）故障；打扰（复数 -en）",
+      "der Automatikbetrieb": "自动运行，自动模式（一般不用复数）",
+      "die Bildverarbeitung": "图像处理，机器视觉（一般不用复数）",
+      "der Ausfall": "（设备）停机，失效；停运，取消（复数 -e，元音变音）",
+      "der Wartungsplan": "保养计划，维护计划（复数 -e，元音变音）",
+      "die Sofortmaßnahme": "应急措施，临时措施（复数 -n）"
+    },
+    "text": [
+      [
+        {
+          "en": "Eine Woche vor dem Serienanlauf steht die Fertigungslinie wieder still.",
+          "zh": "离批量投产只剩一周，生产线又停了。"
+        },
+        {
+          "en": "Der Industrieroboter soll Deckel vom Förderband auf den Drehtisch legen.",
+          "zh": "工业机器人本该把传送带上的盖子放到转台上。"
+        },
+        {
+          "en": "Doch er wartet in der Grundstellung, und am Bedienfeld blinkt eine Kontrollleuchte.",
+          "zh": "可它停在初始位置不动，操作面板上有个指示灯在闪。"
+        },
+        {
+          "en": "Der Chef fürchtet einen Lieferverzug, denn der Autohersteller braucht die Teile.",
+          "zh": "老板怕交货延误，因为汽车厂等着用这些零件。"
+        }
+      ],
+      [
+        {
+          "en": "Kim aus der Instandhaltung beginnt mit der Fehlersuche.",
+          "zh": "维修部的基姆开始排查故障。"
+        },
+        {
+          "en": "Die Druckluft stimmt, und kein Schlauch und kein Ventil ist undicht.",
+          "zh": "压缩空气正常，软管和阀门都不漏气。"
+        },
+        {
+          "en": "Im Handbetrieb bewegen sich Roboterarm und Greifer problemlos.",
+          "zh": "手动模式下，机械臂和抓手都活动自如。"
+        },
+        {
+          "en": "Kim quittiert die Störung und wählt den Automatikbetrieb, aber bald steht alles wieder.",
+          "zh": "基姆确认了故障信息，切到自动模式，可没多久又全停了。"
+        }
+      ],
+      [
+        {
+          "en": "Schließlich sieht Kim sich die Fotos der Bildverarbeitung an.",
+          "zh": "最后，基姆去看了机器视觉拍下的照片。"
+        },
+        {
+          "en": "Auf jedem Deckel erkennt das System acht schwarze Beine.",
+          "zh": "系统在每个盖子上都认出八条黑腿。"
+        },
+        {
+          "en": "Direkt vor der Kamera sitzt eine kleine Spinne.",
+          "zh": "镜头前面正趴着一只小蜘蛛。"
+        }
+      ],
+      [
+        {
+          "en": "Kim schaltet die Anlage aus, sichert sie und trägt die Spinne nach draußen.",
+          "zh": "基姆关掉设备，做好防止误启动的措施，把蜘蛛送到外面。"
+        },
+        {
+          "en": "Danach läuft die Linie ohne Ausfall, und im Wartungsplan steht jetzt: \"Kamera putzen\".",
+          "zh": "之后，生产线再也没停过，保养计划里现在写上了“擦镜头”。"
+        },
+        {
+          "en": "Unter \"Sofortmaßnahme\" liest der Chef im Bericht: \"Mitarbeiterin mit acht Beinen in den Garten versetzt.\"",
+          "zh": "老板在报告的“应急措施”一栏里读到：“八条腿的女员工已调往花园。”"
+        }
+      ]
+    ],
+    "forms": {
+      "serienanlauf": "der Serienanlauf",
+      "fertigungslinie": "die Fertigungslinie",
+      "industrieroboter": "der Industrieroboter",
+      "förderband": "das Förderband",
+      "drehtisch": "der Drehtisch",
+      "grundstellung": "die Grundstellung",
+      "bedienfeld": "das Bedienfeld",
+      "kontrollleuchte": "die Kontrollleuchte",
+      "lieferverzug": "der Lieferverzug",
+      "autohersteller": "der Autohersteller",
+      "instandhaltung": "die Instandhaltung",
+      "fehlersuche": "die Fehlersuche",
+      "druckluft": "die Druckluft",
+      "schlauch": "der Schlauch",
+      "ventil": "das Ventil",
+      "undicht": "undicht",
+      "handbetrieb": "der Handbetrieb",
+      "roboterarm": "der Roboterarm",
+      "greifer": "der Greifer",
+      "quittiert": "quittieren",
+      "störung": "die Störung",
+      "automatikbetrieb": "der Automatikbetrieb",
+      "bildverarbeitung": "die Bildverarbeitung",
+      "ausfall": "der Ausfall",
+      "wartungsplan": "der Wartungsplan",
+      "sofortmaßnahme": "die Sofortmaßnahme"
+    }
+  }
+]
