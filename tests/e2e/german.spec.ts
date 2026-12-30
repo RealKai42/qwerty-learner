@@ -397,11 +397,12 @@ test('a word that the service fails to send for once is asked for again', async 
 
 test('a word that comes just as its sound fails also says so', async ({ page }) => {
   await useVoices(page, 'zh-CN')
-  // The player reports a failed download a moment after the browser. On a busy computer, the word can change in between.
+  // The player reports a failed download a moment after the browser. On a busy computer, the word can change in between. Here, the
+  // reports wait until the word has changed.
   await page.addInitScript(() => {
     const reports: { src: string; report: () => void }[] = []
     const later = window.setTimeout.bind(window)
-    const player = Object.assign(window, { __reports: reports, __isBusy: false })
+    const player = Object.assign(window, { __reports: reports, __isBusy: true })
     window.setTimeout = ((report: () => void, delay?: number, ...rest: unknown[]) => {
       const target = window.event?.type === 'error' ? window.event.target : null
       if (!player.__isBusy || delay || !(target instanceof HTMLMediaElement)) return later(report, delay, ...rest)
@@ -409,23 +410,20 @@ test('a word that comes just as its sound fails also says so', async ({ page }) 
     }) as typeof window.setTimeout
   })
   type Player = { __reports: { src: string; report: () => void }[]; __isBusy: boolean }
-  const setBusy = (isBusy: boolean) =>
-    page.evaluate((isBusy) => {
-      const player = window as unknown as Player
-      player.__isBusy = isBusy
-      if (!isBusy) player.__reports.splice(0).forEach(({ report }) => report())
-    }, isBusy)
   let canSend = false
   await serveSounds(page, ['die Lampe'], () => canSend)
   await page.route('**/sounds/de/*', (route) => route.fulfill({ status: 404 }))
   await open(page, false, NOUNS)
-  await setBusy(true)
   await page.keyboard.type('der Tisc')
   const readFailed = () => page.evaluate(() => (window as unknown as Player).__reports.map(({ src }) => src).join())
   await expect.poll(readFailed).toContain('die Lampe')
   await page.keyboard.type('h')
   await word(page, 'die Lampe')
-  await setBusy(false)
+  await page.evaluate(() => {
+    const player = window as unknown as Player
+    player.__isBusy = false
+    player.__reports.splice(0).forEach(({ report }) => report())
+  })
   const sound = page
     .locator('main')
     .getByRole('button', { name: /发音/, description: /发音加载失败/ })
