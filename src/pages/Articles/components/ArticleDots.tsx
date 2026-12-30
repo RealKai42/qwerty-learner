@@ -11,7 +11,8 @@ type ArticleDotsProps = {
   indexes: number[]
   current: number
   results: Results
-  label: string
+  /** What these sentences are, unless it is the whole article. */
+  label?: string
   typer: SentenceTyper
 }
 
@@ -28,7 +29,7 @@ export default function ArticleDots({ article, indexes, current, results, label,
           return <SentenceDot key={index} state={state} typer={typer} />
         })}
       </span>
-      <span>{label}</span>
+      {label && <span>{label}</span>}
     </div>
   )
 }
