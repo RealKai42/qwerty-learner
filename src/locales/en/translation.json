@@ -994,6 +994,14 @@
     "place": "Your settings and place are not saved, and are lost when you close the page",
     "detail": "Check that the browser lets this site store data, and that the disk has free space."
   },
+  "fingerKeyboard": {
+    "whileTyping": "Show the next key while typing",
+    "title": "Key and finger hints",
+    "thumb": "Thumb",
+    "withShift": "{{finger}}, Shift with {{other}}",
+    "dictation": "No hints in dictation",
+    "listening": "No hints while listening"
+  },
   "practice": {
     "readTranslation": "Read translation aloud",
     "showWord": "Hold {{key}} to show the whole word",
