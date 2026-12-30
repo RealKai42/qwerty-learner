@@ -2709,6 +2709,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
   },
   'yonsei-korean-5': {
     '독거 노인': '독거노인',
+    '주5일 근무제': '주 5일 근무제',
   },
   'yonsei-korean-6': {
     '인사 이동': '인사이동',
