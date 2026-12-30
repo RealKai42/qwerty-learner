@@ -414,6 +414,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'senior-words-shuffled',
           'gaokaozhentihexin',
           'gaokao-yuedu-gaopin',
+          'zhongzhi-2020',
           'senior-phrases',
           'writing-topic-words',
           {

@@ -2837,6 +2837,17 @@ const childrenEnglish: DictionaryResource[] = [
     languageCategory: 'en',
   },
   {
+    id: 'zhongzhi-2020',
+    name: '中职英语课标词汇',
+    description: '中职英语课程标准（2020 年版）附录里的全部单词，含初中学过的；前面按字母排列，后面是国家、月份、数词和星期',
+    category: '青少年英语',
+    tags: ['通用'],
+    url: '/dicts/Zhongzhi_2020.json',
+    length: 2596,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
     id: 'gaokao-yuedu-gaopin',
     name: '高考阅读高频词',
     description: '高考阅读里的高频词，不含基础词',

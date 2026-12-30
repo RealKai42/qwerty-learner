@@ -80,6 +80,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['英语专业', '英专'], ids: ['level4', 'tem4-outline', 'level8', 'tem8-words'], text: /英语专业/ },
   { words: ['高考', 'gaokao'], ids: ['gaokao3500', 'gaokaozhentihexin', 'gaokao-yuedu-gaopin'] },
   { words: ['中考', 'zhongkao'], ids: ['zhongkaohexin'] },
+  { words: ['中职', '中专', '职高', '技校', '职业高中', '对口升学', '春季高考', '职教高考'], ids: ['zhongzhi-2020'] },
   { words: ['作文', '写作', '高考作文', '话题词汇', '主题词汇'], ids: ['writing-topic-words'] },
 
   // 留学和国际考试
