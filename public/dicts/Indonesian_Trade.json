@@ -1,0 +1,2552 @@
+[
+  {
+    "name": "pengadaan",
+    "trans": [
+      "名. 采购（部门和工作的正式叫法）"
+    ]
+  },
+  {
+    "name": "permintaan pembelian",
+    "trans": [
+      "名. 请购单，采购申请"
+    ]
+  },
+  {
+    "name": "permintaan penawaran",
+    "trans": [
+      "名. 询盘，询价单"
+    ]
+  },
+  {
+    "name": "quotation",
+    "trans": [
+      "名. 报价单（正式写 surat penawaran harga）"
+    ]
+  },
+  {
+    "name": "MOQ",
+    "trans": [
+      "名. 起订量（英语缩写）"
+    ]
+  },
+  {
+    "name": "pesanan percobaan",
+    "trans": [
+      "名. 试单"
+    ]
+  },
+  {
+    "name": "pesanan berulang",
+    "trans": [
+      "名. 返单"
+    ]
+  },
+  {
+    "name": "lead time",
+    "trans": [
+      "名. 从下单到交货的周期"
+    ]
+  },
+  {
+    "name": "jadwal produksi",
+    "trans": [
+      "名. 生产排期"
+    ]
+  },
+  {
+    "name": "pabrikan",
+    "trans": [
+      "名. 生产厂家，制造商"
+    ]
+  },
+  {
+    "name": "tangan pertama",
+    "trans": [
+      "名. 一手货源"
+    ]
+  },
+  {
+    "name": "perantara",
+    "trans": [
+      "名. 中间商"
+    ]
+  },
+  {
+    "name": "makelar",
+    "trans": [
+      "名. 掮客，牵线拿佣金的人"
+    ]
+  },
+  {
+    "name": "trading company",
+    "trans": [
+      "名. 贸易公司（合同、名片上常用英语）"
+    ]
+  },
+  {
+    "name": "dropshipper",
+    "trans": [
+      "名. 一件代发的卖家"
+    ]
+  },
+  {
+    "name": "sentra industri",
+    "trans": [
+      "名. 产业集中地"
+    ]
+  },
+  {
+    "name": "OEM",
+    "trans": [
+      "名. 代工，贴牌生产（英语缩写）"
+    ]
+  },
+  {
+    "name": "maklun",
+    "trans": [
+      "名. 来料代工（印尼服装、化妆品业的叫法）"
+    ]
+  },
+  {
+    "name": "audit pemasok",
+    "trans": [
+      "名. 供应商审核，验厂"
+    ]
+  },
+  {
+    "name": "rantai pasok",
+    "trans": [
+      "名. 供应链"
+    ]
+  },
+  {
+    "name": "kelangkaan",
+    "trans": [
+      "名. 紧缺，短缺"
+    ]
+  },
+  {
+    "name": "harga borongan",
+    "trans": [
+      "名. 整批一口价"
+    ]
+  },
+  {
+    "name": "mengunci harga",
+    "trans": [
+      "动. 锁定价格"
+    ]
+  },
+  {
+    "name": "spek",
+    "trans": [
+      "名. 规格（口语，正式写 spesifikasi）"
+    ]
+  },
+  {
+    "name": "gambar teknik",
+    "trans": [
+      "名. 工程图纸"
+    ]
+  },
+  {
+    "name": "sampel acuan",
+    "trans": [
+      "名. 封样，作标准的样品"
+    ]
+  },
+  {
+    "name": "sampel pra-produksi",
+    "trans": [
+      "名. 产前样"
+    ]
+  },
+  {
+    "name": "biaya sampel",
+    "trans": [
+      "名. 样品费"
+    ]
+  },
+  {
+    "name": "biaya cetakan",
+    "trans": [
+      "名. 模具费，开模费"
+    ]
+  },
+  {
+    "name": "gramasi",
+    "trans": [
+      "名. 克重（布料、纸张每平方米多少克）"
+    ]
+  },
+  {
+    "name": "kode warna",
+    "trans": [
+      "名. 色号"
+    ]
+  },
+  {
+    "name": "label gantung",
+    "trans": [
+      "名. 吊牌"
+    ]
+  },
+  {
+    "name": "label perawatan",
+    "trans": [
+      "名. 洗唛，洗涤标签"
+    ]
+  },
+  {
+    "name": "dus luar",
+    "trans": [
+      "名. 外箱"
+    ]
+  },
+  {
+    "name": "kemasan dalam",
+    "trans": [
+      "名. 内包装"
+    ]
+  },
+  {
+    "name": "shipping mark",
+    "trans": [
+      "名. 唛头，外箱上的运输标记"
+    ]
+  },
+  {
+    "name": "isi per dus",
+    "trans": [
+      "名. 每箱装数"
+    ]
+  },
+  {
+    "name": "ukuran dus",
+    "trans": [
+      "名. 箱规，纸箱尺寸"
+    ]
+  },
+  {
+    "name": "bubble wrap",
+    "trans": [
+      "名. 气泡膜"
+    ]
+  },
+  {
+    "name": "gabus",
+    "trans": [
+      "名. 泡沫，保丽龙；软木"
+    ]
+  },
+  {
+    "name": "silika gel",
+    "trans": [
+      "名. 干燥剂"
+    ]
+  },
+  {
+    "name": "inspeksi akhir",
+    "trans": [
+      "名. 尾期检验，出货前验货"
+    ]
+  },
+  {
+    "name": "batas toleransi",
+    "trans": [
+      "名. 允许误差，公差范围"
+    ]
+  },
+  {
+    "name": "tingkat cacat",
+    "trans": [
+      "名. 不良率"
+    ]
+  },
+  {
+    "name": "cacat minor",
+    "trans": [
+      "名. 轻微瑕疵"
+    ]
+  },
+  {
+    "name": "cacat mayor",
+    "trans": [
+      "名. 主要缺陷（验货用语）"
+    ]
+  },
+  {
+    "name": "pengerjaan ulang",
+    "trans": [
+      "名. 返工"
+    ]
+  },
+  {
+    "name": "laporan inspeksi",
+    "trans": [
+      "名. 验货报告"
+    ]
+  },
+  {
+    "name": "barang tidak sesuai",
+    "trans": [
+      "短语. 货不对板"
+    ]
+  },
+  {
+    "name": "salah kirim",
+    "trans": [
+      "动. 发错货"
+    ]
+  },
+  {
+    "name": "kurang kirim",
+    "trans": [
+      "动. 少发，短装"
+    ]
+  },
+  {
+    "name": "telat kirim",
+    "trans": [
+      "动. 迟交，晚发货（口语）"
+    ]
+  },
+  {
+    "name": "pengiriman bertahap",
+    "trans": [
+      "名. 分批交货"
+    ]
+  },
+  {
+    "name": "menahan pengiriman",
+    "trans": [
+      "动. 压货不发，暂停发货"
+    ]
+  },
+  {
+    "name": "mengajukan klaim",
+    "trans": [
+      "动. 提出索赔"
+    ]
+  },
+  {
+    "name": "batas waktu klaim",
+    "trans": [
+      "名. 索赔期限"
+    ]
+  },
+  {
+    "name": "ganti barang",
+    "trans": [
+      "动. 换货，补换新货"
+    ]
+  },
+  {
+    "name": "potong tagihan",
+    "trans": [
+      "动. 从货款里扣"
+    ]
+  },
+  {
+    "name": "nota kredit",
+    "trans": [
+      "名. 贷项通知单，抵扣凭单"
+    ]
+  },
+  {
+    "name": "bahan pengganti",
+    "trans": [
+      "名. 替代料"
+    ]
+  },
+  {
+    "name": "material alternatif",
+    "trans": [
+      "名. 备选材料（技术文件里的说法）"
+    ]
+  },
+  {
+    "name": "substitusi impor",
+    "trans": [
+      "名. 进口替代，用国产货代替进口货"
+    ]
+  },
+  {
+    "name": "produk lokal",
+    "trans": [
+      "名. 本地产品，国货"
+    ]
+  },
+  {
+    "name": "seri lama",
+    "trans": [
+      "名. 旧款，老型号"
+    ]
+  },
+  {
+    "name": "stok mati",
+    "trans": [
+      "名. 呆滞库存，死货"
+    ]
+  },
+  {
+    "name": "syarat pembayaran",
+    "trans": [
+      "名. 付款条件"
+    ]
+  },
+  {
+    "name": "pelunasan sebelum kirim",
+    "trans": [
+      "名. 发货前付清"
+    ]
+  },
+  {
+    "name": "telegraphic transfer",
+    "trans": [
+      "名. 电汇（常简称 TT）"
+    ]
+  },
+  {
+    "name": "konsinyasi",
+    "trans": [
+      "名. 寄售，卖完再结款"
+    ]
+  },
+  {
+    "name": "sales contract",
+    "trans": [
+      "名. 销售合同（外贸单证用英语）"
+    ]
+  },
+  {
+    "name": "proforma invoice",
+    "trans": [
+      "名. 形式发票，预开的发票"
+    ]
+  },
+  {
+    "name": "incoterms",
+    "trans": [
+      "名. 国际贸易术语（规定运费和风险归谁）"
+    ]
+  },
+  {
+    "name": "FOB",
+    "trans": [
+      "名. 离岸价，装船港船上交货（英语缩写）"
+    ]
+  },
+  {
+    "name": "CIF",
+    "trans": [
+      "名. 到岸价，含保险和运费（英语缩写）"
+    ]
+  },
+  {
+    "name": "EXW",
+    "trans": [
+      "名. 工厂交货价，买方自己提货（英语缩写）"
+    ]
+  },
+  {
+    "name": "DDP",
+    "trans": [
+      "名. 完税后交货，卖方包到门（英语缩写）"
+    ]
+  },
+  {
+    "name": "ekspor",
+    "trans": [
+      "名. 出口"
+    ]
+  },
+  {
+    "name": "impor",
+    "trans": [
+      "名. 进口"
+    ]
+  },
+  {
+    "name": "mengekspor",
+    "trans": [
+      "动. 出口（货物到国外）"
+    ]
+  },
+  {
+    "name": "mengimpor",
+    "trans": [
+      "动. 从国外进口"
+    ]
+  },
+  {
+    "name": "eksportir",
+    "trans": [
+      "名. 出口商"
+    ]
+  },
+  {
+    "name": "importir",
+    "trans": [
+      "名. 进口商"
+    ]
+  },
+  {
+    "name": "importir umum",
+    "trans": [
+      "名. 平行进口商（不经品牌授权；也指综合类进口商）"
+    ]
+  },
+  {
+    "name": "negara tujuan",
+    "trans": [
+      "名. 目的国"
+    ]
+  },
+  {
+    "name": "neraca perdagangan",
+    "trans": [
+      "名. 贸易差额"
+    ]
+  },
+  {
+    "name": "surplus",
+    "trans": [
+      "名. 顺差；盈余"
+    ]
+  },
+  {
+    "name": "defisit",
+    "trans": [
+      "名. 逆差；赤字"
+    ]
+  },
+  {
+    "name": "perdagangan bebas",
+    "trans": [
+      "名. 自由贸易"
+    ]
+  },
+  {
+    "name": "Kemendag",
+    "trans": [
+      "名. 印尼贸易部（Kementerian Perdagangan 的缩写）"
+    ]
+  },
+  {
+    "name": "Kemenperin",
+    "trans": [
+      "名. 印尼工业部（Kementerian Perindustrian 的缩写）"
+    ]
+  },
+  {
+    "name": "dokumen impor",
+    "trans": [
+      "名. 进口单证"
+    ]
+  },
+  {
+    "name": "bill of lading",
+    "trans": [
+      "名. 海运提单（常简称 BL）"
+    ]
+  },
+  {
+    "name": "konosemen",
+    "trans": [
+      "名. 海运提单（法规里的正式说法）"
+    ]
+  },
+  {
+    "name": "draf BL",
+    "trans": [
+      "名. 提单草稿，提单确认件"
+    ]
+  },
+  {
+    "name": "telex release",
+    "trans": [
+      "名. 电放（不用正本提单提货）"
+    ]
+  },
+  {
+    "name": "air waybill",
+    "trans": [
+      "名. 空运单（常简称 AWB）"
+    ]
+  },
+  {
+    "name": "packing list",
+    "trans": [
+      "名. 装箱单"
+    ]
+  },
+  {
+    "name": "commercial invoice",
+    "trans": [
+      "名. 商业发票"
+    ]
+  },
+  {
+    "name": "polis asuransi",
+    "trans": [
+      "名. 保险单"
+    ]
+  },
+  {
+    "name": "certificate of analysis",
+    "trans": [
+      "名. 成分检验报告（常简称 COA）"
+    ]
+  },
+  {
+    "name": "MSDS",
+    "trans": [
+      "名. 化学品安全说明书（英语缩写）"
+    ]
+  },
+  {
+    "name": "surat keterangan asal",
+    "trans": [
+      "名. 原产地证"
+    ]
+  },
+  {
+    "name": "SKA",
+    "trans": [
+      "名. 原产地证（Surat Keterangan Asal 的缩写）"
+    ]
+  },
+  {
+    "name": "Form E",
+    "trans": [
+      "名. 中国东盟自贸区的原产地证格式"
+    ]
+  },
+  {
+    "name": "ACFTA",
+    "trans": [
+      "名. 中国—东盟自由贸易区（英语缩写）"
+    ]
+  },
+  {
+    "name": "tarif preferensi",
+    "trans": [
+      "名. 协定优惠税率"
+    ]
+  },
+  {
+    "name": "kriteria asal",
+    "trans": [
+      "名. 原产地标准"
+    ]
+  },
+  {
+    "name": "instansi penerbit",
+    "trans": [
+      "名. 签发机构"
+    ]
+  },
+  {
+    "name": "kode HS",
+    "trans": [
+      "名. 海关商品编码"
+    ]
+  },
+  {
+    "name": "pos tarif",
+    "trans": [
+      "名. 税则号列（海关文件里的正式说法）"
+    ]
+  },
+  {
+    "name": "BTKI",
+    "trans": [
+      "名. 印尼海关税则（Buku Tarif Kepabeanan Indonesia 的缩写）"
+    ]
+  },
+  {
+    "name": "klasifikasi barang",
+    "trans": [
+      "名. 商品归类"
+    ]
+  },
+  {
+    "name": "uraian barang",
+    "trans": [
+      "名. 货物描述，品名"
+    ]
+  },
+  {
+    "name": "nama dagang",
+    "trans": [
+      "名. 商品名（市场上卖的名字）"
+    ]
+  },
+  {
+    "name": "izin impor",
+    "trans": [
+      "名. 进口许可"
+    ]
+  },
+  {
+    "name": "persetujuan impor",
+    "trans": [
+      "名. 进口批件（贸易部按品种批，简称 PI）"
+    ]
+  },
+  {
+    "name": "importir terdaftar",
+    "trans": [
+      "名. 登记进口商（部分商品要有的资格）"
+    ]
+  },
+  {
+    "name": "Angka Pengenal Importir",
+    "trans": [
+      "名. 进口商识别号"
+    ]
+  },
+  {
+    "name": "API-U",
+    "trans": [
+      "名. 一般进口商识别号（进口来转卖的）"
+    ]
+  },
+  {
+    "name": "API-P",
+    "trans": [
+      "名. 生产型进口商识别号（进口来自己生产用的）"
+    ]
+  },
+  {
+    "name": "undername",
+    "trans": [
+      "名. 借用别家进口资质代进口"
+    ]
+  },
+  {
+    "name": "kuota impor",
+    "trans": [
+      "名. 进口配额"
+    ]
+  },
+  {
+    "name": "neraca komoditas",
+    "trans": [
+      "名. 商品平衡表（政府定配额用的供需数据）"
+    ]
+  },
+  {
+    "name": "lartas",
+    "trans": [
+      "名. 限制和禁止进出口的货（larangan dan pembatasan 的缩略）"
+    ]
+  },
+  {
+    "name": "laporan surveyor",
+    "trans": [
+      "名. 检验公司出的装船前核查报告（简称 LS）"
+    ]
+  },
+  {
+    "name": "pertimbangan teknis",
+    "trans": [
+      "名. 主管部门的技术意见书（批件的前提，简称 pertek）"
+    ]
+  },
+  {
+    "name": "rekomendasi impor",
+    "trans": [
+      "名. 主管部门的进口推荐函"
+    ]
+  },
+  {
+    "name": "INSW",
+    "trans": [
+      "名. 印尼贸易单一窗口（英语缩写，查税率和许可的网站）"
+    ]
+  },
+  {
+    "name": "SNI wajib",
+    "trans": [
+      "名. 强制性国家标准"
+    ]
+  },
+  {
+    "name": "SPPT SNI",
+    "trans": [
+      "名. 准许产品使用国标标志的批文"
+    ]
+  },
+  {
+    "name": "LSPro",
+    "trans": [
+      "名. 产品认证机构（Lembaga Sertifikasi Produk 的缩略）"
+    ]
+  },
+  {
+    "name": "sertifikasi",
+    "trans": [
+      "名. 认证"
+    ]
+  },
+  {
+    "name": "uji laboratorium",
+    "trans": [
+      "名. 实验室检测，送检"
+    ]
+  },
+  {
+    "name": "label halal",
+    "trans": [
+      "名. 清真标志"
+    ]
+  },
+  {
+    "name": "registrasi sertifikat halal luar negeri",
+    "trans": [
+      "名. 外国清真证书备案"
+    ]
+  },
+  {
+    "name": "keterangan tidak halal",
+    "trans": [
+      "名. 非清真说明（含禁忌成分的产品要标）"
+    ]
+  },
+  {
+    "name": "LPH",
+    "trans": [
+      "名. 清真检验机构（Lembaga Pemeriksa Halal 的缩写）"
+    ]
+  },
+  {
+    "name": "daftar bahan",
+    "trans": [
+      "名. 配料表，原料清单"
+    ]
+  },
+  {
+    "name": "notifikasi kosmetik",
+    "trans": [
+      "名. 化妆品备案（在药监局办）"
+    ]
+  },
+  {
+    "name": "nomor izin edar",
+    "trans": [
+      "名. 上市许可号（印在食品药品包装上）"
+    ]
+  },
+  {
+    "name": "SKI",
+    "trans": [
+      "名. 进口说明函（药监局出具，Surat Keterangan Impor 的缩写）"
+    ]
+  },
+  {
+    "name": "label bahasa Indonesia",
+    "trans": [
+      "名. 印尼文标签"
+    ]
+  },
+  {
+    "name": "karantina",
+    "trans": [
+      "名. 检疫；隔离"
+    ]
+  },
+  {
+    "name": "Barantin",
+    "trans": [
+      "名. 印尼检疫总局（Badan Karantina Indonesia 的缩略）"
+    ]
+  },
+  {
+    "name": "sertifikat fitosanitari",
+    "trans": [
+      "名. 植物检疫证书"
+    ]
+  },
+  {
+    "name": "fumigasi",
+    "trans": [
+      "名. 熏蒸杀虫"
+    ]
+  },
+  {
+    "name": "sertifikat fumigasi",
+    "trans": [
+      "名. 熏蒸证明"
+    ]
+  },
+  {
+    "name": "kemasan kayu",
+    "trans": [
+      "名. 木质包装"
+    ]
+  },
+  {
+    "name": "barang berbahaya",
+    "trans": [
+      "名. 危险品"
+    ]
+  },
+  {
+    "name": "barang tiruan",
+    "trans": [
+      "名. 仿冒品"
+    ]
+  },
+  {
+    "name": "distributor resmi",
+    "trans": [
+      "名. 授权经销商"
+    ]
+  },
+  {
+    "name": "Bea Cukai",
+    "trans": [
+      "名. 印尼海关（管关税和消费税的机关）"
+    ]
+  },
+  {
+    "name": "DJBC",
+    "trans": [
+      "名. 海关与消费税总局（Direktorat Jenderal Bea dan Cukai 的缩写）"
+    ]
+  },
+  {
+    "name": "kepabeanan",
+    "trans": [
+      "名. 海关事务，报关事务"
+    ]
+  },
+  {
+    "name": "kantor pabean",
+    "trans": [
+      "名. 口岸海关，办理报关的海关机构"
+    ]
+  },
+  {
+    "name": "kawasan pabean",
+    "trans": [
+      "名. 海关监管区"
+    ]
+  },
+  {
+    "name": "pemberitahuan pabean",
+    "trans": [
+      "名. 报关单（各种申报的总称）"
+    ]
+  },
+  {
+    "name": "PIB",
+    "trans": [
+      "名. 进口报关单（Pemberitahuan Impor Barang 的缩写）"
+    ]
+  },
+  {
+    "name": "PEB",
+    "trans": [
+      "名. 出口报关单（Pemberitahuan Ekspor Barang 的缩写）"
+    ]
+  },
+  {
+    "name": "NPE",
+    "trans": [
+      "名. 出口放行单（Nota Pelayanan Ekspor 的缩写）"
+    ]
+  },
+  {
+    "name": "PPJK",
+    "trans": [
+      "名. 报关行（Pengusaha Pengurusan Jasa Kepabeanan 的缩写）"
+    ]
+  },
+  {
+    "name": "customs clearance",
+    "trans": [
+      "名. 清关"
+    ]
+  },
+  {
+    "name": "nilai pabean",
+    "trans": [
+      "名. 完税价格，海关估价"
+    ]
+  },
+  {
+    "name": "bea keluar",
+    "trans": [
+      "名. 出口关税"
+    ]
+  },
+  {
+    "name": "cukai",
+    "trans": [
+      "名. 消费税（烟、酒等）"
+    ]
+  },
+  {
+    "name": "pita cukai",
+    "trans": [
+      "名. 消费税票，贴在烟酒上的税标"
+    ]
+  },
+  {
+    "name": "PDRI",
+    "trans": [
+      "名. 进口环节税（Pajak Dalam Rangka Impor 的缩写，含增值税等）"
+    ]
+  },
+  {
+    "name": "bea masuk antidumping",
+    "trans": [
+      "名. 反倾销税"
+    ]
+  },
+  {
+    "name": "bea masuk tindakan pengamanan",
+    "trans": [
+      "名. 保障措施关税（英语叫 safeguard）"
+    ]
+  },
+  {
+    "name": "BMAD",
+    "trans": [
+      "名. 反倾销税（公文和税单上的缩写）"
+    ]
+  },
+  {
+    "name": "kurs pajak",
+    "trans": [
+      "名. 计税汇率（财政部每周公布）"
+    ]
+  },
+  {
+    "name": "penjaluran",
+    "trans": [
+      "名. 分通道，系统决定走绿道还是红道"
+    ]
+  },
+  {
+    "name": "jalur hijau",
+    "trans": [
+      "名. 绿色通道（一般不用开箱查验）"
+    ]
+  },
+  {
+    "name": "jalur merah",
+    "trans": [
+      "名. 红色通道（要审单并开箱查验）"
+    ]
+  },
+  {
+    "name": "SPJM",
+    "trans": [
+      "名. 红色通道通知书（缩写）"
+    ]
+  },
+  {
+    "name": "SPPB",
+    "trans": [
+      "名. 放行单（Surat Persetujuan Pengeluaran Barang 的缩写）"
+    ]
+  },
+  {
+    "name": "MITA Kepabeanan",
+    "trans": [
+      "名. 海关优质进口商（Mitra Utama 的缩略）"
+    ]
+  },
+  {
+    "name": "AEO",
+    "trans": [
+      "名. 经认证的经营者（英语缩写，查验少的高信用企业）"
+    ]
+  },
+  {
+    "name": "pemeriksaan fisik",
+    "trans": [
+      "名. 开箱查验"
+    ]
+  },
+  {
+    "name": "penelitian dokumen",
+    "trans": [
+      "名. 审单，海关审核单证"
+    ]
+  },
+  {
+    "name": "behandle",
+    "trans": [
+      "名. 掏箱查验（港口行话）"
+    ]
+  },
+  {
+    "name": "menarik kontainer",
+    "trans": [
+      "动. 把集装箱拖到查验区或仓库"
+    ]
+  },
+  {
+    "name": "pemindai kontainer",
+    "trans": [
+      "名. 集装箱扫描机"
+    ]
+  },
+  {
+    "name": "petugas pemeriksa",
+    "trans": [
+      "名. 查验关员"
+    ]
+  },
+  {
+    "name": "menyaksikan pemeriksaan",
+    "trans": [
+      "动. 到场看查验"
+    ]
+  },
+  {
+    "name": "segel bea cukai",
+    "trans": [
+      "名. 海关封条"
+    ]
+  },
+  {
+    "name": "lolos pemeriksaan",
+    "trans": [
+      "动. 通过查验"
+    ]
+  },
+  {
+    "name": "pengeluaran barang",
+    "trans": [
+      "名. 提货出关，放行出区"
+    ]
+  },
+  {
+    "name": "tertahan",
+    "trans": [
+      "动. 被卡住，被扣着"
+    ]
+  },
+  {
+    "name": "penahanan barang",
+    "trans": [
+      "名. 扣货"
+    ]
+  },
+  {
+    "name": "menyita",
+    "trans": [
+      "动. 没收，扣押"
+    ]
+  },
+  {
+    "name": "barang sitaan",
+    "trans": [
+      "名. 没收的物品"
+    ]
+  },
+  {
+    "name": "memusnahkan",
+    "trans": [
+      "动. 销毁"
+    ]
+  },
+  {
+    "name": "barang tidak dikuasai",
+    "trans": [
+      "名. 逾期无人提的货（海关法规说法）"
+    ]
+  },
+  {
+    "name": "SPTNP",
+    "trans": [
+      "名. 海关补税决定书（改税率或估价后发的，缩写）"
+    ]
+  },
+  {
+    "name": "kekurangan pembayaran",
+    "trans": [
+      "名. 少缴的税款，差额"
+    ]
+  },
+  {
+    "name": "mengajukan keberatan",
+    "trans": [
+      "动. 提出异议，申请复议"
+    ]
+  },
+  {
+    "name": "audit kepabeanan",
+    "trans": [
+      "名. 海关稽查，事后查账"
+    ]
+  },
+  {
+    "name": "under invoicing",
+    "trans": [
+      "名. 低报货值，发票开低价"
+    ]
+  },
+  {
+    "name": "salah memberitahukan",
+    "trans": [
+      "动. 申报不实，报错"
+    ]
+  },
+  {
+    "name": "penyelundupan",
+    "trans": [
+      "名. 走私（行为）"
+    ]
+  },
+  {
+    "name": "menyelundupkan",
+    "trans": [
+      "动. 走私，偷运"
+    ]
+  },
+  {
+    "name": "penyelundup",
+    "trans": [
+      "名. 走私犯"
+    ]
+  },
+  {
+    "name": "barang selundupan",
+    "trans": [
+      "名. 走私货"
+    ]
+  },
+  {
+    "name": "barang ilegal",
+    "trans": [
+      "名. 非法货物"
+    ]
+  },
+  {
+    "name": "pelabuhan tikus",
+    "trans": [
+      "名. 偷运用的小码头，非法野码头"
+    ]
+  },
+  {
+    "name": "impor borongan",
+    "trans": [
+      "名. 包税进口（灰色清关，违规）"
+    ]
+  },
+  {
+    "name": "pakaian bekas impor",
+    "trans": [
+      "名. 进口旧衣（禁止进口，市场上叫 thrifting）"
+    ]
+  },
+  {
+    "name": "fasilitas kepabeanan",
+    "trans": [
+      "名. 海关优惠待遇（免税、缓税等）"
+    ]
+  },
+  {
+    "name": "penangguhan bea masuk",
+    "trans": [
+      "名. 关税缓缴"
+    ]
+  },
+  {
+    "name": "tempat penimbunan berikat",
+    "trans": [
+      "名. 保税场所（各种保税区、仓的总称）"
+    ]
+  },
+  {
+    "name": "kawasan berikat",
+    "trans": [
+      "名. 保税加工区（进口料做成品，主要出口）"
+    ]
+  },
+  {
+    "name": "gudang berikat",
+    "trans": [
+      "名. 保税仓库"
+    ]
+  },
+  {
+    "name": "pusat logistik berikat",
+    "trans": [
+      "名. 保税物流中心（简称 PLB）"
+    ]
+  },
+  {
+    "name": "kawasan bebas",
+    "trans": [
+      "名. 自由区（如巴淡，免关税）"
+    ]
+  },
+  {
+    "name": "KITE",
+    "trans": [
+      "名. 出口用进口料件的税收优惠（Kemudahan Impor Tujuan Ekspor 的缩写）"
+    ]
+  },
+  {
+    "name": "impor sementara",
+    "trans": [
+      "名. 暂时进口（展品、设备用完运回）"
+    ]
+  },
+  {
+    "name": "reekspor",
+    "trans": [
+      "名. 退运出境，复出口"
+    ]
+  },
+  {
+    "name": "rush handling",
+    "trans": [
+      "名. 紧急放行（活物、易腐品先提货）"
+    ]
+  },
+  {
+    "name": "barang kiriman",
+    "trans": [
+      "名. 进口小包，国际快件（海关说法）"
+    ]
+  },
+  {
+    "name": "PJT",
+    "trans": [
+      "名. 做国际小包清关的快递公司（Perusahaan Jasa Titipan 的缩写）"
+    ]
+  },
+  {
+    "name": "barang pindahan",
+    "trans": [
+      "名. 搬家物品（回国或调任时带的）"
+    ]
+  },
+  {
+    "name": "bebas bea",
+    "trans": [
+      "形. 免关税的"
+    ]
+  },
+  {
+    "name": "CEISA",
+    "trans": [
+      "名. 印尼海关的电子申报系统"
+    ]
+  },
+  {
+    "name": "freight forwarder",
+    "trans": [
+      "名. 货代（口语常只说 forwarder）"
+    ]
+  },
+  {
+    "name": "perusahaan pelayaran",
+    "trans": [
+      "名. 船公司"
+    ]
+  },
+  {
+    "name": "agen pelayaran",
+    "trans": [
+      "名. 船代，船公司的当地代理"
+    ]
+  },
+  {
+    "name": "maskapai",
+    "trans": [
+      "名. 航空公司"
+    ]
+  },
+  {
+    "name": "angkutan laut",
+    "trans": [
+      "名. 海运"
+    ]
+  },
+  {
+    "name": "angkutan udara",
+    "trans": [
+      "名. 空运"
+    ]
+  },
+  {
+    "name": "kargo udara",
+    "trans": [
+      "名. 空运货物"
+    ]
+  },
+  {
+    "name": "FCL",
+    "trans": [
+      "名. 整柜（英语缩写）"
+    ]
+  },
+  {
+    "name": "LCL",
+    "trans": [
+      "名. 拼箱，散货（英语缩写）"
+    ]
+  },
+  {
+    "name": "konsolidasi",
+    "trans": [
+      "名. 拼箱集货，集运"
+    ]
+  },
+  {
+    "name": "kontainer 20 feet",
+    "trans": [
+      "名. 20尺柜，小柜"
+    ]
+  },
+  {
+    "name": "kontainer 40 feet",
+    "trans": [
+      "名. 40尺柜，大柜"
+    ]
+  },
+  {
+    "name": "high cube",
+    "trans": [
+      "名. 高柜，加高的集装箱"
+    ]
+  },
+  {
+    "name": "reefer",
+    "trans": [
+      "名. 冷藏集装箱"
+    ]
+  },
+  {
+    "name": "flat rack",
+    "trans": [
+      "名. 框架箱，装超大件的平板柜"
+    ]
+  },
+  {
+    "name": "kontainer kosong",
+    "trans": [
+      "名. 空柜"
+    ]
+  },
+  {
+    "name": "nomor kontainer",
+    "trans": [
+      "名. 柜号"
+    ]
+  },
+  {
+    "name": "nomor segel",
+    "trans": [
+      "名. 封条号"
+    ]
+  },
+  {
+    "name": "peti kemas",
+    "trans": [
+      "名. 集装箱（正式说法）"
+    ]
+  },
+  {
+    "name": "booking",
+    "trans": [
+      "名. 订舱（船期舱位）；预订"
+    ]
+  },
+  {
+    "name": "space",
+    "trans": [
+      "名. 舱位（货代的说法）"
+    ]
+  },
+  {
+    "name": "shipping instruction",
+    "trans": [
+      "名. 补料单，提单补料（常简称 SI）"
+    ]
+  },
+  {
+    "name": "jadwal kapal",
+    "trans": [
+      "名. 船期表"
+    ]
+  },
+  {
+    "name": "pelabuhan muat",
+    "trans": [
+      "名. 起运港，装货港"
+    ]
+  },
+  {
+    "name": "pelabuhan bongkar",
+    "trans": [
+      "名. 卸货港，目的港"
+    ]
+  },
+  {
+    "name": "pelabuhan transit",
+    "trans": [
+      "名. 中转港"
+    ]
+  },
+  {
+    "name": "transshipment",
+    "trans": [
+      "名. 转船，中途换船"
+    ]
+  },
+  {
+    "name": "kapal langsung",
+    "trans": [
+      "名. 直达船"
+    ]
+  },
+  {
+    "name": "ETD",
+    "trans": [
+      "名. 预计开船时间，预计离港时间（英语缩写）"
+    ]
+  },
+  {
+    "name": "ETA",
+    "trans": [
+      "名. 预计到港时间（英语缩写）"
+    ]
+  },
+  {
+    "name": "closing time",
+    "trans": [
+      "名. 截关、截港时间"
+    ]
+  },
+  {
+    "name": "nomor voyage",
+    "trans": [
+      "名. 航次号"
+    ]
+  },
+  {
+    "name": "notify party",
+    "trans": [
+      "名. 提单上的到货通知人"
+    ]
+  },
+  {
+    "name": "consignee",
+    "trans": [
+      "名. 提单上的收货人"
+    ]
+  },
+  {
+    "name": "shipper",
+    "trans": [
+      "名. 提单上的发货人"
+    ]
+  },
+  {
+    "name": "delivery order",
+    "trans": [
+      "名. 提货单（船代发，常简称 DO）"
+    ]
+  },
+  {
+    "name": "menebus",
+    "trans": [
+      "动. 付费领出（提货单、文件）；赎回"
+    ]
+  },
+  {
+    "name": "arrival notice",
+    "trans": [
+      "名. 到货通知"
+    ]
+  },
+  {
+    "name": "ongkos angkut",
+    "trans": [
+      "名. 运费，货物运输费"
+    ]
+  },
+  {
+    "name": "freight prepaid",
+    "trans": [
+      "名. 运费预付（发货方已付）"
+    ]
+  },
+  {
+    "name": "freight collect",
+    "trans": [
+      "名. 运费到付（收货方付）"
+    ]
+  },
+  {
+    "name": "biaya lokal",
+    "trans": [
+      "名. 目的港杂费（货代也说 local charge）"
+    ]
+  },
+  {
+    "name": "biaya penanganan",
+    "trans": [
+      "名. 操作费，装卸处理费"
+    ]
+  },
+  {
+    "name": "biaya tersembunyi",
+    "trans": [
+      "名. 隐藏收费"
+    ]
+  },
+  {
+    "name": "kubikasi",
+    "trans": [
+      "名. 体积，立方数"
+    ]
+  },
+  {
+    "name": "CBM",
+    "trans": [
+      "名. 立方米（英语缩写，算拼箱运费用）"
+    ]
+  },
+  {
+    "name": "berat volume",
+    "trans": [
+      "名. 体积重"
+    ]
+  },
+  {
+    "name": "chargeable weight",
+    "trans": [
+      "名. 计费重量（空运按实重和体积重里大的算）"
+    ]
+  },
+  {
+    "name": "gudang konsolidasi",
+    "trans": [
+      "名. 集货仓"
+    ]
+  },
+  {
+    "name": "stuffing",
+    "trans": [
+      "名. 装柜"
+    ]
+  },
+  {
+    "name": "stripping",
+    "trans": [
+      "名. 拆柜，掏柜"
+    ]
+  },
+  {
+    "name": "bongkar kontainer",
+    "trans": [
+      "动. 卸柜（口语）"
+    ]
+  },
+  {
+    "name": "terminal peti kemas",
+    "trans": [
+      "名. 集装箱码头"
+    ]
+  },
+  {
+    "name": "TPS",
+    "trans": [
+      "名. 口岸临时堆存场（Tempat Penimbunan Sementara 的缩写）"
+    ]
+  },
+  {
+    "name": "lapangan penumpukan",
+    "trans": [
+      "名. 堆场"
+    ]
+  },
+  {
+    "name": "lift on",
+    "trans": [
+      "名. 吊柜上车（堆场另外收费）"
+    ]
+  },
+  {
+    "name": "depo kontainer",
+    "trans": [
+      "名. 空柜堆场，还柜点"
+    ]
+  },
+  {
+    "name": "gate in",
+    "trans": [
+      "名. 进港，进闸"
+    ]
+  },
+  {
+    "name": "gate out",
+    "trans": [
+      "名. 出闸，提柜出港"
+    ]
+  },
+  {
+    "name": "free time",
+    "trans": [
+      "名. 免租期，免费用柜天数"
+    ]
+  },
+  {
+    "name": "demurrage",
+    "trans": [
+      "名. 滞港费（柜子在码头超过免费天数收的钱）"
+    ]
+  },
+  {
+    "name": "detention",
+    "trans": [
+      "名. 滞箱费（柜子提走后超期没还）"
+    ]
+  },
+  {
+    "name": "biaya penumpukan",
+    "trans": [
+      "名. 堆存费（货在港口放着收的钱）"
+    ]
+  },
+  {
+    "name": "mengembalikan kontainer",
+    "trans": [
+      "动. 还柜"
+    ]
+  },
+  {
+    "name": "uang jaminan kontainer",
+    "trans": [
+      "名. 柜子押金"
+    ]
+  },
+  {
+    "name": "Tanjung Priok",
+    "trans": [
+      "名. 丹戎不碌（雅加达的海港，印尼最大）"
+    ]
+  },
+  {
+    "name": "Tanjung Perak",
+    "trans": [
+      "名. 丹戎佩拉（泗水的海港）"
+    ]
+  },
+  {
+    "name": "Tanjung Emas",
+    "trans": [
+      "名. 丹戎埃玛斯（三宝垄的海港）"
+    ]
+  },
+  {
+    "name": "Belawan",
+    "trans": [
+      "名. 勿拉湾（棉兰的海港）"
+    ]
+  },
+  {
+    "name": "kepadatan pelabuhan",
+    "trans": [
+      "名. 港口拥堵"
+    ]
+  },
+  {
+    "name": "asuransi kargo",
+    "trans": [
+      "名. 货运保险"
+    ]
+  },
+  {
+    "name": "nilai pertanggungan",
+    "trans": [
+      "名. 保额"
+    ]
+  },
+  {
+    "name": "kerusakan barang",
+    "trans": [
+      "名. 货损"
+    ]
+  },
+  {
+    "name": "berjamur",
+    "trans": [
+      "形. 发霉的"
+    ]
+  },
+  {
+    "name": "barang pecah belah",
+    "trans": [
+      "名. 易碎品"
+    ]
+  },
+  {
+    "name": "barang oversize",
+    "trans": [
+      "名. 超大件"
+    ]
+  },
+  {
+    "name": "barang curah",
+    "trans": [
+      "名. 散装货（粮食、水泥、矿等）"
+    ]
+  },
+  {
+    "name": "angkutan darat",
+    "trans": [
+      "名. 陆运"
+    ]
+  },
+  {
+    "name": "trucking",
+    "trans": [
+      "名. 拖车运输，集卡运输"
+    ]
+  },
+  {
+    "name": "trailer",
+    "trans": [
+      "名. 集装箱拖车，挂车"
+    ]
+  },
+  {
+    "name": "truk engkel",
+    "trans": [
+      "名. 四轮或六轮小货车（单后桥）"
+    ]
+  },
+  {
+    "name": "colt diesel",
+    "trans": [
+      "名. 中小型柴油货车（四轮、六轮，简称 CD）"
+    ]
+  },
+  {
+    "name": "truk fuso",
+    "trans": [
+      "名. 中型六轮货车（来自品牌名）"
+    ]
+  },
+  {
+    "name": "truk tronton",
+    "trans": [
+      "名. 十轮大货车"
+    ]
+  },
+  {
+    "name": "truk wingbox",
+    "trans": [
+      "名. 飞翼车，侧面能掀开的厢式货车"
+    ]
+  },
+  {
+    "name": "mobil boks",
+    "trans": [
+      "名. 小型厢式货车"
+    ]
+  },
+  {
+    "name": "mobil pikap",
+    "trans": [
+      "名. 皮卡"
+    ]
+  },
+  {
+    "name": "truk pendingin",
+    "trans": [
+      "名. 冷藏车"
+    ]
+  },
+  {
+    "name": "kernet",
+    "trans": [
+      "名. 跟车的副手，押车小工"
+    ]
+  },
+  {
+    "name": "nomor polisi",
+    "trans": [
+      "名. 车牌号（登记派车时的说法）"
+    ]
+  },
+  {
+    "name": "surat perintah muat",
+    "trans": [
+      "名. 装车单，提货装车的指令单"
+    ]
+  },
+  {
+    "name": "armada",
+    "trans": [
+      "名. 车队，全部运输车辆"
+    ]
+  },
+  {
+    "name": "rute pengiriman",
+    "trans": [
+      "名. 送货路线"
+    ]
+  },
+  {
+    "name": "jadwal muat",
+    "trans": [
+      "名. 装车时间"
+    ]
+  },
+  {
+    "name": "muatan balik",
+    "trans": [
+      "名. 回程货"
+    ]
+  },
+  {
+    "name": "truk ODOL",
+    "trans": [
+      "名. 超长超载货车（over dimension over loading 的缩写）"
+    ]
+  },
+  {
+    "name": "antar pulau",
+    "trans": [
+      "形. 跨岛的，岛际的"
+    ]
+  },
+  {
+    "name": "luar Jawa",
+    "trans": [
+      "名. 爪哇岛以外的地方"
+    ]
+  },
+  {
+    "name": "kapal roro",
+    "trans": [
+      "名. 滚装船（卡车直接开上去）"
+    ]
+  },
+  {
+    "name": "tarif per kilo",
+    "trans": [
+      "名. 每公斤运费"
+    ]
+  },
+  {
+    "name": "berat minimum",
+    "trans": [
+      "名. 起运重量，最低计费重量"
+    ]
+  },
+  {
+    "name": "ambil sendiri",
+    "trans": [
+      "动. 自提"
+    ]
+  },
+  {
+    "name": "sampai pintu",
+    "trans": [
+      "短语. 送到门口，门到门"
+    ]
+  },
+  {
+    "name": "gudang transit",
+    "trans": [
+      "名. 中转仓"
+    ]
+  },
+  {
+    "name": "biaya inap",
+    "trans": [
+      "名. 压车费，车过夜费"
+    ]
+  },
+  {
+    "name": "uang jalan",
+    "trans": [
+      "名. 司机出车费（油费、过路费、饭钱）"
+    ]
+  },
+  {
+    "name": "ongkos bongkar",
+    "trans": [
+      "名. 卸货费"
+    ]
+  },
+  {
+    "name": "kuli angkut",
+    "trans": [
+      "名. 搬运工"
+    ]
+  },
+  {
+    "name": "bukti serah terima",
+    "trans": [
+      "名. 交接凭证"
+    ]
+  },
+  {
+    "name": "bukti pengiriman",
+    "trans": [
+      "名. 送达证明，签收凭证（现场也说 POD）"
+    ]
+  },
+  {
+    "name": "sudah diterima",
+    "trans": [
+      "短语. 已签收，已经收到"
+    ]
+  },
+  {
+    "name": "koli",
+    "trans": [
+      "量. 件（托运货物的件数）"
+    ]
+  },
+  {
+    "name": "ditolak penerima",
+    "trans": [
+      "短语. 收货人拒收"
+    ]
+  },
+  {
+    "name": "alamat tidak ditemukan",
+    "trans": [
+      "短语. 找不到地址"
+    ]
+  },
+  {
+    "name": "rumah kosong",
+    "trans": [
+      "短语. 家里没人（派送失败的原因）"
+    ]
+  },
+  {
+    "name": "gagal kirim",
+    "trans": [
+      "短语. 派送失败"
+    ]
+  },
+  {
+    "name": "last mile",
+    "trans": [
+      "名. 最后一公里，末端配送"
+    ]
+  },
+  {
+    "name": "titik pengambilan",
+    "trans": [
+      "名. 自提点"
+    ]
+  },
+  {
+    "name": "estimasi pengiriman",
+    "trans": [
+      "名. 预计送达时间"
+    ]
+  },
+  {
+    "name": "paket hilang",
+    "trans": [
+      "名. 丢件"
+    ]
+  },
+  {
+    "name": "salah antar",
+    "trans": [
+      "动. 送错地方"
+    ]
+  },
+  {
+    "name": "tertukar",
+    "trans": [
+      "动. 弄混，互换错了"
+    ]
+  },
+  {
+    "name": "barang kurang",
+    "trans": [
+      "短语. 少货，数量不够"
+    ]
+  },
+  {
+    "name": "berita acara kerusakan",
+    "trans": [
+      "名. 货物损坏记录单"
+    ]
+  },
+  {
+    "name": "pergudangan",
+    "trans": [
+      "名. 仓储；仓库区"
+    ]
+  },
+  {
+    "name": "gudang luar negeri",
+    "trans": [
+      "名. 海外仓"
+    ]
+  },
+  {
+    "name": "gudang pusat",
+    "trans": [
+      "名. 总仓"
+    ]
+  },
+  {
+    "name": "gudang dingin",
+    "trans": [
+      "名. 冷库"
+    ]
+  },
+  {
+    "name": "kepala gudang",
+    "trans": [
+      "名. 仓库主管"
+    ]
+  },
+  {
+    "name": "petugas gudang",
+    "trans": [
+      "名. 仓管员"
+    ]
+  },
+  {
+    "name": "pintu bongkar muat",
+    "trans": [
+      "名. 装卸口，月台门"
+    ]
+  },
+  {
+    "name": "menurunkan barang",
+    "trans": [
+      "动. 卸货"
+    ]
+  },
+  {
+    "name": "lokasi rak",
+    "trans": [
+      "名. 货位"
+    ]
+  },
+  {
+    "name": "kartu stok",
+    "trans": [
+      "名. 库存卡"
+    ]
+  },
+  {
+    "name": "stok fisik",
+    "trans": [
+      "名. 实物库存"
+    ]
+  },
+  {
+    "name": "stok pengaman",
+    "trans": [
+      "名. 安全库存"
+    ]
+  },
+  {
+    "name": "selisih stok",
+    "trans": [
+      "名. 盘点差异，账实不符"
+    ]
+  },
+  {
+    "name": "barang mengendap",
+    "trans": [
+      "名. 积压货"
+    ]
+  },
+  {
+    "name": "masuk pertama keluar pertama",
+    "trans": [
+      "短语. 先进先出（FIFO 的说法）"
+    ]
+  },
+  {
+    "name": "FEFO",
+    "trans": [
+      "名. 先到期先出（英语缩写，食品药品仓常用）"
+    ]
+  },
+  {
+    "name": "tanggal kedaluwarsa",
+    "trans": [
+      "名. 保质期，到期日"
+    ]
+  },
+  {
+    "name": "nomor batch",
+    "trans": [
+      "名. 批次号"
+    ]
+  },
+  {
+    "name": "SKU",
+    "trans": [
+      "名. 库存单位编码，货号（英语缩写）"
+    ]
+  },
+  {
+    "name": "picking list",
+    "trans": [
+      "名. 拣货单"
+    ]
+  },
+  {
+    "name": "mengemas ulang",
+    "trans": [
+      "动. 重新包装"
+    ]
+  },
+  {
+    "name": "drop point",
+    "trans": [
+      "名. 快递收件点，可以寄件的网点"
+    ]
+  },
+  {
+    "name": "barang retur",
+    "trans": [
+      "名. 退回来的货"
+    ]
+  },
+  {
+    "name": "biaya simpan",
+    "trans": [
+      "名. 仓储费"
+    ]
+  },
+  {
+    "name": "plastik wrapping",
+    "trans": [
+      "名. 缠绕膜"
+    ]
+  },
+  {
+    "name": "bolt seal",
+    "trans": [
+      "名. 高保封，集装箱用的螺栓封条"
+    ]
+  },
+  {
+    "name": "GPS truk",
+    "trans": [
+      "名. 车载定位"
+    ]
+  },
+  {
+    "name": "toko online",
+    "trans": [
+      "名. 网店（正式写 toko daring）"
+    ]
+  },
+  {
+    "name": "marketplace",
+    "trans": [
+      "名. 电商平台（正式写 lokapasar）"
+    ]
+  },
+  {
+    "name": "halaman produk",
+    "trans": [
+      "名. 商品页，详情页"
+    ]
+  },
+  {
+    "name": "mengunggah produk",
+    "trans": [
+      "动. 上架商品"
+    ]
+  },
+  {
+    "name": "judul produk",
+    "trans": [
+      "名. 商品标题"
+    ]
+  },
+  {
+    "name": "varian",
+    "trans": [
+      "名. 款式选项（颜色、尺码等）"
+    ]
+  },
+  {
+    "name": "stok kosong",
+    "trans": [
+      "短语. 没货，缺货"
+    ]
+  },
+  {
+    "name": "restock",
+    "trans": [
+      "动. 补货"
+    ]
+  },
+  {
+    "name": "pre-order",
+    "trans": [
+      "名. 预售，先下单后到货（网店常简称 PO）"
+    ]
+  },
+  {
+    "name": "flash sale",
+    "trans": [
+      "名. 限时抢购"
+    ]
+  },
+  {
+    "name": "live shopping",
+    "trans": [
+      "名. 直播带货"
+    ]
+  },
+  {
+    "name": "kode promo",
+    "trans": [
+      "名. 优惠码"
+    ]
+  },
+  {
+    "name": "keranjang",
+    "trans": [
+      "名. 购物车（网店里）"
+    ]
+  },
+  {
+    "name": "checkout",
+    "trans": [
+      "动. 下单结算（网购说法）"
+    ]
+  },
+  {
+    "name": "COD",
+    "trans": [
+      "名. 货到付款（网购时，英语缩写）"
+    ]
+  },
+  {
+    "name": "menolak paket",
+    "trans": [
+      "动. 拒收包裹"
+    ]
+  },
+  {
+    "name": "pesanan masuk",
+    "trans": [
+      "名. 新进来的订单"
+    ]
+  },
+  {
+    "name": "memproses pesanan",
+    "trans": [
+      "动. 处理订单"
+    ]
+  },
+  {
+    "name": "batas pengiriman",
+    "trans": [
+      "名. 发货时限"
+    ]
+  },
+  {
+    "name": "cetak resi",
+    "trans": [
+      "动. 打印面单"
+    ]
+  },
+  {
+    "name": "label pengiriman",
+    "trans": [
+      "名. 快递面单"
+    ]
+  },
+  {
+    "name": "nomor pesanan",
+    "trans": [
+      "名. 订单号"
+    ]
+  },
+  {
+    "name": "status pesanan",
+    "trans": [
+      "名. 订单状态"
+    ]
+  },
+  {
+    "name": "membatalkan pesanan",
+    "trans": [
+      "动. 取消订单"
+    ]
+  },
+  {
+    "name": "ubah alamat",
+    "trans": [
+      "动. 改地址"
+    ]
+  },
+  {
+    "name": "menukar barang",
+    "trans": [
+      "动. 换货（顾客来换）"
+    ]
+  },
+  {
+    "name": "pengembalian barang",
+    "trans": [
+      "名. 顾客退货"
+    ]
+  },
+  {
+    "name": "pengembalian dana",
+    "trans": [
+      "名. 退款"
+    ]
+  },
+  {
+    "name": "dana masuk",
+    "trans": [
+      "短语. 款到账"
+    ]
+  },
+  {
+    "name": "video buka paket",
+    "trans": [
+      "名. 开箱视频（退换货的证据）"
+    ]
+  },
+  {
+    "name": "penilaian toko",
+    "trans": [
+      "名. 店铺评分"
+    ]
+  },
+  {
+    "name": "ulasan buruk",
+    "trans": [
+      "名. 差评"
+    ]
+  },
+  {
+    "name": "bintang lima",
+    "trans": [
+      "名. 五星好评"
+    ]
+  },
+  {
+    "name": "foto asli",
+    "trans": [
+      "名. 实拍图"
+    ]
+  },
+  {
+    "name": "tidak sesuai foto",
+    "trans": [
+      "短语. 和图片不符"
+    ]
+  },
+  {
+    "name": "admin",
+    "trans": [
+      "名. 网店客服"
+    ]
+  },
+  {
+    "name": "balasan otomatis",
+    "trans": [
+      "名. 自动回复"
+    ]
+  },
+  {
+    "name": "pesanan fiktif",
+    "trans": [
+      "名. 假订单，恶意下单"
+    ]
+  },
+  {
+    "name": "harga reseller",
+    "trans": [
+      "名. 代理拿货价"
+    ]
+  },
+  {
+    "name": "biaya layanan",
+    "trans": [
+      "名. 平台服务费，扣点"
+    ]
+  },
+  {
+    "name": "bundling",
+    "trans": [
+      "名. 组合装，捆绑销售"
+    ]
+  },
+  {
+    "name": "kapan dikirim",
+    "trans": [
+      "短语. 什么时候发货"
+    ]
+  },
+  {
+    "name": "mohon ditunggu",
+    "trans": [
+      "短语. 请稍等（客服常用）"
+    ]
+  },
+  {
+    "name": "belum sampai",
+    "trans": [
+      "短语. 还没到（催件常说）"
+    ]
+  },
+  {
+    "name": "sudah dikirim",
+    "trans": [
+      "短语. 已经发货"
+    ]
+  },
+  {
+    "name": "dikirim hari ini",
+    "trans": [
+      "短语. 今天发货"
+    ]
+  },
+  {
+    "name": "maaf atas kendalanya",
+    "trans": [
+      "短语. 给您添麻烦了，抱歉（客服道歉）"
+    ]
+  },
+  {
+    "name": "tolong segera diproses",
+    "trans": [
+      "短语. 请尽快处理（催发货）"
+    ]
+  },
+  {
+    "name": "silakan dipesan",
+    "trans": [
+      "短语. 请下单吧（回复有货时说）"
+    ]
+  },
+  {
+    "name": "terima kasih sudah berbelanja",
+    "trans": [
+      "短语. 感谢惠顾"
+    ]
+  }
+]

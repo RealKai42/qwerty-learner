@@ -1,0 +1,2966 @@
+[
+  {
+    "name": "berobat",
+    "trans": [
+      "动. 去看病，治病"
+    ]
+  },
+  {
+    "name": "periksa",
+    "trans": [
+      "动. 看医生，做检查（日常说法）"
+    ]
+  },
+  {
+    "name": "keluhan",
+    "trans": [
+      "名. 不舒服的地方（医生问诊时用）"
+    ]
+  },
+  {
+    "name": "pendaftaran",
+    "trans": [
+      "名. 挂号；挂号处"
+    ]
+  },
+  {
+    "name": "mendaftar",
+    "trans": [
+      "动. 挂号；报名"
+    ]
+  },
+  {
+    "name": "poli",
+    "trans": [
+      "名. 门诊科室"
+    ]
+  },
+  {
+    "name": "nomor antrean",
+    "trans": [
+      "名. 排队号"
+    ]
+  },
+  {
+    "name": "loket",
+    "trans": [
+      "名. 办事窗口"
+    ]
+  },
+  {
+    "name": "ruang tunggu",
+    "trans": [
+      "名. 候诊区，等候室"
+    ]
+  },
+  {
+    "name": "dipanggil",
+    "trans": [
+      "动. 被叫到（名字、号码）"
+    ]
+  },
+  {
+    "name": "pasien baru",
+    "trans": [
+      "名. 初诊病人，第一次来的病人"
+    ]
+  },
+  {
+    "name": "pasien lama",
+    "trans": [
+      "名. 以前来过的病人"
+    ]
+  },
+  {
+    "name": "kartu berobat",
+    "trans": [
+      "名. 就诊卡"
+    ]
+  },
+  {
+    "name": "data diri",
+    "trans": [
+      "名. 个人信息"
+    ]
+  },
+  {
+    "name": "IGD",
+    "trans": [
+      "名. 急诊科（缩写，现在医院的正式叫法）"
+    ]
+  },
+  {
+    "name": "UGD",
+    "trans": [
+      "名. 急诊室（缩写，较老的叫法，口语里很常用）"
+    ]
+  },
+  {
+    "name": "gawat darurat",
+    "trans": [
+      "名. 危急需要抢救的情况"
+    ]
+  },
+  {
+    "name": "triase",
+    "trans": [
+      "名. 分诊（急诊按轻重缓急分先后）"
+    ]
+  },
+  {
+    "name": "gawat",
+    "trans": [
+      "形. 危急的"
+    ]
+  },
+  {
+    "name": "parah",
+    "trans": [
+      "形. 严重的，厉害的"
+    ]
+  },
+  {
+    "name": "kritis",
+    "trans": [
+      "形. 病危的"
+    ]
+  },
+  {
+    "name": "stabil",
+    "trans": [
+      "形. 平稳的，稳定的"
+    ]
+  },
+  {
+    "name": "kursi roda",
+    "trans": [
+      "名. 轮椅"
+    ]
+  },
+  {
+    "name": "puskesmas",
+    "trans": [
+      "名. 社区卫生中心（政府办的基层医疗点）"
+    ]
+  },
+  {
+    "name": "RSUD",
+    "trans": [
+      "名. 地方公立医院（缩写）"
+    ]
+  },
+  {
+    "name": "rumah sakit swasta",
+    "trans": [
+      "名. 私立医院"
+    ]
+  },
+  {
+    "name": "praktik",
+    "trans": [
+      "动. 坐诊，出诊"
+    ]
+  },
+  {
+    "name": "jadwal dokter",
+    "trans": [
+      "名. 医生的坐诊时间表"
+    ]
+  },
+  {
+    "name": "buat janji",
+    "trans": [
+      "短语. 预约"
+    ]
+  },
+  {
+    "name": "konsultasi",
+    "trans": [
+      "名. 咨询，问诊"
+    ]
+  },
+  {
+    "name": "ruang periksa",
+    "trans": [
+      "名. 诊室"
+    ]
+  },
+  {
+    "name": "suster",
+    "trans": [
+      "名. 护士（口语，也用来称呼女护士）"
+    ]
+  },
+  {
+    "name": "dokter umum",
+    "trans": [
+      "名. 全科医生"
+    ]
+  },
+  {
+    "name": "dokter spesialis",
+    "trans": [
+      "名. 专科医生"
+    ]
+  },
+  {
+    "name": "dokter penyakit dalam",
+    "trans": [
+      "名. 内科医生"
+    ]
+  },
+  {
+    "name": "dokter bedah",
+    "trans": [
+      "名. 外科医生"
+    ]
+  },
+  {
+    "name": "dokter gigi",
+    "trans": [
+      "名. 牙医"
+    ]
+  },
+  {
+    "name": "dokter mata",
+    "trans": [
+      "名. 眼科医生"
+    ]
+  },
+  {
+    "name": "dokter THT",
+    "trans": [
+      "名. 耳鼻喉科医生"
+    ]
+  },
+  {
+    "name": "dokter kulit",
+    "trans": [
+      "名. 皮肤科医生"
+    ]
+  },
+  {
+    "name": "dokter anak",
+    "trans": [
+      "名. 儿科医生"
+    ]
+  },
+  {
+    "name": "dokter jantung",
+    "trans": [
+      "名. 心脏科医生"
+    ]
+  },
+  {
+    "name": "dokter paru",
+    "trans": [
+      "名. 呼吸科医生，肺科医生"
+    ]
+  },
+  {
+    "name": "dokter saraf",
+    "trans": [
+      "名. 神经科医生"
+    ]
+  },
+  {
+    "name": "dokter ortopedi",
+    "trans": [
+      "名. 骨科医生（口语也叫 dokter tulang）"
+    ]
+  },
+  {
+    "name": "rujukan",
+    "trans": [
+      "名. 转诊；转诊单"
+    ]
+  },
+  {
+    "name": "surat rujukan",
+    "trans": [
+      "名. 转诊信（完整说法）"
+    ]
+  },
+  {
+    "name": "dirujuk",
+    "trans": [
+      "动. 被转诊到（上级医院）"
+    ]
+  },
+  {
+    "name": "surat dokter",
+    "trans": [
+      "名. 医生证明，病假条（口语）"
+    ]
+  },
+  {
+    "name": "surat keterangan sakit",
+    "trans": [
+      "名. 病假证明（正式）"
+    ]
+  },
+  {
+    "name": "surat keterangan sehat",
+    "trans": [
+      "名. 健康证明"
+    ]
+  },
+  {
+    "name": "izin sakit",
+    "trans": [
+      "名. 病假"
+    ]
+  },
+  {
+    "name": "rawat jalan",
+    "trans": [
+      "名. 门诊治疗（不住院）"
+    ]
+  },
+  {
+    "name": "rawat inap",
+    "trans": [
+      "名. 住院治疗"
+    ]
+  },
+  {
+    "name": "dirawat",
+    "trans": [
+      "动. 住院；受照料"
+    ]
+  },
+  {
+    "name": "opname",
+    "trans": [
+      "动. 住院（口语）"
+    ]
+  },
+  {
+    "name": "kamar inap",
+    "trans": [
+      "名. 病房"
+    ]
+  },
+  {
+    "name": "ICU",
+    "trans": [
+      "名. 重症监护室（缩写）"
+    ]
+  },
+  {
+    "name": "ruang operasi",
+    "trans": [
+      "名. 手术室"
+    ]
+  },
+  {
+    "name": "jam besuk",
+    "trans": [
+      "名. 探病时间"
+    ]
+  },
+  {
+    "name": "menjenguk",
+    "trans": [
+      "动. 探望（病人）"
+    ]
+  },
+  {
+    "name": "penunggu pasien",
+    "trans": [
+      "名. 陪护的人"
+    ]
+  },
+  {
+    "name": "visite",
+    "trans": [
+      "动. （医生）查房"
+    ]
+  },
+  {
+    "name": "boleh pulang",
+    "trans": [
+      "短语. 可以出院了，可以回家了"
+    ]
+  },
+  {
+    "name": "rekam medis",
+    "trans": [
+      "名. 病历"
+    ]
+  },
+  {
+    "name": "DPJP",
+    "trans": [
+      "名. 主管医生（缩写，住院单上写）"
+    ]
+  },
+  {
+    "name": "persetujuan tindakan",
+    "trans": [
+      "名. 手术或治疗同意书"
+    ]
+  },
+  {
+    "name": "kamar jenazah",
+    "trans": [
+      "名. 太平间"
+    ]
+  },
+  {
+    "name": "pasien umum",
+    "trans": [
+      "名. 自费病人（不走医保）"
+    ]
+  },
+  {
+    "name": "BPJS Kesehatan",
+    "trans": [
+      "名. 全民医保（也指管理它的机构，口语简称 BPJS）"
+    ]
+  },
+  {
+    "name": "JKN",
+    "trans": [
+      "名. 全国医疗保险制度（缩写）"
+    ]
+  },
+  {
+    "name": "Mobile JKN",
+    "trans": [
+      "名. 医保的官方手机应用"
+    ]
+  },
+  {
+    "name": "peserta",
+    "trans": [
+      "名. 参保人；参加者"
+    ]
+  },
+  {
+    "name": "faskes",
+    "trans": [
+      "名. 医疗机构（缩写，医保文件里用）"
+    ]
+  },
+  {
+    "name": "SEP",
+    "trans": [
+      "名. 参保资格单（缩写，去医院用医保时开）"
+    ]
+  },
+  {
+    "name": "KRIS",
+    "trans": [
+      "名. 医保住院病房标准（缩写，将取代一二三级，过渡中）"
+    ]
+  },
+  {
+    "name": "iuran",
+    "trans": [
+      "名. 按月交的保险费、会费"
+    ]
+  },
+  {
+    "name": "asuransi kesehatan",
+    "trans": [
+      "名. 医疗保险"
+    ]
+  },
+  {
+    "name": "kartu asuransi",
+    "trans": [
+      "名. 保险卡"
+    ]
+  },
+  {
+    "name": "rumah sakit rekanan",
+    "trans": [
+      "名. 保险公司的定点医院"
+    ]
+  },
+  {
+    "name": "cashless",
+    "trans": [
+      "形. 免垫付的，由保险直接结账的"
+    ]
+  },
+  {
+    "name": "reimbursement",
+    "trans": [
+      "名. 先垫付再报销"
+    ]
+  },
+  {
+    "name": "surat jaminan",
+    "trans": [
+      "名. 保险公司的担保函"
+    ]
+  },
+  {
+    "name": "klaim",
+    "trans": [
+      "名. 理赔申请"
+    ]
+  },
+  {
+    "name": "polis",
+    "trans": [
+      "名. 保险单"
+    ]
+  },
+  {
+    "name": "ditanggung",
+    "trans": [
+      "动. （费用）由……承担"
+    ]
+  },
+  {
+    "name": "ekses klaim",
+    "trans": [
+      "名. 超出保险额度、要自己补的部分"
+    ]
+  },
+  {
+    "name": "rincian biaya",
+    "trans": [
+      "名. 费用明细"
+    ]
+  },
+  {
+    "name": "deposit",
+    "trans": [
+      "名. 住院押金"
+    ]
+  },
+  {
+    "name": "tidak enak badan",
+    "trans": [
+      "短语. 身体不舒服"
+    ]
+  },
+  {
+    "name": "panas",
+    "trans": [
+      "形. 发烧的（口语）"
+    ]
+  },
+  {
+    "name": "sakit kepala",
+    "trans": [
+      "名. 头痛"
+    ]
+  },
+  {
+    "name": "sakit perut",
+    "trans": [
+      "名. 肚子疼"
+    ]
+  },
+  {
+    "name": "sakit tenggorokan",
+    "trans": [
+      "名. 嗓子疼"
+    ]
+  },
+  {
+    "name": "sakit gigi",
+    "trans": [
+      "名. 牙疼"
+    ]
+  },
+  {
+    "name": "sakit pinggang",
+    "trans": [
+      "名. 腰疼"
+    ]
+  },
+  {
+    "name": "nyeri",
+    "trans": [
+      "形. 疼痛的（医生常用）"
+    ]
+  },
+  {
+    "name": "sejak kapan",
+    "trans": [
+      "短语. 从什么时候开始"
+    ]
+  },
+  {
+    "name": "sudah berapa lama",
+    "trans": [
+      "短语. 多久了"
+    ]
+  },
+  {
+    "name": "sebelah mana",
+    "trans": [
+      "短语. 哪一边，哪个位置"
+    ]
+  },
+  {
+    "name": "terus-menerus",
+    "trans": [
+      "副. 一直不停地"
+    ]
+  },
+  {
+    "name": "hilang timbul",
+    "trans": [
+      "短语. 时有时无"
+    ]
+  },
+  {
+    "name": "kambuh",
+    "trans": [
+      "动. （老毛病）复发"
+    ]
+  },
+  {
+    "name": "gejala",
+    "trans": [
+      "名. 症状"
+    ]
+  },
+  {
+    "name": "menggigil",
+    "trans": [
+      "动. 打寒战，冷得发抖"
+    ]
+  },
+  {
+    "name": "meriang",
+    "trans": [
+      "形. 忽冷忽热，像要发烧的"
+    ]
+  },
+  {
+    "name": "lemas",
+    "trans": [
+      "形. 浑身没力气的"
+    ]
+  },
+  {
+    "name": "lesu",
+    "trans": [
+      "形. 没精神的"
+    ]
+  },
+  {
+    "name": "berkeringat",
+    "trans": [
+      "动. 出汗"
+    ]
+  },
+  {
+    "name": "keringat dingin",
+    "trans": [
+      "名. 冷汗"
+    ]
+  },
+  {
+    "name": "pucat",
+    "trans": [
+      "形. 脸色苍白的"
+    ]
+  },
+  {
+    "name": "masuk angin",
+    "trans": [
+      "动. 着凉胀气、浑身难受（印尼民间说法，不是医学名称）"
+    ]
+  },
+  {
+    "name": "kerokan",
+    "trans": [
+      "动. 刮痧（印尼人用硬币刮）"
+    ]
+  },
+  {
+    "name": "mual",
+    "trans": [
+      "形. 恶心想吐的"
+    ]
+  },
+  {
+    "name": "muntah",
+    "trans": [
+      "动. 呕吐"
+    ]
+  },
+  {
+    "name": "diare",
+    "trans": [
+      "名. 腹泻"
+    ]
+  },
+  {
+    "name": "mencret",
+    "trans": [
+      "动. 拉稀（口语）"
+    ]
+  },
+  {
+    "name": "mulas",
+    "trans": [
+      "形. 肚子绞着疼的，想上厕所的"
+    ]
+  },
+  {
+    "name": "melilit",
+    "trans": [
+      "动. 拧着疼（形容肚子）"
+    ]
+  },
+  {
+    "name": "kembung",
+    "trans": [
+      "形. 肚子胀气的"
+    ]
+  },
+  {
+    "name": "sembelit",
+    "trans": [
+      "名. 便秘"
+    ]
+  },
+  {
+    "name": "buang air besar",
+    "trans": [
+      "动. 大便"
+    ]
+  },
+  {
+    "name": "buang air kecil",
+    "trans": [
+      "动. 小便"
+    ]
+  },
+  {
+    "name": "BAB",
+    "trans": [
+      "名. 大便（缩写，护士常这么说）"
+    ]
+  },
+  {
+    "name": "kentut",
+    "trans": [
+      "动. 放屁"
+    ]
+  },
+  {
+    "name": "bersendawa",
+    "trans": [
+      "动. 打嗝，嗳气"
+    ]
+  },
+  {
+    "name": "nafsu makan",
+    "trans": [
+      "名. 胃口"
+    ]
+  },
+  {
+    "name": "menelan",
+    "trans": [
+      "动. 吞咽"
+    ]
+  },
+  {
+    "name": "dahak",
+    "trans": [
+      "名. 痰"
+    ]
+  },
+  {
+    "name": "batuk berdahak",
+    "trans": [
+      "名. 有痰的咳嗽"
+    ]
+  },
+  {
+    "name": "batuk kering",
+    "trans": [
+      "名. 干咳"
+    ]
+  },
+  {
+    "name": "ingus",
+    "trans": [
+      "名. 鼻涕"
+    ]
+  },
+  {
+    "name": "hidung tersumbat",
+    "trans": [
+      "名. 鼻塞"
+    ]
+  },
+  {
+    "name": "bersin",
+    "trans": [
+      "动. 打喷嚏"
+    ]
+  },
+  {
+    "name": "serak",
+    "trans": [
+      "形. （嗓子）沙哑的"
+    ]
+  },
+  {
+    "name": "bernapas",
+    "trans": [
+      "动. 呼吸"
+    ]
+  },
+  {
+    "name": "nyeri dada",
+    "trans": [
+      "名. 胸痛"
+    ]
+  },
+  {
+    "name": "berdebar-debar",
+    "trans": [
+      "动. 心慌，心怦怦跳"
+    ]
+  },
+  {
+    "name": "nyut-nyutan",
+    "trans": [
+      "形. 一跳一跳地疼的（口语）"
+    ]
+  },
+  {
+    "name": "perih",
+    "trans": [
+      "形. 火辣辣地疼的"
+    ]
+  },
+  {
+    "name": "pegal",
+    "trans": [
+      "形. 酸痛的（累了以后）"
+    ]
+  },
+  {
+    "name": "linu",
+    "trans": [
+      "形. 骨头关节酸疼的"
+    ]
+  },
+  {
+    "name": "kram",
+    "trans": [
+      "形. 抽筋的"
+    ]
+  },
+  {
+    "name": "kesemutan",
+    "trans": [
+      "形. 发麻的（像蚂蚁爬）"
+    ]
+  },
+  {
+    "name": "mati rasa",
+    "trans": [
+      "形. 失去知觉的，麻木的"
+    ]
+  },
+  {
+    "name": "kaku",
+    "trans": [
+      "形. 僵硬的"
+    ]
+  },
+  {
+    "name": "menusuk",
+    "trans": [
+      "形. 针刺一样的（疼）"
+    ]
+  },
+  {
+    "name": "menjalar",
+    "trans": [
+      "动. （疼痛）扩散，窜到"
+    ]
+  },
+  {
+    "name": "ditekan",
+    "trans": [
+      "动. 被按压"
+    ]
+  },
+  {
+    "name": "berkunang-kunang",
+    "trans": [
+      "动. 眼前冒金星"
+    ]
+  },
+  {
+    "name": "buram",
+    "trans": [
+      "形. （看东西）模糊的"
+    ]
+  },
+  {
+    "name": "berdenging",
+    "trans": [
+      "动. 嗡嗡响，耳鸣"
+    ]
+  },
+  {
+    "name": "mimisan",
+    "trans": [
+      "动. 流鼻血"
+    ]
+  },
+  {
+    "name": "ruam",
+    "trans": [
+      "名. 皮疹"
+    ]
+  },
+  {
+    "name": "bintik merah",
+    "trans": [
+      "名. 小红点"
+    ]
+  },
+  {
+    "name": "bentol",
+    "trans": [
+      "名. （虫咬的）肿包"
+    ]
+  },
+  {
+    "name": "biduran",
+    "trans": [
+      "名. 风疹块，荨麻疹"
+    ]
+  },
+  {
+    "name": "lecet",
+    "trans": [
+      "形. 磨破皮的"
+    ]
+  },
+  {
+    "name": "melepuh",
+    "trans": [
+      "动. 起水泡"
+    ]
+  },
+  {
+    "name": "nanah",
+    "trans": [
+      "名. 脓"
+    ]
+  },
+  {
+    "name": "bisul",
+    "trans": [
+      "名. 疖子"
+    ]
+  },
+  {
+    "name": "benjolan",
+    "trans": [
+      "名. 肿块，疙瘩"
+    ]
+  },
+  {
+    "name": "mengelupas",
+    "trans": [
+      "动. 脱皮，剥落"
+    ]
+  },
+  {
+    "name": "infeksi",
+    "trans": [
+      "名. 感染"
+    ]
+  },
+  {
+    "name": "tenggorokan",
+    "trans": [
+      "名. 喉咙"
+    ]
+  },
+  {
+    "name": "dada",
+    "trans": [
+      "名. 胸口，胸部"
+    ]
+  },
+  {
+    "name": "pinggang",
+    "trans": [
+      "名. 腰"
+    ]
+  },
+  {
+    "name": "pinggul",
+    "trans": [
+      "名. 髋部，胯"
+    ]
+  },
+  {
+    "name": "paha",
+    "trans": [
+      "名. 大腿"
+    ]
+  },
+  {
+    "name": "betis",
+    "trans": [
+      "名. 小腿肚"
+    ]
+  },
+  {
+    "name": "mata kaki",
+    "trans": [
+      "名. 脚踝骨"
+    ]
+  },
+  {
+    "name": "tumit",
+    "trans": [
+      "名. 脚后跟"
+    ]
+  },
+  {
+    "name": "telapak kaki",
+    "trans": [
+      "名. 脚底"
+    ]
+  },
+  {
+    "name": "telapak tangan",
+    "trans": [
+      "名. 手掌"
+    ]
+  },
+  {
+    "name": "pergelangan tangan",
+    "trans": [
+      "名. 手腕"
+    ]
+  },
+  {
+    "name": "lengan",
+    "trans": [
+      "名. 胳膊"
+    ]
+  },
+  {
+    "name": "siku",
+    "trans": [
+      "名. 胳膊肘"
+    ]
+  },
+  {
+    "name": "ketiak",
+    "trans": [
+      "名. 腋下"
+    ]
+  },
+  {
+    "name": "dahi",
+    "trans": [
+      "名. 额头"
+    ]
+  },
+  {
+    "name": "tengkuk",
+    "trans": [
+      "名. 后颈"
+    ]
+  },
+  {
+    "name": "bibir",
+    "trans": [
+      "名. 嘴唇"
+    ]
+  },
+  {
+    "name": "lidah",
+    "trans": [
+      "名. 舌头"
+    ]
+  },
+  {
+    "name": "gusi",
+    "trans": [
+      "名. 牙龈"
+    ]
+  },
+  {
+    "name": "geraham",
+    "trans": [
+      "名. 大牙，臼齿"
+    ]
+  },
+  {
+    "name": "rahang",
+    "trans": [
+      "名. 下巴骨，颌骨"
+    ]
+  },
+  {
+    "name": "kuku",
+    "trans": [
+      "名. 指甲"
+    ]
+  },
+  {
+    "name": "tulang",
+    "trans": [
+      "名. 骨头"
+    ]
+  },
+  {
+    "name": "tulang belakang",
+    "trans": [
+      "名. 脊椎"
+    ]
+  },
+  {
+    "name": "tulang rusuk",
+    "trans": [
+      "名. 肋骨"
+    ]
+  },
+  {
+    "name": "sendi",
+    "trans": [
+      "名. 关节"
+    ]
+  },
+  {
+    "name": "otot",
+    "trans": [
+      "名. 肌肉"
+    ]
+  },
+  {
+    "name": "saraf",
+    "trans": [
+      "名. 神经"
+    ]
+  },
+  {
+    "name": "pembuluh darah",
+    "trans": [
+      "名. 血管"
+    ]
+  },
+  {
+    "name": "otak",
+    "trans": [
+      "名. 大脑"
+    ]
+  },
+  {
+    "name": "paru-paru",
+    "trans": [
+      "名. 肺"
+    ]
+  },
+  {
+    "name": "lambung",
+    "trans": [
+      "名. 胃"
+    ]
+  },
+  {
+    "name": "ulu hati",
+    "trans": [
+      "名. 心口窝，上腹部"
+    ]
+  },
+  {
+    "name": "usus",
+    "trans": [
+      "名. 肠子"
+    ]
+  },
+  {
+    "name": "ginjal",
+    "trans": [
+      "名. 肾"
+    ]
+  },
+  {
+    "name": "hati",
+    "trans": [
+      "名. 肝脏（医学上）"
+    ]
+  },
+  {
+    "name": "kandung kemih",
+    "trans": [
+      "名. 膀胱"
+    ]
+  },
+  {
+    "name": "empedu",
+    "trans": [
+      "名. 胆，胆囊"
+    ]
+  },
+  {
+    "name": "kemaluan",
+    "trans": [
+      "名. 生殖器（委婉）"
+    ]
+  },
+  {
+    "name": "pantat",
+    "trans": [
+      "名. 屁股"
+    ]
+  },
+  {
+    "name": "resep",
+    "trans": [
+      "名. 处方"
+    ]
+  },
+  {
+    "name": "menebus",
+    "trans": [
+      "动. 凭处方取药、买药"
+    ]
+  },
+  {
+    "name": "apoteker",
+    "trans": [
+      "名. 药剂师"
+    ]
+  },
+  {
+    "name": "meresepkan",
+    "trans": [
+      "动. 开（药）"
+    ]
+  },
+  {
+    "name": "minum obat",
+    "trans": [
+      "短语. 吃药"
+    ]
+  },
+  {
+    "name": "tablet",
+    "trans": [
+      "名. 药片"
+    ]
+  },
+  {
+    "name": "kapsul",
+    "trans": [
+      "名. 胶囊"
+    ]
+  },
+  {
+    "name": "sirop",
+    "trans": [
+      "名. 糖浆（药盒上常写成 sirup）"
+    ]
+  },
+  {
+    "name": "puyer",
+    "trans": [
+      "名. 分包的药粉（常给小孩磨的）"
+    ]
+  },
+  {
+    "name": "obat racikan",
+    "trans": [
+      "名. 药房按处方现配的药"
+    ]
+  },
+  {
+    "name": "salep",
+    "trans": [
+      "名. 药膏"
+    ]
+  },
+  {
+    "name": "krim",
+    "trans": [
+      "名. 乳膏，霜"
+    ]
+  },
+  {
+    "name": "obat tetes mata",
+    "trans": [
+      "名. 滴眼液"
+    ]
+  },
+  {
+    "name": "obat kumur",
+    "trans": [
+      "名. 漱口水"
+    ]
+  },
+  {
+    "name": "obat luar",
+    "trans": [
+      "名. 外用药"
+    ]
+  },
+  {
+    "name": "koyo",
+    "trans": [
+      "名. 止痛膏药贴"
+    ]
+  },
+  {
+    "name": "minyak kayu putih",
+    "trans": [
+      "名. 白树油（印尼家家常备，抹在身上暖和）"
+    ]
+  },
+  {
+    "name": "balsam",
+    "trans": [
+      "名. 清凉油，药油膏"
+    ]
+  },
+  {
+    "name": "obat pereda nyeri",
+    "trans": [
+      "名. 止痛药"
+    ]
+  },
+  {
+    "name": "obat penurun panas",
+    "trans": [
+      "名. 退烧药"
+    ]
+  },
+  {
+    "name": "parasetamol",
+    "trans": [
+      "名. 扑热息痛（退烧止痛药的成分名）"
+    ]
+  },
+  {
+    "name": "antibiotik",
+    "trans": [
+      "名. 抗生素"
+    ]
+  },
+  {
+    "name": "obat batuk",
+    "trans": [
+      "名. 止咳药"
+    ]
+  },
+  {
+    "name": "obat flu",
+    "trans": [
+      "名. 感冒药"
+    ]
+  },
+  {
+    "name": "obat alergi",
+    "trans": [
+      "名. 抗过敏药"
+    ]
+  },
+  {
+    "name": "oralit",
+    "trans": [
+      "名. 口服补液盐"
+    ]
+  },
+  {
+    "name": "obat merah",
+    "trans": [
+      "名. 红药水（消毒伤口用，现在多是碘伏）"
+    ]
+  },
+  {
+    "name": "kapas",
+    "trans": [
+      "名. 棉花，药棉"
+    ]
+  },
+  {
+    "name": "kasa",
+    "trans": [
+      "名. 纱布"
+    ]
+  },
+  {
+    "name": "termometer",
+    "trans": [
+      "名. 体温计"
+    ]
+  },
+  {
+    "name": "vitamin",
+    "trans": [
+      "名. 维生素"
+    ]
+  },
+  {
+    "name": "jamu",
+    "trans": [
+      "名. 印尼传统草药饮料"
+    ]
+  },
+  {
+    "name": "suplemen",
+    "trans": [
+      "名. 保健品，营养补充剂"
+    ]
+  },
+  {
+    "name": "obat generik",
+    "trans": [
+      "名. 仿制药（按成分名卖，便宜）"
+    ]
+  },
+  {
+    "name": "obat bebas",
+    "trans": [
+      "名. 非处方药（包装上有绿圆点）"
+    ]
+  },
+  {
+    "name": "obat keras",
+    "trans": [
+      "名. 处方药（包装上有红圈字母 K）"
+    ]
+  },
+  {
+    "name": "kosong",
+    "trans": [
+      "形. 缺货的（药房、商店说法）"
+    ]
+  },
+  {
+    "name": "manjur",
+    "trans": [
+      "形. （药）灵验的，管用的"
+    ]
+  },
+  {
+    "name": "cocok",
+    "trans": [
+      "形. （药、奶粉等）用着合适的"
+    ]
+  },
+  {
+    "name": "dosis",
+    "trans": [
+      "名. 剂量"
+    ]
+  },
+  {
+    "name": "aturan pakai",
+    "trans": [
+      "名. 用法用量"
+    ]
+  },
+  {
+    "name": "tiga kali sehari",
+    "trans": [
+      "短语. 一天三次"
+    ]
+  },
+  {
+    "name": "sebelum makan",
+    "trans": [
+      "短语. 饭前"
+    ]
+  },
+  {
+    "name": "sesudah makan",
+    "trans": [
+      "短语. 饭后"
+    ]
+  },
+  {
+    "name": "dihabiskan",
+    "trans": [
+      "动. （药）要全部吃完"
+    ]
+  },
+  {
+    "name": "dikunyah",
+    "trans": [
+      "动. 嚼着吃"
+    ]
+  },
+  {
+    "name": "ditelan",
+    "trans": [
+      "动. 整个吞下去"
+    ]
+  },
+  {
+    "name": "dioleskan",
+    "trans": [
+      "动. 涂，抹"
+    ]
+  },
+  {
+    "name": "diteteskan",
+    "trans": [
+      "动. 滴进（眼、耳、鼻）"
+    ]
+  },
+  {
+    "name": "kocok dahulu",
+    "trans": [
+      "短语. 先摇匀（药瓶上的字）"
+    ]
+  },
+  {
+    "name": "sendok takar",
+    "trans": [
+      "名. 量药的小勺"
+    ]
+  },
+  {
+    "name": "efek samping",
+    "trans": [
+      "名. 副作用"
+    ]
+  },
+  {
+    "name": "alergi obat",
+    "trans": [
+      "名. 药物过敏"
+    ]
+  },
+  {
+    "name": "pantangan",
+    "trans": [
+      "名. 忌口，忌讳"
+    ]
+  },
+  {
+    "name": "komposisi",
+    "trans": [
+      "名. 成分（包装上写的）"
+    ]
+  },
+  {
+    "name": "izin edar",
+    "trans": [
+      "名. 上市许可（药品包装上有号码）"
+    ]
+  },
+  {
+    "name": "BPOM",
+    "trans": [
+      "名. 食品药品监督管理局（缩写）"
+    ]
+  },
+  {
+    "name": "cek darah",
+    "trans": [
+      "动. 验血"
+    ]
+  },
+  {
+    "name": "diambil darah",
+    "trans": [
+      "短语. 被抽血"
+    ]
+  },
+  {
+    "name": "laboratorium",
+    "trans": [
+      "名. 化验室"
+    ]
+  },
+  {
+    "name": "hasil lab",
+    "trans": [
+      "名. 化验结果"
+    ]
+  },
+  {
+    "name": "sampel",
+    "trans": [
+      "名. 样本"
+    ]
+  },
+  {
+    "name": "urine",
+    "trans": [
+      "名. 尿液（化验单用词）"
+    ]
+  },
+  {
+    "name": "feses",
+    "trans": [
+      "名. 粪便（化验单用词）"
+    ]
+  },
+  {
+    "name": "positif",
+    "trans": [
+      "形. 阳性的"
+    ]
+  },
+  {
+    "name": "negatif",
+    "trans": [
+      "形. 阴性的"
+    ]
+  },
+  {
+    "name": "normal",
+    "trans": [
+      "形. 正常的"
+    ]
+  },
+  {
+    "name": "kadar",
+    "trans": [
+      "名. 含量，指标高低"
+    ]
+  },
+  {
+    "name": "gula darah",
+    "trans": [
+      "名. 血糖"
+    ]
+  },
+  {
+    "name": "kolesterol",
+    "trans": [
+      "名. 胆固醇"
+    ]
+  },
+  {
+    "name": "asam urat",
+    "trans": [
+      "名. 尿酸；痛风（日常说法）"
+    ]
+  },
+  {
+    "name": "hemoglobin",
+    "trans": [
+      "名. 血红蛋白（化验单写 Hb）"
+    ]
+  },
+  {
+    "name": "trombosit",
+    "trans": [
+      "名. 血小板"
+    ]
+  },
+  {
+    "name": "puasa",
+    "trans": [
+      "动. （检查或手术前）空腹"
+    ]
+  },
+  {
+    "name": "rontgen",
+    "trans": [
+      "名. X光检查；X光片"
+    ]
+  },
+  {
+    "name": "USG",
+    "trans": [
+      "名. 超声检查，B超（缩写）"
+    ]
+  },
+  {
+    "name": "CT scan",
+    "trans": [
+      "名. CT 检查"
+    ]
+  },
+  {
+    "name": "EKG",
+    "trans": [
+      "名. 心电图（缩写）"
+    ]
+  },
+  {
+    "name": "tensi",
+    "trans": [
+      "名. 血压（口语）"
+    ]
+  },
+  {
+    "name": "ditensi",
+    "trans": [
+      "动. 量血压（被量，口语）"
+    ]
+  },
+  {
+    "name": "berat badan",
+    "trans": [
+      "名. 体重"
+    ]
+  },
+  {
+    "name": "tinggi badan",
+    "trans": [
+      "名. 身高"
+    ]
+  },
+  {
+    "name": "golongan darah",
+    "trans": [
+      "名. 血型"
+    ]
+  },
+  {
+    "name": "MCU",
+    "trans": [
+      "名. 全面体检（缩写）"
+    ]
+  },
+  {
+    "name": "riwayat penyakit",
+    "trans": [
+      "名. 病史"
+    ]
+  },
+  {
+    "name": "diagnosis",
+    "trans": [
+      "名. 诊断"
+    ]
+  },
+  {
+    "name": "tarik napas",
+    "trans": [
+      "短语. 吸气（检查时的口令）"
+    ]
+  },
+  {
+    "name": "buang napas",
+    "trans": [
+      "短语. 呼气（检查时的口令）"
+    ]
+  },
+  {
+    "name": "tahan napas",
+    "trans": [
+      "短语. 屏住呼吸"
+    ]
+  },
+  {
+    "name": "berbaring",
+    "trans": [
+      "动. 躺下"
+    ]
+  },
+  {
+    "name": "telentang",
+    "trans": [
+      "动. 仰卧"
+    ]
+  },
+  {
+    "name": "tengkurap",
+    "trans": [
+      "动. 趴着"
+    ]
+  },
+  {
+    "name": "miring",
+    "trans": [
+      "动. 侧身"
+    ]
+  },
+  {
+    "name": "kepalkan tangan",
+    "trans": [
+      "短语. 握拳（抽血时的口令）"
+    ]
+  },
+  {
+    "name": "disuntik",
+    "trans": [
+      "动. 打针（被打）"
+    ]
+  },
+  {
+    "name": "suntikan",
+    "trans": [
+      "名. 针剂，一次注射"
+    ]
+  },
+  {
+    "name": "menyuntik",
+    "trans": [
+      "动. 给人打针"
+    ]
+  },
+  {
+    "name": "infus",
+    "trans": [
+      "名. 输液，点滴"
+    ]
+  },
+  {
+    "name": "diinfus",
+    "trans": [
+      "动. 挂水，被输液"
+    ]
+  },
+  {
+    "name": "operasi",
+    "trans": [
+      "名. 手术"
+    ]
+  },
+  {
+    "name": "dioperasi",
+    "trans": [
+      "动. 接受手术，开刀"
+    ]
+  },
+  {
+    "name": "bius",
+    "trans": [
+      "名. 麻醉"
+    ]
+  },
+  {
+    "name": "bius lokal",
+    "trans": [
+      "名. 局部麻醉"
+    ]
+  },
+  {
+    "name": "bius total",
+    "trans": [
+      "名. 全身麻醉"
+    ]
+  },
+  {
+    "name": "dijahit",
+    "trans": [
+      "动. （伤口）缝针"
+    ]
+  },
+  {
+    "name": "jahitan",
+    "trans": [
+      "名. 缝的针；针脚"
+    ]
+  },
+  {
+    "name": "lepas jahitan",
+    "trans": [
+      "动. 拆线"
+    ]
+  },
+  {
+    "name": "ganti perban",
+    "trans": [
+      "动. 换药，换纱布"
+    ]
+  },
+  {
+    "name": "membalut",
+    "trans": [
+      "动. 包扎"
+    ]
+  },
+  {
+    "name": "gips",
+    "trans": [
+      "名. 石膏"
+    ]
+  },
+  {
+    "name": "kruk",
+    "trans": [
+      "名. 拐杖（腋下用的）"
+    ]
+  },
+  {
+    "name": "kontrol",
+    "trans": [
+      "动. 复查，复诊"
+    ]
+  },
+  {
+    "name": "kompres",
+    "trans": [
+      "名. 敷布，冷敷热敷"
+    ]
+  },
+  {
+    "name": "terapi",
+    "trans": [
+      "名. 治疗，疗程"
+    ]
+  },
+  {
+    "name": "fisioterapi",
+    "trans": [
+      "名. 物理治疗，康复训练"
+    ]
+  },
+  {
+    "name": "diuap",
+    "trans": [
+      "动. 做雾化（口语）"
+    ]
+  },
+  {
+    "name": "transfusi darah",
+    "trans": [
+      "名. 输血"
+    ]
+  },
+  {
+    "name": "donor darah",
+    "trans": [
+      "名. 献血"
+    ]
+  },
+  {
+    "name": "kateter",
+    "trans": [
+      "名. 导尿管"
+    ]
+  },
+  {
+    "name": "kemoterapi",
+    "trans": [
+      "名. 化疗"
+    ]
+  },
+  {
+    "name": "cuci darah",
+    "trans": [
+      "动. 做血液透析"
+    ]
+  },
+  {
+    "name": "pengobatan",
+    "trans": [
+      "名. 治疗（名词，整个过程）"
+    ]
+  },
+  {
+    "name": "mengobati",
+    "trans": [
+      "动. 医治，治疗"
+    ]
+  },
+  {
+    "name": "komplikasi",
+    "trans": [
+      "名. 并发症"
+    ]
+  },
+  {
+    "name": "pulih",
+    "trans": [
+      "动. 恢复，复原"
+    ]
+  },
+  {
+    "name": "bekas luka",
+    "trans": [
+      "名. 伤疤"
+    ]
+  },
+  {
+    "name": "flu",
+    "trans": [
+      "名. 感冒；流感"
+    ]
+  },
+  {
+    "name": "radang tenggorokan",
+    "trans": [
+      "名. 咽喉炎"
+    ]
+  },
+  {
+    "name": "ISPA",
+    "trans": [
+      "名. 急性呼吸道感染（缩写）"
+    ]
+  },
+  {
+    "name": "demam berdarah",
+    "trans": [
+      "名. 登革热（日常叫法）"
+    ]
+  },
+  {
+    "name": "DBD",
+    "trans": [
+      "名. 登革出血热（缩写，医院和公告里用）"
+    ]
+  },
+  {
+    "name": "malaria",
+    "trans": [
+      "名. 疟疾"
+    ]
+  },
+  {
+    "name": "tipes",
+    "trans": [
+      "名. 伤寒（日常叫法）"
+    ]
+  },
+  {
+    "name": "demam tifoid",
+    "trans": [
+      "名. 伤寒（正式病名，诊断书上写）"
+    ]
+  },
+  {
+    "name": "muntaber",
+    "trans": [
+      "名. 上吐下泻，急性肠胃炎"
+    ]
+  },
+  {
+    "name": "keracunan makanan",
+    "trans": [
+      "名. 食物中毒"
+    ]
+  },
+  {
+    "name": "maag",
+    "trans": [
+      "名. 胃病，胃炎（日常叫法）"
+    ]
+  },
+  {
+    "name": "asam lambung",
+    "trans": [
+      "名. 胃酸；反酸（日常叫法）"
+    ]
+  },
+  {
+    "name": "usus buntu",
+    "trans": [
+      "名. 阑尾；阑尾炎（日常叫法）"
+    ]
+  },
+  {
+    "name": "wasir",
+    "trans": [
+      "名. 痔疮"
+    ]
+  },
+  {
+    "name": "hernia",
+    "trans": [
+      "名. 疝气"
+    ]
+  },
+  {
+    "name": "cacingan",
+    "trans": [
+      "动. 肚子里长虫"
+    ]
+  },
+  {
+    "name": "hepatitis",
+    "trans": [
+      "名. 肝炎"
+    ]
+  },
+  {
+    "name": "sakit kuning",
+    "trans": [
+      "名. 黄疸"
+    ]
+  },
+  {
+    "name": "batu ginjal",
+    "trans": [
+      "名. 肾结石"
+    ]
+  },
+  {
+    "name": "infeksi saluran kemih",
+    "trans": [
+      "名. 尿路感染"
+    ]
+  },
+  {
+    "name": "darah tinggi",
+    "trans": [
+      "名. 高血压（日常叫法）"
+    ]
+  },
+  {
+    "name": "hipertensi",
+    "trans": [
+      "名. 高血压（医学叫法）"
+    ]
+  },
+  {
+    "name": "darah rendah",
+    "trans": [
+      "名. 低血压"
+    ]
+  },
+  {
+    "name": "diabetes",
+    "trans": [
+      "名. 糖尿病（医学叫法）"
+    ]
+  },
+  {
+    "name": "kencing manis",
+    "trans": [
+      "名. 糖尿病（民间叫法）"
+    ]
+  },
+  {
+    "name": "anemia",
+    "trans": [
+      "名. 贫血（医学叫法）"
+    ]
+  },
+  {
+    "name": "kurang darah",
+    "trans": [
+      "形. 贫血的（日常说法）"
+    ]
+  },
+  {
+    "name": "serangan jantung",
+    "trans": [
+      "名. 心脏病发作，心梗"
+    ]
+  },
+  {
+    "name": "stroke",
+    "trans": [
+      "名. 中风"
+    ]
+  },
+  {
+    "name": "kanker",
+    "trans": [
+      "名. 癌症"
+    ]
+  },
+  {
+    "name": "tumor",
+    "trans": [
+      "名. 肿瘤"
+    ]
+  },
+  {
+    "name": "jinak",
+    "trans": [
+      "形. 良性的（肿瘤）"
+    ]
+  },
+  {
+    "name": "ganas",
+    "trans": [
+      "形. 恶性的（肿瘤）"
+    ]
+  },
+  {
+    "name": "asma",
+    "trans": [
+      "名. 哮喘"
+    ]
+  },
+  {
+    "name": "TBC",
+    "trans": [
+      "名. 肺结核（缩写）"
+    ]
+  },
+  {
+    "name": "paru-paru basah",
+    "trans": [
+      "名. 肺炎、肺积水（民间叫法）"
+    ]
+  },
+  {
+    "name": "pneumonia",
+    "trans": [
+      "名. 肺炎"
+    ]
+  },
+  {
+    "name": "vertigo",
+    "trans": [
+      "名. 眩晕症（感觉天旋地转）"
+    ]
+  },
+  {
+    "name": "migrain",
+    "trans": [
+      "名. 偏头痛"
+    ]
+  },
+  {
+    "name": "epilepsi",
+    "trans": [
+      "名. 癫痫"
+    ]
+  },
+  {
+    "name": "kejang",
+    "trans": [
+      "动. 抽搐"
+    ]
+  },
+  {
+    "name": "saraf kejepit",
+    "trans": [
+      "名. 椎间盘突出压迫神经（日常叫法）"
+    ]
+  },
+  {
+    "name": "keseleo",
+    "trans": [
+      "动. 扭伤，崴脚（口语）"
+    ]
+  },
+  {
+    "name": "rematik",
+    "trans": [
+      "名. 风湿，关节炎"
+    ]
+  },
+  {
+    "name": "penyakit kulit",
+    "trans": [
+      "名. 皮肤病"
+    ]
+  },
+  {
+    "name": "eksim",
+    "trans": [
+      "名. 湿疹"
+    ]
+  },
+  {
+    "name": "kurap",
+    "trans": [
+      "名. 癣（一圈一圈的）"
+    ]
+  },
+  {
+    "name": "panu",
+    "trans": [
+      "名. 汗斑，花斑癣"
+    ]
+  },
+  {
+    "name": "kutu air",
+    "trans": [
+      "名. 脚气"
+    ]
+  },
+  {
+    "name": "kudis",
+    "trans": [
+      "名. 疥疮"
+    ]
+  },
+  {
+    "name": "jerawat",
+    "trans": [
+      "名. 青春痘"
+    ]
+  },
+  {
+    "name": "cacar air",
+    "trans": [
+      "名. 水痘"
+    ]
+  },
+  {
+    "name": "campak",
+    "trans": [
+      "名. 麻疹"
+    ]
+  },
+  {
+    "name": "gondongan",
+    "trans": [
+      "动. 得腮腺炎"
+    ]
+  },
+  {
+    "name": "cacar api",
+    "trans": [
+      "名. 带状疱疹"
+    ]
+  },
+  {
+    "name": "flu Singapura",
+    "trans": [
+      "名. 手足口病（日常叫法）"
+    ]
+  },
+  {
+    "name": "rabies",
+    "trans": [
+      "名. 狂犬病"
+    ]
+  },
+  {
+    "name": "tetanus",
+    "trans": [
+      "名. 破伤风"
+    ]
+  },
+  {
+    "name": "menular",
+    "trans": [
+      "动. 传染"
+    ]
+  },
+  {
+    "name": "tertular",
+    "trans": [
+      "动. 被传染上"
+    ]
+  },
+  {
+    "name": "penyakit kelamin",
+    "trans": [
+      "名. 性病"
+    ]
+  },
+  {
+    "name": "sakit mata",
+    "trans": [
+      "名. 眼病；红眼病"
+    ]
+  },
+  {
+    "name": "katarak",
+    "trans": [
+      "名. 白内障"
+    ]
+  },
+  {
+    "name": "minus",
+    "trans": [
+      "形. 近视的（说度数时用）"
+    ]
+  },
+  {
+    "name": "silinder",
+    "trans": [
+      "形. 散光的（眼镜店说法）"
+    ]
+  },
+  {
+    "name": "gigi berlubang",
+    "trans": [
+      "名. 蛀牙"
+    ]
+  },
+  {
+    "name": "menambal gigi",
+    "trans": [
+      "动. 补牙"
+    ]
+  },
+  {
+    "name": "mencabut gigi",
+    "trans": [
+      "动. 拔牙"
+    ]
+  },
+  {
+    "name": "karang gigi",
+    "trans": [
+      "名. 牙结石"
+    ]
+  },
+  {
+    "name": "gigi bungsu",
+    "trans": [
+      "名. 智齿"
+    ]
+  },
+  {
+    "name": "behel",
+    "trans": [
+      "名. 牙套，牙箍"
+    ]
+  },
+  {
+    "name": "gigi palsu",
+    "trans": [
+      "名. 假牙"
+    ]
+  },
+  {
+    "name": "sariawan",
+    "trans": [
+      "名. 口腔溃疡"
+    ]
+  },
+  {
+    "name": "bau mulut",
+    "trans": [
+      "名. 口臭"
+    ]
+  },
+  {
+    "name": "haid",
+    "trans": [
+      "名. 月经（医生用的说法）"
+    ]
+  },
+  {
+    "name": "datang bulan",
+    "trans": [
+      "动. 来月经（委婉说法）"
+    ]
+  },
+  {
+    "name": "telat haid",
+    "trans": [
+      "短语. 月经推迟（口语）"
+    ]
+  },
+  {
+    "name": "nyeri haid",
+    "trans": [
+      "名. 痛经"
+    ]
+  },
+  {
+    "name": "pembalut",
+    "trans": [
+      "名. 卫生巾"
+    ]
+  },
+  {
+    "name": "keputihan",
+    "trans": [
+      "名. 白带异常"
+    ]
+  },
+  {
+    "name": "dokter kandungan",
+    "trans": [
+      "名. 妇产科医生"
+    ]
+  },
+  {
+    "name": "hamil",
+    "trans": [
+      "形. 怀孕的"
+    ]
+  },
+  {
+    "name": "kehamilan",
+    "trans": [
+      "名. 怀孕，孕期"
+    ]
+  },
+  {
+    "name": "test pack",
+    "trans": [
+      "名. 验孕棒"
+    ]
+  },
+  {
+    "name": "kandungan",
+    "trans": [
+      "名. 腹中的胎儿；子宫"
+    ]
+  },
+  {
+    "name": "rahim",
+    "trans": [
+      "名. 子宫（医学用词）"
+    ]
+  },
+  {
+    "name": "janin",
+    "trans": [
+      "名. 胎儿（医学用词）"
+    ]
+  },
+  {
+    "name": "usia kandungan",
+    "trans": [
+      "名. 孕周"
+    ]
+  },
+  {
+    "name": "periksa kehamilan",
+    "trans": [
+      "动. 做产检"
+    ]
+  },
+  {
+    "name": "bidan",
+    "trans": [
+      "名. 助产士"
+    ]
+  },
+  {
+    "name": "HPL",
+    "trans": [
+      "名. 预产期（缩写）"
+    ]
+  },
+  {
+    "name": "HPHT",
+    "trans": [
+      "名. 末次月经第一天（缩写，产检单上填）"
+    ]
+  },
+  {
+    "name": "kontraksi",
+    "trans": [
+      "名. 宫缩"
+    ]
+  },
+  {
+    "name": "pecah ketuban",
+    "trans": [
+      "动. 破羊水"
+    ]
+  },
+  {
+    "name": "melahirkan",
+    "trans": [
+      "动. 生孩子"
+    ]
+  },
+  {
+    "name": "persalinan",
+    "trans": [
+      "名. 分娩（正式）"
+    ]
+  },
+  {
+    "name": "operasi sesar",
+    "trans": [
+      "名. 剖腹产（常写成 caesar）"
+    ]
+  },
+  {
+    "name": "keguguran",
+    "trans": [
+      "动. 流产"
+    ]
+  },
+  {
+    "name": "RSIA",
+    "trans": [
+      "名. 妇幼医院（缩写）"
+    ]
+  },
+  {
+    "name": "menyusui",
+    "trans": [
+      "动. 哺乳，喂奶"
+    ]
+  },
+  {
+    "name": "ASI",
+    "trans": [
+      "名. 母乳（缩写）"
+    ]
+  },
+  {
+    "name": "pompa ASI",
+    "trans": [
+      "名. 吸奶器"
+    ]
+  },
+  {
+    "name": "ruang laktasi",
+    "trans": [
+      "名. 哺乳室，母婴室"
+    ]
+  },
+  {
+    "name": "KB",
+    "trans": [
+      "名. 避孕；计划生育（缩写）"
+    ]
+  },
+  {
+    "name": "pil KB",
+    "trans": [
+      "名. 避孕药"
+    ]
+  },
+  {
+    "name": "kondom",
+    "trans": [
+      "名. 避孕套"
+    ]
+  },
+  {
+    "name": "kista",
+    "trans": [
+      "名. 囊肿"
+    ]
+  },
+  {
+    "name": "payudara",
+    "trans": [
+      "名. 乳房"
+    ]
+  },
+  {
+    "name": "menopause",
+    "trans": [
+      "名. 绝经；更年期"
+    ]
+  },
+  {
+    "name": "balita",
+    "trans": [
+      "名. 五岁以下的幼儿"
+    ]
+  },
+  {
+    "name": "posyandu",
+    "trans": [
+      "名. 社区母婴保健点（每月称体重、打疫苗）"
+    ]
+  },
+  {
+    "name": "buku KIA",
+    "trans": [
+      "名. 母子健康手册"
+    ]
+  },
+  {
+    "name": "imunisasi",
+    "trans": [
+      "名. 预防接种（多指孩子）"
+    ]
+  },
+  {
+    "name": "vaksin",
+    "trans": [
+      "名. 疫苗"
+    ]
+  },
+  {
+    "name": "divaksin",
+    "trans": [
+      "动. 打疫苗（被打）"
+    ]
+  },
+  {
+    "name": "prematur",
+    "trans": [
+      "形. 早产的"
+    ]
+  },
+  {
+    "name": "popok",
+    "trans": [
+      "名. 尿布，纸尿裤"
+    ]
+  },
+  {
+    "name": "ruam popok",
+    "trans": [
+      "名. 尿布疹"
+    ]
+  },
+  {
+    "name": "susu formula",
+    "trans": [
+      "名. 婴儿奶粉"
+    ]
+  },
+  {
+    "name": "botol susu",
+    "trans": [
+      "名. 奶瓶"
+    ]
+  },
+  {
+    "name": "dot",
+    "trans": [
+      "名. 奶嘴；奶瓶（口语）"
+    ]
+  },
+  {
+    "name": "tisu basah",
+    "trans": [
+      "名. 湿巾"
+    ]
+  },
+  {
+    "name": "minyak telon",
+    "trans": [
+      "名. 婴儿暖身油（印尼家庭洗澡后给孩子抹）"
+    ]
+  },
+  {
+    "name": "bedak",
+    "trans": [
+      "名. 爽身粉；粉饼"
+    ]
+  },
+  {
+    "name": "MPASI",
+    "trans": [
+      "名. 辅食（缩写）"
+    ]
+  },
+  {
+    "name": "gumoh",
+    "trans": [
+      "动. （婴儿）吐奶"
+    ]
+  },
+  {
+    "name": "rewel",
+    "trans": [
+      "形. 爱哭闹的（孩子）"
+    ]
+  },
+  {
+    "name": "tumbuh gigi",
+    "trans": [
+      "动. 长牙"
+    ]
+  },
+  {
+    "name": "menggendong",
+    "trans": [
+      "动. 抱（孩子）"
+    ]
+  },
+  {
+    "name": "sunat",
+    "trans": [
+      "动. 做包皮手术，行割礼"
+    ]
+  },
+  {
+    "name": "stres",
+    "trans": [
+      "形. 压力大的"
+    ]
+  },
+  {
+    "name": "cemas",
+    "trans": [
+      "形. 焦虑不安的"
+    ]
+  },
+  {
+    "name": "gangguan kecemasan",
+    "trans": [
+      "名. 焦虑症"
+    ]
+  },
+  {
+    "name": "depresi",
+    "trans": [
+      "名. 抑郁症"
+    ]
+  },
+  {
+    "name": "serangan panik",
+    "trans": [
+      "名. 惊恐发作"
+    ]
+  },
+  {
+    "name": "trauma",
+    "trans": [
+      "形. 心里有阴影的；名. 创伤"
+    ]
+  },
+  {
+    "name": "kesehatan jiwa",
+    "trans": [
+      "名. 心理健康，精神健康"
+    ]
+  },
+  {
+    "name": "psikolog",
+    "trans": [
+      "名. 心理咨询师，心理学家"
+    ]
+  },
+  {
+    "name": "psikiater",
+    "trans": [
+      "名. 精神科医生"
+    ]
+  },
+  {
+    "name": "konseling",
+    "trans": [
+      "名. 心理咨询"
+    ]
+  },
+  {
+    "name": "susah tidur",
+    "trans": [
+      "短语. 睡不着，难入睡"
+    ]
+  },
+  {
+    "name": "insomnia",
+    "trans": [
+      "名. 失眠症"
+    ]
+  },
+  {
+    "name": "obat tidur",
+    "trans": [
+      "名. 安眠药"
+    ]
+  },
+  {
+    "name": "mendengkur",
+    "trans": [
+      "动. 打呼噜"
+    ]
+  },
+  {
+    "name": "mimpi buruk",
+    "trans": [
+      "名. 噩梦"
+    ]
+  },
+  {
+    "name": "kurang tidur",
+    "trans": [
+      "短语. 睡眠不足"
+    ]
+  },
+  {
+    "name": "obat nyamuk",
+    "trans": [
+      "名. 蚊香；驱蚊用品"
+    ]
+  },
+  {
+    "name": "losion antinyamuk",
+    "trans": [
+      "名. 驱蚊液，防蚊乳"
+    ]
+  },
+  {
+    "name": "semprotan nyamuk",
+    "trans": [
+      "名. 杀蚊喷雾"
+    ]
+  },
+  {
+    "name": "raket nyamuk",
+    "trans": [
+      "名. 电蚊拍"
+    ]
+  },
+  {
+    "name": "kelambu",
+    "trans": [
+      "名. 蚊帐"
+    ]
+  },
+  {
+    "name": "kawat nyamuk",
+    "trans": [
+      "名. 纱窗"
+    ]
+  },
+  {
+    "name": "jentik",
+    "trans": [
+      "名. 孑孓，蚊子的幼虫"
+    ]
+  },
+  {
+    "name": "genangan air",
+    "trans": [
+      "名. 积水"
+    ]
+  },
+  {
+    "name": "menguras",
+    "trans": [
+      "动. 放干水清洗（水池、水缸）"
+    ]
+  },
+  {
+    "name": "fogging",
+    "trans": [
+      "名. 喷烟灭蚊"
+    ]
+  },
+  {
+    "name": "gigitan",
+    "trans": [
+      "名. 咬伤，咬的包"
+    ]
+  },
+  {
+    "name": "digigit",
+    "trans": [
+      "动. 被咬"
+    ]
+  },
+  {
+    "name": "menggaruk",
+    "trans": [
+      "动. 抓痒，挠"
+    ]
+  },
+  {
+    "name": "disengat",
+    "trans": [
+      "动. 被蜇"
+    ]
+  },
+  {
+    "name": "cuci tangan",
+    "trans": [
+      "动. 洗手"
+    ]
+  },
+  {
+    "name": "hand sanitizer",
+    "trans": [
+      "名. 免洗洗手液"
+    ]
+  },
+  {
+    "name": "pola makan",
+    "trans": [
+      "名. 饮食习惯"
+    ]
+  },
+  {
+    "name": "semoga lekas sembuh",
+    "trans": [
+      "短语. 祝早日康复"
+    ]
+  }
+]

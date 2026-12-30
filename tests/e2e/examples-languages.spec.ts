@@ -104,6 +104,14 @@ test('an Indonesian word has the sentence of its own dictionary', async ({ page 
   await expect(example(page)).not.toContainText('Saya dan Ani berteman.')
 })
 
+test('an Indonesian word with two meanings has the sentence of the meaning in its dictionary', async ({ page }) => {
+  await open(page, 'indonesian-construction', 'Indonesian_Construction', 'sok')
+  await expect(example(page)).toContainText('Dua pipa ini disambung pakai sok.')
+
+  await open(page, 'indonesian-b1', 'Indonesian_B1', 'sok')
+  await expect(example(page)).toContainText('Dia suka sok tahu.')
+})
+
 test('the details of a French word read its sentence with a French voice', async ({ page }) => {
   await page.addInitScript(() => {
     const spoken: string[] = []
