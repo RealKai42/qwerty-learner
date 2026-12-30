@@ -60,8 +60,9 @@ export function generateWordSoundSrc(word: string, pronunciation: Exclude<Pronun
 }
 
 /** Howler has no other way to them. */
-const getElements = (howl: Howl) =>
-  (howl as unknown as { _sounds: { _node?: HTMLAudioElement }[] })._sounds.flatMap(({ _node }) => (_node ? [_node] : []))
+const getPlayers = (howl: Howl) => (howl as unknown as { _sounds: { _id: number; _node?: HTMLAudioElement }[] })._sounds
+
+const getElements = (howl: Howl) => getPlayers(howl).flatMap(({ _node }) => (_node ? [_node] : []))
 
 /** A sound that has been stopped may only have its first moment until it plays again. Safari does not load the rest before. */
 const canBegin = ({ readyState }: HTMLAudioElement) => readyState >= HTMLMediaElement.HAVE_METADATA
@@ -71,7 +72,9 @@ const isReadyToPlay = (howl: Howl) => howl.state() === 'loaded' && getElements(h
 function playNow(howl: Howl) {
   // Howler would open a second player for it, which plays when it has loaded, whatever word it belongs to by then.
   if (howl.playing()) return
-  howl.play()
+  // After a failed download, `load` gives it another player. Howler would still choose the first one, which has no sound.
+  const players = getPlayers(howl)
+  howl.play(players.length > 1 ? players.find(({ _node }) => _node && canBegin(_node))?._id : undefined)
   if (howl.state() !== 'loading') return
   // Howler now waits until all of the sound is there, which may never come. The browser itself plays it as soon as it can.
   for (const element of getElements(howl).filter(canBegin)) element.dispatchEvent(new Event('canplaythrough'))

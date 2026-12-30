@@ -939,6 +939,9 @@
     "randomHide": "Hide at random",
     "toggle": "Dictation mode",
     "mode": "Mode",
+    "letterCount": "Show number of letters",
+    "letterCountTip": "When off, there is only one line",
+    "letterCountTipInPart": "Can be turned off when all letters are hidden",
     "autoPlay": "Read words aloud in dictation",
     "autoPlayTip": "When off, press {{key}} to hear a word",
     "autoPlayTipWithoutHotkey": "When off, click the speaker to hear a word"

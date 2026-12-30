@@ -1,7 +1,7 @@
 import { markShown } from '../../shownWords'
 import { CurrentWordContext, TypingContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import SkippedNote from '../SkippedNote'
-import WordRow, { getWrittenWord } from './WordRow'
+import WordRow from './WordRow'
 import { useLoadPastRecords, useOftenWrong } from './useOftenWrong'
 import Drawer from '@/components/Drawer'
 import { SidebarButton } from '@/components/PracticeSidebar'
@@ -15,6 +15,7 @@ import type { WordWithIndex } from '@/typings'
 import { getChapterName } from '@/utils'
 import { useWordsInWordBook } from '@/utils/db/word-book'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
+import { getPlainWord } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import type { RefObject } from 'react'
 import { useContext, useEffect, useRef, useState } from 'react'
@@ -153,7 +154,7 @@ export function List({ skippedCount, emptyText, focusRef, isNarrow = false }: Li
     })
   }
 
-  const writtenWords = words.map((word) => (word.notation ? getWrittenWord(word, language).replace(/\(.+?\)/g, '') : word.name))
+  const writtenWords = words.map((word) => getPlainWord(word, language))
   // A phrase goes on in the next line.
   const isStacked = isNarrow || getWidth(writtenWords.flatMap((word) => word.split(/[ -]/))) > MAX_WORD_WIDTH
   const wordWidth = Math.min(Math.max(getWidth(writtenWords), MIN_WORD_WIDTH), MAX_WORD_WIDTH)
