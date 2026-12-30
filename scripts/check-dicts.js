@@ -535,6 +535,16 @@ checkTranslations(ES_LIBRARY, definitionsOf(listSpanishDictionaries(), trimmedNa
 checkTranslations(ID_LIBRARY, definitionsOf(listIndonesianDictionaries(), trimmedName))
 checkTranslations(KK_LIBRARY, definitionsOf(listKazakhDictionaries(), trimmedName))
 
+const wordsOfDicts = new Map()
+/** The words of a dictionary by their names, or nothing when there is no such dictionary. */
+const readWordsOfDict = (id) => {
+  if (!wordsOfDicts.has(id)) {
+    const dictionary = listDictionaries().find((item) => item.id === id)
+    wordsOfDicts.set(id, dictionary && new Map(readWords(dictionary.url).map((word) => [trimmedName(word), word])))
+  }
+  return wordsOfDicts.get(id)
+}
+
 const checkSimpleLibrary = (relativePath, validKeys, label, definitions) => {
   if (!fs.existsSync(path.join(root, relativePath))) return
   Object.entries(readJson(relativePath)).forEach(([key, entry]) => {
@@ -548,6 +558,11 @@ const checkSimpleLibrary = (relativePath, validKeys, label, definitions) => {
       const meanings = new Set((definitions?.get(key) ?? []).map(meaningKey))
       if (!Array.isArray(other.for) || !other.for.every((text) => meanings.has(meaningKey(text)))) {
         errors.push(`${position} has an "other" for a meaning that no dictionary has`)
+      }
+      if (other.dict !== undefined) {
+        const word = readWordsOfDict(other.dict)?.get(key)
+        if (!word || !other.for.some((text) => meaningKey(text) === meaningKey(word.trans)))
+          errors.push(`${position} has an "other" for ${other.dict}, which does not have the word with that meaning`)
       }
     })
     const hasExample = entry.text !== undefined || entry.zh !== undefined
