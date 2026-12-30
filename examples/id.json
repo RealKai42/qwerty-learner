@@ -19679,7 +19679,13 @@
           "名. 功率；力量"
         ],
         "text": "Daya tungku harus diturunkan sekarang.",
-        "zh": "炉子功率现在必须降下来。"
+        "zh": "炉子功率现在必须降下来。",
+        "c": [
+          [
+            "daya listrik",
+            "电功率"
+          ]
+        ]
       }
     ]
   },
@@ -33789,7 +33795,13 @@
           "名. 电网；网络"
         ],
         "text": "Ada gangguan di jaringan tegangan tinggi.",
-        "zh": "高压电网出了故障。"
+        "zh": "高压电网出了故障。",
+        "c": [
+          [
+            "jaringan listrik",
+            "电网"
+          ]
+        ]
       }
     ]
   },
@@ -34323,7 +34335,18 @@
           "名. 圆扁形的臭豆子（个大，煮软吃，味道比长条的臭豆更重）"
         ],
         "text": "Semur jengkol ini tidak terlalu bau.",
-        "zh": "这个甜酱油炖臭豆子味道不太重。"
+        "zh": "这个甜酱油炖臭豆子味道不太重。",
+        "c": [
+          [
+            "semur jengkol",
+            "甜酱油炖臭豆子"
+          ],
+          [
+            "bau jengkol",
+            "臭豆子味"
+          ]
+        ],
+        "m": "圆扁、个大；长条的叫 petai"
       }
     ]
   },
@@ -35155,14 +35178,25 @@
       ]
     ],
     "k": "diff",
-    "m": "县长称bupati；市kota长称wali kota",
+    "m": "县长称 bupati；市长称 wali kota",
     "other": [
       {
         "for": [
           "名. 县"
         ],
         "text": "Kantor imigrasi ada di kabupaten sebelah.",
-        "zh": "移民局在隔壁县。"
+        "zh": "移民局在隔壁县。",
+        "c": [
+          [
+            "pemerintah kabupaten",
+            "县政府"
+          ],
+          [
+            "ibu kota kabupaten",
+            "县城"
+          ]
+        ],
+        "m": "县长称 bupati；市长称 wali kota"
       }
     ]
   },
@@ -35860,7 +35894,14 @@
           "副. 大概吧，也许（放句尾，正式说 mungkin）"
         ],
         "text": "Dia masih tidur kali.",
-        "zh": "他大概还在睡吧。"
+        "zh": "他大概还在睡吧。",
+        "c": [
+          [
+            "lupa kali",
+            "大概忘了吧"
+          ]
+        ],
+        "m": "放句尾表示猜测"
       }
     ]
   },
@@ -39214,7 +39255,14 @@
           "助. ……也好，随便哪个（列举）；倒是……呀（抱怨）"
         ],
         "text": "Teh kek, kopi kek, terserah.",
-        "zh": "茶也好，咖啡也好，随便。"
+        "zh": "茶也好，咖啡也好，随便。",
+        "c": [
+          [
+            "teh kek, kopi kek",
+            "茶也好，咖啡也好"
+          ]
+        ],
+        "m": "列举时跟在每一项后面"
       }
     ]
   },
@@ -39908,7 +39956,18 @@
           "名. 街道办（最基层的政府机关）"
         ],
         "text": "Setelah itu, bawa suratnya ke kelurahan.",
-        "zh": "然后把信拿到街道办去。"
+        "zh": "然后把信拿到街道办去。",
+        "c": [
+          [
+            "kantor kelurahan",
+            "街道办"
+          ],
+          [
+            "tingkat kelurahan",
+            "街道一级"
+          ]
+        ],
+        "m": "负责人叫 lurah；乡下的村叫 desa"
       }
     ]
   },
@@ -44843,7 +44902,13 @@
           "形. 缺货的（药房、商店说法）"
         ],
         "text": "Maaf, obatnya sedang kosong.",
-        "zh": "不好意思，这个药现在缺货。"
+        "zh": "不好意思，这个药现在缺货。",
+        "c": [
+          [
+            "stok kosong",
+            "没有库存"
+          ]
+        ]
       }
     ]
   },
@@ -48017,7 +48082,13 @@
           "动. 松脱，掉下来"
         ],
         "text": "Kabel sensornya lepas.",
-        "zh": "传感器的线松脱了。"
+        "zh": "传感器的线松脱了。",
+        "c": [
+          [
+            "baut lepas",
+            "螺栓松脱"
+          ]
+        ]
       }
     ]
   },
@@ -51129,7 +51200,14 @@
           "助. 不会吧，难道（句首，表示不信）"
         ],
         "text": "Masa kamu nggak kenal dia?",
-        "zh": "你不会不认识他吧？"
+        "zh": "你不会不认识他吧？",
+        "c": [
+          [
+            "masa sih",
+            "不会吧"
+          ]
+        ],
+        "m": "放句首，表示不信"
       }
     ]
   },
@@ -52744,7 +52822,13 @@
         ],
         "text": "Lepas dulu penutup belakangnya.",
         "zh": "先把后盖拆下来。",
-        "form": "lepas"
+        "form": "lepas",
+        "c": [
+          [
+            "melepas baut",
+            "拆下螺栓"
+          ]
+        ]
       }
     ]
   },
@@ -55275,7 +55359,14 @@
           "动. 过账"
         ],
         "text": "Saya belum memposting jurnal kemarin.",
-        "zh": "我还没把昨天的分录过账。"
+        "zh": "我还没把昨天的分录过账。",
+        "c": [
+          [
+            "memposting jurnal",
+            "把分录过账"
+          ]
+        ],
+        "m": "源自英语 post"
       }
     ]
   },
@@ -59444,7 +59535,13 @@
           "动. 记住，回想（自己记）"
         ],
         "text": "Saya sulit mengingat nama orang.",
-        "zh": "我很难记住别人的名字。"
+        "zh": "我很难记住别人的名字。",
+        "c": [
+          [
+            "mengingat nama",
+            "记住名字"
+          ]
+        ]
       }
     ]
   },
@@ -70227,7 +70324,17 @@
   },
   "papan": {
     "text": "Nama jalan ada di papan itu.",
-    "zh": "那块牌子上有路名。"
+    "zh": "那块牌子上有路名。",
+    "other": [
+      {
+        "for": [
+          "名. 木板；牌子"
+        ],
+        "text": "Papannya sudah lapuk.",
+        "zh": "木板已经朽了。",
+        "form": "papannya"
+      }
+    ]
   },
   "papan GRC": {
     "text": "Untuk luar ruangan, pakai papan GRC.",
@@ -81087,7 +81194,13 @@
           "名. 男（厕所、更衣室的牌子）；儿子（尊称）"
         ],
         "text": "Toilet putra ada di sebelah kiri.",
-        "zh": "男厕所在左边。"
+        "zh": "男厕所在左边。",
+        "c": [
+          [
+            "toilet putra",
+            "男厕所"
+          ]
+        ]
       }
     ]
   },
@@ -81123,7 +81236,13 @@
           "名. 女（厕所、更衣室的牌子）；女儿（尊称）"
         ],
         "text": "Kamar ganti putri di sebelah sana.",
-        "zh": "女更衣室在那边。"
+        "zh": "女更衣室在那边。",
+        "c": [
+          [
+            "toilet putri",
+            "女厕所"
+          ]
+        ]
       }
     ]
   },
@@ -96375,6 +96494,23 @@
         ],
         "text": "Tekanan di kantor ini besar sekali.",
         "zh": "这个公司的压力特别大。"
+      },
+      {
+        "for": [
+          "名. （水、气的）压力"
+        ],
+        "text": "Tekanan airnya terlalu rendah.",
+        "zh": "水压太低了。",
+        "c": [
+          [
+            "tekanan air",
+            "水压"
+          ],
+          [
+            "tekanan angin",
+            "气压"
+          ]
+        ]
       }
     ]
   },
@@ -98971,7 +99107,13 @@
           "名. 接线端子；汽车站"
         ],
         "text": "Kabel merah masuk ke terminal ini.",
-        "zh": "红线接这个端子。"
+        "zh": "红线接这个端子。",
+        "c": [
+          [
+            "terminal kabel",
+            "接线端子"
+          ]
+        ]
       }
     ]
   },
