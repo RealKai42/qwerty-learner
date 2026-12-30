@@ -627,8 +627,8 @@
     "code": "Code"
   },
   "header": {
-    "switchDictionary": "Switch dictionary",
-    "switchChapter": "Switch chapter",
+    "switchDictionary": "Change dictionary",
+    "switchChapter": "Change chapter",
     "reviewMode": "Mistake review",
     "openErrorBook": "Open mistake book",
     "statistics": "View statistics",
@@ -650,7 +650,8 @@
     "closeWordList": "Close the word list",
     "finger": {
       "picture": "Which finger presses each key"
-    }
+    },
+    "loopName": "Repeat"
   },
   "pronunciation": {
     "closed": "Sound off",
@@ -687,7 +688,7 @@
     "others": "Practice other chapters",
     "reviewMore": "Review {{total}} more",
     "label": "Results",
-    "otherDictionary": "Choose another dictionary",
+    "otherDictionary": "Change dictionary",
     "space": "Space",
     "closeHint": "Close and start this chapter again",
     "exitReview": "Exit the review",
@@ -1153,11 +1154,11 @@
       "articles": "Text"
     },
     "group": "Group {{number}}",
-    "switchGroup": "Switch group",
+    "switchGroup": "Change group",
     "typed": "Typed before",
     "empty": "No example sentences in this dictionary yet",
     "emptyDetail": "Choose another dictionary, or type the sentences of CET-4. Most English dictionaries have sentences.",
-    "chooseDictionary": "Choose a dictionary",
+    "chooseDictionary": "Change dictionary",
     "openDefault": "Type the CET-4 sentences",
     "loadFailed": "Couldn't load the sentences",
     "parts": {
@@ -1240,7 +1241,7 @@
       "tomorrow": "Tomorrow starts with a review of {{total}} sentences, from the translation only.",
       "more": "Next group",
       "restart": "Start again at group 1",
-      "others": "Choose a dictionary",
+      "others": "Change dictionary",
       "retry": "Retype {{total}} with mistakes",
       "finishedDictionary": "You have typed all sentences of this dictionary.",
       "earlier": "This is the last group. Next are the earlier sentences that you have not typed yet."
@@ -1603,7 +1604,9 @@
     "turnOn": "Turn on",
     "turnedOn": "Auto review is on from the next chapter. You can turn it off at the top.",
     "turnedOnPhone": "Auto review is on from the next chapter. The menu turns it off.",
-    "noThanks": "No, thanks"
+    "noThanks": "No, thanks",
+    "switchedOn": "Auto review is on. Each chapter ends with a few words to review",
+    "switchedOff": "Auto review is off"
   },
   "missedPractice": {
     "title": "Once more",
@@ -1671,7 +1674,7 @@
       "again": "Again",
       "review": "Review"
     },
-    "otherDictionary": "Choose another dictionary",
+    "otherDictionary": "Change dictionary",
     "review": "Review",
     "dictionaries": "Dictionaries",
     "allSettings": "All settings",
@@ -1811,7 +1814,8 @@
       "source": "New words from “{{name}}”",
       "behind": "Many words are due. Review them first; no new words today.",
       "go": "Start",
-      "change": "Change dictionary"
+      "change": "Change dictionary",
+      "met": "{{total}} practiced before"
     },
     "kind": {
       "fresh": "New",
@@ -1842,7 +1846,7 @@
       "title": "Done for today: {{total}} words",
       "titleNone": "No words for today",
       "detail": "{{recalled}} remembered at once",
-      "detailNew": "{{total}} new",
+      "detailNew": "{{total}} asked for the first time",
       "streak": "Days in a row: {{total}}",
       "tomorrow": "Words due tomorrow: {{total}}.",
       "tomorrowNone": "Nothing is due tomorrow.",
@@ -1880,7 +1884,7 @@
       "soundDetail": "First the word, and then the example with the answer. The practice has the same setting."
     },
     "pace": {
-      "learned": "{{learned}} / {{total}} words of {{name}} learned",
+      "learned": "{{learned}} / {{total}} words of {{name}} learned from cards or memory",
       "measured": "About {{time}} to go at this speed",
       "planned": "With {{count}} new words a day, it takes about {{time}}",
       "finished": "All of them are learned",
@@ -1888,7 +1892,8 @@
       "days_other": "{{count}} days",
       "months_one": "1 month",
       "months_other": "{{count}} months",
-      "learnedOnly": "{{learned}} / {{total}} words learned"
+      "learnedOnly": "{{learned}} / {{total}} words learned from cards or memory",
+      "known": "{{total}} marked as known"
     },
     "list": {
       "title": "Learned words",

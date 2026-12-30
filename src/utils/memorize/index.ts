@@ -261,7 +261,10 @@ export type DaySummary = {
 }
 
 export type DictProgress = {
+  /** Words that were asked, on the cards or from memory in a chapter. */
   learnedCount: number
+  /** The others that the user has marked as known. */
+  knownCount: number
   totalCount: number
   /** In how many days the rest is learned. */
   days: number
@@ -279,16 +282,18 @@ export async function readSummary(settings: PlanSettings): Promise<DaySummary> {
   const learned = new Set(studied.flatMap(({ word, state }) => (state ? [word] : [])))
   const total = wanted.words.filter(({ word }) => /[a-z]/i.test(word))
   const names = new Set(total.map(({ word }) => word))
-  const learnedCount = total.filter(({ word }) => learned.has(word) || isKnown(word)).length
+  const learnedCount = total.filter(({ word }) => learned.has(word)).length
+  const knownCount = total.filter(({ word }) => !learned.has(word) && isKnown(word)).length
   const hasProgress = settings.hasFresh && (settings.source === 'wordBook' || isEnglish(settings.place?.dictId))
   const progress = hasProgress
     ? {
         learnedCount,
+        knownCount,
         totalCount: total.length,
         // Other dictionaries say nothing about the speed in this one.
         ...estimateDays(
           studied.filter(({ word }) => names.has(word)),
-          total.length - learnedCount,
+          total.length - learnedCount - knownCount,
           settings.newPerDay,
           today,
         ),

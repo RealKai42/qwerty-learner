@@ -39,13 +39,16 @@ export function useNextPageState(): PageLocationState {
   }
 }
 
-/** The state for a link to the gallery. From the cards, or the list that belongs to them, a chosen dictionary leads back to the cards. */
+/** Pages between the cards and the gallery: the list of the learned words, and what the gallery opens. */
+const PAGES_AFTER_CARDS = ['/learned-words', '/import-dict', '/own-dict']
+
+/** The state for a link to the gallery. From the cards, or a page that was opened from them, a chosen dictionary leads back to the cards. */
 export function useGalleryState(): PageLocationState {
   const { pathname, state } = useLocation()
   const nextPageState = useNextPageState()
   if (pathname === '/memorize') return { ...nextPageState, cardsDepth: 1 }
   const { cardsDepth } = (state as PageLocationState | null) ?? {}
-  if (pathname === '/learned-words' && typeof cardsDepth === 'number') return { ...nextPageState, cardsDepth: cardsDepth + 1 }
+  if (PAGES_AFTER_CARDS.includes(pathname) && typeof cardsDepth === 'number') return { ...nextPageState, cardsDepth: cardsDepth + 1 }
   return nextPageState
 }
 

@@ -111,7 +111,7 @@ test('new words: the meaning comes after the thought, and a forgotten word is ty
   await answer(page, 'analyse', true)
 
   await expect(page.getByRole('heading', { name: '今天的 5 个词记完了' })).toBeVisible()
-  await expect(page.getByText('4 个一次就想起来，新词 5 个')).toBeVisible()
+  await expect(page.getByText('4 个一次就想起来，第一次记的 5 个')).toBeVisible()
   await expect(page.getByRole('listitem').filter({ hasText: 'cancel' })).toContainText('取消')
   await expect(page.getByText('明天有 1 个词要复习。')).toBeVisible()
   expect(await answers(page)).toEqual([
@@ -440,7 +440,7 @@ test.describe('a new word that the user knows makes room for another one', () =>
     await expect(page.getByText('1 / 5')).toBeVisible()
     for (const name of WORDS.slice(7, 12)) await answer(page, name, true)
     await expect(page.getByRole('heading', { name: '今天的 5 个词记完了' })).toBeVisible()
-    await expect(page.getByText(/已学 12 \/ \d+ 个词/)).toBeVisible()
+    await expect(page.getByText(/共 \d+ 个词，用卡片或默写记过 5 个，熟词 7 个/)).toBeVisible()
     expect((await answers(page)).map(([name]) => name)).toEqual(WORDS.slice(7, 12))
   })
 
@@ -466,7 +466,7 @@ test.describe('a new word that the user knows makes room for another one', () =>
 
 test('another dictionary is chosen from the start page, and leads back to it', async ({ page }) => {
   await openWith(page)
-  await expect(page.getByText(/已学 0 \/ \d+ 个词，每天 10 个新词，大约要 \d+ 个月/)).toBeVisible()
+  await expect(page.getByText(/共 \d+ 个词，用卡片或默写记过 0 个，每天 10 个，大约要 \d+ 个月/)).toBeVisible()
   await button(page, '换词典').click()
   await expect(page).toHaveURL(/\/gallery/)
   await page.keyboard.press('Escape')
@@ -521,6 +521,37 @@ test('the dictionary of the cards is chosen, also by who came from the sentences
   await expect(page).toHaveURL(/\/sentences/)
 })
 
+test('the gallery also leads back to the cards after a look at the page for an own list', async ({ page }) => {
+  await openWith(page)
+  const gallery = page.getByRole('link', { name: '词库', exact: true })
+  await gallery.click()
+  await page.getByRole('link', { name: '导入词库' }).or(button(page, '导入词库')).first().click()
+  await expect(page).toHaveURL(/\/import-dict/)
+  await gallery.click()
+  await expect(page).toHaveURL(/\/gallery/)
+  await button(page, /^CET-6/)
+    .first()
+    .click()
+  await button(page, /第 1 章/)
+    .first()
+    .click()
+  await expect(page).toHaveURL(/\/memorize$/)
+  await expect(page.getByText('新词来自「CET-6」')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(/:\d+\/$/)
+})
+
+test('the review of today has its name on the page too, and its words are not called new', async ({ page }) => {
+  await openWith(page, { wordRecords: WORDS.slice(0, 3).map((name) => wordRecord(name, daysAgo(3))) }, {}, '/')
+  await reviewButton(page, 3).click()
+  await expect(page.getByRole('heading', { name: '今日复习', level: 1 })).toBeVisible()
+  await expect(page.getByText('练过的词', { exact: true })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await page.getByRole('link', { name: '记单词' }).click()
+  await expect(page.getByRole('heading', { name: '记单词', level: 1 })).toBeVisible()
+  await expect(page.getByText(/^练过的词 3 个，新词 7 个/)).toBeVisible()
+})
+
 test('English cards sound English, also for who practices Japanese, which keeps its sounds', async ({ page, context }) => {
   const sounds: string[] = []
   context.on('request', (request) => request.url().includes('audio=cancel') && sounds.push(request.url()))
@@ -540,7 +571,7 @@ test('English cards sound English, also for who practices Japanese, which keeps 
 
 test('a time of many years is not shown', async ({ page }) => {
   await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'dict', hasStarted: false } })
-  await expect(page.getByText(/^已学 0 \/ \d+ 个词$/)).toBeVisible()
+  await expect(page.getByText(/^共 \d+ 个词，用卡片或默写记过 0 个$/)).toBeVisible()
 })
 
 test('the back of the card saves a word, Space remembers it, and the last page opens the forgotten ones', async ({ page }) => {
@@ -705,7 +736,7 @@ test('the words that were typed from memory in a chapter today are part of the w
       wordRecord('govern', now() - 5),
     ],
   })
-  await expect(page.getByText('复习 1 个，新词 7 个')).toBeVisible()
+  await expect(page.getByText('复习 1 个，练过的词 2 个，新词 5 个')).toBeVisible()
 })
 
 test('a review that goes on after midnight does not ask for new words', async ({ page }) => {

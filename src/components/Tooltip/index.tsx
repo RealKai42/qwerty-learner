@@ -17,6 +17,8 @@ export type TooltipProps = {
   /** Pixels between the tooltip and what it is about. */
   gap?: number
   className?: string
+  /** Something to say at once, such as what a click has done. It takes the place of the content for as long as it is set. */
+  notice?: string
 }
 
 const DELAY = 250
@@ -29,7 +31,7 @@ let lastClosed = -Infinity
 const isInside = ({ currentTarget, target }: SyntheticEvent) => currentTarget.contains(target as Node)
 
 /** Most tooltips are never on show, and a new word brings many of them. So there is nothing but the wrapper until one is. */
-export default function Tooltip({ children, className, ...rest }: TooltipProps) {
+export default function Tooltip({ children, className, notice, ...rest }: TooltipProps) {
   const [isOpen, setIsOpen] = useState(false)
   const timerRef = useRef<number>()
   const [self] = useState(() => ({
@@ -67,7 +69,9 @@ export default function Tooltip({ children, className, ...rest }: TooltipProps) 
       onBlur={self.close}
     >
       {children}
-      {isOpen && <Bubble onClose={self.close} {...rest} />}
+      {(notice || isOpen) && (
+        <Bubble onClose={self.close} {...rest} {...(notice && { content: notice, hotkey: undefined, isNotice: true })} />
+      )}
     </div>
   )
 }
@@ -77,8 +81,9 @@ function Bubble({
   hotkey,
   placement = 'top',
   gap = 6,
+  isNotice,
   onClose,
-}: Omit<TooltipProps, 'children' | 'className'> & { onClose: () => void }) {
+}: Omit<TooltipProps, 'children' | 'className' | 'notice'> & { isNotice?: boolean; onClose: () => void }) {
   // Radix would take Esc for the tooltip alone, but the key is meant for the dialog or the page. So the tooltip is gone
   // before Radix hears of the key.
   useLayoutEffect(() => {
@@ -101,7 +106,7 @@ function Bubble({
             side={placement}
             sideOffset={gap}
             collisionPadding={8}
-            className="tooltip pointer-events-none z-50 origin-(--radix-tooltip-content-transform-origin) animate-in duration-100 fade-in-0 motion-safe:zoom-in-95 [@media(hover:none)]:hidden"
+            className={`tooltip pointer-events-none z-50 origin-(--radix-tooltip-content-transform-origin) animate-in duration-100 fade-in-0 motion-safe:zoom-in-95 ${isNotice ? '' : '[@media(hover:none)]:hidden'}`}
           >
             {content}
             {hotkey && <Shortcut keys={formatHotkey(hotkey)} isOnColor />}
