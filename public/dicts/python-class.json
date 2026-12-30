@@ -1,80 +1,26 @@
 [
-  {
-    "name": "__call__(self, args, kwargs)",
-    "trans": [
-      "该方法的功能类似于在类中重载 () 运算符，使得类实例对象可以像调用普通函数那样，以“对象名()”的形式使用"
-    ]
-  },
-  {
-    "name": "__cmp__(self, other)",
-    "trans": [
-      "对象比较"
-    ]
-  },
-  {
-    "name": "__del__(self)",
-    "trans": [
-      "析构方法, 删除一个对象"
-    ]
-  },
-  {
-    "name": "__delattr__(self, name)",
-    "trans": [
-      "用于删除对象的属性"
-    ]
-  },
-  {
-    "name": "__getattr__(self, name)",
-    "trans": [
-      "内置方法，当使用点号获取实例属性时，如果属性不存在就自动调用__getattr__方法"
-    ]
-  },
-  {
-    "name": "__getattribute__(self, name)",
-    "trans": [
-      "属性访问拦截器"
-    ]
-  },
-  {
-    "name": "__index__(self)",
-    "trans": [
-      "对象被作为索引使用的时候"
-    ]
-  },
-  {
-    "name": "__init__(self, args)",
-    "trans": [
-      "构造函数"
-    ]
-  },
-  {
-    "name": "__new__(cls)",
-    "trans": [
-      "负责创建类实例的静态方法"
-    ]
-  },
-  {
-    "name": "__nonzero__(self)",
-    "trans": [
-      "通常在用类进行判断和将类转换成布尔值时调用"
-    ]
-  },
-  {
-    "name": "__repr__(self)",
-    "trans": [
-      "转化为供解释器读取的形式"
-    ]
-  },
-  {
-    "name": "__setattr__(self, name, attr)",
-    "trans": [
-      "用于设置属性值，该属性不一定是存在的"
-    ]
-  },
-  {
-    "name": "__str__(self)",
-    "trans": [
-      "用于将值转化为适于人阅读的形式"
-    ]
-  }
+  { "name": "__call__(self, *args, **kwargs)", "trans": ["让实例可以像函数一样加括号调用"] },
+  { "name": "__eq__(self, other)", "trans": ["定义 == 怎么比较两个对象"] },
+  { "name": "__del__(self)", "trans": ["对象被回收之前自动调用"] },
+  { "name": "__delattr__(self, name)", "trans": ["用 del 删除属性时自动调用"] },
+  { "name": "__getattr__(self, name)", "trans": ["按正常途径找不到属性时才调用"] },
+  { "name": "__getattribute__(self, name)", "trans": ["每次读取属性都会调用，不论属性是否存在"] },
+  { "name": "__index__(self)", "trans": ["把对象当作下标或整数使用时调用，要返回整数"] },
+  { "name": "__init__(self, *args)", "trans": ["创建实例后自动调用，用来设置初始值"] },
+  { "name": "__new__(cls)", "trans": ["真正创建并返回实例，在设置初始值之前调用"] },
+  { "name": "__bool__(self)", "trans": ["判断真假时调用，要返回 True 或 False"] },
+  { "name": "__repr__(self)", "trans": ["返回给开发者看的文字，尽量能还原出对象"] },
+  { "name": "__setattr__(self, name, value)", "trans": ["给属性赋值时自动调用"] },
+  { "name": "__str__(self)", "trans": ["返回给用户看的文字，用 print 输出时调用"] },
+  { "name": "__len__(self)", "trans": ["定义对象的长度，要返回不小于 0 的整数"] },
+  { "name": "__getitem__(self, key)", "trans": ["用方括号读取元素时调用"] },
+  { "name": "__setitem__(self, key, value)", "trans": ["用方括号给元素赋值时调用"] },
+  { "name": "__contains__(self, item)", "trans": ["用 in 判断是否包含时调用"] },
+  { "name": "__iter__(self)", "trans": ["返回迭代器，让对象可以用 for 遍历"] },
+  { "name": "__next__(self)", "trans": ["返回迭代器的下一个元素，没有了就抛出 StopIteration"] },
+  { "name": "__enter__(self)", "trans": ["进入 with 代码块时调用，返回值交给 as 后面的变量"] },
+  { "name": "__exit__(self, exc_type, exc_value, traceback)", "trans": ["离开 with 代码块时调用，出错也会执行，用来清理"] },
+  { "name": "__hash__(self)", "trans": ["返回哈希值，让对象能当字典的键或放进集合"] },
+  { "name": "__lt__(self, other)", "trans": ["定义 < 怎么比较，排序时也会用到"] },
+  { "name": "__add__(self, other)", "trans": ["定义 + 怎么计算，返回新对象"] }
 ]
