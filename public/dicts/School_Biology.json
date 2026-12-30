@@ -521,6 +521,22 @@
     "ukphone": "maɪˈtəʊsɪs"
   },
   {
+    "name": "cell cycle",
+    "trans": [
+      "细胞周期"
+    ],
+    "usphone": "ˈsel ˈsaɪkl",
+    "ukphone": "ˈsel ˈsaɪkl"
+  },
+  {
+    "name": "apoptosis",
+    "trans": [
+      "n. 细胞凋亡"
+    ],
+    "usphone": "ˌæpəpˈtoʊsɪs",
+    "ukphone": "ˌæpəpˈtəʊsɪs"
+  },
+  {
     "name": "meiosis",
     "trans": [
       "n. 减数分裂"
@@ -673,6 +689,30 @@
     "ukphone": "trænzˈleɪʃn"
   },
   {
+    "name": "gene expression",
+    "trans": [
+      "基因表达"
+    ],
+    "usphone": "ˈdʒiːn ɪkˈspreʃn",
+    "ukphone": "ˈdʒiːn ɪkˈspreʃn"
+  },
+  {
+    "name": "intron",
+    "trans": [
+      "n. 内含子（不编码的片段）"
+    ],
+    "usphone": "ˈɪntrɑːn",
+    "ukphone": "ˈɪntrɒn"
+  },
+  {
+    "name": "exon",
+    "trans": [
+      "n. 外显子（编码的片段）"
+    ],
+    "usphone": "ˈeksɑːn",
+    "ukphone": "ˈeksɒn"
+  },
+  {
     "name": "messenger RNA",
     "trans": [
       "信使 RNA（缩写 mRNA）"
@@ -817,6 +857,22 @@
     "ukphone": "ˈfləʊem"
   },
   {
+    "name": "sieve tube element",
+    "trans": [
+      "筛管分子"
+    ],
+    "usphone": "ˈsɪv ˈtuːb ˈelɪmənt",
+    "ukphone": "ˈsɪv ˈtjuːb ˈelɪmənt"
+  },
+  {
+    "name": "companion cell",
+    "trans": [
+      "伴胞"
+    ],
+    "usphone": "kəmˈpænjən ˈsel",
+    "ukphone": "kəmˈpænjən ˈsel"
+  },
+  {
     "name": "vascular bundle",
     "trans": [
       "维管束"
@@ -879,6 +935,38 @@
     ],
     "usphone": "ˌpɑːləˈneɪʃn",
     "ukphone": "ˌpɒləˈneɪʃn"
+  },
+  {
+    "name": "petal",
+    "trans": [
+      "n. 花瓣"
+    ],
+    "usphone": "ˈpetl",
+    "ukphone": "ˈpetl"
+  },
+  {
+    "name": "sepal",
+    "trans": [
+      "n. 萼片"
+    ],
+    "usphone": "ˈsiːpl",
+    "ukphone": "ˈsepl"
+  },
+  {
+    "name": "anther",
+    "trans": [
+      "n. 花药"
+    ],
+    "usphone": "ˈænθər",
+    "ukphone": "ˈænθə"
+  },
+  {
+    "name": "ovule",
+    "trans": [
+      "n. 胚珠"
+    ],
+    "usphone": "ˈoʊvjuːl",
+    "ukphone": "ˈɒvjuːl"
   },
   {
     "name": "germination",
@@ -975,6 +1063,14 @@
     ],
     "usphone": "məˈtæbəlɪzəm",
     "ukphone": "məˈtæbəlɪzəm"
+  },
+  {
+    "name": "ATP",
+    "trans": [
+      "n. 腺苷三磷酸（为细胞供能的分子）"
+    ],
+    "usphone": "ˌeɪtiːˈpiː",
+    "ukphone": "ˌeɪtiːˈpiː"
   },
   {
     "name": "gas exchange",
@@ -1169,6 +1265,14 @@
     "ukphone": "ˈlɑːdʒ ɪnˈtestɪn"
   },
   {
+    "name": "ingestion",
+    "trans": [
+      "n. 摄食（食物进入口腔）"
+    ],
+    "usphone": "ɪnˈdʒestʃən",
+    "ukphone": "ɪnˈdʒestʃən"
+  },
+  {
     "name": "villi",
     "trans": [
       "n. 绒毛（复数）"
@@ -1239,6 +1343,38 @@
     ],
     "usphone": "ˈlaɪpeɪs",
     "ukphone": "ˈlaɪpeɪz"
+  },
+  {
+    "name": "assimilation",
+    "trans": [
+      "n. 同化（养分被细胞利用）"
+    ],
+    "usphone": "əˌsɪməˈleɪʃn",
+    "ukphone": "əˌsɪməˈleɪʃn"
+  },
+  {
+    "name": "egestion",
+    "trans": [
+      "n. 排遗（排出未消化的食物）"
+    ],
+    "usphone": "ɪˈdʒestʃən",
+    "ukphone": "ɪˈdʒestʃən"
+  },
+  {
+    "name": "scurvy",
+    "trans": [
+      "n. 坏血病"
+    ],
+    "usphone": "ˈskɜːrvi",
+    "ukphone": "ˈskɜːvi"
+  },
+  {
+    "name": "rickets",
+    "trans": [
+      "n. 佝偻病"
+    ],
+    "usphone": "ˈrɪkɪts",
+    "ukphone": "ˈrɪkɪts"
   },
   {
     "name": "pathogen",
@@ -1497,6 +1633,46 @@
     "ukphone": "ˌɒzməʊˌreɡjəˈleɪʃn"
   },
   {
+    "name": "ureter",
+    "trans": [
+      "n. 输尿管"
+    ],
+    "usphone": "ˈjʊrətər",
+    "ukphone": "jʊˈriːtə"
+  },
+  {
+    "name": "bladder",
+    "trans": [
+      "n. 膀胱"
+    ],
+    "usphone": "ˈblædər",
+    "ukphone": "ˈblædə"
+  },
+  {
+    "name": "urethra",
+    "trans": [
+      "n. 尿道"
+    ],
+    "usphone": "jʊˈriːθrə",
+    "ukphone": "jʊˈriːθrə"
+  },
+  {
+    "name": "vasodilation",
+    "trans": [
+      "n. 血管舒张（血管变宽）"
+    ],
+    "usphone": "ˌveɪzoʊdaɪˈleɪʃn",
+    "ukphone": "ˌveɪzəʊdaɪˈleɪʃn"
+  },
+  {
+    "name": "vasoconstriction",
+    "trans": [
+      "n. 血管收缩（血管变窄）"
+    ],
+    "usphone": "ˌveɪzoʊkənˈstrɪkʃn",
+    "ukphone": "ˌveɪzəʊkənˈstrɪkʃn"
+  },
+  {
     "name": "nervous system",
     "trans": [
       "神经系统"
@@ -1505,12 +1681,52 @@
     "ukphone": "ˈnɜːvəs ˈsɪstəm"
   },
   {
+    "name": "brain",
+    "trans": [
+      "n. 脑"
+    ],
+    "usphone": "breɪn",
+    "ukphone": "breɪn"
+  },
+  {
+    "name": "spinal cord",
+    "trans": [
+      "脊髓"
+    ],
+    "usphone": "ˈspaɪnl ˈkɔːrd",
+    "ukphone": "ˈspaɪnl ˈkɔːd"
+  },
+  {
     "name": "neurone",
     "trans": [
       "n. 神经元（美式 neuron）"
     ],
     "usphone": "ˈnʊroʊn",
     "ukphone": "ˈnjʊərəʊn"
+  },
+  {
+    "name": "sensory neurone",
+    "trans": [
+      "感觉神经元"
+    ],
+    "usphone": "ˈsensəri ˈnʊroʊn",
+    "ukphone": "ˈsensəri ˈnjʊərəʊn"
+  },
+  {
+    "name": "relay neurone",
+    "trans": [
+      "中间神经元，联络神经元"
+    ],
+    "usphone": "ˈriːleɪ ˈnʊroʊn",
+    "ukphone": "ˈriːleɪ ˈnjʊərəʊn"
+  },
+  {
+    "name": "motor neurone",
+    "trans": [
+      "运动神经元"
+    ],
+    "usphone": "ˈmoʊtər ˈnʊroʊn",
+    "ukphone": "ˈməʊtə ˈnjʊərəʊn"
   },
   {
     "name": "synapse",
@@ -1547,7 +1763,7 @@
   {
     "name": "receptor",
     "trans": [
-      "n. 感受器；受体"
+      "n. 感受器（接收刺激的细胞）；受体"
     ],
     "usphone": "rɪˈseptər",
     "ukphone": "rɪˈseptə"
@@ -1601,6 +1817,30 @@
     "ukphone": "ˈkɔːniə"
   },
   {
+    "name": "iris",
+    "trans": [
+      "n. 虹膜"
+    ],
+    "usphone": "ˈaɪrɪs",
+    "ukphone": "ˈaɪrɪs"
+  },
+  {
+    "name": "pupil",
+    "trans": [
+      "n. 瞳孔"
+    ],
+    "usphone": "ˈpjuːpl",
+    "ukphone": "ˈpjuːpl"
+  },
+  {
+    "name": "lens",
+    "trans": [
+      "n. （眼睛的）晶状体"
+    ],
+    "usphone": "lenz",
+    "ukphone": "lenz"
+  },
+  {
     "name": "fertilisation",
     "trans": [
       "n. 受精（美式 fertilization）"
@@ -1615,6 +1855,38 @@
     ],
     "usphone": "ˈɡæmiːt",
     "ukphone": "ˈɡæmiːt"
+  },
+  {
+    "name": "sperm",
+    "trans": [
+      "n. 精子"
+    ],
+    "usphone": "spɜːrm",
+    "ukphone": "spɜːm"
+  },
+  {
+    "name": "testis",
+    "trans": [
+      "n. 睾丸"
+    ],
+    "usphone": "ˈtestɪs",
+    "ukphone": "ˈtestɪs"
+  },
+  {
+    "name": "ovary",
+    "trans": [
+      "n. 卵巢；（花的）子房"
+    ],
+    "usphone": "ˈoʊvəri",
+    "ukphone": "ˈəʊvəri"
+  },
+  {
+    "name": "oviduct",
+    "trans": [
+      "n. 输卵管"
+    ],
+    "usphone": "ˈoʊvɪdʌkt",
+    "ukphone": "ˈəʊvɪdʌkt"
   },
   {
     "name": "zygote",
@@ -1649,12 +1921,44 @@
     "ukphone": "ˈjuːtərəs"
   },
   {
+    "name": "cervix",
+    "trans": [
+      "n. 子宫颈"
+    ],
+    "usphone": "ˈsɜːrvɪks",
+    "ukphone": "ˈsɜːvɪks"
+  },
+  {
     "name": "menstrual cycle",
     "trans": [
       "月经周期"
     ],
     "usphone": "ˈmenstruəl ˈsaɪkl",
     "ukphone": "ˈmenstruəl ˈsaɪkl"
+  },
+  {
+    "name": "oestrogen",
+    "trans": [
+      "n. 雌激素（美式 estrogen）"
+    ],
+    "usphone": "ˈestrədʒən",
+    "ukphone": "ˈiːstrədʒən"
+  },
+  {
+    "name": "progesterone",
+    "trans": [
+      "n. 孕酮，黄体酮"
+    ],
+    "usphone": "proʊˈdʒestəroʊn",
+    "ukphone": "prəˈdʒestərəʊn"
+  },
+  {
+    "name": "testosterone",
+    "trans": [
+      "n. 睾酮"
+    ],
+    "usphone": "teˈstɑːstəroʊn",
+    "ukphone": "teˈstɒstərəʊn"
   },
   {
     "name": "asexual reproduction",
@@ -1937,6 +2241,14 @@
     "ukphone": "ˈhæbɪtæt"
   },
   {
+    "name": "carrying capacity",
+    "trans": [
+      "环境容纳量"
+    ],
+    "usphone": "ˈkærɪɪŋ kəˈpæsəti",
+    "ukphone": "ˈkærɪɪŋ kəˈpæsəti"
+  },
+  {
     "name": "niche",
     "trans": [
       "n. 生态位；合适的位置"
@@ -2183,6 +2495,14 @@
     ],
     "usphone": "ˈplæzmɪd",
     "ukphone": "ˈplæzmɪd"
+  },
+  {
+    "name": "ligase",
+    "trans": [
+      "n. 连接酶"
+    ],
+    "usphone": "ˈlaɪɡeɪs",
+    "ukphone": "ˈlaɪɡeɪz"
   },
   {
     "name": "polymerase chain reaction",

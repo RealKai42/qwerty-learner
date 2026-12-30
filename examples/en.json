@@ -187433,6 +187433,10 @@
     "en": "The delocalised electrons carry the current.",
     "zh": "离域电子传导电流。"
   },
+  "allotrope": {
+    "en": "Diamond is an allotrope of carbon.",
+    "zh": "金刚石是碳的一种同素异形体。"
+  },
   "stoichiometry": {
     "en": "This question tests stoichiometry.",
     "zh": "这道题考的是化学计量。"
@@ -187448,6 +187452,10 @@
   "calorimeter": {
     "en": "Measure the temperature rise in the calorimeter.",
     "zh": "测量量热计里的温度上升。"
+  },
+  "pH": {
+    "en": "Pure water has a pH of 7.",
+    "zh": "纯水的酸碱度是 7。"
   },
   "neutralisation": {
     "en": "Neutralisation gives a salt and water.",
@@ -187484,6 +187492,10 @@
   "galvanise": {
     "en": "They galvanise the steel to stop it rusting.",
     "zh": "他们给钢镀锌，防止生锈。"
+  },
+  "alkyl": {
+    "en": "A methyl group is the smallest alkyl group.",
+    "zh": "甲基是最小的烷基。"
   },
   "stereoisomerism": {
     "en": "Stereoisomerism is about shape in space.",
@@ -187589,6 +187601,19 @@
     "en": "Roots grow down because of gravitropism.",
     "zh": "由于向重力性，根向下生长。"
   },
+  "sepal": {
+    "en": "The sepals protect the flower bud.",
+    "zh": "萼片保护花蕾。",
+    "form": "sepals"
+  },
+  "ovule": {
+    "en": "After fertilisation, the ovule becomes a seed.",
+    "zh": "受精后，胚珠发育成种子。"
+  },
+  "ATP": {
+    "en": "Respiration makes ATP for the cell.",
+    "zh": "呼吸作用为细胞制造腺苷三磷酸。"
+  },
   "oesophagus": {
     "en": "Food moves down the oesophagus.",
     "zh": "食物沿食管向下移动。"
@@ -187597,6 +187622,10 @@
     "en": "The villi give the intestine a large surface.",
     "zh": "绒毛使小肠的表面积很大。"
   },
+  "egestion": {
+    "en": "Egestion gets rid of undigested food.",
+    "zh": "排遗把没有消化的食物排出体外。"
+  },
   "osmoregulation": {
     "en": "The kidneys are in charge of osmoregulation.",
     "zh": "肾脏负责渗透调节。"
@@ -187604,6 +187633,10 @@
   "fertilisation": {
     "en": "Fertilisation takes place in the oviduct.",
     "zh": "受精发生在输卵管中。"
+  },
+  "oestrogen": {
+    "en": "Oestrogen repairs the lining of the uterus.",
+    "zh": "雌激素修复子宫内膜。"
   },
   "codominance": {
     "en": "Blood group AB shows codominance.",

@@ -255,7 +255,23 @@
       "n. 摩擦力"
     ],
     "usphone": "ˈfrɪkʃn",
-    "ukphone": "ˈfrɪkʃən"
+    "ukphone": "ˈfrɪkʃn"
+  },
+  {
+    "name": "static friction",
+    "trans": [
+      "静摩擦"
+    ],
+    "usphone": "ˈstætɪk ˈfrɪkʃn",
+    "ukphone": "ˈstætɪk ˈfrɪkʃn"
+  },
+  {
+    "name": "centre of mass",
+    "trans": [
+      "质心（美式 center of mass）"
+    ],
+    "usphone": "ˈsentər əv ˈmæs",
+    "ukphone": "ˈsentə əv ˈmæs"
   },
   {
     "name": "drag",
@@ -1497,6 +1513,14 @@
     "ukphone": "ˈdaɪəʊd"
   },
   {
+    "name": "semiconductor",
+    "trans": [
+      "n. 半导体"
+    ],
+    "usphone": "ˌsemɪkənˈdʌktər",
+    "ukphone": "ˌsemɪkənˈdʌktə"
+  },
+  {
     "name": "filament",
     "trans": [
       "n. 灯丝"
@@ -1567,6 +1591,14 @@
     ],
     "usphone": "ˈʃɔːrt ˈsɜːrkɪt",
     "ukphone": "ˈʃɔːt ˈsɜːkɪt"
+  },
+  {
+    "name": "fuse",
+    "trans": [
+      "n. 保险丝"
+    ],
+    "usphone": "fjuːz",
+    "ukphone": "fjuːz"
   },
   {
     "name": "earth wire",
@@ -1827,6 +1859,22 @@
     "ukphone": "trænsˈfɔːmə"
   },
   {
+    "name": "generator",
+    "trans": [
+      "n. 发电机"
+    ],
+    "usphone": "ˈdʒenəreɪtər",
+    "ukphone": "ˈdʒenəreɪtə"
+  },
+  {
+    "name": "motor",
+    "trans": [
+      "n. 电动机"
+    ],
+    "usphone": "ˈmoʊtər",
+    "ukphone": "ˈməʊtə"
+  },
+  {
     "name": "alternating current",
     "trans": [
       "交流电（缩写 a.c.）"
@@ -1881,6 +1929,14 @@
     ],
     "usphone": "ˈfoʊtɑːn",
     "ukphone": "ˈfəʊtɒn"
+  },
+  {
+    "name": "Planck constant",
+    "trans": [
+      "普朗克常数"
+    ],
+    "usphone": "ˈplæŋk ˈkɑːnstənt",
+    "ukphone": "ˈplæŋk ˈkɒnstənt"
   },
   {
     "name": "quantum",
@@ -1975,8 +2031,8 @@
     "trans": [
       "德布罗意波长"
     ],
-    "usphone": "ˈdə broʊˈɡliː ˈweɪvleŋθ",
-    "ukphone": "ˈdə ˈbrəʊɡli ˈweɪvleŋθ"
+    "usphone": "də broʊˈɡliː ˈweɪvleŋθ",
+    "ukphone": "də ˈbrəʊɡli ˈweɪvleŋθ"
   },
   {
     "name": "quark",

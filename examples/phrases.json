@@ -13441,6 +13441,14 @@
         "for": [
           "汇率"
         ]
+      },
+      {
+        "for": [
+          "汇率（一种货币换另一种的价格）"
+        ],
+        "en": "The exchange rate changes every day.",
+        "zh": "汇率每天都在变。",
+        "none": "直观短语"
       }
     ]
   },
@@ -77030,7 +77038,7 @@
           "重组 DNA"
         ],
         "en": "The bacteria now carry recombinant DNA.",
-        "zh": "这些细菌现在带有重组后的遗传物质。",
+        "zh": "这些细菌现在带有重组脱氧核糖核酸。",
         "none": "直观短语"
       }
     ]
@@ -77048,7 +77056,7 @@
           "信使 RNA（缩写 mRNA）"
         ],
         "en": "The messenger RNA leaves the nucleus.",
-        "zh": "这种信使分子离开细胞核。",
+        "zh": "信使核糖核酸离开细胞核。",
         "none": "直观短语"
       }
     ]
@@ -77895,11 +77903,31 @@
   },
   "asymmetric information": {
     "en": "Used car markets often suffer from asymmetric information between traders.",
-    "zh": "二手车市场的交易双方常常存在掌握情况不对等的问题。"
+    "zh": "二手车市场的交易双方常常存在掌握情况不对等的问题。",
+    "other": [
+      {
+        "for": [
+          "信息不对称（一方知道得更多）"
+        ],
+        "en": "Used car buyers face asymmetric information.",
+        "zh": "二手车买家面临信息不对称。",
+        "none": "直观短语"
+      }
+    ]
   },
   "moral hazard": {
     "en": "Generous bailouts can create moral hazard among large banks.",
-    "zh": "慷慨的救助可能让大银行有恃无恐、冒险行事。"
+    "zh": "慷慨的救助可能让大银行有恃无恐、冒险行事。",
+    "other": [
+      {
+        "for": [
+          "道德风险（有了保障就更冒险）"
+        ],
+        "en": "Full insurance can cause moral hazard.",
+        "zh": "全额保险可能引发道德风险。",
+        "none": "直观短语"
+      }
+    ]
   },
   "risk aversion": {
     "en": "Her strong risk aversion led her to choose government bonds.",
@@ -77911,11 +77939,31 @@
   },
   "game theory": {
     "en": "Economists apply game theory to analyze competition between rival firms.",
-    "zh": "经济学家运用策略互动的数学理论分析对手企业间的竞争。"
+    "zh": "经济学家运用策略互动的数学理论分析对手企业间的竞争。",
+    "other": [
+      {
+        "for": [
+          "博弈论（研究对手之间怎样选策略）"
+        ],
+        "en": "Game theory explains how rivals act.",
+        "zh": "博弈论解释竞争对手如何行动。",
+        "none": "直观短语"
+      }
+    ]
   },
   "prisoner's dilemma": {
     "en": "The price war between the two airlines resembles a prisoner's dilemma.",
-    "zh": "两家航空公司的价格战很像个体理性导致双输的经典困局。"
+    "zh": "两家航空公司的价格战很像个体理性导致双输的经典困局。",
+    "other": [
+      {
+        "for": [
+          "囚徒困境（各自理性，结果都吃亏）"
+        ],
+        "en": "The prisoner's dilemma shows why cartels break up.",
+        "zh": "囚徒困境说明了卡特尔为什么会瓦解。",
+        "none": "直观短语"
+      }
+    ]
   },
   "tragedy of the commons": {
     "en": "Overfishing is a classic example of the tragedy of the commons.",
@@ -77955,7 +78003,17 @@
   },
   "adverse selection": {
     "en": "Health insurers worry about adverse selection among voluntary enrollees.",
-    "zh": "健康险公司担心自愿投保人群中高风险者扎堆。"
+    "zh": "健康险公司担心自愿投保人群中高风险者扎堆。",
+    "other": [
+      {
+        "for": [
+          "逆向选择（风险高的人更愿意投保）"
+        ],
+        "en": "Adverse selection is a problem for insurance firms.",
+        "zh": "逆向选择是保险公司面临的问题。",
+        "none": "直观短语"
+      }
+    ]
   },
   "Nash equilibrium": {
     "en": "At a Nash equilibrium, no player gains by changing strategy alone.",
@@ -78457,7 +78515,17 @@
   },
   "static friction": {
     "en": "The crate stays put because static friction balances your gentle push.",
-    "zh": "箱子纹丝不动，因为静摩擦力抵消了你轻轻的推力。"
+    "zh": "箱子纹丝不动，因为静摩擦力抵消了你轻轻的推力。",
+    "other": [
+      {
+        "for": [
+          "静摩擦"
+        ],
+        "en": "Static friction stops the box from sliding.",
+        "zh": "静摩擦使箱子不滑动。",
+        "none": "直观短语"
+      }
+    ]
   },
   "normal force": {
     "en": "On a level table, the normal force balances the book's weight.",
@@ -78863,7 +78931,17 @@
   },
   "critical point": {
     "en": "Set the slope to zero to locate each critical point.",
-    "zh": "令斜率为零，以找出各个临界点。"
+    "zh": "令斜率为零，以找出各个临界点。",
+    "other": [
+      {
+        "for": [
+          "临界点（导数为零或不存在）"
+        ],
+        "en": "Find every critical point of the function.",
+        "zh": "求这个函数的所有临界点。",
+        "none": "直观短语"
+      }
+    ]
   },
   "differential equation": {
     "en": "A differential equation can model the cooling of hot water.",
@@ -124058,8 +124136,8 @@
     "zh": "数字经济创造了许多新的就业岗位。"
   },
   "natural number": {
-    "en": "One is the smallest natural number in this course.",
-    "zh": "在这门课里，一是最小的自然数。"
+    "en": "Seven is a natural number.",
+    "zh": "七是自然数。"
   },
   "rational number": {
     "en": "Every rational number can be written as a fraction.",
@@ -124084,6 +124162,11 @@
   "cube number": {
     "en": "Eight is a cube number.",
     "zh": "八是立方数。"
+  },
+  "prime factor": {
+    "en": "The prime factors of 12 are 2 and 3.",
+    "zh": "12 的质因数是 2 和 3。",
+    "form": "prime factors"
   },
   "highest common factor": {
     "en": "The highest common factor of 12 and 18 is 6.",
@@ -124140,8 +124223,8 @@
     "zh": "这两个量成正比。"
   },
   "inverse proportion": {
-    "en": "Speed and time are in inverse proportion.",
-    "zh": "速度和时间成反比。"
+    "en": "For a fixed distance, speed and time are in inverse proportion.",
+    "zh": "路程一定时，速度和时间成反比。"
   },
   "simple interest": {
     "en": "The bank pays simple interest on this account.",
@@ -124222,7 +124305,7 @@
   },
   "one-one function": {
     "en": "Only a one-one function has an inverse.",
-    "zh": "只有一一对应的函数才有反函数。"
+    "zh": "只有一对一函数才有反函数。"
   },
   "piecewise function": {
     "en": "The tax rule is a piecewise function.",
@@ -124369,6 +124452,10 @@
     "en": "The calculator gives the principal value.",
     "zh": "计算器给出的是主值。"
   },
+  "rotational symmetry": {
+    "en": "A square has rotational symmetry of order 4.",
+    "zh": "正方形有 4 阶旋转对称。"
+  },
   "scale factor": {
     "en": "The scale factor of the enlargement is 3.",
     "zh": "这个放大的比例因子是 3。"
@@ -124418,8 +124505,8 @@
     "zh": "用夹逼定理求这个极限。"
   },
   "mean value theorem": {
-    "en": "The mean value theorem needs a smooth curve.",
-    "zh": "中值定理要求曲线是光滑的。"
+    "en": "Use the mean value theorem on this interval.",
+    "zh": "在这个区间上使用中值定理。"
   },
   "indefinite integral": {
     "en": "Add a constant to every indefinite integral.",
@@ -124569,6 +124656,10 @@
   "resultant force": {
     "en": "The resultant force on the box is zero.",
     "zh": "箱子受到的合力为零。"
+  },
+  "centre of mass": {
+    "en": "The centre of mass is in the middle of the ruler.",
+    "zh": "质心在直尺的正中间。"
   },
   "air resistance": {
     "en": "Ignore air resistance in this question.",
@@ -124804,6 +124895,10 @@
     "en": "The sensor uses the Hall effect.",
     "zh": "这个传感器利用了霍尔效应。"
   },
+  "Planck constant": {
+    "en": "Multiply the frequency by the Planck constant.",
+    "zh": "用频率乘以普朗克常数。"
+  },
   "work function": {
     "en": "The work function of this metal is 2.3 eV.",
     "zh": "这种金属的逸出功是 2.3 电子伏。"
@@ -124959,6 +125054,10 @@
   "covalent bond": {
     "en": "A covalent bond is a shared pair of electrons.",
     "zh": "共价键就是一对共用电子。"
+  },
+  "electron pair": {
+    "en": "Each bond is a shared electron pair.",
+    "zh": "每个键都是一对共用的电子对。"
   },
   "metallic bond": {
     "en": "A strong metallic bond gives iron a high melting point.",
@@ -125132,6 +125231,14 @@
     "en": "The Contact process makes sulfuric acid.",
     "zh": "接触法用来制硫酸。"
   },
+  "strong acid": {
+    "en": "A strong acid breaks up fully into ions in water.",
+    "zh": "强酸在水中完全电离。"
+  },
+  "weak acid": {
+    "en": "Ethanoic acid is a weak acid.",
+    "zh": "乙酸是一种弱酸。"
+  },
   "litmus paper": {
     "en": "Blue litmus paper turns red in acid.",
     "zh": "蓝色石蕊试纸遇酸变红。"
@@ -125268,6 +125375,10 @@
     "en": "Methane and chlorine give a substitution reaction.",
     "zh": "甲烷和氯气发生取代反应。"
   },
+  "acyl chloride": {
+    "en": "An acyl chloride reacts quickly with water.",
+    "zh": "酰氯和水反应很快。"
+  },
   "nucleophilic substitution": {
     "en": "This is a nucleophilic substitution.",
     "zh": "这是亲核取代反应。"
@@ -125305,8 +125416,8 @@
     "zh": "肽键把两个氨基酸连在一起。"
   },
   "Benedict's test": {
-    "en": "Sugar gives a red colour in Benedict's test.",
-    "zh": "糖在本尼迪克特试验中呈砖红色。"
+    "en": "Glucose gives a red colour in Benedict's test.",
+    "zh": "葡萄糖在本尼迪克特试验中呈砖红色。"
   },
   "biuret test": {
     "en": "Protein turns purple in the biuret test.",
@@ -125344,6 +125455,10 @@
     "en": "The fluid mosaic model describes the cell membrane.",
     "zh": "流动镶嵌模型描述了细胞膜的结构。"
   },
+  "cell cycle": {
+    "en": "Mitosis is one stage of the cell cycle.",
+    "zh": "有丝分裂是细胞周期的一个阶段。"
+  },
   "double helix": {
     "en": "DNA has the shape of a double helix.",
     "zh": "DNA 的形状是双螺旋。"
@@ -125368,6 +125483,14 @@
     "en": "A pair of guard cells opens the pore.",
     "zh": "一对保卫细胞使气孔张开。",
     "form": "guard cells"
+  },
+  "sieve tube element": {
+    "en": "A sieve tube element has no nucleus.",
+    "zh": "筛管分子没有细胞核。"
+  },
+  "companion cell": {
+    "en": "Each companion cell helps a sieve tube.",
+    "zh": "每个伴胞都辅助一条筛管。"
   },
   "vascular bundle": {
     "en": "Each vascular bundle has xylem and phloem.",
@@ -125445,6 +125568,18 @@
     "en": "The brain is part of the nervous system.",
     "zh": "大脑是神经系统的一部分。"
   },
+  "sensory neurone": {
+    "en": "A sensory neurone carries signals from a receptor.",
+    "zh": "感觉神经元把信号从感受器传出。"
+  },
+  "relay neurone": {
+    "en": "The relay neurone is inside the spinal cord.",
+    "zh": "中间神经元位于脊髓内。"
+  },
+  "motor neurone": {
+    "en": "A motor neurone carries signals to a muscle.",
+    "zh": "运动神经元把信号传给肌肉。"
+  },
   "reflex action": {
     "en": "Pulling your hand from fire is a reflex action.",
     "zh": "手碰到火就缩回来是反射动作。"
@@ -125480,6 +125615,10 @@
   "genetic drift": {
     "en": "Genetic drift is stronger in small groups.",
     "zh": "遗传漂变在小种群中更明显。"
+  },
+  "carrying capacity": {
+    "en": "The population has reached the carrying capacity.",
+    "zh": "种群数量达到了环境容纳量。"
   },
   "food web": {
     "en": "A food web joins many food chains.",
@@ -125526,7 +125665,7 @@
     "zh": "生产可能性曲线以内的点没有达到效率。"
   },
   "ceteris paribus": {
-    "en": "Ceteris paribus, a higher price means lower demand.",
+    "en": "Ceteris paribus, a higher price means a lower quantity demanded.",
     "zh": "其他条件不变时，价格越高，需求量越低。"
   },
   "positive statement": {
@@ -125661,6 +125800,14 @@
     "en": "The social cost includes the harm to others.",
     "zh": "社会成本包括对他人的损害。"
   },
+  "private cost": {
+    "en": "Fuel is a private cost for the driver.",
+    "zh": "油费是司机的私人成本。"
+  },
+  "external benefit": {
+    "en": "A vaccine has an external benefit for other people.",
+    "zh": "疫苗给其他人带来外部收益。"
+  },
   "external cost": {
     "en": "Smoke is an external cost of the factory.",
     "zh": "烟尘是这家工厂的外部成本。"
@@ -125739,8 +125886,8 @@
     "zh": "替代效应让我们去买更便宜的商品。"
   },
   "Giffen good": {
-    "en": "Demand for a Giffen good rises with its price.",
-    "zh": "吉芬商品的需求随价格上升。"
+    "en": "The quantity demanded of a Giffen good rises with its price.",
+    "zh": "吉芬商品的需求量随价格上升。"
   },
   "fixed cost": {
     "en": "Rent is a fixed cost.",
@@ -125757,6 +125904,10 @@
   "average cost": {
     "en": "The average cost falls as output grows.",
     "zh": "产量增加时，平均成本下降。"
+  },
+  "average revenue": {
+    "en": "Average revenue is the same as the price.",
+    "zh": "平均收益等于价格。"
   },
   "marginal cost": {
     "en": "The marginal cost is the cost of one more unit.",
@@ -125914,6 +126065,10 @@
     "en": "A negative output gap means some workers have no jobs.",
     "zh": "产出缺口为负，说明有些工人没有工作。"
   },
+  "natural rate of unemployment": {
+    "en": "The natural rate of unemployment is never zero.",
+    "zh": "自然失业率不会是零。"
+  },
   "frictional unemployment": {
     "en": "Frictional unemployment happens when people change jobs.",
     "zh": "人们换工作时会出现摩擦性失业。"
@@ -125970,6 +126125,10 @@
     "en": "Heavy government borrowing causes crowding out.",
     "zh": "政府大量借款会造成挤出效应。"
   },
+  "money multiplier": {
+    "en": "A higher reserve ratio makes the money multiplier smaller.",
+    "zh": "准备金率越高，货币乘数越小。"
+  },
   "open market operation": {
     "en": "The bank buys bonds in an open market operation.",
     "zh": "央行通过公开市场操作买入债券。"
@@ -125981,6 +126140,10 @@
   "infant industry": {
     "en": "A tariff can protect an infant industry.",
     "zh": "关税可以保护幼稚产业。"
+  },
+  "balance of trade": {
+    "en": "The balance of trade is exports minus imports.",
+    "zh": "贸易差额是出口减去进口。"
   },
   "floating exchange rate": {
     "en": "With a floating exchange rate, the market sets the value.",

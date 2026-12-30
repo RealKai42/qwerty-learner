@@ -89,6 +89,14 @@
     "ukphone": "ˈmʌltɪpl"
   },
   {
+    "name": "prime factor",
+    "trans": [
+      "质因数"
+    ],
+    "usphone": "ˈpraɪm ˈfæktər",
+    "ukphone": "ˈpraɪm ˈfæktə"
+  },
+  {
     "name": "highest common factor",
     "trans": [
       "最大公因数（缩写 HCF，美式 greatest common factor）"
@@ -196,7 +204,7 @@
   {
     "name": "denominator",
     "trans": [
-      "n. 分母"
+      "n. 分母（分数线下面的数）"
     ],
     "usphone": "dɪˈnɑːmɪneɪtər",
     "ukphone": "dɪˈnɒmɪneɪtə"
@@ -484,8 +492,8 @@
     "trans": [
       "n. 商"
     ],
-    "usphone": "kwoʊʃnt",
-    "ukphone": "ˈkwəʊʃənt"
+    "usphone": "ˈkwoʊʃnt",
+    "ukphone": "ˈkwəʊʃnt"
   },
   {
     "name": "remainder",
@@ -739,7 +747,7 @@
   {
     "name": "one-one function",
     "trans": [
-      "一一对应的函数，单射（美式 one-to-one function）"
+      "一对一函数，单射（美式 one-to-one function）"
     ],
     "usphone": "ˌwʌnˈwʌn ˈfʌŋkʃn",
     "ukphone": "ˌwʌnˈwʌn ˈfʌŋkʃn"
@@ -1024,8 +1032,8 @@
     "trans": [
       "等差数列（美式多说 arithmetic sequence）"
     ],
-    "usphone": "əˈrɪθmətɪk prəˈɡreʃən",
-    "ukphone": "əˈrɪθmətɪk prəˈɡreʃən"
+    "usphone": "ˌærɪθˈmetɪk prəˈɡreʃn",
+    "ukphone": "ˌærɪθˈmetɪk prəˈɡreʃn"
   },
   {
     "name": "geometric progression",
@@ -1701,6 +1709,22 @@
     "ukphone": "rəʊˈteɪʃn"
   },
   {
+    "name": "symmetry",
+    "trans": [
+      "n. 对称（翻折或旋转后能重合）"
+    ],
+    "usphone": "ˈsɪmətri",
+    "ukphone": "ˈsɪmətri"
+  },
+  {
+    "name": "rotational symmetry",
+    "trans": [
+      "旋转对称"
+    ],
+    "usphone": "roʊˈteɪʃənl ˈsɪmətri",
+    "ukphone": "rəʊˈteɪʃənl ˈsɪmətri"
+  },
+  {
     "name": "enlargement",
     "trans": [
       "n. （图形的）放大，位似"
@@ -1832,7 +1856,7 @@
   {
     "name": "derivative",
     "trans": [
-      "n. 导数"
+      "n. 导数（函数变化的快慢）"
     ],
     "usphone": "dɪˈrɪvətɪv",
     "ukphone": "dɪˈrɪvətɪv"
@@ -1867,7 +1891,7 @@
       "商的求导法则"
     ],
     "usphone": "ˈkwoʊʃnt ˈruːl",
-    "ukphone": "ˈkwəʊʃənt ˈruːl"
+    "ukphone": "ˈkwəʊʃnt ˈruːl"
   },
   {
     "name": "implicit differentiation",
@@ -1892,6 +1916,14 @@
     ],
     "usphone": "ˈsteɪʃəneri ˈpɔɪnt",
     "ukphone": "ˈsteɪʃənri ˈpɔɪnt"
+  },
+  {
+    "name": "critical point",
+    "trans": [
+      "临界点（导数为零或不存在）"
+    ],
+    "usphone": "ˈkrɪtɪkl ˈpɔɪnt",
+    "ukphone": "ˈkrɪtɪkl ˈpɔɪnt"
   },
   {
     "name": "point of inflexion",
@@ -1984,6 +2016,14 @@
     ],
     "usphone": "ˈɪntɪɡrəl",
     "ukphone": "ˈɪntɪɡrəl"
+  },
+  {
+    "name": "antiderivative",
+    "trans": [
+      "n. 原函数"
+    ],
+    "usphone": "ˌæntidɪˈrɪvətɪv",
+    "ukphone": "ˌæntidɪˈrɪvətɪv"
   },
   {
     "name": "definite integral",

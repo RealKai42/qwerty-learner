@@ -663035,6 +663035,9 @@
   "cube number": {
     "none": "直观短语"
   },
+  "prime factor": {
+    "none": "直观短语"
+  },
   "highest common factor": {
     "none": "直观短语"
   },
@@ -663280,6 +663283,9 @@
   "principal value": {
     "none": "直观短语"
   },
+  "rotational symmetry": {
+    "none": "直观短语"
+  },
   "scale factor": {
     "none": "直观短语"
   },
@@ -663430,6 +663436,9 @@
   "resultant force": {
     "k": "use",
     "m": "美式多说 net force"
+  },
+  "centre of mass": {
+    "none": "直观短语"
   },
   "air resistance": {
     "none": "直观短语"
@@ -663609,6 +663618,9 @@
   "Hall effect": {
     "none": "直观短语"
   },
+  "Planck constant": {
+    "none": "直观短语"
+  },
   "work function": {
     "none": "直观短语"
   },
@@ -663729,6 +663741,9 @@
     "none": "直观短语"
   },
   "covalent bond": {
+    "none": "直观短语"
+  },
+  "electron pair": {
     "none": "直观短语"
   },
   "metallic bond": {
@@ -663878,6 +663893,12 @@
   "Contact process": {
     "none": "直观短语"
   },
+  "strong acid": {
+    "none": "直观短语"
+  },
+  "weak acid": {
+    "none": "直观短语"
+  },
   "litmus paper": {
     "none": "直观短语"
   },
@@ -663974,6 +663995,14 @@
   "functional group": {
     "none": "直观短语"
   },
+  "alkyl": {
+    "c": [
+      [
+        "an alkyl group",
+        "烷基"
+      ]
+    ]
+  },
   "homologous series": {
     "none": "直观短语"
   },
@@ -664000,6 +664029,9 @@
     "none": "直观短语"
   },
   "substitution reaction": {
+    "none": "直观短语"
+  },
+  "acyl chloride": {
     "none": "直观短语"
   },
   "nucleophilic substitution": {
@@ -664085,6 +664117,9 @@
   "fluid mosaic model": {
     "none": "直观短语"
   },
+  "cell cycle": {
+    "none": "直观短语"
+  },
   "double helix": {
     "none": "直观短语"
   },
@@ -664122,6 +664157,12 @@
   "xylem": {
     "k": "diff",
     "m": "xylem 运水，phloem 运糖"
+  },
+  "sieve tube element": {
+    "none": "直观短语"
+  },
+  "companion cell": {
+    "none": "直观短语"
   },
   "vascular bundle": {
     "none": "直观短语"
@@ -664166,6 +664207,10 @@
   "gall bladder": {
     "none": "直观短语"
   },
+  "egestion": {
+    "k": "diff",
+    "m": "egestion 排出粪便，excretion 排出代谢废物"
+  },
   "infectious disease": {
     "none": "直观短语"
   },
@@ -664188,6 +664233,15 @@
         "中枢神经系统"
       ]
     ]
+  },
+  "sensory neurone": {
+    "none": "直观短语"
+  },
+  "relay neurone": {
+    "none": "直观短语"
+  },
+  "motor neurone": {
+    "none": "直观短语"
   },
   "reflex action": {
     "none": "直观短语"
@@ -664214,6 +664268,9 @@
     "none": "直观短语"
   },
   "genetic drift": {
+    "none": "直观短语"
+  },
+  "carrying capacity": {
     "none": "直观短语"
   },
   "food web": {
@@ -664352,6 +664409,12 @@
   "social cost": {
     "none": "直观短语"
   },
+  "private cost": {
+    "none": "直观短语"
+  },
+  "external benefit": {
+    "none": "直观短语"
+  },
   "external cost": {
     "none": "直观短语"
   },
@@ -664422,6 +664485,9 @@
     "none": "直观短语"
   },
   "average cost": {
+    "none": "直观短语"
+  },
+  "average revenue": {
     "none": "直观短语"
   },
   "marginal cost": {
@@ -664541,6 +664607,9 @@
   "output gap": {
     "none": "直观短语"
   },
+  "natural rate of unemployment": {
+    "none": "直观短语"
+  },
   "frictional unemployment": {
     "none": "直观短语"
   },
@@ -664599,6 +664668,9 @@
   "crowding out": {
     "none": "直观短语"
   },
+  "money multiplier": {
+    "none": "直观短语"
+  },
   "open market operation": {
     "none": "直观短语"
   },
@@ -664606,6 +664678,9 @@
     "none": "直观短语"
   },
   "infant industry": {
+    "none": "直观短语"
+  },
+  "balance of trade": {
     "none": "直观短语"
   },
   "floating exchange rate": {

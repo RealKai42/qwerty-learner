@@ -35030,6 +35030,23 @@
           "求导"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 导数（函数变化的快慢）"
+      ],
+      "en": "Find the derivative of the function.",
+      "zh": "求这个函数的导数。",
+      "c": [
+        [
+          "take the derivative",
+          "求导"
+        ],
+        [
+          "a partial derivative",
+          "偏导数"
+        ]
+      ]
     }
   ],
   "derive": [
@@ -42701,6 +42718,14 @@
       ],
       "k": "use",
       "m": "high entropy 表示更随机、更难猜"
+    },
+    {
+      "for": [
+        "n. 熵（体系的混乱程度）"
+      ],
+      "en": "The entropy increases when a solid dissolves.",
+      "zh": "固体溶解时，熵增大。",
+      "none": "沿用默认的不合适"
     }
   ],
   "entry": [
@@ -53246,6 +53271,14 @@
           "保险丝盒"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 保险丝"
+      ],
+      "en": "The fuse melts when the current is too large.",
+      "zh": "电流过大时，保险丝会熔断。",
+      "none": "沿用默认的不合适"
     }
   ],
   "future": [
@@ -152095,6 +152128,15 @@
       ],
       "k": "diff",
       "m": "exon 剪接后保留；intron 被切除。"
+    },
+    {
+      "for": [
+        "n. 外显子（编码的片段）"
+      ],
+      "en": "The exons are joined together.",
+      "zh": "外显子被连接在一起。",
+      "form": "exons",
+      "none": "沿用默认的不合适"
     }
   ],
   "intron": [
@@ -152120,6 +152162,16 @@
       ],
       "k": "diff",
       "m": "intron 在剪接时切除；exon 保留。"
+    },
+    {
+      "for": [
+        "n. 内含子（不编码的片段）"
+      ],
+      "en": "The introns are cut out of the RNA.",
+      "zh": "内含子会从核糖核酸中切掉。",
+      "form": "introns",
+      "k": "diff",
+      "m": "intron 切掉，exon 保留"
     }
   ],
   "codon": [
@@ -167503,6 +167555,118 @@
       "m": "own 前须用所有格，不说 an own room。"
     }
   ],
+  "reflection": [
+    {
+      "for": [
+        "n. （图形的）反射，对称；倒影"
+      ],
+      "en": "The image is a reflection of the shape in the y-axis.",
+      "zh": "这个像是原图形关于 y 轴的对称图形。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 反射（光或声音弹回）"
+      ],
+      "en": "The reflection of light makes the mirror work.",
+      "zh": "镜子靠光的反射成像。",
+      "c": [
+        [
+          "total internal reflection",
+          "全反射"
+        ]
+      ]
+    }
+  ],
+  "scalar": [
+    {
+      "for": [
+        "n. 标量，数量"
+      ],
+      "en": "Multiply the vector by a scalar.",
+      "zh": "用一个标量乘这个向量。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 标量 adj. 标量的"
+      ],
+      "en": "Speed is a scalar.",
+      "zh": "速率是标量。",
+      "c": [
+        [
+          "a scalar quantity",
+          "标量"
+        ]
+      ]
+    }
+  ],
+  "frequency": [
+    {
+      "for": [
+        "n. 频数；频率"
+      ],
+      "en": "Write the frequency of each score in the table.",
+      "zh": "在表里写出每个分数的频数。",
+      "c": [
+        [
+          "relative frequency",
+          "相对频率"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 频率（每秒振动的次数）"
+      ],
+      "en": "The frequency of the sound is 440 Hz.",
+      "zh": "这个声音的频率是 440 赫兹。",
+      "c": [
+        [
+          "natural frequency",
+          "固有频率"
+        ]
+      ]
+    }
+  ],
+  "nucleus": [
+    {
+      "for": [
+        "n. 原子核；细胞核"
+      ],
+      "en": "Almost all the mass is in the nucleus.",
+      "zh": "几乎所有质量都集中在原子核里。",
+      "k": "use",
+      "m": "复数是 nuclei"
+    },
+    {
+      "for": [
+        "n. 细胞核；原子核"
+      ],
+      "en": "The nucleus holds the DNA.",
+      "zh": "细胞核里有 DNA。",
+      "k": "use",
+      "m": "复数是 nuclei"
+    }
+  ],
+  "diffusion": [
+    {
+      "for": [
+        "n. 扩散"
+      ],
+      "en": "The smell spreads across the room by diffusion.",
+      "zh": "气味通过扩散传遍整个房间。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 扩散作用"
+      ],
+      "en": "Oxygen enters the blood by diffusion.",
+      "zh": "氧气通过扩散进入血液。",
+      "none": "沿用默认的不合适"
+    }
+  ],
   "factor": [
     {
       "for": [
@@ -167548,6 +167712,23 @@
       "zh": "把分子乘以二。",
       "k": "diff",
       "m": "分子 numerator，分母 denominator"
+    }
+  ],
+  "denominator": [
+    {
+      "for": [
+        "n. 分母（分数线下面的数）"
+      ],
+      "en": "The two fractions have the same denominator.",
+      "zh": "这两个分数的分母相同。",
+      "c": [
+        [
+          "the lowest common denominator",
+          "最小公分母"
+        ]
+      ],
+      "k": "diff",
+      "m": "denominator 分母，numerator 分子"
     }
   ],
   "decimal": [
@@ -167662,6 +167843,23 @@
       "en": "State the domain of the function.",
       "zh": "写出这个函数的定义域。",
       "none": "沿用默认的不合适"
+    }
+  ],
+  "vertex": [
+    {
+      "for": [
+        "n. 顶点"
+      ],
+      "en": "Find the vertex of the parabola.",
+      "zh": "求这条抛物线的顶点。",
+      "c": [
+        [
+          "the vertex of a triangle",
+          "三角形的顶点"
+        ]
+      ],
+      "k": "use",
+      "m": "复数是 vertices"
     }
   ],
   "continuous": [
@@ -167810,6 +168008,21 @@
       ]
     }
   ],
+  "pentagon": [
+    {
+      "for": [
+        "n. 五边形"
+      ],
+      "en": "Each side of the pentagon is 4 cm.",
+      "zh": "这个五边形每条边长 4 厘米。",
+      "c": [
+        [
+          "a regular pentagon",
+          "正五边形"
+        ]
+      ]
+    }
+  ],
   "diagonal": [
     {
       "for": [
@@ -167945,25 +168158,17 @@
       "none": "沿用默认的不合适"
     }
   ],
-  "reflection": [
+  "symmetry": [
     {
       "for": [
-        "n. （图形的）反射，对称；倒影"
+        "n. 对称（翻折或旋转后能重合）"
       ],
-      "en": "The image is a reflection of the shape in the y-axis.",
-      "zh": "这个像是原图形关于 y 轴的对称图形。",
-      "none": "沿用默认的不合适"
-    },
-    {
-      "for": [
-        "n. 反射（光或声音弹回）"
-      ],
-      "en": "The reflection of light makes the mirror work.",
-      "zh": "镜子靠光的反射成像。",
+      "en": "This shape has no symmetry.",
+      "zh": "这个图形不对称。",
       "c": [
         [
-          "total internal reflection",
-          "全反射"
+          "a line of symmetry",
+          "对称轴"
         ]
       ]
     }
@@ -167976,29 +168181,6 @@
       "en": "The enlargement has a scale factor of 2.",
       "zh": "这个放大的比例因子是 2。",
       "none": "沿用默认的不合适"
-    }
-  ],
-  "scalar": [
-    {
-      "for": [
-        "n. 标量，数量"
-      ],
-      "en": "Multiply the vector by a scalar.",
-      "zh": "用一个标量乘这个向量。",
-      "none": "沿用默认的不合适"
-    },
-    {
-      "for": [
-        "n. 标量 adj. 标量的"
-      ],
-      "en": "Speed is a scalar.",
-      "zh": "速率是标量。",
-      "c": [
-        [
-          "a scalar quantity",
-          "标量"
-        ]
-      ]
     }
   ],
   "calculus": [
@@ -168076,6 +168258,17 @@
       "none": "沿用默认的不合适"
     }
   ],
+  "antiderivative": [
+    {
+      "for": [
+        "n. 原函数"
+      ],
+      "en": "Find an antiderivative of 2x.",
+      "zh": "求 2x 的一个原函数。",
+      "k": "split",
+      "m": "anti-（反）+ derivative（导数）"
+    }
+  ],
   "conjugate": [
     {
       "for": [
@@ -168099,34 +168292,6 @@
       "en": "We use statistics to make sense of data.",
       "zh": "我们用统计学来弄懂数据。",
       "none": "沿用默认的不合适"
-    }
-  ],
-  "frequency": [
-    {
-      "for": [
-        "n. 频数；频率"
-      ],
-      "en": "Write the frequency of each score in the table.",
-      "zh": "在表里写出每个分数的频数。",
-      "c": [
-        [
-          "relative frequency",
-          "相对频率"
-        ]
-      ]
-    },
-    {
-      "for": [
-        "n. 频率（每秒振动的次数）"
-      ],
-      "en": "The frequency of the sound is 440 Hz.",
-      "zh": "这个声音的频率是 440 赫兹。",
-      "c": [
-        [
-          "natural frequency",
-          "固有频率"
-        ]
-      ]
     }
   ],
   "combination": [
@@ -168553,26 +168718,6 @@
       "none": "沿用默认的不合适"
     }
   ],
-  "nucleus": [
-    {
-      "for": [
-        "n. 原子核；细胞核"
-      ],
-      "en": "Almost all the mass is in the nucleus.",
-      "zh": "几乎所有质量都集中在原子核里。",
-      "k": "use",
-      "m": "复数是 nuclei"
-    },
-    {
-      "for": [
-        "n. 细胞核；原子核"
-      ],
-      "en": "The nucleus holds the DNA.",
-      "zh": "细胞核里有 DNA。",
-      "k": "use",
-      "m": "复数是 nuclei"
-    }
-  ],
   "luminosity": [
     {
       "for": [
@@ -168610,24 +168755,6 @@
       ],
       "en": "The doctor injects a tracer into the blood.",
       "zh": "医生把示踪剂注入血液。",
-      "none": "沿用默认的不合适"
-    }
-  ],
-  "diffusion": [
-    {
-      "for": [
-        "n. 扩散"
-      ],
-      "en": "The smell spreads across the room by diffusion.",
-      "zh": "气味通过扩散传遍整个房间。",
-      "none": "沿用默认的不合适"
-    },
-    {
-      "for": [
-        "n. 扩散作用"
-      ],
-      "en": "Oxygen enters the blood by diffusion.",
-      "zh": "氧气通过扩散进入血液。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -169481,6 +169608,23 @@
       "none": "沿用默认的不合适"
     }
   ],
+  "mitochondrion": [
+    {
+      "for": [
+        "n. 线粒体"
+      ],
+      "en": "Each mitochondrion releases energy for the cell.",
+      "zh": "每个线粒体都为细胞释放能量。",
+      "c": [
+        [
+          "a single mitochondrion",
+          "单个线粒体"
+        ]
+      ],
+      "k": "use",
+      "m": "复数是 mitochondria，更常见"
+    }
+  ],
   "ribosome": [
     {
       "for": [
@@ -169840,6 +169984,16 @@
       "none": "沿用默认的不合适"
     }
   ],
+  "anther": [
+    {
+      "for": [
+        "n. 花药"
+      ],
+      "en": "The anther makes pollen.",
+      "zh": "花药产生花粉。",
+      "none": "沿用默认的不合适"
+    }
+  ],
   "germination": [
     {
       "for": [
@@ -169963,6 +170117,16 @@
       "none": "沿用默认的不合适"
     }
   ],
+  "ingestion": [
+    {
+      "for": [
+        "n. 摄食（食物进入口腔）"
+      ],
+      "en": "Ingestion means taking food into the mouth.",
+      "zh": "摄食就是把食物送进嘴里。",
+      "none": "沿用默认的不合适"
+    }
+  ],
   "absorption": [
     {
       "for": [
@@ -170001,6 +170165,17 @@
       "en": "Lipase breaks down fats.",
       "zh": "脂肪酶分解脂肪。",
       "none": "沿用默认的不合适"
+    }
+  ],
+  "assimilation": [
+    {
+      "for": [
+        "n. 同化（养分被细胞利用）"
+      ],
+      "en": "After absorption comes assimilation.",
+      "zh": "吸收之后是同化。",
+      "k": "use",
+      "m": "另有「（文化上的）同化、融入」的意思"
     }
   ],
   "bacterium": [
@@ -170155,6 +170330,59 @@
       "m": "excretion 排代谢废物，egestion 排粪便"
     }
   ],
+  "ureter": [
+    {
+      "for": [
+        "n. 输尿管"
+      ],
+      "en": "The ureter carries urine from the kidney.",
+      "zh": "输尿管把尿液从肾脏运走。",
+      "k": "diff",
+      "m": "ureter 输尿管，urethra 尿道"
+    }
+  ],
+  "bladder": [
+    {
+      "for": [
+        "n. 膀胱"
+      ],
+      "en": "The bladder stores urine.",
+      "zh": "膀胱储存尿液。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "urethra": [
+    {
+      "for": [
+        "n. 尿道"
+      ],
+      "en": "Urine leaves the body through the urethra.",
+      "zh": "尿液经尿道排出体外。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "vasodilation": [
+    {
+      "for": [
+        "n. 血管舒张（血管变宽）"
+      ],
+      "en": "Vasodilation helps the body lose heat.",
+      "zh": "血管舒张帮助身体散热。",
+      "k": "split",
+      "m": "vaso-（血管）+ dilation（扩张）"
+    }
+  ],
+  "vasoconstriction": [
+    {
+      "for": [
+        "n. 血管收缩（血管变窄）"
+      ],
+      "en": "Vasoconstriction keeps heat in the body.",
+      "zh": "血管收缩把热量留在体内。",
+      "k": "split",
+      "m": "vaso-（血管）+ constriction（收缩）"
+    }
+  ],
   "neurone": [
     {
       "for": [
@@ -170181,6 +170409,22 @@
       "m": "复数是 stimuli"
     }
   ],
+  "receptor": [
+    {
+      "for": [
+        "n. 感受器（接收刺激的细胞）；受体"
+      ],
+      "en": "The skin has receptors for heat.",
+      "zh": "皮肤上有热感受器。",
+      "form": "receptors",
+      "c": [
+        [
+          "a receptor cell",
+          "感受器细胞"
+        ]
+      ]
+    }
+  ],
   "effector": [
     {
       "for": [
@@ -170191,6 +170435,26 @@
       "none": "沿用默认的不合适"
     }
   ],
+  "iris": [
+    {
+      "for": [
+        "n. 虹膜"
+      ],
+      "en": "The iris controls how much light enters the eye.",
+      "zh": "虹膜控制进入眼睛的光量。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "lens": [
+    {
+      "for": [
+        "n. （眼睛的）晶状体"
+      ],
+      "en": "The lens of the eye changes shape to focus.",
+      "zh": "眼睛的晶状体改变形状来对焦。",
+      "none": "沿用默认的不合适"
+    }
+  ],
   "gamete": [
     {
       "for": [
@@ -170198,6 +170462,47 @@
       ],
       "en": "A sperm cell is a male gamete.",
       "zh": "精子是雄配子。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "sperm": [
+    {
+      "for": [
+        "n. 精子"
+      ],
+      "en": "A sperm swims to the egg.",
+      "zh": "精子游向卵细胞。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "testis": [
+    {
+      "for": [
+        "n. 睾丸"
+      ],
+      "en": "Sperm are made in the testis.",
+      "zh": "精子在睾丸中产生。",
+      "k": "use",
+      "m": "复数是 testes"
+    }
+  ],
+  "ovary": [
+    {
+      "for": [
+        "n. 卵巢；（花的）子房"
+      ],
+      "en": "The ovary releases an egg every month.",
+      "zh": "卵巢每月排出一个卵细胞。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "oviduct": [
+    {
+      "for": [
+        "n. 输卵管"
+      ],
+      "en": "Fertilisation happens in the oviduct.",
+      "zh": "受精发生在输卵管里。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -170221,6 +170526,36 @@
       "none": "沿用默认的不合适"
     }
   ],
+  "cervix": [
+    {
+      "for": [
+        "n. 子宫颈"
+      ],
+      "en": "The cervix is at the lower end of the uterus.",
+      "zh": "子宫颈位于子宫的下端。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "progesterone": [
+    {
+      "for": [
+        "n. 孕酮，黄体酮"
+      ],
+      "en": "Progesterone keeps the lining of the uterus thick.",
+      "zh": "孕酮使子宫内膜保持增厚。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "testosterone": [
+    {
+      "for": [
+        "n. 睾酮"
+      ],
+      "en": "Testosterone is a male sex hormone.",
+      "zh": "睾酮是一种雄性激素。",
+      "none": "沿用默认的不合适"
+    }
+  ],
   "haploid": [
     {
       "for": [
@@ -170240,6 +170575,23 @@
       "en": "Body cells are diploid.",
       "zh": "体细胞是二倍体。",
       "none": "沿用默认的不合适"
+    }
+  ],
+  "genotype": [
+    {
+      "for": [
+        "n. 基因型"
+      ],
+      "en": "The genotype of this plant is Tt.",
+      "zh": "这株植物的基因型是 Tt。",
+      "c": [
+        [
+          "genotype and phenotype",
+          "基因型与表型"
+        ]
+      ],
+      "k": "diff",
+      "m": "genotype 基因型，phenotype 表现型"
     }
   ],
   "homozygous": [
@@ -170404,6 +170756,16 @@
       ],
       "en": "Deforestation destroys the homes of many animals.",
       "zh": "滥伐森林毁掉了许多动物的家园。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "ligase": [
+    {
+      "for": [
+        "n. 连接酶"
+      ],
+      "en": "The enzyme ligase joins two pieces of DNA.",
+      "zh": "连接酶把两段遗传物质接在一起。",
       "none": "沿用默认的不合适"
     }
   ],

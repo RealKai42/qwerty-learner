@@ -507,6 +507,14 @@
     "ukphone": "ˌkəʊˈveɪlənt ˈbɒnd"
   },
   {
+    "name": "electron pair",
+    "trans": [
+      "电子对"
+    ],
+    "usphone": "ɪˈlektrɑːn ˈper",
+    "ukphone": "ɪˈlektrɒn ˈpeə"
+  },
+  {
     "name": "metallic bond",
     "trans": [
       "金属键"
@@ -665,6 +673,14 @@
     ],
     "usphone": "ˈɡræfaɪt",
     "ukphone": "ˈɡræfaɪt"
+  },
+  {
+    "name": "allotrope",
+    "trans": [
+      "n. 同素异形体"
+    ],
+    "usphone": "ˈælətroʊp",
+    "ukphone": "ˈælətrəʊp"
   },
   {
     "name": "diamond",
@@ -927,7 +943,7 @@
   {
     "name": "entropy",
     "trans": [
-      "n. 熵"
+      "n. 熵（体系的混乱程度）"
     ],
     "usphone": "ˈentrəpi",
     "ukphone": "ˈentrəpi"
@@ -1123,6 +1139,30 @@
     ],
     "usphone": "ˈælkəlaɪ",
     "ukphone": "ˈælkəlaɪ"
+  },
+  {
+    "name": "strong acid",
+    "trans": [
+      "强酸"
+    ],
+    "usphone": "ˈstrɔːŋ ˈæsɪd",
+    "ukphone": "ˈstrɒŋ ˈæsɪd"
+  },
+  {
+    "name": "weak acid",
+    "trans": [
+      "弱酸"
+    ],
+    "usphone": "ˈwiːk ˈæsɪd",
+    "ukphone": "ˈwiːk ˈæsɪd"
+  },
+  {
+    "name": "pH",
+    "trans": [
+      "n. 酸碱度（由氢离子浓度决定）"
+    ],
+    "usphone": "ˌpiːˈeɪtʃ",
+    "ukphone": "ˌpiːˈeɪtʃ"
   },
   {
     "name": "alkaline",
@@ -1750,6 +1790,14 @@
     "ukphone": "ˈfʌŋkʃənl ˈɡruːp"
   },
   {
+    "name": "alkyl",
+    "trans": [
+      "adj. 烷基的"
+    ],
+    "usphone": "ˈælkɪl",
+    "ukphone": "ˈælkaɪl"
+  },
+  {
     "name": "homologous series",
     "trans": [
       "同系物系列"
@@ -2052,6 +2100,14 @@
     ],
     "usphone": "ˈnuːkliəfaɪl",
     "ukphone": "ˈnjuːkliəfaɪl"
+  },
+  {
+    "name": "acyl chloride",
+    "trans": [
+      "酰氯"
+    ],
+    "usphone": "ˈæsɪl ˈklɔːraɪd",
+    "ukphone": "ˈeɪsaɪl ˈklɔːraɪd"
   },
   {
     "name": "electrophile",

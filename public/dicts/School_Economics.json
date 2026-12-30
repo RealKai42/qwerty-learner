@@ -530,6 +530,22 @@
     "ukphone": "ˈsəʊʃl ˈkɒst"
   },
   {
+    "name": "private cost",
+    "trans": [
+      "私人成本"
+    ],
+    "usphone": "ˈpraɪvət ˈkɔːst",
+    "ukphone": "ˈpraɪvət ˈkɒst"
+  },
+  {
+    "name": "external benefit",
+    "trans": [
+      "外部收益"
+    ],
+    "usphone": "ɪkˈstɜːrnl ˈbenɪfɪt",
+    "ukphone": "ɪkˈstɜːnl ˈbenɪfɪt"
+  },
+  {
     "name": "external cost",
     "trans": [
       "外部成本"
@@ -556,7 +572,7 @@
   {
     "name": "asymmetric information",
     "trans": [
-      "信息不对称"
+      "信息不对称（一方知道得更多）"
     ],
     "usphone": "ˌeɪsɪˈmetrɪk ˌɪnfərˈmeɪʃn",
     "ukphone": "ˌeɪsɪˈmetrɪk ˌɪnfəˈmeɪʃn"
@@ -564,7 +580,7 @@
   {
     "name": "moral hazard",
     "trans": [
-      "道德风险"
+      "道德风险（有了保障就更冒险）"
     ],
     "usphone": "ˈmɔːrəl ˈhæzərd",
     "ukphone": "ˈmɒrəl ˈhæzəd"
@@ -572,7 +588,7 @@
   {
     "name": "adverse selection",
     "trans": [
-      "逆向选择"
+      "逆向选择（风险高的人更愿意投保）"
     ],
     "usphone": "ˈædvɜːrs sɪˈlekʃn",
     "ukphone": "ˈædvɜːs sɪˈlekʃn"
@@ -646,8 +662,8 @@
     "trans": [
       "转移支付"
     ],
-    "usphone": "trænsˈfɜːr ˈpeɪmənt",
-    "ukphone": "trænsˈfɜː ˈpeɪmənt"
+    "usphone": "ˈtrænsfɜːr ˈpeɪmənt",
+    "ukphone": "ˈtrænsfɜː ˈpeɪmənt"
   },
   {
     "name": "means-tested",
@@ -824,6 +840,14 @@
     ],
     "usphone": "ˈævərɪdʒ ˈkɔːst",
     "ukphone": "ˈævərɪdʒ ˈkɒst"
+  },
+  {
+    "name": "average revenue",
+    "trans": [
+      "平均收益"
+    ],
+    "usphone": "ˈævərɪdʒ ˈrevənuː",
+    "ukphone": "ˈævərɪdʒ ˈrevənjuː"
   },
   {
     "name": "marginal cost",
@@ -1068,7 +1092,7 @@
   {
     "name": "game theory",
     "trans": [
-      "博弈论"
+      "博弈论（研究对手之间怎样选策略）"
     ],
     "usphone": "ˈɡeɪm ˈθiːəri",
     "ukphone": "ˈɡeɪm ˈθɪəri"
@@ -1076,7 +1100,7 @@
   {
     "name": "prisoner's dilemma",
     "trans": [
-      "囚徒困境"
+      "囚徒困境（各自理性，结果都吃亏）"
     ],
     "usphone": "ˈprɪznərz dɪˈlemə",
     "ukphone": "ˈprɪznəz dɪˈlemə"
@@ -1443,6 +1467,14 @@
     "ukphone": "ˌʌnɪmˈplɔɪmənt"
   },
   {
+    "name": "natural rate of unemployment",
+    "trans": [
+      "自然失业率"
+    ],
+    "usphone": "ˈnætʃrəl ˈreɪt əv ˌʌnɪmˈplɔɪmənt",
+    "ukphone": "ˈnætʃrəl ˈreɪt əv ˌʌnɪmˈplɔɪmənt"
+  },
+  {
     "name": "frictional unemployment",
     "trans": [
       "摩擦性失业"
@@ -1691,12 +1723,28 @@
     "ukphone": "ˈɪntrəst ˈreɪt"
   },
   {
+    "name": "real interest rate",
+    "trans": [
+      "实际利率"
+    ],
+    "usphone": "ˈriːəl ˈɪntrəst ˈreɪt",
+    "ukphone": "ˈriːəl ˈɪntrəst ˈreɪt"
+  },
+  {
     "name": "money supply",
     "trans": [
       "货币供应量"
     ],
     "usphone": "ˈmʌni səˈplaɪ",
     "ukphone": "ˈmʌni səˈplaɪ"
+  },
+  {
+    "name": "money multiplier",
+    "trans": [
+      "货币乘数"
+    ],
+    "usphone": "ˈmʌni ˈmʌltɪplaɪər",
+    "ukphone": "ˈmʌni ˈmʌltɪplaɪə"
   },
   {
     "name": "liquidity",
@@ -1851,6 +1899,14 @@
     "ukphone": "ˈtreɪd ˈdefɪsɪt"
   },
   {
+    "name": "balance of trade",
+    "trans": [
+      "贸易差额"
+    ],
+    "usphone": "ˈbæləns əv ˈtreɪd",
+    "ukphone": "ˈbæləns əv ˈtreɪd"
+  },
+  {
     "name": "trade surplus",
     "trans": [
       "贸易顺差"
@@ -1861,7 +1917,7 @@
   {
     "name": "exchange rate",
     "trans": [
-      "汇率"
+      "汇率（一种货币换另一种的价格）"
     ],
     "usphone": "ɪksˈtʃeɪndʒ ˈreɪt",
     "ukphone": "ɪksˈtʃeɪndʒ ˈreɪt"
