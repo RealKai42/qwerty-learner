@@ -38407,20 +38407,6 @@
     "k": "use",
     "m": "=apart from，美式更常用"
   },
-  "aside-from": {
-    "c": [
-      [
-        "aside from this",
-        "除此之外"
-      ],
-      [
-        "aside from work",
-        "工作之外"
-      ]
-    ],
-    "k": "spell",
-    "m": "标准写法 aside from，不加连字符"
-  },
   "asimov": {
     "none": "专有名词"
   },
@@ -43067,24 +43053,6 @@
   "attend to": {
     "k": "diff",
     "m": "attend to 指处理、照料；attend 指出席。"
-  },
-  "attend-to": {
-    "c": [
-      [
-        "attend to urgent matters",
-        "处理紧急事务"
-      ],
-      [
-        "attend to a customer",
-        "接待顾客"
-      ],
-      [
-        "attend to the wounded",
-        "照料伤员"
-      ]
-    ],
-    "k": "diff",
-    "m": "attend to 指处理；attend 指出席"
   },
   "attendance": {
     "c": [
@@ -52621,20 +52589,6 @@
   "base year": {
     "k": "use",
     "m": "作对比基准的年份"
-  },
-  "base-on": {
-    "c": [
-      [
-        "be based on",
-        "以……为基础"
-      ],
-      [
-        "base it on facts",
-        "以事实为依据"
-      ]
-    ],
-    "k": "use",
-    "m": "写作 base on，常用 be based on"
   },
   "baseball": {
     "c": [
@@ -206691,10 +206645,6 @@
   "ex-": {
     "none": "前缀或后缀"
   },
-  "ex- prefix.(": {
-    "k": "use",
-    "m": "常加连字符接名词：ex-wife（前妻）。"
-  },
   "ex-dividend": {
     "c": [
       [
@@ -209324,10 +209274,6 @@
   "exit strategy": {
     "k": "use",
     "m": "投资中指 IPO、并购等变现路径"
-  },
-  "exlosive": {
-    "k": "spell",
-    "m": "拼写有误，应为 explosive，勿漏 p。"
   },
   "exocrine": {
     "c": [
@@ -234896,16 +234842,16 @@
   "formal": {
     "c": [
       [
-        "a spring formal",
-        "春季正式舞会"
-      ],
-      [
         "formal dress",
         "正装"
       ],
       [
         "formal education",
         "正规教育"
+      ],
+      [
+        "a formal letter",
+        "正式信函"
       ]
     ],
     "k": "diff",
@@ -235926,16 +235872,16 @@
   "forward": {
     "c": [
       [
-        "play as a forward",
-        "踢前锋"
+        "move forward",
+        "前进；推进"
       ],
       [
         "look forward to",
         "期待"
       ],
       [
-        "move forward",
-        "前进；推进"
+        "forward an email",
+        "转发邮件"
       ]
     ],
     "k": "use",
@@ -392557,10 +392503,6 @@
   "nevada": {
     "none": "专有名词"
   },
-  "neve": {
-    "k": "diff",
-    "m": "névé 指粒雪；“从不”应拼作 never。"
-  },
   "never": {
     "c": [
       [
@@ -401099,10 +401041,6 @@
     ],
     "k": "use",
     "m": "只用于整点，源自 of the clock。"
-  },
-  "o-clock": {
-    "k": "spell",
-    "m": "正确写法是 o'clock，用撇号。"
   },
   "o.k.": {
     "none": "缩写"
@@ -442042,10 +441980,6 @@
   "plane science": {
     "k": "use",
     "m": "非固定术语，“航空学”常说 aeronautics"
-  },
-  "planeroid": {
-    "k": "use",
-    "m": "非常规词；若指小行星，应拼 planetoid。"
   },
   "planet": {
     "c": [
@@ -608402,9 +608336,6 @@
     "k": "use",
     "m": "如true to one's word，意为信守诺言"
   },
-  "true.": {
-    "none": "词条带多余标点"
-  },
   "truffle": {
     "c": [
       [
@@ -635339,9 +635270,6 @@
       ]
     ]
   },
-  "vigour/": {
-    "none": "带斜杠的异常词条"
-  },
   "viking": {
     "c": [
       [
@@ -641620,10 +641548,6 @@
     ],
     "k": "spell",
     "m": "名词通常分写为 washing machine。"
-  },
-  "washingmachine": {
-    "k": "spell",
-    "m": "规范写法应分开：washing machine。"
   },
   "washington": {
     "none": "专有名词"

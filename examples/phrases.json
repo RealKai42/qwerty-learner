@@ -810,18 +810,7 @@
   },
   "act as": {
     "en": "My bilingual friend agreed to act as our interpreter.",
-    "zh": "我那位会两种语言的朋友同意给我们当翻译。",
-    "other": [
-      {
-        "for": [
-          "做(向导)"
-        ],
-        "en": "A local student offered to act as our guide.",
-        "zh": "一名当地学生主动提出给我们做向导。",
-        "k": "use",
-        "m": "act as + 角色/功能，指临时充当或起作用"
-      }
-    ]
+    "zh": "我那位会两种语言的朋友同意给我们当翻译。"
   },
   "act of God": {
     "en": "The insurer called the flood an act of God and denied the claim.",
@@ -2254,18 +2243,7 @@
   },
   "at ease": {
     "en": "Her warm smile made everyone feel at ease.",
-    "zh": "她温暖的微笑让每个人都感到很自在。",
-    "other": [
-      {
-        "for": [
-          "放心"
-        ],
-        "en": "I felt at ease after hearing that she was safe.",
-        "zh": "听说她平安无事，我就放心了。",
-        "k": "use",
-        "m": "指心情放松自在；军事口令意为“稍息”"
-      }
-    ]
+    "zh": "她温暖的微笑让每个人都感到很自在。"
   },
   "at fault": {
     "en": "The police decided that the truck driver was at fault.",
@@ -3077,6 +3055,18 @@
     "form": [
       "base",
       "on"
+    ],
+    "other": [
+      {
+        "for": [
+          "v. 把…建立在…上；以…为根据"
+        ],
+        "en": "The film is based on a true story.",
+        "zh": "这部电影是根据真实故事改编的。",
+        "form": "based on",
+        "k": "use",
+        "m": "常用被动 be based on"
+      }
     ]
   },
   "baseline comparison": {
@@ -5549,15 +5539,6 @@
         "zh": "抱歉打断你们的谈话，不过晚饭准备好了。",
         "k": "use",
         "m": "插话：break into+对象；break in单用"
-      },
-      {
-        "for": [
-          "分成（部分）"
-        ],
-        "en": "The teacher asked us to break into small groups for discussion.",
-        "zh": "老师让我们分成几个小组进行讨论。",
-        "k": "use",
-        "m": "break into groups 分组。"
       }
     ]
   },
@@ -5838,15 +5819,7 @@
   },
   "bring over": {
     "en": "Could you bring over some extra chairs for our guests?",
-    "zh": "你能给客人们多搬几把椅子过来吗？",
-    "other": [
-      {
-        "for": [
-          "接管"
-        ],
-        "none": "原释义异常或与词条不匹配"
-      }
-    ]
+    "zh": "你能给客人们多搬几把椅子过来吗？"
   },
   "bring round": {
     "en": "A splash of cold water soon brought him round after he fainted.",
@@ -7773,27 +7746,7 @@
   },
   "check with": {
     "en": "Let me check with my manager before I confirm the date.",
-    "zh": "我先向经理确认一下，再敲定日期。",
-    "other": [
-      {
-        "for": [
-          "与…相符，一致"
-        ],
-        "en": "His story about the accident does not check with the police report.",
-        "zh": "他对事故的描述与警方报告不相符。",
-        "k": "diff",
-        "m": "表“相符”主语是说法、数据；表“询问”主语是人"
-      },
-      {
-        "for": [
-          "检查"
-        ],
-        "en": "Check with the list to make sure nothing has been left behind.",
-        "zh": "对照清单检查一下，确保没有遗漏任何东西。",
-        "k": "use",
-        "m": "对照某物核查；Check with sb则是向某人确认"
-      }
-    ]
+    "zh": "我先向经理确认一下，再敲定日期。"
   },
   "check, please": {
     "en": "Excuse me, could we have the check, please?",
@@ -8552,18 +8505,7 @@
   "come across": {
     "en": "I came across some old family photos while cleaning the attic.",
     "zh": "打扫阁楼时，我偶然发现了一些家里的老照片。",
-    "form": "came across",
-    "other": [
-      {
-        "for": [
-          "使产生...印象"
-        ],
-        "en": "He can come across as rather cold when you first meet him.",
-        "zh": "初次见面时，他可能给人相当冷淡的印象。",
-        "k": "use",
-        "m": "come across as+形容词/名词：给人…印象"
-      }
-    ]
+    "form": "came across"
   },
   "come across as": {
     "en": "He often comes across as rude, but he is just shy.",
@@ -12148,7 +12090,7 @@
     "other": [
       {
         "for": [
-          "做"
+          "处理；对待"
         ],
         "en": "What are we going to do with all this extra food?",
         "zh": "这么多多余的食物，我们该拿来做什么呢？",
@@ -14442,18 +14384,7 @@
   },
   "feel like": {
     "en": "I don't feel like going out in this cold weather.",
-    "zh": "天这么冷，我不想出门。",
-    "other": [
-      {
-        "for": [
-          "感觉就像"
-        ],
-        "en": "These soft new shoes feel like walking on clouds.",
-        "zh": "穿着这双柔软的新鞋，感觉就像走在云端。",
-        "k": "use",
-        "m": "feel like doing 想做（接动名词）"
-      }
-    ]
+    "zh": "天这么冷，我不想出门。"
   },
   "feel one's way": {
     "en": "The lights went out, so he had to feel his way downstairs.",
@@ -19655,15 +19586,6 @@
         "zh": "新的停车规定现已生效。",
         "k": "diff",
         "m": "in effect 生效中；take effect 开始生效"
-      },
-      {
-        "for": [
-          "有效"
-        ],
-        "en": "The new parking rules will remain in effect until next June.",
-        "zh": "新的停车规定将一直有效到明年六月。",
-        "k": "use",
-        "m": "常与 be/remain 连用，指生效中"
       }
     ]
   },
@@ -20138,18 +20060,7 @@
   },
   "in question": {
     "en": "The man in question has already left the company.",
-    "zh": "所谈到的那个人已经离开公司了。",
-    "other": [
-      {
-        "for": [
-          "有疑问"
-        ],
-        "en": "His honesty is in question after the recent money scandal.",
-        "zh": "最近的金钱丑闻之后，他的诚信受到了质疑。",
-        "k": "diff",
-        "m": "in question还指“所讨论的”。"
-      }
-    ]
+    "zh": "所谈到的那个人已经离开公司了。"
   },
   "in rags": {
     "en": "The poor boy was dressed in rags and had no shoes.",
@@ -22634,18 +22545,7 @@
   "lay down": {
     "en": "The club has laid down strict rules for new members.",
     "zh": "俱乐部为新会员制定了严格的规定。",
-    "form": "laid down",
-    "other": [
-      {
-        "for": [
-          "v. 躺下；不反抗；屈服；顺从"
-        ],
-        "en": "After a long day, he lay down on the sofa to rest.",
-        "zh": "忙碌了一天后，他在沙发上躺下休息。",
-        "k": "diff",
-        "m": "例句lay是lie down的过去式；lay down为放下"
-      }
-    ]
+    "form": "laid down"
   },
   "lay in": {
     "en": "We should lay in plenty of food before the storm arrives.",
@@ -24897,6 +24797,15 @@
         ],
         "en": "Girls make up half of our class.",
         "zh": "女生占我们班的一半。"
+      },
+      {
+        "for": [
+          "组成；编造；弥补"
+        ],
+        "en": "Girls make up half of the class.",
+        "zh": "女生占全班的一半。",
+        "k": "use",
+        "m": "多义：组成、编造、弥补、和好、化妆"
       }
     ]
   },
@@ -28050,18 +27959,7 @@
   },
   "out of step": {
     "en": "His old-fashioned views are out of step with modern society.",
-    "zh": "他的守旧观点与现代社会不合拍。",
-    "other": [
-      {
-        "for": [
-          "失步"
-        ],
-        "en": "One tired soldier fell out of step during the long march.",
-        "zh": "长途行军中，一名疲惫的士兵失步了。",
-        "k": "use",
-        "m": "引申常用out of step with：与…不合拍"
-      }
-    ]
+    "zh": "他的守旧观点与现代社会不合拍。"
   },
   "out of stock": {
     "en": "The blue sneakers are currently out of stock in my size.",
@@ -33824,18 +33722,7 @@
   "run across": {
     "en": "I ran across some old photos while cleaning the attic.",
     "zh": "打扫阁楼时，我偶然发现了一些老照片。",
-    "form": "ran across",
-    "other": [
-      {
-        "for": [
-          "横越"
-        ],
-        "en": "It is dangerous to run across a busy road without looking.",
-        "zh": "不看路就跑着横穿繁忙的马路很危险。",
-        "k": "diff",
-        "m": "此处指跑着横穿；另常指偶然发现"
-      }
-    ]
+    "form": "ran across"
   },
   "run after": {
     "en": "The dog likes to run after butterflies in the garden.",
@@ -34890,18 +34777,7 @@
   },
   "serve as": {
     "en": "The old sofa can also serve as a bed for guests.",
-    "zh": "这张旧沙发还可以充当客人的床。",
-    "other": [
-      {
-        "for": [
-          "适合"
-        ],
-        "en": "This quiet little room could serve as a perfect study.",
-        "zh": "这间安静的小房间非常适合当书房。",
-        "k": "use",
-        "m": "serve as + 名词，意为“充当、可用作”"
-      }
-    ]
+    "zh": "这张旧沙发还可以充当客人的床。"
   },
   "serve out": {
     "en": "He will serve out his sentence in a prison near his hometown.",
@@ -38551,8 +38427,7 @@
     "other": [
       {
         "for": [
-          "加以考虑；〔美国〕访问；收进；收容",
-          "收留"
+          "加以考虑；〔美国〕访问；收进；收容"
         ],
         "en": "The kind couple decided to take in two homeless children.",
         "zh": "这对好心的夫妇决定收留两个无家可归的孩子。",
@@ -38989,19 +38864,7 @@
   },
   "take to": {
     "en": "The children seemed to take to their new teacher at once.",
-    "zh": "孩子们似乎一下子就喜欢上了新老师。",
-    "other": [
-      {
-        "for": [
-          "养成的习惯"
-        ],
-        "en": "After retiring, he took to walking by the river every morning.",
-        "zh": "退休后，他养成了每天早晨在河边散步的习惯。",
-        "form": "took to",
-        "k": "use",
-        "m": "to是介词，后接名词或doing；也可表“喜欢上”"
-      }
-    ]
+    "zh": "孩子们似乎一下子就喜欢上了新老师。"
   },
   "take turns": {
     "en": "The two nurses take turns looking after the patient at night.",
@@ -41100,19 +40963,7 @@
   },
   "turn back": {
     "en": "Heavy snow forced the climbers to turn back before sunset.",
-    "zh": "大雪迫使登山者在日落前折返。",
-    "other": [
-      {
-        "for": [
-          "同“turn down ”"
-        ],
-        "en": "She turned back the blanket and climbed into the warm bed.",
-        "zh": "她把毯子掀折过来，钻进了温暖的被窝。",
-        "form": "turned back",
-        "k": "diff",
-        "m": "掀折被角；常义为“折返”"
-      }
-    ]
+    "zh": "大雪迫使登山者在日落前折返。"
   },
   "turn down": {
     "en": "Could you turn down the music while I'm on the phone?",
@@ -41136,18 +40987,7 @@
   },
   "turn in": {
     "en": "Please turn in your essays by Friday afternoon.",
-    "zh": "请在周五下午前上交你们的文章。",
-    "other": [
-      {
-        "for": [
-          "v. 向里弯曲"
-        ],
-        "en": "His toes turn in slightly whenever he walks or runs.",
-        "zh": "他走路或跑步时，脚趾会稍微向里弯。",
-        "k": "use",
-        "m": "此处指向内弯；更常见义为上交、上床睡觉"
-      }
-    ]
+    "zh": "请在周五下午前上交你们的文章。"
   },
   "turn in on": {
     "en": "After the loss, he began to turn in on himself.",
@@ -42484,7 +42324,16 @@
   },
   "washing machine": {
     "en": "The washing machine makes a loud noise during the spin cycle.",
-    "zh": "洗衣机脱水时噪音很大。"
+    "zh": "洗衣机脱水时噪音很大。",
+    "other": [
+      {
+        "for": [
+          "n. 洗衣机；洗涤机"
+        ],
+        "en": "The washing machine is broken again.",
+        "zh": "洗衣机又坏了。"
+      }
+    ]
   },
   "waste ... doing sth.": {
     "en": "Don't waste time worrying about things you cannot change.",
@@ -42547,15 +42396,6 @@
     "en": "Watch out for pickpockets when you travel on crowded trains.",
     "zh": "乘坐拥挤的列车时要提防扒手。",
     "other": [
-      {
-        "for": [
-          "v. 期待；等待"
-        ],
-        "en": "Fans should watch out for the band's new album next month.",
-        "zh": "歌迷们可以期待这支乐队下个月的新专辑。",
-        "k": "diff",
-        "m": "常义“当心”；也指“留意期待”新事物"
-      },
       {
         "for": [
           "小心，留意"
@@ -43296,18 +43136,7 @@
   },
   "work on": {
     "en": "I need to work on my pronunciation before the interview.",
-    "zh": "面试前我需要改进一下发音。",
-    "other": [
-      {
-        "for": [
-          "工作"
-        ],
-        "en": "The engineers had to work on until midnight to finish everything.",
-        "zh": "工程师们不得不继续干到半夜才把一切做完。",
-        "k": "diff",
-        "m": "此处 on 表“继续”；work on sth 指致力于某事"
-      }
-    ]
+    "zh": "面试前我需要改进一下发音。"
   },
   "work order": {
     "en": "Please submit a work order for the broken air conditioner.",
@@ -47522,15 +47351,7 @@
   },
   "to have an edge": {
     "en": "Speaking two languages helps you to have an edge in job interviews.",
-    "zh": "会说两种语言能让你在求职面试中占优势。",
-    "other": [
-      {
-        "for": [
-          "应付过去"
-        ],
-        "none": "原释义异常或与词条不匹配"
-      }
-    ]
+    "zh": "会说两种语言能让你在求职面试中占优势。"
   },
   "to have effect on": {
     "en": "The new tax is unlikely to have effect on food prices.",
@@ -47598,15 +47419,7 @@
   },
   "to keep up": {
     "en": "You are doing well, and I want you to keep up the effort.",
-    "zh": "你做得很好，我希望你继续保持这股劲头。",
-    "other": [
-      {
-        "for": [
-          "假如；只要"
-        ],
-        "none": "原释义异常或与词条不匹配"
-      }
-    ]
+    "zh": "你做得很好，我希望你继续保持这股劲头。"
   },
   "to keep up with": {
     "en": "It is hard to keep up with the latest technology.",
@@ -53969,6 +53782,19 @@
         "zh": "为了庆祝纪念日，我们订了一间海景酒店客房。",
         "k": "use",
         "m": "常说a room with a sea view"
+      },
+      {
+        "for": [
+          "海景"
+        ],
+        "en": "We asked for a hotel room with a sea view.",
+        "zh": "我们要了一间能看到海景的酒店房间。",
+        "c": [
+          [
+            "a room with a sea view",
+            "海景房"
+          ]
+        ]
       }
     ]
   },
@@ -58615,7 +58441,16 @@
   },
   "link to": {
     "en": "These interview questions link to your previous work experience.",
-    "zh": "这些面试问题是关于你以往工作经历的。"
+    "zh": "这些面试问题是关于你以往工作经历的。",
+    "other": [
+      {
+        "for": [
+          "与……有联系"
+        ],
+        "en": "The report shows how diet can link to heart disease.",
+        "zh": "这份报告说明了饮食如何与心脏病有联系。"
+      }
+    ]
   },
   "lion dance": {
     "en": "We watched a lively lion dance during the Spring Festival.",
@@ -62141,7 +61976,16 @@
   },
   "Toms River High School South": {
     "en": "My cousin graduated from Toms River High School South last year.",
-    "zh": "我表哥去年从市南汤姆斯河中学毕业。"
+    "zh": "我表哥去年从市南汤姆斯河中学毕业。",
+    "other": [
+      {
+        "for": [
+          "汤姆斯河南高中"
+        ],
+        "en": "My cousin graduated from Toms River High School South last year.",
+        "zh": "我表哥去年从汤姆斯河南高中毕业。"
+      }
+    ]
   },
   "Top Mount": {
     "en": "We bought a top mount refrigerator with the freezer above.",
@@ -62624,15 +62468,7 @@
   "to apply oneself": {
     "en": "He needs to apply himself more if he wants to pass.",
     "zh": "他要想及格，就得更加专心用功。",
-    "form": "to apply",
-    "other": [
-      {
-        "for": [
-          "减少对…之消耗量"
-        ],
-        "none": "原释义异常或与词条不匹配"
-      }
-    ]
+    "form": "to apply"
   },
   "to approximate to": {
     "en": "The final figure is likely to approximate to our early estimate.",
@@ -65918,7 +65754,19 @@
   "sit down on": {
     "en": "The manager sat down on our plan for longer breaks.",
     "zh": "经理否决了我们延长休息时间的计划。",
-    "form": "sat down on"
+    "form": "sat down on",
+    "other": [
+      {
+        "for": [
+          "坐在…上"
+        ],
+        "en": "He sat down on the bench to rest.",
+        "zh": "他在长椅上坐下来休息。",
+        "form": "sat down on",
+        "k": "use",
+        "m": "sit down on 强调坐下的动作；sit on 指坐着"
+      }
+    ]
   },
   "sit sat sat": {
     "en": "The old man sat on a bench in the park.",
@@ -68750,14 +68598,6 @@
     "form": [
       "to turn",
       "back on"
-    ],
-    "other": [
-      {
-        "for": [
-          "报答…回报…"
-        ],
-        "none": "原释义异常或与词条不匹配"
-      }
     ]
   },
   "to turn out to be": {
@@ -70061,6 +69901,18 @@
     "form": [
       "no other",
       "than"
+    ],
+    "other": [
+      {
+        "for": [
+          "正是，就是"
+        ],
+        "en": "The visitor was no other than her old teacher.",
+        "zh": "来访的人正是她以前的老师。",
+        "form": "no other than",
+        "k": "use",
+        "m": "也写作 none other than，更常用"
+      }
     ]
   },
   "no pedals": {
@@ -71004,15 +70856,7 @@
   },
   "to cut down on": {
     "en": "The doctor advised him to cut down on sugar.",
-    "zh": "医生建议他减少糖的摄入。",
-    "other": [
-      {
-        "for": [
-          "赶上；振作；遵守；继续，保持"
-        ],
-        "none": "原释义异常或与词条不匹配"
-      }
-    ]
+    "zh": "医生建议他减少糖的摄入。"
   },
   "to cut off": {
     "en": "The company threatened to cut off our electricity supply.",
@@ -73194,15 +73038,7 @@
   },
   "to come into contact with": {
     "en": "Wash your hands if they happen to come into contact with chemicals.",
-    "zh": "如果双手不慎接触到化学品，要清洗干净。",
-    "other": [
-      {
-        "for": [
-          "开始做某事，着手"
-        ],
-        "none": "原释义异常或与词条不匹配"
-      }
-    ]
+    "zh": "如果双手不慎接触到化学品，要清洗干净。"
   },
   "to come to": {
     "en": "The repair bill is likely to come to five hundred dollars.",
@@ -86873,7 +86709,18 @@
   },
   "start on": {
     "en": "She would start on seeing him and quickly turn her face away.",
-    "zh": "她一看见他就猛然一惊，赶紧扭过脸去避开他。"
+    "zh": "她一看见他就猛然一惊，赶紧扭过脸去避开他。",
+    "other": [
+      {
+        "for": [
+          "开始做，着手"
+        ],
+        "en": "Let's start on the report after lunch.",
+        "zh": "我们吃完午饭就开始写报告吧。",
+        "k": "use",
+        "m": "start on 接名词；start doing 接动名词"
+      }
+    ]
   },
   "to keep/bear... in mind": {
     "en": "You need to keep this safety rule in mind at all times.",
@@ -86889,9 +86736,12 @@
     "other": [
       {
         "for": [
-          "转过脸去不理睬某人，避开某人"
+          "开始做，着手"
         ],
-        "none": "原释义异常或与词条不匹配"
+        "en": "She is ready to start on her next book.",
+        "zh": "她准备好开始写下一本书了。",
+        "k": "use",
+        "m": "start on 接名词；start doing 接动名词"
       }
     ]
   },
@@ -133679,5 +133529,575 @@
   "Gold Coast": {
     "en": "The Gold Coast is a popular place for surfing.",
     "zh": "黄金海岸是热门的冲浪胜地。"
+  },
+  "see...off": {
+    "en": "We went to the station to see our friends off.",
+    "zh": "我们去车站给朋友们送行。",
+    "form": [
+      "see",
+      "off"
+    ]
+  },
+  "adapt......to": {
+    "en": "They adapted the car to cold weather.",
+    "zh": "他们改装了这辆车，使它适应寒冷的天气。",
+    "form": [
+      "adapted",
+      "to"
+    ]
+  },
+  "allocate......for": {
+    "en": "The school allocated more money for new books.",
+    "zh": "学校拨了更多的钱用来买新书。",
+    "form": [
+      "allocated",
+      "for"
+    ]
+  },
+  "associate......with": {
+    "en": "Most people associate summer with holidays.",
+    "zh": "大多数人会把夏天和假期联系在一起。",
+    "form": [
+      "associate",
+      "with"
+    ]
+  },
+  "attach......to": {
+    "en": "Please attach a photo to the form.",
+    "zh": "请在表格上附一张照片。",
+    "form": [
+      "attach",
+      "to"
+    ]
+  },
+  "attach...to": {
+    "en": "Please attach a photo to the form.",
+    "zh": "请在表格上附一张照片。",
+    "form": [
+      "attach",
+      "to"
+    ]
+  },
+  "blame...for": {
+    "en": "Don't blame me for the mistake.",
+    "zh": "别因为这个错误责怪我。",
+    "form": [
+      "blame",
+      "for"
+    ]
+  },
+  "blame...on": {
+    "en": "He blamed the accident on the bad weather.",
+    "zh": "他把事故归咎于天气不好。",
+    "form": [
+      "blamed",
+      "on"
+    ]
+  },
+  "clear......of": {
+    "en": "Workers cleared the road of snow.",
+    "zh": "工人们清除了路上的积雪。",
+    "form": [
+      "cleared",
+      "of"
+    ]
+  },
+  "compare......with": {
+    "en": "Compare your answers with the ones on the board.",
+    "zh": "把你的答案和黑板上的比较一下。",
+    "form": [
+      "compare",
+      "with"
+    ]
+  },
+  "convict...of": {
+    "en": "The court convicted him of murder.",
+    "zh": "法庭判定他犯有谋杀罪。",
+    "form": [
+      "convicted",
+      "of"
+    ]
+  },
+  "distinguish......from": {
+    "en": "It is hard to distinguish one twin from the other.",
+    "zh": "很难把这对双胞胎区分开。",
+    "form": [
+      "distinguish",
+      "from"
+    ]
+  },
+  "enable......to": {
+    "en": "The scholarship enabled her to study abroad.",
+    "zh": "这笔奖学金使她能够出国留学。",
+    "form": [
+      "enabled",
+      "to"
+    ]
+  },
+  "identify......as": {
+    "en": "The police identified him as the thief.",
+    "zh": "警方认定他就是那个小偷。",
+    "form": [
+      "identified",
+      "as"
+    ]
+  },
+  "identify......with": {
+    "en": "Many people identify success with money.",
+    "zh": "许多人把成功和金钱等同起来。",
+    "form": [
+      "identify",
+      "with"
+    ]
+  },
+  "impress......on": {
+    "en": "My father impressed on me the value of hard work.",
+    "zh": "父亲让我牢记努力工作的价值。",
+    "form": "impressed on"
+  },
+  "mistake......for": {
+    "en": "I mistook the stranger for my uncle.",
+    "zh": "我把那个陌生人错当成了我叔叔。",
+    "form": [
+      "mistook",
+      "for"
+    ]
+  },
+  "neither......nor": {
+    "en": "Neither my father nor my mother can drive.",
+    "zh": "我爸爸和我妈妈都不会开车。",
+    "form": [
+      "neither",
+      "nor"
+    ]
+  },
+  "of...importance": {
+    "en": "Clean water is of great importance to our health.",
+    "zh": "干净的水对我们的健康非常重要。",
+    "form": [
+      "of",
+      "importance"
+    ]
+  },
+  "of...interest": {
+    "en": "This museum is of special interest to children.",
+    "zh": "孩子们会对这家博物馆特别感兴趣。",
+    "form": [
+      "of",
+      "interest"
+    ]
+  },
+  "of...value": {
+    "en": "His advice was of great value to me.",
+    "zh": "他的建议对我很有价值。",
+    "form": [
+      "of",
+      "value"
+    ]
+  },
+  "prevent......from": {
+    "en": "The heavy rain prevented us from going out.",
+    "zh": "大雨使我们没能出门。",
+    "form": [
+      "prevented",
+      "from"
+    ]
+  },
+  "protect......from": {
+    "en": "A hat can protect you from the sun.",
+    "zh": "帽子可以保护你不被太阳晒伤。",
+    "form": [
+      "protect",
+      "from"
+    ]
+  },
+  "regard......as": {
+    "en": "We regard him as a member of the family.",
+    "zh": "我们把他看作家里的一员。",
+    "form": [
+      "regard",
+      "as"
+    ]
+  },
+  "relate......to": {
+    "en": "Try to relate the story to your own life.",
+    "zh": "试着把这个故事和你自己的生活联系起来。",
+    "form": [
+      "relate",
+      "to"
+    ]
+  },
+  "remind......of": {
+    "en": "This song reminds me of my childhood.",
+    "zh": "这首歌使我想起了童年。",
+    "form": [
+      "reminds",
+      "of"
+    ]
+  },
+  "separate......from": {
+    "en": "Separate the eggs from the other food.",
+    "zh": "把鸡蛋和其他食物分开放。",
+    "form": [
+      "separate",
+      "from"
+    ]
+  },
+  "stop......from": {
+    "en": "Nothing can stop her from trying again.",
+    "zh": "什么也不能阻止她再试一次。",
+    "form": [
+      "stop",
+      "from"
+    ]
+  },
+  "substitute...for": {
+    "en": "You can substitute honey for sugar.",
+    "zh": "你可以用蜂蜜代替糖。",
+    "form": [
+      "substitute",
+      "for"
+    ]
+  },
+  "take...easy": {
+    "en": "You look tired. Take it easy this weekend.",
+    "zh": "你看起来很累，这个周末放轻松点吧。",
+    "form": [
+      "take",
+      "easy"
+    ]
+  },
+  "along...till...": {
+    "en": "Walk along this street till you see the bank.",
+    "zh": "沿着这条街一直走，直到看见银行。",
+    "form": [
+      "along",
+      "till"
+    ]
+  },
+  "both...and...": {
+    "en": "Both Tom and his sister like music.",
+    "zh": "汤姆和他妹妹两个人都喜欢音乐。",
+    "form": [
+      "both",
+      "and"
+    ]
+  },
+  "add...to...": {
+    "en": "Add some milk to the coffee.",
+    "zh": "往咖啡里加点牛奶。",
+    "form": [
+      "add",
+      "to"
+    ]
+  },
+  "put...down": {
+    "en": "Put your bag down and have a rest.",
+    "zh": "把包放下，休息一会儿吧。",
+    "form": [
+      "put",
+      "down"
+    ]
+  },
+  "leave...behind": {
+    "en": "I left my umbrella behind on the bus.",
+    "zh": "我把雨伞落在公交车上了。",
+    "form": [
+      "left",
+      "behind"
+    ]
+  },
+  "talk...over": {
+    "en": "Let's talk the plan over after dinner.",
+    "zh": "我们吃完晚饭详细讨论一下这个计划吧。",
+    "form": [
+      "talk",
+      "over"
+    ]
+  },
+  "burn...up": {
+    "en": "The fire burned the whole forest up.",
+    "zh": "大火把整片森林都烧掉了。",
+    "form": [
+      "burned",
+      "up"
+    ]
+  },
+  "compare...to": {
+    "en": "The poet compared her smile to the sun.",
+    "zh": "诗人把她的微笑比作太阳。",
+    "form": [
+      "compared",
+      "to"
+    ]
+  },
+  "take...seriously": {
+    "en": "She takes her work seriously.",
+    "zh": "她工作很认真。",
+    "form": [
+      "takes",
+      "seriously"
+    ]
+  },
+  "compare...with": {
+    "en": "Compare your answers with the ones on the board.",
+    "zh": "把你的答案和黑板上的比较一下。",
+    "form": [
+      "compare",
+      "with"
+    ]
+  },
+  "from...on": {
+    "en": "From that day on, they were good friends.",
+    "zh": "从那天起，他们成了好朋友。",
+    "form": [
+      "from",
+      "on"
+    ]
+  },
+  "so...that...": {
+    "en": "He was so tired that he fell asleep at once.",
+    "zh": "他太累了，一下子就睡着了。",
+    "form": [
+      "so",
+      "that"
+    ]
+  },
+  "protect...from": {
+    "en": "A hat can protect you from the sun.",
+    "zh": "帽子可以保护你不被太阳晒伤。",
+    "form": [
+      "protect",
+      "from"
+    ]
+  },
+  "remind...of...": {
+    "en": "This song reminds me of my childhood.",
+    "zh": "这首歌使我想起了童年。",
+    "form": [
+      "reminds",
+      "of"
+    ]
+  },
+  "win...back": {
+    "en": "The team hopes to win the cup back this year.",
+    "zh": "这支队伍希望今年能重新夺回奖杯。",
+    "form": [
+      "win",
+      "back"
+    ]
+  },
+  "prevent...from": {
+    "en": "The heavy rain prevented us from going out.",
+    "zh": "大雨使我们没能出门。",
+    "form": [
+      "prevented",
+      "from"
+    ]
+  },
+  "rid...of": {
+    "en": "He tried to rid the house of mice.",
+    "zh": "他想方设法除掉家里的老鼠。",
+    "form": [
+      "rid",
+      "of"
+    ]
+  },
+  "expose...to": {
+    "en": "Don't expose your skin to the sun for too long.",
+    "zh": "不要让皮肤在太阳下暴露太久。",
+    "form": [
+      "expose",
+      "to"
+    ]
+  },
+  "link...to...": {
+    "en": "The new bridge links the island to the city.",
+    "zh": "新桥把这座岛和城市连接起来。",
+    "form": [
+      "links",
+      "to"
+    ]
+  },
+  "divide...into": {
+    "en": "The teacher divided the class into four groups.",
+    "zh": "老师把全班分成了四组。",
+    "form": [
+      "divided",
+      "into"
+    ]
+  },
+  "accuse...of": {
+    "en": "They accused him of stealing the money.",
+    "zh": "他们指控他偷了钱。",
+    "form": [
+      "accused",
+      "of"
+    ]
+  },
+  "leave...alone": {
+    "en": "Please leave the dog alone while it is eating.",
+    "zh": "狗吃东西的时候别去打扰它。",
+    "form": [
+      "leave",
+      "alone"
+    ]
+  },
+  "show...in": {
+    "en": "Please show the visitors in.",
+    "zh": "请把客人们带进来。",
+    "form": [
+      "show",
+      "in"
+    ]
+  },
+  "have...class": {
+    "en": "We have an English class today.",
+    "zh": "我们今天上英语课。",
+    "form": [
+      "have",
+      "class"
+    ]
+  },
+  "having...class": {
+    "en": "We are having a music class now.",
+    "zh": "我们正在上音乐课。",
+    "form": [
+      "having",
+      "class"
+    ]
+  },
+  "keep...from": {
+    "en": "The noise kept me from sleeping.",
+    "zh": "噪声吵得我睡不着。",
+    "form": [
+      "kept",
+      "from"
+    ]
+  },
+  "clear...of": {
+    "en": "Workers cleared the road of snow.",
+    "zh": "工人们清除了路上的积雪。",
+    "form": [
+      "cleared",
+      "of"
+    ]
+  },
+  "neither...nor": {
+    "en": "Neither my father nor my mother can drive.",
+    "zh": "我爸爸和我妈妈都不会开车。",
+    "form": [
+      "neither",
+      "nor"
+    ]
+  },
+  "relate...to": {
+    "en": "Try to relate the story to your own life.",
+    "zh": "试着把这个故事和你自己的生活联系起来。",
+    "form": [
+      "relate",
+      "to"
+    ]
+  },
+  "separate...from": {
+    "en": "Separate the eggs from the other food.",
+    "zh": "把鸡蛋和其他食物分开放。",
+    "form": [
+      "separate",
+      "from"
+    ]
+  },
+  "distinguish...from": {
+    "en": "It is hard to distinguish one twin from the other.",
+    "zh": "很难把这对双胞胎区分开。",
+    "form": [
+      "distinguish",
+      "from"
+    ]
+  },
+  "identify...with": {
+    "en": "Many people identify success with money.",
+    "zh": "许多人把成功和金钱等同起来。",
+    "form": [
+      "identify",
+      "with"
+    ]
+  },
+  "stop...from": {
+    "en": "Nothing can stop her from trying again.",
+    "zh": "什么也不能阻止她再试一次。",
+    "form": [
+      "stop",
+      "from"
+    ]
+  },
+  "remind...of": {
+    "en": "This song reminds me of my childhood.",
+    "zh": "这首歌使我想起了童年。",
+    "form": [
+      "reminds",
+      "of"
+    ]
+  },
+  "adapt...to": {
+    "en": "They adapted the car to cold weather.",
+    "zh": "他们改装了这辆车，使它适应寒冷的天气。",
+    "form": [
+      "adapted",
+      "to"
+    ]
+  },
+  "associate...with": {
+    "en": "Most people associate summer with holidays.",
+    "zh": "大多数人会把夏天和假期联系在一起。",
+    "form": [
+      "associate",
+      "with"
+    ]
+  },
+  "to...degree": {
+    "en": "I agree with you to some degree.",
+    "zh": "我在某种程度上同意你的看法。",
+    "form": [
+      "to",
+      "degree"
+    ]
+  },
+  "enable...to": {
+    "en": "The scholarship enabled her to study abroad.",
+    "zh": "这笔奖学金使她能够出国留学。",
+    "form": [
+      "enabled",
+      "to"
+    ]
+  },
+  "allocate...for": {
+    "en": "The school allocated more money for new books.",
+    "zh": "学校拨了更多的钱用来买新书。",
+    "form": [
+      "allocated",
+      "for"
+    ]
+  },
+  "identify...as": {
+    "en": "The police identified him as the thief.",
+    "zh": "警方认定他就是那个小偷。",
+    "form": [
+      "identified",
+      "as"
+    ]
+  },
+  "impress...on": {
+    "en": "My father impressed on me the value of hard work.",
+    "zh": "父亲让我牢记努力工作的价值。",
+    "form": "impressed on"
+  },
+  "mistake...for": {
+    "en": "I mistook the stranger for my uncle.",
+    "zh": "我把那个陌生人错当成了我叔叔。",
+    "form": [
+      "mistook",
+      "for"
+    ]
   }
 }

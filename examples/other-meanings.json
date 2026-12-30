@@ -754,26 +754,6 @@
       "m": "可直接作及物动词，宾语是受检部位或物品。"
     }
   ],
-  "a": [
-    {
-      "for": [
-        "n. 字母A；第一流的；学业成绩达最高标准的评价符号,abbr. 安（ampere）"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
-        "n. 字母A；adj. 第一流的；n. 学业成绩达最高标准的评价符号；abbr. [物]安（ampere）"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
-        "n. 字母A；第一流的；学业成绩达最高标准的评价符号"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "aback": [
     {
       "for": [
@@ -3569,14 +3549,6 @@
       "m": "此处指宗教敬拜，不只是日常的“爱慕”。"
     }
   ],
-  "adulterant": [
-    {
-      "for": [
-        "n. 伪劣商品"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "adumbrate": [
     {
       "for": [
@@ -4591,14 +4563,6 @@
       "m": "作动词可表示“播出；公开表达”"
     }
   ],
-  "air-condition": [
-    {
-      "for": [
-        "n. 空调；空调器"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "airtight": [
     {
       "for": [
@@ -4742,14 +4706,6 @@
       ],
       "k": "split",
       "m": "源自拉丁语albus（白色），原指白板"
-    }
-  ],
-  "alcoholism": [
-    {
-      "for": [
-        "n.嗜酒者，酒鬼"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "alert": [
@@ -5495,18 +5451,9 @@
       "m": "alternative可替代的；alternate交替的"
     }
   ],
-  "alveolar": [
-    {
-      "for": [
-        "n. 牙槽部"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "am": [
     {
       "for": [
-        "午前，上午",
         "调频，调谐，调幅（ amplitude modulation）；（用于第一人称单数现在时）；（与v-ing连用构成现在进行时，与v-ed连用构成被动语态）"
       ],
       "none": "原释义异常或与词条不匹配"
@@ -5559,6 +5506,21 @@
           "在上午十点"
         ]
       ]
+    },
+    {
+      "for": [
+        "abbr. 午前，上午"
+      ],
+      "en": "The train leaves at 7:30 am.",
+      "zh": "火车上午七点半开。",
+      "c": [
+        [
+          "at 8 am",
+          "上午八点"
+        ]
+      ],
+      "k": "use",
+      "m": "放在时间后面，不和 o'clock 连用"
     }
   ],
   "amazing": [
@@ -5838,21 +5800,7 @@
       "m": "“某文件的附件”用 annex to"
     }
   ],
-  "annoy": [
-    {
-      "for": [
-        "n. 烦恼"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "answer": [
-    {
-      "for": [
-        "adv.接（电话）"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
     {
       "for": [
         "n. 答案"
@@ -5954,6 +5902,25 @@
         [
           "answer the phone",
           "接电话"
+        ]
+      ],
+      "k": "spell",
+      "m": "w不发音；“……的答案”用to不用of"
+    },
+    {
+      "for": [
+        "v. 接（电话）"
+      ],
+      "en": "Can you answer the phone, please?",
+      "zh": "请你接一下电话好吗？",
+      "c": [
+        [
+          "answer the phone",
+          "接电话"
+        ],
+        [
+          "answer the door",
+          "去开门"
         ]
       ],
       "k": "spell",
@@ -7997,9 +7964,23 @@
   "ask": [
     {
       "for": [
-        "adv.邀请"
+        "vt. 邀请"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "She asked me to her birthday party.",
+      "zh": "她邀请我参加她的生日聚会。",
+      "form": "asked",
+      "c": [
+        [
+          "ask sb to a party",
+          "邀请某人参加聚会"
+        ],
+        [
+          "ask sb to dinner",
+          "请某人吃饭"
+        ]
+      ],
+      "k": "diff",
+      "m": "ask for 是索要；ask about 是询问情况"
     }
   ],
   "aspect": [
@@ -8917,27 +8898,6 @@
           "在学校"
         ]
       ]
-    }
-  ],
-  "athletic": [
-    {
-      "for": [
-        "adj.田径的"
-      ],
-      "en": "The athletic meet is held every spring at our school.",
-      "zh": "我们学校每年春天都举办田径运动会。",
-      "c": [
-        [
-          "athletic meet",
-          "田径运动会"
-        ],
-        [
-          "athletic events",
-          "田径项目"
-        ]
-      ],
-      "k": "diff",
-      "m": "此义指田径的；常见义为“强健的、体育的”。"
     }
   ],
   "atrocious": [
@@ -10286,13 +10246,6 @@
   "baby": [
     {
       "for": [
-        "adv.幼兽",
-        "sitter/baby-sitter，临时照顾孩子的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "n. 动物幼崽；婴儿"
       ],
       "en": "The baby panda is very cute.",
@@ -10326,6 +10279,27 @@
         [
           "a new baby",
           "刚出生的宝宝"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 幼兽"
+      ],
+      "en": "The baby elephant is drinking milk.",
+      "zh": "小象正在喝奶。",
+      "c": [
+        [
+          "a baby elephant",
+          "小象"
+        ],
+        [
+          "a baby panda",
+          "小熊猫宝宝"
+        ],
+        [
+          "a baby bird",
+          "雏鸟"
         ]
       ]
     }
@@ -11253,14 +11227,6 @@
       ],
       "k": "diff",
       "m": "band 带子、乐队；bend 弯曲。"
-    }
-  ],
-  "bane": [
-    {
-      "for": [
-        "adj. 有害的； 使人苦恼的"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "banish": [
@@ -13465,12 +13431,6 @@
   "beside": [
     {
       "for": [
-        "adv.&prep.另外;除···之外(还有)"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "prep. 在……旁边"
       ],
       "en": "Everybody wants to sit beside her.",
@@ -15044,6 +15004,23 @@
       ],
       "k": "diff",
       "m": "blocker 使进度停滞，程度重于一般 issue。"
+    },
+    {
+      "for": [
+        "n. 阻碍物；阻断剂"
+      ],
+      "en": "I installed an ad blocker in my browser.",
+      "zh": "我在浏览器里装了一个广告拦截器。",
+      "c": [
+        [
+          "ad blocker",
+          "广告拦截器"
+        ],
+        [
+          "beta blocker",
+          "β受体阻滞剂"
+        ]
+      ]
     }
   ],
   "blossom": [
@@ -15784,14 +15761,6 @@
       ]
     }
   ],
-  "boiler": [
-    {
-      "for": [
-        "水壶"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "bolster": [
     {
       "for": [
@@ -16102,14 +16071,6 @@
       ],
       "k": "use",
       "m": "作动词表“预订”机票、酒店等。"
-    }
-  ],
-  "booking": [
-    {
-      "for": [
-        "adj.定货"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "boom": [
@@ -17581,25 +17542,6 @@
     }
   ],
   "breakdown": [
-    {
-      "for": [
-        "击穿"
-      ],
-      "en": "The power surge caused a breakdown in the electrical insulation.",
-      "zh": "瞬间的电涌把绝缘层击穿了。",
-      "c": [
-        [
-          "insulation breakdown",
-          "绝缘击穿"
-        ],
-        [
-          "breakdown voltage",
-          "击穿电压"
-        ]
-      ],
-      "k": "diff",
-      "m": "电学中指击穿，日常多指故障或崩溃"
-    },
     {
       "for": [
         "n. 故障，抛锚；崩溃"
@@ -19268,12 +19210,6 @@
       ],
       "k": "use",
       "m": "现代英语更常用引申义“迅速发展”。"
-    },
-    {
-      "for": [
-        "n. [低频] 嫩枝，新芽"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "buried": [
@@ -19591,12 +19527,6 @@
       ],
       "k": "diff",
       "m": "此义不可数；a business 指公司"
-    },
-    {
-      "for": [
-        "商人"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "bust": [
@@ -20416,7 +20346,20 @@
       "for": [
         "adj. 拜占庭式的【搭配】Byzantine architecture 拜占庭建筑"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "The church is famous for its Byzantine art.",
+      "zh": "这座教堂以拜占庭式艺术闻名。",
+      "c": [
+        [
+          "Byzantine architecture",
+          "拜占庭建筑"
+        ],
+        [
+          "the Byzantine Empire",
+          "拜占庭帝国"
+        ]
+      ],
+      "k": "use",
+      "m": "小写常喻错综复杂"
     }
   ],
   "cabin": [
@@ -20636,16 +20579,23 @@
       "for": [
         "n. 计算机辅助设计"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "The engineer drew the part with CAD software.",
+      "zh": "工程师用计算机辅助设计软件画出了这个零件。",
+      "c": [
+        [
+          "CAD software",
+          "计算机辅助设计软件"
+        ],
+        [
+          "a CAD drawing",
+          "计算机辅助设计图"
+        ]
+      ],
+      "k": "use",
+      "m": "computer-aided design 的缩写，通常大写"
     }
   ],
   "cafeteria": [
-    {
-      "for": [
-        "咖啡店"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
     {
       "for": [
         "n. 自助餐厅"
@@ -21491,14 +21441,6 @@
       ],
       "k": "diff",
       "m": "本义“罐装的”，引申为预先备好、千篇一律"
-    }
-  ],
-  "cannibal": [
-    {
-      "for": [
-        "食肉者"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "capability": [
@@ -23069,12 +23011,6 @@
   "catching": [
     {
       "for": [
-        "31.20.3；adj．迷人的（charming）；【记】 catch（抓）+ing→心被抓住→迷人的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "adj. （疾病）传染性的"
       ],
       "en": "Stay at home if you have a cold, because it is catching.",
@@ -23094,10 +23030,10 @@
     },
     {
       "for": [
-        "adj.传染的（contagious, infectious）；迷人的；【记】 catch（抓）+ing→心被抓住→迷人的"
+        "adj.传染性的；有感染力的，迷人的；【记】 catch（抓）+ing→心被抓住→迷人的"
       ],
-      "en": "Stay at home if you have a cold, because it is catching.",
-      "zh": "感冒了就待在家里，因为感冒会传染。",
+      "en": "The flu is catching, so please stay away from the baby.",
+      "zh": "流感会传染，所以请离宝宝远一点。",
       "c": [
         [
           "highly catching",
@@ -23736,12 +23672,6 @@
     }
   ],
   "certificate": [
-    {
-      "for": [
-        "v. 证明…"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
     {
       "for": [
         "数字证书"
@@ -25736,12 +25666,6 @@
     },
     {
       "for": [
-        "a.愉快的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "v. （使）高兴起来；欢呼；n. 欢呼声"
       ],
       "en": "The good news cheered us up.",
@@ -25784,14 +25708,6 @@
       ],
       "k": "diff",
       "m": "英式口语可表“谢谢”，不只是“干杯”"
-    }
-  ],
-  "cheese": [
-    {
-      "for": [
-        "n.乳，干，要求照相的人说的口形词，vt.停止"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "cherished": [
@@ -26181,12 +26097,6 @@
     }
   ],
   "chord": [
-    {
-      "for": [
-        "与…和谐一致；符合"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
     {
       "for": [
         "n. 弦（圆上两点的连线）"
@@ -27894,14 +27804,6 @@
       "m": "比喻指社会风气或形势，weather无此义"
     }
   ],
-  "clinch": [
-    {
-      "for": [
-        "32.3.17；vt．钉牢，揪住"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "cling": [
     {
       "for": [
@@ -28853,14 +28755,6 @@
       ],
       "k": "use",
       "m": "cobble together：匆忙拼凑、凑合做成。"
-    }
-  ],
-  "cod": [
-    {
-      "for": [
-        "abbr. 货到付款（cash on delivery）；货到收款（collect on delivery）；化学需氧量（chemical oxygen demand）"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "code": [
@@ -29930,12 +29824,6 @@
     },
     {
       "for": [
-        "v.使舒服😌"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "n. 舒适；安慰；v. 安慰"
       ],
       "en": "He now lives in comfort by the sea.",
@@ -30462,14 +30350,6 @@
       ],
       "k": "spell",
       "m": "双写 m，但 -ment 前的 t 不双写。"
-    }
-  ],
-  "commodity": [
-    {
-      "for": [
-        "有益 ，适用，有价值"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "common": [
@@ -31079,9 +30959,24 @@
     },
     {
       "for": [
-        "adj. 完全的"
+        "adj. 已完成的"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "Please send the completed form back by Friday.",
+      "zh": "请在周五前把填好的表格寄回来。",
+      "c": [
+        [
+          "completed form",
+          "填好的表格"
+        ],
+        [
+          "successfully completed",
+          "顺利完成"
+        ],
+        [
+          "recently completed",
+          "最近完工的"
+        ]
+      ]
     }
   ],
   "complex": [
@@ -31736,14 +31631,6 @@
       ],
       "k": "use",
       "m": "pros and cons 中的 con 指反对理由"
-    }
-  ],
-  "conceivably": [
-    {
-      "for": [
-        "adv.令人信服地"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "conceive": [
@@ -35975,27 +35862,6 @@
       ]
     }
   ],
-  "corporate": [
-    {
-      "for": [
-        "n.组织"
-      ],
-      "en": "She left a large corporate to start her own business.",
-      "zh": "她离开了一家大型企业组织，开始自己创业。",
-      "c": [
-        [
-          "a large corporate",
-          "大型企业"
-        ],
-        [
-          "work for a corporate",
-          "在大公司工作"
-        ]
-      ],
-      "k": "use",
-      "m": "corporate作名词多见于英式商务口语，指大公司。"
-    }
-  ],
   "correct": [
     {
       "for": [
@@ -39962,12 +39828,6 @@
     },
     {
       "for": [
-        "n.循环, 周期, 自行车, 摩托车, 整套"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "n. 循环；周期；v. 骑自行车"
       ],
       "en": "This is the water cycle in nature.",
@@ -40017,14 +39877,29 @@
       ],
       "k": "split",
       "m": "cycl 表圆环：bicycle, recycle。"
-    }
-  ],
-  "cynic": [
+    },
     {
       "for": [
-        "反人类的喷子"
+        "n. 周期；循环 v. 骑自行车"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "The machine repeats the same cycle every hour.",
+      "zh": "这台机器每小时重复一次同样的循环。",
+      "c": [
+        [
+          "life cycle",
+          "生命周期"
+        ],
+        [
+          "a vicious cycle",
+          "恶性循环"
+        ],
+        [
+          "cycle to work",
+          "骑车上班"
+        ]
+      ],
+      "k": "split",
+      "m": "cycl 表圆环：bicycle, recycle。"
     }
   ],
   "damage": [
@@ -40404,14 +40279,6 @@
       ],
       "k": "use",
       "m": "keep sb. in the dark：瞒着某人。"
-    }
-  ],
-  "dart": [
-    {
-      "for": [
-        "32.13.35；vt．投掷（hurl, throw）"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "dash": [
@@ -41023,14 +40890,6 @@
       ],
       "k": "spell",
       "m": "debit 的 b 发音，debt 的 b 不发音"
-    }
-  ],
-  "decentralize": [
-    {
-      "for": [
-        "n.分散。"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "declaration": [
@@ -44370,12 +44229,6 @@
       ],
       "k": "use",
       "m": "常与take或make搭配，表示绕路。"
-    },
-    {
-      "for": [
-        "偏离正常标准"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "detract": [
@@ -46793,14 +46646,6 @@
       ],
       "k": "use",
       "m": "常用 distance oneself from 结构。"
-    }
-  ],
-  "distillation": [
-    {
-      "for": [
-        "the act of pouring out or falling in drops"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "distinction": [
@@ -53326,14 +53171,6 @@
       "m": "entitle后直接接书名，不加as"
     }
   ],
-  "entomophagy": [
-    {
-      "for": [
-        "n. 昆虫食品"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "entrance": [
     {
       "for": [
@@ -53611,14 +53448,6 @@
       "m": "environment环境+al形容词"
     }
   ],
-  "envisage": [
-    {
-      "for": [
-        "v.正视。"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "epic": [
     {
       "for": [
@@ -53668,8 +53497,7 @@
   "episodic": [
     {
       "for": [
-        "adj.（小说、剧本等）由松散片段组成的，插曲般的",
-        "情节的"
+        "adj.（小说、剧本等）由松散片段组成的，插曲般的"
       ],
       "en": "The novel is episodic, with each chapter telling a separate story.",
       "zh": "这部小说由一个个相对独立的片段组成，每章讲一个故事。",
@@ -54213,14 +54041,6 @@
       ],
       "k": "use",
       "m": "后面常接机构、制度或关系。"
-    }
-  ],
-  "estimable": [
-    {
-      "for": [
-        "32.19.3；adj．可估计的"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "estimator": [
@@ -55594,14 +55414,6 @@
       ],
       "k": "spell",
       "m": "h 不发音；读 /ɪɡˈzɪbɪt/。"
-    }
-  ],
-  "exhilaration": [
-    {
-      "for": [
-        "adj.使人高兴的，令人兴奋的"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "existing": [
@@ -57242,12 +57054,6 @@
     },
     {
       "for": [
-        "n.故障，失效"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "v. 失败；发生故障；未能(做)；n. 失败；不及格"
       ],
       "en": "The build will fail if any unit test returns an error.",
@@ -58314,12 +58120,6 @@
     },
     {
       "for": [
-        "奇怪的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "v. 想要；喜欢"
       ],
       "en": "Do you fancy a cup of tea?",
@@ -59269,12 +59069,6 @@
       ],
       "k": "use",
       "m": "in/out of favour 表示得宠或失宠。"
-    },
-    {
-      "for": [
-        "a.亲切的"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "fawn": [
@@ -61027,12 +60821,6 @@
       ],
       "k": "diff",
       "m": "filter 过滤器；filler 填充物。"
-    },
-    {
-      "for": [
-        "n. 滤管"
-      ],
-      "none": "原释义异常或与词条不匹配"
     },
     {
       "for": [
@@ -63176,14 +62964,6 @@
       "m": "flor（花）同源：像花开般繁荣。"
     }
   ],
-  "flout": [
-    {
-      "for": [
-        "34.2.9；vt．嘲弄（scoff, despise）"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "flow": [
     {
       "for": [
@@ -63493,12 +63273,6 @@
     },
     {
       "for": [
-        "adv.(使）(旗帜）飘扬"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "v.飞，跳过"
       ],
       "en": "Birds can fly in the sky.",
@@ -63553,6 +63327,26 @@
         [
           "fly to",
           "飞往"
+        ]
+      ],
+      "k": "use",
+      "m": "不规则变化：fly-flew-flown"
+    },
+    {
+      "for": [
+        "v. (使）(旗帜）飘扬"
+      ],
+      "en": "The flag is flying in the wind.",
+      "zh": "旗帜在风中飘扬。",
+      "form": "flying",
+      "c": [
+        [
+          "fly in the wind",
+          "在风中飘扬"
+        ],
+        [
+          "fly a flag",
+          "挂旗"
         ]
       ],
       "k": "use",
@@ -63848,12 +63642,6 @@
     },
     {
       "for": [
-        "v. 以下, 下列, 下面, 如下"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "n. 一批追随者，拥护者；adj. 接着的；下列的"
       ],
       "en": "The singer has a large following in Asia.",
@@ -64132,12 +63920,6 @@
     },
     {
       "for": [
-        "adv.达，计"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "for 型循环"
       ],
       "en": "Use a for loop to print the numbers from 1 to 10.",
@@ -64235,6 +64017,25 @@
         [
           "for example",
           "例如"
+        ]
+      ],
+      "k": "diff",
+      "m": "for 接时间段，since 接时间起点"
+    },
+    {
+      "for": [
+        "prep. 达，计"
+      ],
+      "en": "We walked for three hours.",
+      "zh": "我们走了三个小时。",
+      "c": [
+        [
+          "for three hours",
+          "三个小时"
+        ],
+        [
+          "for a long time",
+          "很长时间"
         ]
       ],
       "k": "diff",
@@ -64763,27 +64564,6 @@
       "m": "指自然形成时为不及物，不用被动语态"
     }
   ],
-  "formal": [
-    {
-      "for": [
-        "a.外形的"
-      ],
-      "en": "The critic praised the formal beauty of the sculpture.",
-      "zh": "评论家称赞了这座雕塑的外形之美。",
-      "c": [
-        [
-          "formal beauty",
-          "形式美"
-        ],
-        [
-          "formal elements",
-          "形式要素"
-        ]
-      ],
-      "k": "diff",
-      "m": "此处指form（外形）的，不是“正式的”"
-    }
-  ],
   "format": [
     {
       "for": [
@@ -64983,12 +64763,6 @@
       ],
       "k": "use",
       "m": "商务中freight forwarder指货运代理商"
-    },
-    {
-      "for": [
-        "a.早的；迅速的"
-      ],
-      "none": "原释义异常或与词条不匹配"
     },
     {
       "for": [
@@ -65428,6 +65202,29 @@
       ],
       "k": "use",
       "m": "常用be framed (for sth)表示被栽赃。"
+    },
+    {
+      "for": [
+        "adj.有框的 v.给…装框；陷害（frame 的过去式）"
+      ],
+      "en": "A framed photo of her parents hangs on the wall.",
+      "zh": "墙上挂着一张她父母的带框照片。",
+      "c": [
+        [
+          "framed photograph",
+          "装框的照片"
+        ],
+        [
+          "be framed for",
+          "被诬陷犯有……"
+        ],
+        [
+          "be framed as",
+          "被表述为"
+        ]
+      ],
+      "k": "use",
+      "m": "frame 有装框、诬陷、表述等义。"
     }
   ],
   "framework": [
@@ -65924,14 +65721,6 @@
       ],
       "k": "use",
       "m": "表“变强”时多用于风，为气象航海用语。"
-    }
-  ],
-  "fret": [
-    {
-      "for": [
-        "28.7.11；vt．激怒（annoy, worry）"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "friction": [
@@ -66490,14 +66279,6 @@
       "m": "be full of 充满；不说 full with"
     }
   ],
-  "full-bodied": [
-    {
-      "for": [
-        "adj. 重要的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "full-length": [
     {
       "for": [
@@ -66571,12 +66352,6 @@
     }
   ],
   "fun": [
-    {
-      "for": [
-        "vi. 开玩笑（fun 的第三人称单数）（非正式）"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
     {
       "for": [
         "adj. 有趣的；n. 乐趣"
@@ -70740,14 +70515,6 @@
       "m": "常见义是“重力”，此处指态度庄重"
     }
   ],
-  "greased": [
-    {
-      "for": [
-        "adj.<美俚>灌足酒的，醉的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "greasy": [
     {
       "for": [
@@ -73026,14 +72793,6 @@
       ],
       "k": "split",
       "m": "hard硬+wired接线的→直接接线固定的"
-    }
-  ],
-  "hardboard": [
-    {
-      "for": [
-        "n. 硬纸板"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "hardcore": [
@@ -78492,12 +78251,6 @@
   "impulse": [
     {
       "for": [
-        "v.推动（urge, momentum）；【记】 比较pulse（脉搏，跳动）"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "力学冲量"
       ],
       "en": "A brief force delivers a measurable impulse to the ball.",
@@ -79596,14 +79349,6 @@
       ],
       "k": "diff",
       "m": "induce 诱使、引发；introduce 引进"
-    }
-  ],
-  "induct": [
-    {
-      "for": [
-        "感应"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "induction": [
@@ -83434,14 +83179,6 @@
       "m": "美式无e；英式也作judgement，法律上多无e"
     }
   ],
-  "jug": [
-    {
-      "for": [
-        "用陶罐等炖 in an earthenware vessel)； 关押(to jail; imprison)"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "jumble": [
     {
       "for": [
@@ -84966,14 +84703,6 @@
       ],
       "k": "use",
       "m": "英式拼 labour，美式拼 labor"
-    }
-  ],
-  "labyrinth": [
-    {
-      "for": [
-        "adj. 迷宫似的，复杂曲折的"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "lace": [
@@ -89944,14 +89673,6 @@
       "m": "口语常用于夸张强调，正式写作宜慎用。"
     }
   ],
-  "literate": [
-    {
-      "for": [
-        "n. 学者"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "literature": [
     {
       "for": [
@@ -92964,14 +92685,6 @@
       ],
       "k": "diff",
       "m": "lush偏重草木繁茂，fertile偏重土壤肥沃。"
-    }
-  ],
-  "lymph": [
-    {
-      "for": [
-        "n. node淋巴结"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "lyric": [
@@ -96939,10 +96652,19 @@
     },
     {
       "for": [
-        "a.合适的；合适的：very proper",
-        "合适的"
+        "adj. precisely adapted to a particular situation, need, or circumstance 合适的",
+        "adj.合适的；合适的：very proper"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "It is meet that we thank those who helped us.",
+      "zh": "我们理应感谢帮助过我们的人。",
+      "c": [
+        [
+          "it is meet that",
+          "……是合适的"
+        ]
+      ],
+      "k": "use",
+      "m": "旧式用法，常见于 it is meet that…"
     }
   ],
   "mega": [
@@ -102349,25 +102071,6 @@
     },
     {
       "for": [
-        "v.压制。5nju:trElaIz;"
-      ],
-      "en": "Troops moved quickly to neutralize the enemy guns on the hill.",
-      "zh": "部队迅速行动，压制住了山上的敌军火炮。",
-      "c": [
-        [
-          "neutralize the enemy",
-          "压制敌军"
-        ],
-        [
-          "neutralize the guns",
-          "压制火炮"
-        ]
-      ],
-      "k": "use",
-      "m": "军事上指使敌方丧失战斗力"
-    },
-    {
-      "for": [
         "v. 消除，抵消，使无效；使中和"
       ],
       "en": "Good planning can neutralize many of the risks.",
@@ -104573,12 +104276,6 @@
   "of": [
     {
       "for": [
-        "adv.关于......的，表明......的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "由于"
       ],
       "en": "Her grandfather died of a heart attack last winter.",
@@ -104616,6 +104313,29 @@
           "我们中的一个"
         ]
       ]
+    },
+    {
+      "for": [
+        "prep. 关于......的，表明......的"
+      ],
+      "en": "This is a photo of my family.",
+      "zh": "这是一张我家人的照片。",
+      "c": [
+        [
+          "a photo of",
+          "……的照片"
+        ],
+        [
+          "a map of China",
+          "中国地图"
+        ],
+        [
+          "a story of",
+          "……的故事"
+        ]
+      ],
+      "k": "spell",
+      "m": "弱读 /əv/，f 浊化；别混 off /ɒf/"
     }
   ],
   "off": [
@@ -109595,14 +109315,6 @@
       "m": "动词 pan 是口语“痛批”，多用于评论"
     }
   ],
-  "pander": [
-    {
-      "for": [
-        "勾引； 拉皮条；勾引者；拉皮条"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "panel": [
     {
       "for": [
@@ -109809,12 +109521,6 @@
     },
     {
       "for": [
-        "adv.纸做的，纸质的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "n. 论文；试卷；文件（复数）"
       ],
       "en": "I'm writing a paper on the French Revolution.",
@@ -109930,6 +109636,29 @@
         [
           "research paper",
           "研究论文"
+        ]
+      ],
+      "k": "use",
+      "m": "指“纸”不可数，指“论文、报纸”可数。"
+    },
+    {
+      "for": [
+        "adj. 纸做的，纸质的"
+      ],
+      "en": "We made paper boats after class.",
+      "zh": "我们下课后折了纸船。",
+      "c": [
+        [
+          "a paper boat",
+          "纸船"
+        ],
+        [
+          "a paper bag",
+          "纸袋"
+        ],
+        [
+          "a paper plane",
+          "纸飞机"
         ]
       ],
       "k": "use",
@@ -113800,14 +113529,6 @@
       "m": "与 peace（和平）同音；piece 指一块"
     }
   ],
-  "piercing": [
-    {
-      "for": [
-        "尖叫声,刺耳的声音"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "pile": [
     {
       "for": [
@@ -114668,14 +114389,6 @@
       ],
       "k": "use",
       "m": "美式说 pitcher，英式说 jug"
-    }
-  ],
-  "pitiful": [
-    {
-      "for": [
-        "adj．慈悲的；可怜的；【记】 名词pity（可怜）"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "pity": [
@@ -116463,14 +116176,6 @@
       "m": "plush作名词指长毛绒，作形容词引申为豪华舒适。"
     }
   ],
-  "plutonium": [
-    {
-      "for": [
-        "n.化钚"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "ply": [
     {
       "for": [
@@ -116750,12 +116455,6 @@
     },
     {
       "for": [
-        "adv.指"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "n.点，小数点，句号"
       ],
       "en": "The point of the story is that we should never give up.",
@@ -116830,6 +116529,25 @@
         [
           "get one point",
           "得一分"
+        ]
+      ],
+      "k": "diff",
+      "m": "point out 指出；point to 还可表“表明”"
+    },
+    {
+      "for": [
+        "v. 指"
+      ],
+      "en": "Point to the door, please.",
+      "zh": "请指一指门。",
+      "c": [
+        [
+          "point to the door",
+          "指着门"
+        ],
+        [
+          "point at",
+          "指向"
         ]
       ],
       "k": "diff",
@@ -117048,7 +116766,20 @@
       "for": [
         "n.水球"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "The boys are playing water polo in the pool.",
+      "zh": "男孩们正在泳池里打水球。",
+      "c": [
+        [
+          "water polo",
+          "水球"
+        ],
+        [
+          "play polo",
+          "打马球"
+        ]
+      ],
+      "k": "use",
+      "m": "单说 polo 通常指马球，水球是 water polo"
     }
   ],
   "poly": [
@@ -117168,29 +116899,6 @@
       ],
       "k": "use",
       "m": "由“水池”引申为共用的资源储备"
-    },
-    {
-      "for": [
-        "落袋"
-      ],
-      "en": "We played a few games of pool after dinner.",
-      "zh": "晚饭后我们打了几局落袋台球。",
-      "c": [
-        [
-          "play pool",
-          "打台球"
-        ],
-        [
-          "a game of pool",
-          "一局台球"
-        ],
-        [
-          "pool table",
-          "台球桌"
-        ]
-      ],
-      "k": "diff",
-      "m": "pool指落袋台球；snooker专指斯诺克"
     },
     {
       "for": [
@@ -117359,12 +117067,6 @@
   "pop": [
     {
       "for": [
-        "abbr. 卖点广告（Point of Purchase）"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "v.爆裂"
       ],
       "en": "The corn kernels began to pop in the hot pan.",
@@ -117511,6 +117213,21 @@
       ],
       "k": "use",
       "m": "表“流行的”时是 popular 的缩略。"
+    },
+    {
+      "for": [
+        "abbr. 卖点广告（Point of Purchase）"
+      ],
+      "en": "The shop put up a POP display near the checkout.",
+      "zh": "商店在收银台旁边摆了一个卖点广告展示架。",
+      "c": [
+        [
+          "a POP display",
+          "卖点广告展示"
+        ]
+      ],
+      "k": "use",
+      "m": "point of purchase 的缩写，通常大写"
     }
   ],
   "popular": [
@@ -126036,14 +125753,6 @@
       "m": "ram 公羊；ewe 母羊；lamb 小羊"
     }
   ],
-  "ranching": [
-    {
-      "for": [
-        "n. 大牧场"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "range": [
     {
       "for": [
@@ -126766,14 +126475,6 @@
       "m": "raw指未加工；row是一排，拼写勿混"
     }
   ],
-  "re": [
-    {
-      "for": [
-        "abbr. =revised edition 修订版"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "reach": [
     {
       "for": [
@@ -126840,12 +126541,6 @@
       ],
       "k": "use",
       "m": "reach for表示伸手去拿"
-    },
-    {
-      "for": [
-        "增加"
-      ],
-      "none": "原释义异常或与词条不匹配"
     },
     {
       "for": [
@@ -127709,21 +127404,7 @@
       "m": "receive中c后是ei；reception中是cep"
     }
   ],
-  "recessive": [
-    {
-      "for": [
-        "内向的，内敛的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "recipe": [
-    {
-      "for": [
-        "处方"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
     {
       "for": [
         "n. 合成配方"
@@ -127831,9 +127512,22 @@
   "recluse": [
     {
       "for": [
-        "adj. 隐士隐居的，不爱社交的"
+        "n. 隐士；adj. 隐居的，不爱社交的"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "The old writer became a recluse and rarely left his house.",
+      "zh": "这位老作家成了隐士，很少出门。",
+      "c": [
+        [
+          "become a recluse",
+          "成为隐士"
+        ],
+        [
+          "live as a recluse",
+          "过隐居生活"
+        ]
+      ],
+      "k": "spell",
+      "m": "重音在后：/rɪˈkluːs/，美式也读 /ˈrekluːs/"
     }
   ],
   "recognition": [
@@ -129442,38 +129136,6 @@
       "m": "in that regard 中用单数，不加 s。"
     }
   ],
-  "regimen": [
-    {
-      "for": [
-        "n．政权；养生法；疗程；【记】 regi（统治）+men（人）→政权"
-      ],
-      "en": "After the surgery, the doctor gave her a strict regimen of diet and exercise.",
-      "zh": "手术后，医生为她制定了严格的饮食和运动疗程。",
-      "c": [
-        [
-          "a strict regimen",
-          "严格的养生法"
-        ],
-        [
-          "exercise regimen",
-          "锻炼方案"
-        ],
-        [
-          "treatment regimen",
-          "治疗方案"
-        ]
-      ],
-      "k": "diff",
-      "m": "regimen 多指疗程养生；regime 多指政权。"
-    },
-    {
-      "for": [
-        "(政治上的)统治",
-        "n. 政权【记忆】词根记忆：regi（=reg统治）+men（抽象名词）→统治方式/制度→政权"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "regionalization": [
     {
       "for": [
@@ -130676,14 +130338,6 @@
       "m": "由remedy（补救）而来，指补救整改。"
     }
   ],
-  "reminder": [
-    {
-      "for": [
-        "n.指示"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "remission": [
     {
       "for": [
@@ -131624,14 +131278,6 @@
       ],
       "k": "diff",
       "m": "reprove是责备；re-prove是重新证明。"
-    }
-  ],
-  "repudiate": [
-    {
-      "for": [
-        "n.拒绝接收，拒付"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "repulsion": [
@@ -134370,12 +134016,6 @@
       ],
       "k": "use",
       "m": "口语句首用 Right，提示转入下一话题"
-    },
-    {
-      "for": [
-        "直的"
-      ],
-      "none": "原释义异常或与词条不匹配"
     },
     {
       "for": [
@@ -137438,12 +137078,6 @@
   "said": [
     {
       "for": [
-        "adv.（say)的过去式）说"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "adj.上述的，该"
       ],
       "en": "If payment is not made by the said date, a late fee will be charged.",
@@ -137479,6 +137113,25 @@
         [
           "he said yes",
           "他说好"
+        ]
+      ],
+      "k": "spell",
+      "m": "said 读 /sed/，不读 /seɪd/。"
+    },
+    {
+      "for": [
+        "v. （say)的过去式）说"
+      ],
+      "en": "\"I am ready,\" she said.",
+      "zh": "“我准备好了。”她说。",
+      "c": [
+        [
+          "said hello",
+          "问了好"
+        ],
+        [
+          "said goodbye",
+          "说了再见"
         ]
       ],
       "k": "spell",
@@ -137575,12 +137228,6 @@
   "sale": [
     {
       "for": [
-        "v. 卖"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "n. 特价销售；出售"
       ],
       "en": "The shoes are on sale this week.",
@@ -137653,14 +137300,6 @@
       "en": "Copper sulfate is a salt.",
       "zh": "硫酸铜是一种盐。",
       "none": "沿用默认的不合适"
-    }
-  ],
-  "salutation": [
-    {
-      "for": [
-        "赞扬"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "salve": [
@@ -137808,14 +137447,6 @@
           "收集树液"
         ]
       ]
-    }
-  ],
-  "satiate": [
-    {
-      "for": [
-        "adj. (使)饱足(的)，过分满足(的)"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "save": [
@@ -138189,9 +137820,26 @@
     },
     {
       "for": [
-        "a.保存的"
+        "adj.保存的"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "The saving of large files takes a long time.",
+      "zh": "保存大文件要花很长时间。",
+      "c": [
+        [
+          "cost savings",
+          "成本节约"
+        ],
+        [
+          "life savings",
+          "毕生积蓄"
+        ],
+        [
+          "energy-saving",
+          "节能的"
+        ]
+      ],
+      "k": "use",
+      "m": "表示“积蓄、存款”用复数 savings"
     }
   ],
   "saw": [
@@ -141008,25 +140656,6 @@
       ]
     }
   ],
-  "selectively": [
-    {
-      "for": [
-        "adv.不普遍地"
-      ],
-      "en": "The rule was applied selectively, not to every student.",
-      "zh": "这条规定只是部分执行，并非对每个学生都适用。",
-      "c": [
-        [
-          "applied selectively",
-          "选择性执行"
-        ],
-        [
-          "selectively enforced",
-          "选择性执法"
-        ]
-      ]
-    }
-  ],
   "sell-off": [
     {
       "for": [
@@ -141828,14 +141457,6 @@
       "m": "sequential顺序的，与random随机相对。"
     }
   ],
-  "sequentially": [
-    {
-      "for": [
-        "adv. 继续地,从而"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "serene": [
     {
       "for": [
@@ -142039,12 +141660,6 @@
   "session": [
     {
       "for": [
-        "n.对话，通话,,(se,sheng)"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "n. 会话(Session)；n. 会议；一段活动时间"
       ],
       "en": "The user session expires after thirty minutes of inactivity.",
@@ -142080,6 +141695,25 @@
         [
           "a reading session",
           "一节阅读课"
+        ]
+      ],
+      "k": "diff",
+      "m": "session一段活动时间；section部分。"
+    },
+    {
+      "for": [
+        "n.对话，通话"
+      ],
+      "en": "The server closes the session after ten minutes.",
+      "zh": "服务器十分钟后关闭会话。",
+      "c": [
+        [
+          "start a session",
+          "开始会话"
+        ],
+        [
+          "a chat session",
+          "一次对话"
         ]
       ],
       "k": "diff",
@@ -142695,14 +142329,6 @@
       ],
       "k": "split",
       "m": "settle（解决、定居）+-ment。"
-    }
-  ],
-  "sewage": [
-    {
-      "for": [
-        "n. 下水道"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "shackle": [
@@ -144513,12 +144139,6 @@
     },
     {
       "for": [
-        "n. 射击，开枪，开炮，射击声；子弹"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "v.拍摄"
       ],
       "en": "We shot a video in the park.",
@@ -145037,12 +144657,6 @@
     },
     {
       "for": [
-        "adv.把......给（某人）看"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "n. 演出；展览；v. 展示；给……看"
       ],
       "en": "My class will put on a show next week.",
@@ -145126,6 +144740,25 @@
         [
           "TV show",
           "电视节目"
+        ]
+      ],
+      "k": "use",
+      "m": "过去分词常用shown：has shown"
+    },
+    {
+      "for": [
+        "v. 把......给（某人）看"
+      ],
+      "en": "Can you show me your new book?",
+      "zh": "你能给我看看你的新书吗？",
+      "c": [
+        [
+          "show me your book",
+          "给我看你的书"
+        ],
+        [
+          "show sb around",
+          "带某人参观"
         ]
       ],
       "k": "use",
@@ -145749,14 +145382,6 @@
           "游览名胜"
         ]
       ]
-    }
-  ],
-  "sightseeing": [
-    {
-      "for": [
-        "n.浏览"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "sign": [
@@ -150624,18 +150249,25 @@
     },
     {
       "for": [
-        "adv.(spend的过去式）度过"
+        "vt. (spend的过去式）度过"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "We spent two weeks at the seaside.",
+      "zh": "我们在海边度过了两个星期。",
+      "c": [
+        [
+          "spent the holiday",
+          "度过假期"
+        ],
+        [
+          "spent a week in",
+          "在……待了一周"
+        ]
+      ],
+      "k": "use",
+      "m": "作形容词指用尽的，也可指人筋疲力尽。"
     }
   ],
   "spike": [
-    {
-      "for": [
-        "激励"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
     {
       "for": [
         "n. 急剧上升，激增；尖状物，长钉；v. 急剧上升；用尖物刺穿"
@@ -151268,9 +150900,22 @@
   "spoonful": [
     {
       "for": [
-        "adj.一匙的量"
+        "n.一匙的量"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "Add a spoonful of sugar to the tea.",
+      "zh": "往茶里加一匙糖。",
+      "c": [
+        [
+          "a spoonful of sugar",
+          "一匙糖"
+        ],
+        [
+          "a spoonful of salt",
+          "一匙盐"
+        ]
+      ],
+      "k": "spell",
+      "m": "复数是 spoonfuls"
     }
   ],
   "sport": [
@@ -153758,12 +153403,6 @@
     }
   ],
   "state-of-the-art": [
-    {
-      "for": [
-        "n. 艺术级的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
     {
       "for": [
         "最先进的；当前最优的"
@@ -156496,12 +156135,6 @@
   "streamline": [
     {
       "for": [
-        "adj. 流线型的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "精简优化(流程)"
       ],
       "en": "I helped streamline onboarding, cutting setup time from days to hours.",
@@ -157572,12 +157205,6 @@
   "studied": [
     {
       "for": [
-        "adv.（study的过去式）学习"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "v. 学习；研究（study 的过去式）"
       ],
       "en": "She studied hard last year.",
@@ -157594,6 +157221,25 @@
         [
           "studied in Beijing",
           "在北京读过书"
+        ]
+      ],
+      "k": "use",
+      "m": "作形容词常含“刻意做出的”意味。"
+    },
+    {
+      "for": [
+        "v. （study的过去式）学习"
+      ],
+      "en": "She studied at this school ten years ago.",
+      "zh": "她十年前在这所学校学习。",
+      "c": [
+        [
+          "studied hard",
+          "努力学习"
+        ],
+        [
+          "studied English",
+          "学习英语"
         ]
       ],
       "k": "use",
@@ -159675,14 +159321,6 @@
       "m": "suppress 只屏蔽提示；fix 才解决问题"
     }
   ],
-  "surely": [
-    {
-      "for": [
-        "adj.确实；稳当地"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "surf": [
     {
       "for": [
@@ -159856,14 +159494,6 @@
       ],
       "k": "use",
       "m": "surge by接增幅，surge to接达到的数值"
-    }
-  ],
-  "surprise": [
-    {
-      "for": [
-        "vt. 感到惊讶"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "surrounding": [
@@ -162369,12 +161999,6 @@
     },
     {
       "for": [
-        "放"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "v. 选择要，选择购买"
       ],
       "en": "It takes about twenty minutes to walk to school.",
@@ -163549,12 +163173,6 @@
     },
     {
       "for": [
-        "n.讲，说，教，计算"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "v. 讲述；告诉"
       ],
       "en": "I want you to tell me the truth.",
@@ -163595,6 +163213,30 @@
           "告诉我"
         ]
       ]
+    },
+    {
+      "for": [
+        "n.讲，说，教，计算"
+      ],
+      "en": "The manual tells you how to install the program.",
+      "zh": "说明书讲了怎样安装这个程序。",
+      "form": "tells",
+      "c": [
+        [
+          "tell the truth",
+          "说实话"
+        ],
+        [
+          "tell A from B",
+          "区分A和B"
+        ],
+        [
+          "tell sb to do",
+          "叫某人做某事"
+        ]
+      ],
+      "k": "diff",
+      "m": "tell 直接接人；say 对某人说要加 to"
     }
   ],
   "telling": [
@@ -164305,12 +163947,6 @@
   "tentatively": [
     {
       "for": [
-        "adv. 不完全地"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "adv. 试探性地；暂定地"
       ],
       "en": "He knocked tentatively on the door.",
@@ -164615,12 +164251,6 @@
     },
     {
       "for": [
-        "adj.(火车汽车飞机)终点站"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "adj. 致命的；晚期的"
       ],
       "en": "He has terminal cancer.",
@@ -164698,14 +164328,29 @@
       ],
       "k": "use",
       "m": "作形容词常表“晚期的、不治的”"
-    }
-  ],
-  "terminally": [
+    },
     {
       "for": [
-        "adv.末尾，一定时期地"
+        "n. (火车、汽车、飞机的)终点站；航站楼"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "The bus terminal is next to the train station.",
+      "zh": "公交总站就在火车站旁边。",
+      "c": [
+        [
+          "bus terminal",
+          "公交总站"
+        ],
+        [
+          "airport terminal",
+          "机场航站楼"
+        ],
+        [
+          "Terminal 3",
+          "3 号航站楼"
+        ]
+      ],
+      "k": "use",
+      "m": "作形容词常表“晚期的、不治的”"
     }
   ],
   "terminate": [
@@ -164846,15 +164491,6 @@
       ],
       "k": "diff",
       "m": "地理上指台阶状平地，不是房屋露台"
-    }
-  ],
-  "terrestrial": [
-    {
-      "for": [
-        "4.13；adj．领土的",
-        "疆土的"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "text": [
@@ -169839,14 +169475,6 @@
       ]
     }
   ],
-  "trek": [
-    {
-      "for": [
-        "v. 搬，运"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "trial": [
     {
       "for": [
@@ -171280,12 +170908,6 @@
   "twitter": [
     {
       "for": [
-        "n. 推特"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "v. （鸟）叽叽喳喳地叫；n. 鸟叫声"
       ],
       "en": "Birds were twittering in the trees at sunrise.",
@@ -171303,6 +170925,25 @@
         [
           "twitter on about",
           "喋喋不休地讲"
+        ]
+      ],
+      "k": "use",
+      "m": "社交平台 Twitter 现已更名为 X"
+    },
+    {
+      "for": [
+        "n. 推特"
+      ],
+      "en": "She posted the news on Twitter.",
+      "zh": "她在推特上发布了这个消息。",
+      "c": [
+        [
+          "on Twitter",
+          "在推特上"
+        ],
+        [
+          "a Twitter account",
+          "推特账号"
         ]
       ],
       "k": "use",
@@ -172274,14 +171915,6 @@
       ],
       "k": "diff",
       "m": "unrecognized 指认不出；invalid 指无效"
-    }
-  ],
-  "unscrupulousness": [
-    {
-      "for": [
-        "n. 狂妄"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "unsettled": [
@@ -175384,14 +175017,6 @@
       "m": "vow 多指郑重的个人誓愿；oath 多用于正式宣誓"
     }
   ],
-  "vulgar": [
-    {
-      "for": [
-        "a.平庸的"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "vulnerability": [
     {
       "for": [
@@ -175962,22 +175587,26 @@
   "washed": [
     {
       "for": [
-        "adj. out 非常疲倦的"
+        "adj. 洗过的；（washed out）非常疲倦的"
       ],
-      "en": "After the long hike, I felt completely washed out.",
-      "zh": "长途徒步后，我累得筋疲力尽。",
+      "en": "Put the freshly washed clothes in the wardrobe.",
+      "zh": "把刚洗好的衣服放进衣柜里。",
       "c": [
         [
-          "feel washed out",
-          "感到精疲力尽"
+          "freshly washed",
+          "刚洗过的"
         ],
         [
-          "look washed out",
-          "面容憔悴"
+          "washed away",
+          "被冲走"
+        ],
+        [
+          "washed out",
+          "褪色的；疲惫的"
         ]
       ],
       "k": "diff",
-      "m": "washed out 累垮/褪色；washed up 过气"
+      "m": "washed 洗过的；washed-up 过气的"
     }
   ],
   "washout": [
@@ -175999,14 +175628,6 @@
       ],
       "k": "use",
       "m": "口语中 washout 可指彻底失败"
-    }
-  ],
-  "wasp": [
-    {
-      "for": [
-        "abbr. 盎格鲁撒克逊系的白人新教徒（White Anglo-Saxon Protestant）"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "watch": [
@@ -176226,12 +175847,6 @@
     }
   ],
   "watchdog": [
-    {
-      "for": [
-        "警察局的名称"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
     {
       "for": [
         "n. 监察人，监督机构；看门狗"
@@ -177018,9 +176633,26 @@
     },
     {
       "for": [
-        "adj. 受欢迎的, 可喜的, 可任意的"
+        "adj. 热情友好的，欢迎的"
       ],
-      "none": "原释义异常或与词条不匹配"
+      "en": "The host family was warm and welcoming.",
+      "zh": "寄宿家庭热情又友好。",
+      "c": [
+        [
+          "a welcoming atmosphere",
+          "热情友好的氛围"
+        ],
+        [
+          "a welcoming smile",
+          "欢迎的微笑"
+        ],
+        [
+          "welcoming environment",
+          "友好的环境"
+        ]
+      ],
+      "k": "diff",
+      "m": "welcoming 是热情好客；welcome 是受欢迎"
     }
   ],
   "well": [
@@ -177427,12 +177059,6 @@
     },
     {
       "for": [
-        "pron.其中的哪一个n.可能的选择"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "conj. 是否；不管"
       ],
       "en": "He asked me whether I was busy.",
@@ -177745,28 +177371,6 @@
           "黑白的"
         ]
       ]
-    }
-  ],
-  "whitewash": [
-    {
-      "for": [
-        "vt.粉刷，涂白"
-      ],
-      "en": "We whitewashed the garden fence last spring.",
-      "zh": "去年春天，我们把花园的篱笆刷成了白色。",
-      "form": "whitewashed",
-      "c": [
-        [
-          "whitewash the fence",
-          "刷白篱笆"
-        ],
-        [
-          "whitewash a wall",
-          "把墙刷白"
-        ]
-      ],
-      "k": "use",
-      "m": "比喻用法：掩盖过失、粉饰真相"
     }
   ],
   "wholesale": [
@@ -178785,13 +178389,6 @@
     },
     {
       "for": [
-        "adv.与......有关",
-        "adv.拥有，具有"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    },
-    {
-      "for": [
         "prep. 有，带有；和……一起"
       ],
       "en": "The girl with long hair is my sister.",
@@ -178854,6 +178451,48 @@
         [
           "with my friends",
           "和朋友们一起"
+        ]
+      ],
+      "k": "use",
+      "m": "表“用工具”用 with，表方式常用 by"
+    },
+    {
+      "for": [
+        "prep. 拥有，具有"
+      ],
+      "en": "She is the girl with long hair.",
+      "zh": "她就是那个长头发的女孩。",
+      "c": [
+        [
+          "with long hair",
+          "长头发的"
+        ],
+        [
+          "with big eyes",
+          "大眼睛的"
+        ],
+        [
+          "a house with a garden",
+          "带花园的房子"
+        ]
+      ],
+      "k": "use",
+      "m": "表“用工具”用 with，表方式常用 by"
+    },
+    {
+      "for": [
+        "prep. 与......有关"
+      ],
+      "en": "What's wrong with your bike?",
+      "zh": "你的自行车怎么了？",
+      "c": [
+        [
+          "what's wrong with",
+          "……怎么了"
+        ],
+        [
+          "help with",
+          "在……方面帮忙"
         ]
       ],
       "k": "use",
@@ -180120,14 +179759,6 @@
       ],
       "k": "diff",
       "m": "此义常视作 wreak 的过去式，多接 havoc。"
-    }
-  ],
-  "wry": [
-    {
-      "for": [
-        "坚持错误的"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "yard": [
@@ -192899,14 +192530,6 @@
       ]
     }
   ],
-  "goallessness": [
-    {
-      "for": [
-        "n. 无耻"
-      ],
-      "none": "原释义异常或与词条不匹配"
-    }
-  ],
   "PET": [
     {
       "for": [
@@ -193561,18 +193184,22 @@
   "boarding": [
     {
       "for": [
-        "n.伙食"
+        "n.登机，上船；寄宿"
       ],
-      "en": "The school fees include boarding.",
-      "zh": "学费里包含了伙食。",
+      "en": "Boarding will begin in fifteen minutes at Gate 6.",
+      "zh": "十五分钟后在 6 号登机口开始登机。",
       "c": [
         [
-          "boarding fees",
-          "膳宿费"
+          "boarding pass",
+          "登机牌"
         ],
         [
           "boarding school",
           "寄宿学校"
+        ],
+        [
+          "boarding gate",
+          "登机口"
         ]
       ],
       "k": "use",
@@ -193664,16 +193291,6 @@
       ],
       "k": "use",
       "m": "现代最常用义是形容词“自负无礼的”。"
-    }
-  ],
-  "cheeky": [
-    {
-      "for": [
-        "adj.胖乎乎的"
-      ],
-      "en": "The cheeky little boy stuck his tongue out at the teacher.",
-      "zh": "那个调皮的小男孩冲老师吐了吐舌头。",
-      "none": "没有合适的搭配"
     }
   ],
   "chemist": [
@@ -194689,20 +194306,22 @@
   "landed": [
     {
       "for": [
-        "adj.卸货的"
+        "adj.拥有土地的"
       ],
-      "en": "The landed goods were moved to the warehouse at once.",
-      "zh": "卸下的货物立刻被搬进了仓库。",
+      "en": "The landed families owned most of the farms in the county.",
+      "zh": "这些拥有土地的家族拥有县里的大部分农场。",
       "c": [
         [
-          "landed goods",
-          "已卸货物"
+          "landed gentry",
+          "地主乡绅"
         ],
         [
-          "landed cost",
-          "到岸成本"
+          "the landed class",
+          "地主阶级"
         ]
-      ]
+      ],
+      "k": "use",
+      "m": "只用在名词前；land 作动词是“着陆”"
     }
   ],
   "large": [
@@ -197841,19 +197460,6 @@
         [
           "a cheap reproduction",
           "廉价仿制品"
-        ]
-      ],
-      "k": "split",
-      "m": "re（再）+ production（生产）。"
-    },
-    {
-      "for": [
-        "n. 再生产"
-      ],
-      "c": [
-        [
-          "social reproduction",
-          "社会再生产"
         ]
       ],
       "k": "split",
@@ -208028,22 +207634,22 @@
   "sledding": [
     {
       "for": [
-        "n. 进展"
+        "n. 乘雪橇"
       ],
-      "en": "It was hard sledding for the team at first.",
-      "zh": "一开始，团队的进展很艰难。",
+      "en": "The children went sledding after the heavy snow.",
+      "zh": "大雪过后，孩子们去滑雪橇了。",
       "c": [
         [
-          "hard sledding",
-          "进展艰难"
+          "go sledding",
+          "去滑雪橇"
         ],
         [
-          "easy sledding",
-          "进展顺利"
+          "a sledding hill",
+          "滑雪橇的山坡"
         ]
       ],
-      "k": "use",
-      "m": "喻“进展”时多见于美式 tough sledding"
+      "k": "diff",
+      "m": "sled 是小雪橇；sleigh 多指马拉的雪橇"
     }
   ],
   "struggle": [
@@ -240155,6 +239761,280 @@
           "我们中的一些人"
         ]
       ]
+    }
+  ],
+  "rematch": [
+    {
+      "for": [
+        "n.（运动竞赛、桥牌等的）重赛"
+      ],
+      "en": "The losing team asked for a rematch.",
+      "zh": "输掉的那支队要求重赛一场。",
+      "c": [
+        [
+          "demand a rematch",
+          "要求重赛"
+        ],
+        [
+          "a title rematch",
+          "冠军头衔复赛"
+        ]
+      ],
+      "k": "split",
+      "m": "re-（再）+match（比赛）。"
+    }
+  ],
+  "whole-wheat": [
+    {
+      "for": [
+        "adj.全麦的"
+      ],
+      "en": "I had whole-wheat toast for breakfast.",
+      "zh": "我早餐吃了全麦吐司。",
+      "c": [
+        [
+          "whole-wheat bread",
+          "全麦面包"
+        ],
+        [
+          "whole-wheat flour",
+          "全麦面粉"
+        ]
+      ],
+      "k": "use",
+      "m": "美式常用；英式多说 wholemeal。"
+    }
+  ],
+  "verbalisation": [
+    {
+      "for": [
+        "n. 用言语表达"
+      ],
+      "en": "The therapist encouraged the verbalisation of difficult feelings.",
+      "zh": "治疗师鼓励病人把难受的感觉说出来。",
+      "c": [
+        [
+          "the verbalisation of feelings",
+          "用言语表达感受"
+        ]
+      ],
+      "k": "spell",
+      "m": "英式 -isation，美式 -ization"
+    }
+  ],
+  "anti-": [
+    {
+      "for": [
+        "[前缀]反；抗；阻",
+        "pref. 表示“反对，抵抗”之义"
+      ],
+      "en": "An anti-war march was held in the city.",
+      "zh": "市里举行了一场反战游行。",
+      "form": "anti-war",
+      "c": [
+        [
+          "anti-war",
+          "反战的"
+        ],
+        [
+          "anti-virus",
+          "防病毒的"
+        ]
+      ],
+      "k": "use",
+      "m": "加在名词或形容词前"
+    }
+  ],
+  "ex-": [
+    {
+      "for": [
+        "前任的；以前的",
+        "（前缀，用于名词前）前……"
+      ],
+      "en": "His ex-wife lives in London.",
+      "zh": "他的前妻住在伦敦。",
+      "form": "ex-wife",
+      "c": [
+        [
+          "ex-wife",
+          "前妻"
+        ],
+        [
+          "ex-president",
+          "前总统"
+        ]
+      ],
+      "k": "use",
+      "m": "加在名词前，要用连字符"
+    }
+  ],
+  "mid-": [
+    {
+      "for": [
+        "pref. 表示“中， 中部”之义"
+      ],
+      "en": "She was born in the mid-1990s.",
+      "zh": "她出生于二十世纪九十年代中期。",
+      "form": "mid-1990s",
+      "c": [
+        [
+          "mid-May",
+          "五月中旬"
+        ],
+        [
+          "mid-1990s",
+          "二十世纪九十年代中期"
+        ]
+      ],
+      "k": "use",
+      "m": "加在时间或名词前"
+    }
+  ],
+  "mini-": [
+    {
+      "for": [
+        "pref. 微型的；极小的"
+      ],
+      "en": "They took a mini-bus to the airport.",
+      "zh": "他们坐小巴去了机场。",
+      "form": "mini-bus",
+      "c": [
+        [
+          "mini-bus",
+          "小巴"
+        ],
+        [
+          "mini-skirt",
+          "迷你裙"
+        ]
+      ],
+      "k": "spell",
+      "m": "minibus、miniskirt 现在多连写"
+    }
+  ],
+  "non-": [
+    {
+      "for": [
+        "pref. 非；不；无"
+      ],
+      "en": "This is a non-smoking room.",
+      "zh": "这是一间无烟房。",
+      "form": "non-smoking",
+      "c": [
+        [
+          "non-smoking",
+          "禁烟的"
+        ],
+        [
+          "non-fiction",
+          "非虚构作品"
+        ]
+      ],
+      "k": "use",
+      "m": "加在名词或形容词前表示“非”"
+    }
+  ],
+  "pre-": [
+    {
+      "for": [
+        "pref. 先于；在……前"
+      ],
+      "en": "They live in a pre-war house.",
+      "zh": "他们住在一座战前建的房子里。",
+      "form": "pre-war",
+      "c": [
+        [
+          "pre-war",
+          "战前的"
+        ],
+        [
+          "pre-school",
+          "学前的"
+        ]
+      ],
+      "k": "use",
+      "m": "反义前缀是 post-（在……后）"
+    }
+  ],
+  "re-": [
+    {
+      "for": [
+        "pref. 重新；再，又；反对"
+      ],
+      "en": "You need to re-enter your password.",
+      "zh": "你需要重新输入密码。",
+      "form": "re-enter",
+      "c": [
+        [
+          "re-enter",
+          "重新进入；重新输入"
+        ],
+        [
+          "re-use",
+          "再次使用"
+        ]
+      ],
+      "k": "spell",
+      "m": "后面的词以 e 开头时常加连字符"
+    }
+  ],
+  "self-": [
+    {
+      "for": [
+        "pref. 自我的；自身的"
+      ],
+      "en": "Her self-confidence grew after the speech.",
+      "zh": "那次演讲之后，她的自信心增强了。",
+      "form": "self-confidence",
+      "c": [
+        [
+          "self-confidence",
+          "自信"
+        ],
+        [
+          "self-service",
+          "自助的"
+        ]
+      ],
+      "k": "use",
+      "m": "加在名词前，通常用连字符"
+    }
+  ],
+  "vice-": [
+    {
+      "for": [
+        "pref. 表示“副的，次的”之义"
+      ],
+      "en": "He is the vice-president of the company.",
+      "zh": "他是公司的副总裁。",
+      "form": "vice-president",
+      "c": [
+        [
+          "vice-president",
+          "副总统；副总裁"
+        ],
+        [
+          "vice-chairman",
+          "副主席"
+        ]
+      ]
+    }
+  ],
+  "planetoid": [
+    {
+      "for": [
+        "n. 小行星"
+      ],
+      "en": "The spacecraft flew past a small planetoid.",
+      "zh": "飞船从一颗小行星旁边飞过。",
+      "c": [
+        [
+          "a small planetoid",
+          "小行星"
+        ]
+      ],
+      "k": "use",
+      "m": "planet（行星）+ -oid（像……的）；更常说 asteroid"
     }
   ]
 }
