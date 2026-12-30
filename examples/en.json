@@ -186966,5 +186966,202 @@
   "kid-friendly": {
     "en": "Is there a kid-friendly restaurant near here?",
     "zh": "附近有适合带孩子去的餐厅吗？"
+  },
+  "keyway": {
+    "en": "The key fits into the keyway on the shaft.",
+    "zh": "键装在轴上的键槽里。"
+  },
+  "O-ring": {
+    "en": "The leak stopped after we changed the O-ring.",
+    "zh": "换了 O 形密封圈后，就不漏了。"
+  },
+  "bushing": {
+    "en": "The bronze bushing is worn and needs to be replaced.",
+    "zh": "这个青铜衬套磨损了，需要更换。"
+  },
+  "V-belt": {
+    "en": "Check whether the V-belt is loose.",
+    "zh": "检查一下 V 带有没有松。"
+  },
+  "sprocket": {
+    "en": "The chain came off the sprocket.",
+    "zh": "链条从链轮上掉下来了。"
+  },
+  "planer": {
+    "en": "The planer makes a long, flat surface.",
+    "zh": "刨床能加工出又长又平的表面。"
+  },
+  "tailstock": {
+    "en": "Long parts need support from the tailstock.",
+    "zh": "长工件需要用尾座支撑。"
+  },
+  "reamer": {
+    "en": "Finish the hole with a reamer to get the right size.",
+    "zh": "用铰刀把孔精加工到准确尺寸。"
+  },
+  "caliper": {
+    "en": "Measure the width of the part with a caliper.",
+    "zh": "用卡尺量一下零件的宽度。"
+  },
+  "protractor": {
+    "en": "Use a protractor to measure the angle.",
+    "zh": "用量角器量一下角度。"
+  },
+  "machining": {
+    "en": "This part needs two hours of machining.",
+    "zh": "这个零件需要两个小时的机加工。"
+  },
+  "reaming": {
+    "en": "Reaming makes the hole smooth and accurate.",
+    "zh": "铰孔能让孔又光滑又精确。"
+  },
+  "tapping": {
+    "en": "After drilling, the next step is tapping.",
+    "zh": "钻孔之后，下一步是攻丝。"
+  },
+  "planing": {
+    "en": "Planing is used for long, flat surfaces.",
+    "zh": "刨削用来加工又长又平的表面。"
+  },
+  "broaching": {
+    "en": "The keyway inside the gear was made by broaching.",
+    "zh": "齿轮内孔的键槽是拉削出来的。"
+  },
+  "honing": {
+    "en": "Honing gives the cylinder a very smooth wall.",
+    "zh": "珩磨让气缸壁非常光滑。"
+  },
+  "polishing": {
+    "en": "Polishing makes the metal shine like a mirror.",
+    "zh": "抛光让金属亮得像镜子一样。"
+  },
+  "threading": {
+    "en": "The lathe can also be used for threading.",
+    "zh": "车床也可以用来加工螺纹。"
+  },
+  "knurling": {
+    "en": "Knurling on the handle gives you a better grip.",
+    "zh": "手柄上的滚花让人握得更牢。"
+  },
+  "roughing": {
+    "en": "Roughing removes most of the metal quickly.",
+    "zh": "粗加工能快速切掉大部分金属。"
+  },
+  "deburr": {
+    "en": "Deburr the edges so nobody cuts a hand.",
+    "zh": "把边缘的毛刺去掉，免得有人划伤手。"
+  },
+  "forging": {
+    "en": "Forging makes the steel stronger.",
+    "zh": "锻造能让钢更结实。"
+  },
+  "stamping": {
+    "en": "The car doors are made by stamping.",
+    "zh": "车门是冲压出来的。"
+  },
+  "brazing": {
+    "en": "Brazing can join copper to steel.",
+    "zh": "硬钎焊能把铜和钢接在一起。"
+  },
+  "soldering": {
+    "en": "Soldering is used to fix wires to the board.",
+    "zh": "用锡焊把导线固定在电路板上。"
+  },
+  "normalizing": {
+    "en": "In normalizing, the steel cools slowly in the air.",
+    "zh": "正火时，钢在空气中慢慢冷却。"
+  },
+  "quenching": {
+    "en": "Quenching in water makes the steel hard but brittle.",
+    "zh": "水淬让钢变硬，但也变脆。"
+  },
+  "tempering": {
+    "en": "Tempering makes the hard steel less brittle.",
+    "zh": "回火能让淬硬的钢不那么脆。"
+  },
+  "carburizing": {
+    "en": "Carburizing adds carbon to the surface of the steel.",
+    "zh": "渗碳是给钢的表层增加碳。"
+  },
+  "electroplating": {
+    "en": "Electroplating puts a thin layer of zinc on the steel.",
+    "zh": "电镀在钢的表面镀上一层薄薄的锌。"
+  },
+  "anodizing": {
+    "en": "Anodizing gives the aluminum a hard, colored surface.",
+    "zh": "阳极氧化让铝表面变硬，还能带颜色。"
+  },
+  "sandblasting": {
+    "en": "Sandblasting cleans the rust off the metal.",
+    "zh": "喷砂能把金属上的锈清理掉。"
+  },
+  "chamfer": {
+    "en": "Add a 1 mm chamfer to the edge.",
+    "zh": "在边缘加 1 毫米的倒角。"
+  },
+  "flatness": {
+    "en": "The flatness of this plate is within 0.02 mm.",
+    "zh": "这块板的平面度在 0.02 毫米以内。"
+  },
+  "roundness": {
+    "en": "Check the roundness of the shaft.",
+    "zh": "检查一下轴的圆度。"
+  },
+  "perpendicularity": {
+    "en": "The perpendicularity of the two faces is too poor.",
+    "zh": "这两个面的垂直度太差了。"
+  },
+  "concentricity": {
+    "en": "Poor concentricity makes the shaft shake.",
+    "zh": "同轴度差会让轴抖动。"
+  },
+  "runout": {
+    "en": "The runout of the shaft must be less than 0.05 mm.",
+    "zh": "轴的跳动必须小于 0.05 毫米。"
+  },
+  "crankshaft": {
+    "en": "The pistons turn the crankshaft.",
+    "zh": "活塞带动曲轴转动。"
+  },
+  "camshaft": {
+    "en": "The camshaft opens and closes the valves.",
+    "zh": "凸轮轴控制气门的开和关。"
+  },
+  "turbocharger": {
+    "en": "A turbocharger gives a small engine more power.",
+    "zh": "涡轮增压器让小发动机更有劲。"
+  },
+  "drivetrain": {
+    "en": "The drivetrain sends power from the engine to the wheels.",
+    "zh": "传动系统把发动机的动力传到车轮。"
+  },
+  "powertrain": {
+    "en": "The new model has a hybrid powertrain.",
+    "zh": "新车型采用混合动力总成。"
+  },
+  "taillight": {
+    "en": "One of your taillights is out.",
+    "zh": "你有一个尾灯不亮了。",
+    "form": "taillights"
+  },
+  "sunroof": {
+    "en": "Open the sunroof and let some air in.",
+    "zh": "打开天窗透透气。"
+  },
+  "airbag": {
+    "en": "The airbag opened when the car hit the wall.",
+    "zh": "车撞上墙时，安全气囊弹开了。"
+  },
+  "trade-in": {
+    "en": "They gave me 5,000 dollars for my trade-in.",
+    "zh": "我的旧车以旧换新，抵了五千美元。"
+  },
+  "tune-up": {
+    "en": "The engine runs much better after a tune-up.",
+    "zh": "调试保养后，发动机运转得好多了。"
+  },
+  "lidar": {
+    "en": "The car uses lidar to see the road at night.",
+    "zh": "这辆车夜里用激光雷达看路。"
   }
 }

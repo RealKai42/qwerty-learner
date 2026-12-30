@@ -1,0 +1,3901 @@
+[
+  {
+    "name": "fastener",
+    "trans": [
+      "n. 紧固件"
+    ],
+    "usphone": "ˈfæsnər",
+    "ukphone": "ˈfɑːsnə"
+  },
+  {
+    "name": "bolt",
+    "trans": [
+      "n. 螺栓；插销；闪电"
+    ],
+    "usphone": "boʊlt",
+    "ukphone": "bəʊlt"
+  },
+  {
+    "name": "nut",
+    "trans": [
+      "n. 螺母；坚果"
+    ],
+    "usphone": "nʌt",
+    "ukphone": "nʌt"
+  },
+  {
+    "name": "screw",
+    "trans": [
+      "n. 螺钉",
+      "v. 拧紧"
+    ],
+    "usphone": "skruː",
+    "ukphone": "skruː"
+  },
+  {
+    "name": "washer",
+    "trans": [
+      "n. 垫圈；洗衣机"
+    ],
+    "usphone": "ˈwɔːʃər",
+    "ukphone": "ˈwɒʃə"
+  },
+  {
+    "name": "hex nut",
+    "trans": [
+      "六角螺母"
+    ],
+    "usphone": "ˈheks ˈnʌt",
+    "ukphone": "ˈheks ˈnʌt"
+  },
+  {
+    "name": "lock nut",
+    "trans": [
+      "锁紧螺母，防松螺母"
+    ],
+    "usphone": "ˈlɑːk ˈnʌt",
+    "ukphone": "ˈlɒk ˈnʌt"
+  },
+  {
+    "name": "set screw",
+    "trans": [
+      "紧定螺钉，止动螺钉"
+    ],
+    "usphone": "ˈset ˈskruː",
+    "ukphone": "ˈset ˈskruː"
+  },
+  {
+    "name": "stud",
+    "trans": [
+      "n. 双头螺柱"
+    ],
+    "usphone": "stʌd",
+    "ukphone": "stʌd"
+  },
+  {
+    "name": "rivet",
+    "trans": [
+      "n. 铆钉",
+      "v. 铆接"
+    ],
+    "usphone": "ˈrɪvɪt",
+    "ukphone": "ˈrɪvɪt"
+  },
+  {
+    "name": "pin",
+    "trans": [
+      "n. 销，销钉；大头针"
+    ],
+    "usphone": "pɪn",
+    "ukphone": "pɪn"
+  },
+  {
+    "name": "dowel pin",
+    "trans": [
+      "定位销，圆柱销"
+    ],
+    "usphone": "ˈdaʊəl ˈpɪn",
+    "ukphone": "ˈdaʊəl ˈpɪn"
+  },
+  {
+    "name": "cotter pin",
+    "trans": [
+      "开口销（英式多用 split pin）"
+    ],
+    "usphone": "ˈkɑːtər ˈpɪn",
+    "ukphone": "ˈkɒtə ˈpɪn"
+  },
+  {
+    "name": "key",
+    "trans": [
+      "n. 键（连接轴和轮的零件）；钥匙"
+    ],
+    "usphone": "kiː",
+    "ukphone": "kiː"
+  },
+  {
+    "name": "keyway",
+    "trans": [
+      "n. 键槽"
+    ],
+    "usphone": "ˈkiːweɪ",
+    "ukphone": "ˈkiːweɪ"
+  },
+  {
+    "name": "spring",
+    "trans": [
+      "n. 弹簧；春天"
+    ],
+    "usphone": "sprɪŋ",
+    "ukphone": "sprɪŋ"
+  },
+  {
+    "name": "gasket",
+    "trans": [
+      "n. 密封垫，垫片"
+    ],
+    "usphone": "ˈɡæskɪt",
+    "ukphone": "ˈɡæskɪt"
+  },
+  {
+    "name": "seal",
+    "trans": [
+      "n. 密封件，密封圈；印章；海豹",
+      "v. 密封"
+    ],
+    "usphone": "siːl",
+    "ukphone": "siːl"
+  },
+  {
+    "name": "O-ring",
+    "trans": [
+      "n. O 形密封圈"
+    ],
+    "usphone": "ˈoʊrɪŋ",
+    "ukphone": "ˈəʊrɪŋ"
+  },
+  {
+    "name": "bushing",
+    "trans": [
+      "n. 衬套，轴套"
+    ],
+    "usphone": "ˈbʊʃɪŋ",
+    "ukphone": "ˈbʊʃɪŋ"
+  },
+  {
+    "name": "bearing",
+    "trans": [
+      "n. 轴承；方位"
+    ],
+    "usphone": "ˈberɪŋ",
+    "ukphone": "ˈbeərɪŋ"
+  },
+  {
+    "name": "ball bearing",
+    "trans": [
+      "球轴承，滚珠轴承"
+    ],
+    "usphone": "ˈbɔːl ˈberɪŋ",
+    "ukphone": "ˈbɔːl ˈbeərɪŋ"
+  },
+  {
+    "name": "roller bearing",
+    "trans": [
+      "滚子轴承"
+    ],
+    "usphone": "ˈroʊlər ˈberɪŋ",
+    "ukphone": "ˈrəʊlə ˈbeərɪŋ"
+  },
+  {
+    "name": "thrust bearing",
+    "trans": [
+      "推力轴承"
+    ],
+    "usphone": "ˈθrʌst ˈberɪŋ",
+    "ukphone": "ˈθrʌst ˈbeərɪŋ"
+  },
+  {
+    "name": "shaft",
+    "trans": [
+      "n. 轴；竖井"
+    ],
+    "usphone": "ʃæft",
+    "ukphone": "ʃɑːft"
+  },
+  {
+    "name": "coupling",
+    "trans": [
+      "n. 联轴器，接头"
+    ],
+    "usphone": "ˈkʌplɪŋ",
+    "ukphone": "ˈkʌplɪŋ"
+  },
+  {
+    "name": "flange",
+    "trans": [
+      "n. 法兰，凸缘"
+    ],
+    "usphone": "flændʒ",
+    "ukphone": "flændʒ"
+  },
+  {
+    "name": "bracket",
+    "trans": [
+      "n. 支架，托架；括号"
+    ],
+    "usphone": "ˈbrækɪt",
+    "ukphone": "ˈbrækɪt"
+  },
+  {
+    "name": "housing",
+    "trans": [
+      "n. 外壳，壳体；住房"
+    ],
+    "usphone": "ˈhaʊzɪŋ",
+    "ukphone": "ˈhaʊzɪŋ"
+  },
+  {
+    "name": "hinge",
+    "trans": [
+      "n. 铰链，合页"
+    ],
+    "usphone": "hɪndʒ",
+    "ukphone": "hɪndʒ"
+  },
+  {
+    "name": "gear",
+    "trans": [
+      "n. 齿轮；（汽车的）挡位"
+    ],
+    "usphone": "ɡɪr",
+    "ukphone": "ɡɪə"
+  },
+  {
+    "name": "gear tooth",
+    "trans": [
+      "轮齿"
+    ],
+    "usphone": "ˈɡɪr ˈtuːθ",
+    "ukphone": "ˈɡɪə ˈtuːθ"
+  },
+  {
+    "name": "spur gear",
+    "trans": [
+      "直齿圆柱齿轮"
+    ],
+    "usphone": "ˈspɜːr ˈɡɪr",
+    "ukphone": "ˈspɜː ˈɡɪə"
+  },
+  {
+    "name": "helical gear",
+    "trans": [
+      "斜齿轮"
+    ],
+    "usphone": "ˈhelɪkl ˈɡɪr",
+    "ukphone": "ˈhelɪkl ˈɡɪə"
+  },
+  {
+    "name": "bevel gear",
+    "trans": [
+      "锥齿轮，伞齿轮"
+    ],
+    "usphone": "ˈbevl ˈɡɪr",
+    "ukphone": "ˈbevl ˈɡɪə"
+  },
+  {
+    "name": "worm gear",
+    "trans": [
+      "蜗轮"
+    ],
+    "usphone": "ˈwɜːrm ˈɡɪr",
+    "ukphone": "ˈwɜːm ˈɡɪə"
+  },
+  {
+    "name": "planetary gear",
+    "trans": [
+      "行星齿轮"
+    ],
+    "usphone": "ˈplænəteri ˈɡɪr",
+    "ukphone": "ˈplænətri ˈɡɪə"
+  },
+  {
+    "name": "rack and pinion",
+    "trans": [
+      "齿轮齿条（机构）"
+    ],
+    "usphone": "ˈræk ən ˈpɪnjən",
+    "ukphone": "ˈræk ən ˈpɪnjən"
+  },
+  {
+    "name": "gear ratio",
+    "trans": [
+      "传动比，齿数比"
+    ],
+    "usphone": "ˈɡɪr ˈreɪʃioʊ",
+    "ukphone": "ˈɡɪə ˈreɪʃiəʊ"
+  },
+  {
+    "name": "gearbox",
+    "trans": [
+      "n. 齿轮箱，变速箱"
+    ],
+    "usphone": "ˈɡɪrbɑːks",
+    "ukphone": "ˈɡɪəbɒks"
+  },
+  {
+    "name": "belt",
+    "trans": [
+      "n. 传动带，皮带；腰带"
+    ],
+    "usphone": "belt",
+    "ukphone": "belt"
+  },
+  {
+    "name": "V-belt",
+    "trans": [
+      "n. V 带，三角带"
+    ],
+    "usphone": "ˈviːbelt",
+    "ukphone": "ˈviːbelt"
+  },
+  {
+    "name": "timing belt",
+    "trans": [
+      "同步带；正时皮带"
+    ],
+    "usphone": "ˈtaɪmɪŋ ˈbelt",
+    "ukphone": "ˈtaɪmɪŋ ˈbelt"
+  },
+  {
+    "name": "pulley",
+    "trans": [
+      "n. 皮带轮；滑轮"
+    ],
+    "usphone": "ˈpʊli",
+    "ukphone": "ˈpʊli"
+  },
+  {
+    "name": "chain",
+    "trans": [
+      "n. 链条，链子"
+    ],
+    "usphone": "tʃeɪn",
+    "ukphone": "tʃeɪn"
+  },
+  {
+    "name": "sprocket",
+    "trans": [
+      "n. 链轮"
+    ],
+    "usphone": "ˈsprɑːkɪt",
+    "ukphone": "ˈsprɒkɪt"
+  },
+  {
+    "name": "cam",
+    "trans": [
+      "n. 凸轮"
+    ],
+    "usphone": "kæm",
+    "ukphone": "kæm"
+  },
+  {
+    "name": "crank",
+    "trans": [
+      "n. 曲柄；摇把"
+    ],
+    "usphone": "kræŋk",
+    "ukphone": "kræŋk"
+  },
+  {
+    "name": "connecting rod",
+    "trans": [
+      "连杆"
+    ],
+    "usphone": "kəˈnektɪŋ ˈrɑːd",
+    "ukphone": "kəˈnektɪŋ ˈrɒd"
+  },
+  {
+    "name": "lever",
+    "trans": [
+      "n. 杠杆；操纵杆"
+    ],
+    "usphone": "ˈlevər",
+    "ukphone": "ˈliːvə"
+  },
+  {
+    "name": "linkage",
+    "trans": [
+      "n. 连杆机构"
+    ],
+    "usphone": "ˈlɪŋkɪdʒ",
+    "ukphone": "ˈlɪŋkɪdʒ"
+  },
+  {
+    "name": "flywheel",
+    "trans": [
+      "n. 飞轮"
+    ],
+    "usphone": "ˈflaɪwiːl",
+    "ukphone": "ˈflaɪwiːl"
+  },
+  {
+    "name": "lead screw",
+    "trans": [
+      "丝杠"
+    ],
+    "usphone": "ˈliːd ˈskruː",
+    "ukphone": "ˈliːd ˈskruː"
+  },
+  {
+    "name": "ball screw",
+    "trans": [
+      "滚珠丝杠"
+    ],
+    "usphone": "ˈbɔːl ˈskruː",
+    "ukphone": "ˈbɔːl ˈskruː"
+  },
+  {
+    "name": "linear guide",
+    "trans": [
+      "直线导轨"
+    ],
+    "usphone": "ˈlɪniər ˈɡaɪd",
+    "ukphone": "ˈlɪniə ˈɡaɪd"
+  },
+  {
+    "name": "actuator",
+    "trans": [
+      "n. 执行器，致动器"
+    ],
+    "usphone": "ˈæktʃueɪtər",
+    "ukphone": "ˈæktʃueɪtə"
+  },
+  {
+    "name": "backlash",
+    "trans": [
+      "n. 齿隙，反向间隙；强烈反对"
+    ],
+    "usphone": "ˈbæklæʃ",
+    "ukphone": "ˈbæklæʃ"
+  },
+  {
+    "name": "torque",
+    "trans": [
+      "n. 扭矩，转矩"
+    ],
+    "usphone": "tɔːrk",
+    "ukphone": "tɔːk"
+  },
+  {
+    "name": "lubricant",
+    "trans": [
+      "n. 润滑剂"
+    ],
+    "usphone": "ˈluːbrɪkənt",
+    "ukphone": "ˈluːbrɪkənt"
+  },
+  {
+    "name": "machine tool",
+    "trans": [
+      "机床"
+    ],
+    "usphone": "məˈʃiːn ˈtuːl",
+    "ukphone": "məˈʃiːn ˈtuːl"
+  },
+  {
+    "name": "lathe",
+    "trans": [
+      "n. 车床"
+    ],
+    "usphone": "leɪð",
+    "ukphone": "leɪð"
+  },
+  {
+    "name": "milling machine",
+    "trans": [
+      "铣床"
+    ],
+    "usphone": "ˈmɪlɪŋ məˈʃiːn",
+    "ukphone": "ˈmɪlɪŋ məˈʃiːn"
+  },
+  {
+    "name": "drill press",
+    "trans": [
+      "台式钻床，立式钻床"
+    ],
+    "usphone": "ˈdrɪl ˈpres",
+    "ukphone": "ˈdrɪl ˈpres"
+  },
+  {
+    "name": "grinding machine",
+    "trans": [
+      "磨床"
+    ],
+    "usphone": "ˈɡraɪndɪŋ məˈʃiːn",
+    "ukphone": "ˈɡraɪndɪŋ məˈʃiːn"
+  },
+  {
+    "name": "boring machine",
+    "trans": [
+      "镗床"
+    ],
+    "usphone": "ˈbɔːrɪŋ məˈʃiːn",
+    "ukphone": "ˈbɔːrɪŋ məˈʃiːn"
+  },
+  {
+    "name": "planer",
+    "trans": [
+      "n. 刨床；刨子"
+    ],
+    "usphone": "ˈpleɪnər",
+    "ukphone": "ˈpleɪnə"
+  },
+  {
+    "name": "machining center",
+    "trans": [
+      "加工中心"
+    ],
+    "usphone": "məˈʃiːnɪŋ ˈsentər",
+    "ukphone": "məˈʃiːnɪŋ ˈsentə"
+  },
+  {
+    "name": "CNC machine",
+    "trans": [
+      "数控机床"
+    ],
+    "usphone": "ˌsiːenˈsiː məˈʃiːn",
+    "ukphone": "ˌsiːenˈsiː məˈʃiːn"
+  },
+  {
+    "name": "punch press",
+    "trans": [
+      "冲床"
+    ],
+    "usphone": "ˈpʌntʃ ˈpres",
+    "ukphone": "ˈpʌntʃ ˈpres"
+  },
+  {
+    "name": "hydraulic press",
+    "trans": [
+      "液压机"
+    ],
+    "usphone": "haɪˈdrɔːlɪk ˈpres",
+    "ukphone": "haɪˈdrɒlɪk ˈpres"
+  },
+  {
+    "name": "press brake",
+    "trans": [
+      "折弯机"
+    ],
+    "usphone": "ˈpres ˈbreɪk",
+    "ukphone": "ˈpres ˈbreɪk"
+  },
+  {
+    "name": "laser cutter",
+    "trans": [
+      "激光切割机"
+    ],
+    "usphone": "ˈleɪzər ˈkʌtər",
+    "ukphone": "ˈleɪzə ˈkʌtə"
+  },
+  {
+    "name": "band saw",
+    "trans": [
+      "带锯机"
+    ],
+    "usphone": "ˈbænd ˈsɔː",
+    "ukphone": "ˈbænd ˈsɔː"
+  },
+  {
+    "name": "injection molding machine",
+    "trans": [
+      "注塑机"
+    ],
+    "usphone": "ɪnˈdʒekʃn ˈmoʊldɪŋ məˈʃiːn",
+    "ukphone": "ɪnˈdʒekʃn ˈməʊldɪŋ məˈʃiːn"
+  },
+  {
+    "name": "3D printer",
+    "trans": [
+      "3D 打印机"
+    ],
+    "usphone": "ˌθriːˈdiː ˈprɪntər",
+    "ukphone": "ˌθriːˈdiː ˈprɪntə"
+  },
+  {
+    "name": "spindle",
+    "trans": [
+      "n. 主轴"
+    ],
+    "usphone": "ˈspɪndl",
+    "ukphone": "ˈspɪndl"
+  },
+  {
+    "name": "chuck",
+    "trans": [
+      "n. （机床的）卡盘，夹头",
+      "v. 扔"
+    ],
+    "usphone": "tʃʌk",
+    "ukphone": "tʃʌk"
+  },
+  {
+    "name": "tailstock",
+    "trans": [
+      "n. 尾座"
+    ],
+    "usphone": "ˈteɪlstɑːk",
+    "ukphone": "ˈteɪlstɒk"
+  },
+  {
+    "name": "worktable",
+    "trans": [
+      "n. 工作台"
+    ],
+    "usphone": "ˈwɜːrkteɪbl",
+    "ukphone": "ˈwɜːkteɪbl"
+  },
+  {
+    "name": "control panel",
+    "trans": [
+      "控制面板，操作面板"
+    ],
+    "usphone": "kənˈtroʊl ˈpænl",
+    "ukphone": "kənˈtrəʊl ˈpænl"
+  },
+  {
+    "name": "emergency stop button",
+    "trans": [
+      "急停按钮"
+    ],
+    "usphone": "ɪˈmɜːrdʒənsi ˈstɑːp ˈbʌtn",
+    "ukphone": "ɪˈmɜːdʒənsi ˈstɒp ˈbʌtn"
+  },
+  {
+    "name": "coolant",
+    "trans": [
+      "n. 冷却液"
+    ],
+    "usphone": "ˈkuːlənt",
+    "ukphone": "ˈkuːlənt"
+  },
+  {
+    "name": "assembly line",
+    "trans": [
+      "装配线，流水线"
+    ],
+    "usphone": "əˈsembli ˈlaɪn",
+    "ukphone": "əˈsembli ˈlaɪn"
+  },
+  {
+    "name": "conveyor belt",
+    "trans": [
+      "传送带，输送带"
+    ],
+    "usphone": "kənˈveɪər ˈbelt",
+    "ukphone": "kənˈveɪə ˈbelt"
+  },
+  {
+    "name": "robotic arm",
+    "trans": [
+      "机械臂"
+    ],
+    "usphone": "roʊˈbɑːtɪk ˈɑːrm",
+    "ukphone": "rəʊˈbɒtɪk ˈɑːm"
+  },
+  {
+    "name": "forklift",
+    "trans": [
+      "n. 叉车"
+    ],
+    "usphone": "ˈfɔːrklɪft",
+    "ukphone": "ˈfɔːklɪft"
+  },
+  {
+    "name": "overhead crane",
+    "trans": [
+      "桥式起重机，行车"
+    ],
+    "usphone": "ˌoʊvərˈhed ˈkreɪn",
+    "ukphone": "ˌəʊvəˈhed ˈkreɪn"
+  },
+  {
+    "name": "hoist",
+    "trans": [
+      "n. 起重机，葫芦",
+      "v. 吊起"
+    ],
+    "usphone": "hɔɪst",
+    "ukphone": "hɔɪst"
+  },
+  {
+    "name": "workbench",
+    "trans": [
+      "n. （钳工）工作台"
+    ],
+    "usphone": "ˈwɜːrkbentʃ",
+    "ukphone": "ˈwɜːkbentʃ"
+  },
+  {
+    "name": "cutting tool",
+    "trans": [
+      "刀具，切削工具"
+    ],
+    "usphone": "ˈkʌtɪŋ ˈtuːl",
+    "ukphone": "ˈkʌtɪŋ ˈtuːl"
+  },
+  {
+    "name": "drill bit",
+    "trans": [
+      "钻头"
+    ],
+    "usphone": "ˈdrɪl ˈbɪt",
+    "ukphone": "ˈdrɪl ˈbɪt"
+  },
+  {
+    "name": "end mill",
+    "trans": [
+      "立铣刀"
+    ],
+    "usphone": "ˈend ˈmɪl",
+    "ukphone": "ˈend ˈmɪl"
+  },
+  {
+    "name": "reamer",
+    "trans": [
+      "n. 铰刀"
+    ],
+    "usphone": "ˈriːmər",
+    "ukphone": "ˈriːmə"
+  },
+  {
+    "name": "tap",
+    "trans": [
+      "n. 丝锥；水龙头",
+      "v. 攻丝；轻敲"
+    ],
+    "usphone": "tæp",
+    "ukphone": "tæp"
+  },
+  {
+    "name": "die",
+    "trans": [
+      "n. 模具；板牙",
+      "v. 死，死亡"
+    ],
+    "usphone": "daɪ",
+    "ukphone": "daɪ"
+  },
+  {
+    "name": "tool holder",
+    "trans": [
+      "刀柄，刀架"
+    ],
+    "usphone": "ˈtuːl ˈhoʊldər",
+    "ukphone": "ˈtuːl ˈhəʊldə"
+  },
+  {
+    "name": "grinding wheel",
+    "trans": [
+      "砂轮"
+    ],
+    "usphone": "ˈɡraɪndɪŋ ˈwiːl",
+    "ukphone": "ˈɡraɪndɪŋ ˈwiːl"
+  },
+  {
+    "name": "file",
+    "trans": [
+      "n. 锉刀；文件",
+      "v. 锉"
+    ],
+    "usphone": "faɪl",
+    "ukphone": "faɪl"
+  },
+  {
+    "name": "hacksaw",
+    "trans": [
+      "n. 钢锯"
+    ],
+    "usphone": "ˈhæksɔː",
+    "ukphone": "ˈhæksɔː"
+  },
+  {
+    "name": "vise",
+    "trans": [
+      "n. 台虎钳（英式拼作 vice）"
+    ],
+    "usphone": "vaɪs",
+    "ukphone": "vaɪs"
+  },
+  {
+    "name": "clamp",
+    "trans": [
+      "n. 夹具，夹钳",
+      "v. 夹紧"
+    ],
+    "usphone": "klæmp",
+    "ukphone": "klæmp"
+  },
+  {
+    "name": "fixture",
+    "trans": [
+      "n. （固定工件的）夹具；固定设施"
+    ],
+    "usphone": "ˈfɪkstʃər",
+    "ukphone": "ˈfɪkstʃə"
+  },
+  {
+    "name": "jig",
+    "trans": [
+      "n. （引导刀具的）夹具，钻模"
+    ],
+    "usphone": "dʒɪɡ",
+    "ukphone": "dʒɪɡ"
+  },
+  {
+    "name": "adjustable wrench",
+    "trans": [
+      "活动扳手，活扳手（英式 adjustable spanner）"
+    ],
+    "usphone": "əˈdʒʌstəbl ˈrentʃ",
+    "ukphone": "əˈdʒʌstəbl ˈrentʃ"
+  },
+  {
+    "name": "socket wrench",
+    "trans": [
+      "套筒扳手"
+    ],
+    "usphone": "ˈsɑːkɪt ˈrentʃ",
+    "ukphone": "ˈsɒkɪt ˈrentʃ"
+  },
+  {
+    "name": "torque wrench",
+    "trans": [
+      "扭力扳手"
+    ],
+    "usphone": "ˈtɔːrk ˈrentʃ",
+    "ukphone": "ˈtɔːk ˈrentʃ"
+  },
+  {
+    "name": "Allen wrench",
+    "trans": [
+      "内六角扳手"
+    ],
+    "usphone": "ˈælən ˈrentʃ",
+    "ukphone": "ˈælən ˈrentʃ"
+  },
+  {
+    "name": "needle-nose pliers",
+    "trans": [
+      "尖嘴钳"
+    ],
+    "usphone": "ˌniːdlˈnoʊz ˈplaɪərz",
+    "ukphone": "ˌniːdlˈnəʊz ˈplaɪəz"
+  },
+  {
+    "name": "crowbar",
+    "trans": [
+      "n. 撬棍"
+    ],
+    "usphone": "ˈkroʊbɑːr",
+    "ukphone": "ˈkrəʊbɑː"
+  },
+  {
+    "name": "mallet",
+    "trans": [
+      "n. 木槌，橡胶锤"
+    ],
+    "usphone": "ˈmælɪt",
+    "ukphone": "ˈmælɪt"
+  },
+  {
+    "name": "chisel",
+    "trans": [
+      "n. 凿子，錾子",
+      "v. 凿"
+    ],
+    "usphone": "ˈtʃɪzl",
+    "ukphone": "ˈtʃɪzl"
+  },
+  {
+    "name": "soldering iron",
+    "trans": [
+      "电烙铁"
+    ],
+    "usphone": "ˈsɑːdərɪŋ ˈaɪərn",
+    "ukphone": "ˈsəʊldərɪŋ ˈaɪən"
+  },
+  {
+    "name": "angle grinder",
+    "trans": [
+      "角磨机"
+    ],
+    "usphone": "ˈæŋɡl ˈɡraɪndər",
+    "ukphone": "ˈæŋɡl ˈɡraɪndə"
+  },
+  {
+    "name": "safety goggles",
+    "trans": [
+      "护目镜"
+    ],
+    "usphone": "ˈseɪfti ˈɡɑːɡlz",
+    "ukphone": "ˈseɪfti ˈɡɒɡlz"
+  },
+  {
+    "name": "hard hat",
+    "trans": [
+      "安全帽"
+    ],
+    "usphone": "ˈhɑːrd ˈhæt",
+    "ukphone": "ˈhɑːd ˈhæt"
+  },
+  {
+    "name": "caliper",
+    "trans": [
+      "n. 卡尺；（汽车的）制动钳"
+    ],
+    "usphone": "ˈkælɪpər",
+    "ukphone": "ˈkælɪpə"
+  },
+  {
+    "name": "vernier caliper",
+    "trans": [
+      "游标卡尺"
+    ],
+    "usphone": "ˈvɜːrniər ˈkælɪpər",
+    "ukphone": "ˈvɜːniə ˈkælɪpə"
+  },
+  {
+    "name": "micrometer",
+    "trans": [
+      "n. 千分尺，螺旋测微器"
+    ],
+    "usphone": "maɪˈkrɑːmɪtər",
+    "ukphone": "maɪˈkrɒmɪtə"
+  },
+  {
+    "name": "dial indicator",
+    "trans": [
+      "百分表，千分表"
+    ],
+    "usphone": "ˈdaɪəl ˈɪndɪkeɪtər",
+    "ukphone": "ˈdaɪəl ˈɪndɪkeɪtə"
+  },
+  {
+    "name": "gauge",
+    "trans": [
+      "n. 量规，仪表",
+      "v. 测量"
+    ],
+    "usphone": "ɡeɪdʒ",
+    "ukphone": "ɡeɪdʒ"
+  },
+  {
+    "name": "feeler gauge",
+    "trans": [
+      "塞尺，厚薄规"
+    ],
+    "usphone": "ˈfiːlər ˈɡeɪdʒ",
+    "ukphone": "ˈfiːlə ˈɡeɪdʒ"
+  },
+  {
+    "name": "height gauge",
+    "trans": [
+      "高度尺"
+    ],
+    "usphone": "ˈhaɪt ˈɡeɪdʒ",
+    "ukphone": "ˈhaɪt ˈɡeɪdʒ"
+  },
+  {
+    "name": "plug gauge",
+    "trans": [
+      "塞规"
+    ],
+    "usphone": "ˈplʌɡ ˈɡeɪdʒ",
+    "ukphone": "ˈplʌɡ ˈɡeɪdʒ"
+  },
+  {
+    "name": "protractor",
+    "trans": [
+      "n. 量角器"
+    ],
+    "usphone": "proʊˈtræktər",
+    "ukphone": "prəˈtræktə"
+  },
+  {
+    "name": "spirit level",
+    "trans": [
+      "水平尺，水平仪"
+    ],
+    "usphone": "ˈspɪrɪt ˈlevl",
+    "ukphone": "ˈspɪrɪt ˈlevl"
+  },
+  {
+    "name": "steel ruler",
+    "trans": [
+      "钢直尺"
+    ],
+    "usphone": "ˈstiːl ˈruːlər",
+    "ukphone": "ˈstiːl ˈruːlə"
+  },
+  {
+    "name": "tape measure",
+    "trans": [
+      "卷尺"
+    ],
+    "usphone": "ˈteɪp ˈmeʒər",
+    "ukphone": "ˈteɪp ˈmeʒə"
+  },
+  {
+    "name": "surface plate",
+    "trans": [
+      "（检验用的）平板，平台"
+    ],
+    "usphone": "ˈsɜːrfɪs ˈpleɪt",
+    "ukphone": "ˈsɜːfɪs ˈpleɪt"
+  },
+  {
+    "name": "measuring instrument",
+    "trans": [
+      "测量仪器，量具"
+    ],
+    "usphone": "ˈmeʒərɪŋ ˈɪnstrəmənt",
+    "ukphone": "ˈmeʒərɪŋ ˈɪnstrəmənt"
+  },
+  {
+    "name": "coordinate measuring machine",
+    "trans": [
+      "三坐标测量机"
+    ],
+    "usphone": "koʊˈɔːrdɪneɪt ˈmeʒərɪŋ məˈʃiːn",
+    "ukphone": "kəʊˈɔːdɪneɪt ˈmeʒərɪŋ məˈʃiːn"
+  },
+  {
+    "name": "accuracy",
+    "trans": [
+      "n. 准确度，精度"
+    ],
+    "usphone": "ˈækjərəsi",
+    "ukphone": "ˈækjərəsi"
+  },
+  {
+    "name": "precision",
+    "trans": [
+      "n. 精密度，精密"
+    ],
+    "usphone": "prɪˈsɪʒn",
+    "ukphone": "prɪˈsɪʒn"
+  },
+  {
+    "name": "calibrate",
+    "trans": [
+      "v. 校准"
+    ],
+    "usphone": "ˈkælɪbreɪt",
+    "ukphone": "ˈkælɪbreɪt"
+  },
+  {
+    "name": "reading",
+    "trans": [
+      "n. 读数；阅读"
+    ],
+    "usphone": "ˈriːdɪŋ",
+    "ukphone": "ˈriːdɪŋ"
+  },
+  {
+    "name": "measurement error",
+    "trans": [
+      "测量误差"
+    ],
+    "usphone": "ˈmeʒərmənt ˈerər",
+    "ukphone": "ˈmeʒəmənt ˈerə"
+  },
+  {
+    "name": "machining",
+    "trans": [
+      "n. 机械加工，切削加工"
+    ],
+    "usphone": "məˈʃiːnɪŋ",
+    "ukphone": "məˈʃiːnɪŋ"
+  },
+  {
+    "name": "workpiece",
+    "trans": [
+      "n. 工件"
+    ],
+    "usphone": "ˈwɜːrkpiːs",
+    "ukphone": "ˈwɜːkpiːs"
+  },
+  {
+    "name": "turning",
+    "trans": [
+      "n. 车削；转弯"
+    ],
+    "usphone": "ˈtɜːrnɪŋ",
+    "ukphone": "ˈtɜːnɪŋ"
+  },
+  {
+    "name": "milling",
+    "trans": [
+      "n. 铣削"
+    ],
+    "usphone": "ˈmɪlɪŋ",
+    "ukphone": "ˈmɪlɪŋ"
+  },
+  {
+    "name": "drilling",
+    "trans": [
+      "n. 钻孔"
+    ],
+    "usphone": "ˈdrɪlɪŋ",
+    "ukphone": "ˈdrɪlɪŋ"
+  },
+  {
+    "name": "boring",
+    "trans": [
+      "n. 镗孔，镗削",
+      "adj. 无聊的"
+    ],
+    "usphone": "ˈbɔːrɪŋ",
+    "ukphone": "ˈbɔːrɪŋ"
+  },
+  {
+    "name": "reaming",
+    "trans": [
+      "n. 铰孔"
+    ],
+    "usphone": "ˈriːmɪŋ",
+    "ukphone": "ˈriːmɪŋ"
+  },
+  {
+    "name": "tapping",
+    "trans": [
+      "n. 攻丝，攻螺纹"
+    ],
+    "usphone": "ˈtæpɪŋ",
+    "ukphone": "ˈtæpɪŋ"
+  },
+  {
+    "name": "grinding",
+    "trans": [
+      "n. 磨削"
+    ],
+    "usphone": "ˈɡraɪndɪŋ",
+    "ukphone": "ˈɡraɪndɪŋ"
+  },
+  {
+    "name": "planing",
+    "trans": [
+      "n. 刨削"
+    ],
+    "usphone": "ˈpleɪnɪŋ",
+    "ukphone": "ˈpleɪnɪŋ"
+  },
+  {
+    "name": "broaching",
+    "trans": [
+      "n. 拉削"
+    ],
+    "usphone": "ˈbroʊtʃɪŋ",
+    "ukphone": "ˈbrəʊtʃɪŋ"
+  },
+  {
+    "name": "honing",
+    "trans": [
+      "n. 珩磨"
+    ],
+    "usphone": "ˈhoʊnɪŋ",
+    "ukphone": "ˈhəʊnɪŋ"
+  },
+  {
+    "name": "lapping",
+    "trans": [
+      "n. 研磨"
+    ],
+    "usphone": "ˈlæpɪŋ",
+    "ukphone": "ˈlæpɪŋ"
+  },
+  {
+    "name": "polishing",
+    "trans": [
+      "n. 抛光"
+    ],
+    "usphone": "ˈpɑːlɪʃɪŋ",
+    "ukphone": "ˈpɒlɪʃɪŋ"
+  },
+  {
+    "name": "threading",
+    "trans": [
+      "n. 螺纹加工"
+    ],
+    "usphone": "ˈθredɪŋ",
+    "ukphone": "ˈθredɪŋ"
+  },
+  {
+    "name": "knurling",
+    "trans": [
+      "n. 滚花"
+    ],
+    "usphone": "ˈnɜːrlɪŋ",
+    "ukphone": "ˈnɜːlɪŋ"
+  },
+  {
+    "name": "roughing",
+    "trans": [
+      "n. 粗加工"
+    ],
+    "usphone": "ˈrʌfɪŋ",
+    "ukphone": "ˈrʌfɪŋ"
+  },
+  {
+    "name": "finishing",
+    "trans": [
+      "n. 精加工；表面处理"
+    ],
+    "usphone": "ˈfɪnɪʃɪŋ",
+    "ukphone": "ˈfɪnɪʃɪŋ"
+  },
+  {
+    "name": "wire EDM",
+    "trans": [
+      "电火花线切割，线切割"
+    ],
+    "usphone": "ˈwaɪər ˌiːdiːˈem",
+    "ukphone": "ˈwaɪə ˌiːdiːˈem"
+  },
+  {
+    "name": "electrical discharge machining",
+    "trans": [
+      "电火花加工"
+    ],
+    "usphone": "ɪˈlektrɪkl dɪsˈtʃɑːrdʒ məˈʃiːnɪŋ",
+    "ukphone": "ɪˈlektrɪkl dɪsˈtʃɑːdʒ məˈʃiːnɪŋ"
+  },
+  {
+    "name": "cutting speed",
+    "trans": [
+      "切削速度"
+    ],
+    "usphone": "ˈkʌtɪŋ ˈspiːd",
+    "ukphone": "ˈkʌtɪŋ ˈspiːd"
+  },
+  {
+    "name": "feed rate",
+    "trans": [
+      "进给速度，进给率"
+    ],
+    "usphone": "ˈfiːd ˈreɪt",
+    "ukphone": "ˈfiːd ˈreɪt"
+  },
+  {
+    "name": "depth of cut",
+    "trans": [
+      "切削深度，背吃刀量"
+    ],
+    "usphone": "ˈdepθ əv ˈkʌt",
+    "ukphone": "ˈdepθ əv ˈkʌt"
+  },
+  {
+    "name": "spindle speed",
+    "trans": [
+      "主轴转速"
+    ],
+    "usphone": "ˈspɪndl ˈspiːd",
+    "ukphone": "ˈspɪndl ˈspiːd"
+  },
+  {
+    "name": "tool wear",
+    "trans": [
+      "刀具磨损"
+    ],
+    "usphone": "ˈtuːl ˈwer",
+    "ukphone": "ˈtuːl ˈweə"
+  },
+  {
+    "name": "burr",
+    "trans": [
+      "n. 毛刺"
+    ],
+    "usphone": "bɜːr",
+    "ukphone": "bɜː"
+  },
+  {
+    "name": "deburr",
+    "trans": [
+      "v. 去毛刺"
+    ],
+    "usphone": "diːˈbɜːr",
+    "ukphone": "diːˈbɜː"
+  },
+  {
+    "name": "chip",
+    "trans": [
+      "n. 切屑；芯片；薯条"
+    ],
+    "usphone": "tʃɪp",
+    "ukphone": "tʃɪp"
+  },
+  {
+    "name": "casting",
+    "trans": [
+      "n. 铸造；铸件"
+    ],
+    "usphone": "ˈkæstɪŋ",
+    "ukphone": "ˈkɑːstɪŋ"
+  },
+  {
+    "name": "sand casting",
+    "trans": [
+      "砂型铸造"
+    ],
+    "usphone": "ˈsænd ˈkæstɪŋ",
+    "ukphone": "ˈsænd ˈkɑːstɪŋ"
+  },
+  {
+    "name": "die casting",
+    "trans": [
+      "压铸，压力铸造"
+    ],
+    "usphone": "ˈdaɪ ˈkæstɪŋ",
+    "ukphone": "ˈdaɪ ˈkɑːstɪŋ"
+  },
+  {
+    "name": "investment casting",
+    "trans": [
+      "熔模铸造，精密铸造"
+    ],
+    "usphone": "ɪnˈvestmənt ˈkæstɪŋ",
+    "ukphone": "ɪnˈvestmənt ˈkɑːstɪŋ"
+  },
+  {
+    "name": "mold",
+    "trans": [
+      "n. 模具，铸型；霉菌（英式拼作 mould）"
+    ],
+    "usphone": "moʊld",
+    "ukphone": "məʊld"
+  },
+  {
+    "name": "molten metal",
+    "trans": [
+      "熔融金属，金属液"
+    ],
+    "usphone": "ˈmoʊltən ˈmetl",
+    "ukphone": "ˈməʊltən ˈmetl"
+  },
+  {
+    "name": "forging",
+    "trans": [
+      "n. 锻造；锻件"
+    ],
+    "usphone": "ˈfɔːrdʒɪŋ",
+    "ukphone": "ˈfɔːdʒɪŋ"
+  },
+  {
+    "name": "stamping",
+    "trans": [
+      "n. 冲压"
+    ],
+    "usphone": "ˈstæmpɪŋ",
+    "ukphone": "ˈstæmpɪŋ"
+  },
+  {
+    "name": "blanking",
+    "trans": [
+      "n. 落料，冲裁"
+    ],
+    "usphone": "ˈblæŋkɪŋ",
+    "ukphone": "ˈblæŋkɪŋ"
+  },
+  {
+    "name": "bending",
+    "trans": [
+      "n. 弯曲，折弯"
+    ],
+    "usphone": "ˈbendɪŋ",
+    "ukphone": "ˈbendɪŋ"
+  },
+  {
+    "name": "deep drawing",
+    "trans": [
+      "拉深，深拉"
+    ],
+    "usphone": "ˈdiːp ˈdrɔːɪŋ",
+    "ukphone": "ˈdiːp ˈdrɔːɪŋ"
+  },
+  {
+    "name": "extrusion",
+    "trans": [
+      "n. 挤压，挤出"
+    ],
+    "usphone": "ɪkˈstruːʒn",
+    "ukphone": "ɪkˈstruːʒn"
+  },
+  {
+    "name": "rolling",
+    "trans": [
+      "n. 轧制"
+    ],
+    "usphone": "ˈroʊlɪŋ",
+    "ukphone": "ˈrəʊlɪŋ"
+  },
+  {
+    "name": "injection molding",
+    "trans": [
+      "注塑，注射成型"
+    ],
+    "usphone": "ɪnˈdʒekʃn ˈmoʊldɪŋ",
+    "ukphone": "ɪnˈdʒekʃn ˈməʊldɪŋ"
+  },
+  {
+    "name": "sheet metal",
+    "trans": [
+      "钣金，金属薄板"
+    ],
+    "usphone": "ˈʃiːt ˈmetl",
+    "ukphone": "ˈʃiːt ˈmetl"
+  },
+  {
+    "name": "weld",
+    "trans": [
+      "v. 焊接",
+      "n. 焊缝"
+    ],
+    "usphone": "weld",
+    "ukphone": "weld"
+  },
+  {
+    "name": "welding",
+    "trans": [
+      "n. 焊接"
+    ],
+    "usphone": "ˈweldɪŋ",
+    "ukphone": "ˈweldɪŋ"
+  },
+  {
+    "name": "arc welding",
+    "trans": [
+      "电弧焊"
+    ],
+    "usphone": "ˈɑːrk ˈweldɪŋ",
+    "ukphone": "ˈɑːk ˈweldɪŋ"
+  },
+  {
+    "name": "spot welding",
+    "trans": [
+      "点焊"
+    ],
+    "usphone": "ˈspɑːt ˈweldɪŋ",
+    "ukphone": "ˈspɒt ˈweldɪŋ"
+  },
+  {
+    "name": "welding torch",
+    "trans": [
+      "焊枪，焊炬"
+    ],
+    "usphone": "ˈweldɪŋ ˈtɔːrtʃ",
+    "ukphone": "ˈweldɪŋ ˈtɔːtʃ"
+  },
+  {
+    "name": "electrode",
+    "trans": [
+      "n. 电极；焊条"
+    ],
+    "usphone": "ɪˈlektroʊd",
+    "ukphone": "ɪˈlektrəʊd"
+  },
+  {
+    "name": "brazing",
+    "trans": [
+      "n. 硬钎焊"
+    ],
+    "usphone": "ˈbreɪzɪŋ",
+    "ukphone": "ˈbreɪzɪŋ"
+  },
+  {
+    "name": "soldering",
+    "trans": [
+      "n. 软钎焊，锡焊"
+    ],
+    "usphone": "ˈsɑːdərɪŋ",
+    "ukphone": "ˈsəʊldərɪŋ"
+  },
+  {
+    "name": "powder metallurgy",
+    "trans": [
+      "粉末冶金"
+    ],
+    "usphone": "ˈpaʊdər ˈmetəlɜːrdʒi",
+    "ukphone": "ˈpaʊdə məˈtælədʒi"
+  },
+  {
+    "name": "heat treatment",
+    "trans": [
+      "热处理"
+    ],
+    "usphone": "ˈhiːt ˈtriːtmənt",
+    "ukphone": "ˈhiːt ˈtriːtmənt"
+  },
+  {
+    "name": "annealing",
+    "trans": [
+      "n. 退火"
+    ],
+    "usphone": "əˈniːlɪŋ",
+    "ukphone": "əˈniːlɪŋ"
+  },
+  {
+    "name": "normalizing",
+    "trans": [
+      "n. 正火"
+    ],
+    "usphone": "ˈnɔːrməlaɪzɪŋ",
+    "ukphone": "ˈnɔːməlaɪzɪŋ"
+  },
+  {
+    "name": "quenching",
+    "trans": [
+      "n. 淬火"
+    ],
+    "usphone": "ˈkwentʃɪŋ",
+    "ukphone": "ˈkwentʃɪŋ"
+  },
+  {
+    "name": "tempering",
+    "trans": [
+      "n. 回火"
+    ],
+    "usphone": "ˈtempərɪŋ",
+    "ukphone": "ˈtempərɪŋ"
+  },
+  {
+    "name": "carburizing",
+    "trans": [
+      "n. 渗碳"
+    ],
+    "usphone": "ˈkɑːrbəraɪzɪŋ",
+    "ukphone": "ˈkɑːbjəraɪzɪŋ"
+  },
+  {
+    "name": "furnace",
+    "trans": [
+      "n. 炉子，熔炉"
+    ],
+    "usphone": "ˈfɜːrnɪs",
+    "ukphone": "ˈfɜːnɪs"
+  },
+  {
+    "name": "surface treatment",
+    "trans": [
+      "表面处理"
+    ],
+    "usphone": "ˈsɜːrfɪs ˈtriːtmənt",
+    "ukphone": "ˈsɜːfɪs ˈtriːtmənt"
+  },
+  {
+    "name": "electroplating",
+    "trans": [
+      "n. 电镀"
+    ],
+    "usphone": "ɪˈlektroʊpleɪtɪŋ",
+    "ukphone": "ɪˈlektrəʊpleɪtɪŋ"
+  },
+  {
+    "name": "galvanized",
+    "trans": [
+      "adj. 镀锌的"
+    ],
+    "usphone": "ˈɡælvənaɪzd",
+    "ukphone": "ˈɡælvənaɪzd"
+  },
+  {
+    "name": "anodizing",
+    "trans": [
+      "n. 阳极氧化"
+    ],
+    "usphone": "ˈænədaɪzɪŋ",
+    "ukphone": "ˈænədaɪzɪŋ"
+  },
+  {
+    "name": "powder coating",
+    "trans": [
+      "粉末喷涂"
+    ],
+    "usphone": "ˈpaʊdər ˈkoʊtɪŋ",
+    "ukphone": "ˈpaʊdə ˈkəʊtɪŋ"
+  },
+  {
+    "name": "sandblasting",
+    "trans": [
+      "n. 喷砂"
+    ],
+    "usphone": "ˈsændblæstɪŋ",
+    "ukphone": "ˈsændblɑːstɪŋ"
+  },
+  {
+    "name": "shot peening",
+    "trans": [
+      "喷丸强化"
+    ],
+    "usphone": "ˈʃɑːt ˈpiːnɪŋ",
+    "ukphone": "ˈʃɒt ˈpiːnɪŋ"
+  },
+  {
+    "name": "primer",
+    "trans": [
+      "n. 底漆；入门书"
+    ],
+    "usphone": "ˈpraɪmər",
+    "ukphone": "ˈpraɪmə"
+  },
+  {
+    "name": "rustproof",
+    "trans": [
+      "adj. 防锈的"
+    ],
+    "usphone": "ˈrʌstpruːf",
+    "ukphone": "ˈrʌstpruːf"
+  },
+  {
+    "name": "alloy",
+    "trans": [
+      "n. 合金"
+    ],
+    "usphone": "ˈælɔɪ",
+    "ukphone": "ˈælɔɪ"
+  },
+  {
+    "name": "carbon steel",
+    "trans": [
+      "碳钢，碳素钢"
+    ],
+    "usphone": "ˈkɑːrbən ˈstiːl",
+    "ukphone": "ˈkɑːbən ˈstiːl"
+  },
+  {
+    "name": "stainless steel",
+    "trans": [
+      "不锈钢"
+    ],
+    "usphone": "ˈsteɪnləs ˈstiːl",
+    "ukphone": "ˈsteɪnləs ˈstiːl"
+  },
+  {
+    "name": "cast iron",
+    "trans": [
+      "铸铁"
+    ],
+    "usphone": "ˈkæst ˈaɪərn",
+    "ukphone": "ˈkɑːst ˈaɪən"
+  },
+  {
+    "name": "tool steel",
+    "trans": [
+      "工具钢"
+    ],
+    "usphone": "ˈtuːl ˈstiːl",
+    "ukphone": "ˈtuːl ˈstiːl"
+  },
+  {
+    "name": "aluminum alloy",
+    "trans": [
+      "铝合金（英式拼作 aluminium）"
+    ],
+    "usphone": "əˈluːmɪnəm ˈælɔɪ",
+    "ukphone": "əˈluːmɪnəm ˈælɔɪ"
+  },
+  {
+    "name": "brass",
+    "trans": [
+      "n. 黄铜"
+    ],
+    "usphone": "bræs",
+    "ukphone": "brɑːs"
+  },
+  {
+    "name": "bronze",
+    "trans": [
+      "n. 青铜；铜牌"
+    ],
+    "usphone": "brɑːnz",
+    "ukphone": "brɒnz"
+  },
+  {
+    "name": "copper",
+    "trans": [
+      "n. 铜"
+    ],
+    "usphone": "ˈkɑːpər",
+    "ukphone": "ˈkɒpə"
+  },
+  {
+    "name": "titanium",
+    "trans": [
+      "n. 钛"
+    ],
+    "usphone": "taɪˈteɪniəm",
+    "ukphone": "tɪˈteɪniəm"
+  },
+  {
+    "name": "zinc",
+    "trans": [
+      "n. 锌"
+    ],
+    "usphone": "zɪŋk",
+    "ukphone": "zɪŋk"
+  },
+  {
+    "name": "rubber",
+    "trans": [
+      "n. 橡胶"
+    ],
+    "usphone": "ˈrʌbər",
+    "ukphone": "ˈrʌbə"
+  },
+  {
+    "name": "composite material",
+    "trans": [
+      "复合材料"
+    ],
+    "usphone": "kəmˈpɑːzɪt məˈtɪriəl",
+    "ukphone": "ˈkɒmpəzɪt məˈtɪəriəl"
+  },
+  {
+    "name": "hardness",
+    "trans": [
+      "n. 硬度"
+    ],
+    "usphone": "ˈhɑːrdnəs",
+    "ukphone": "ˈhɑːdnəs"
+  },
+  {
+    "name": "toughness",
+    "trans": [
+      "n. 韧性"
+    ],
+    "usphone": "ˈtʌfnəs",
+    "ukphone": "ˈtʌfnəs"
+  },
+  {
+    "name": "ductility",
+    "trans": [
+      "n. 延展性，塑性"
+    ],
+    "usphone": "dʌkˈtɪləti",
+    "ukphone": "dʌkˈtɪləti"
+  },
+  {
+    "name": "brittle",
+    "trans": [
+      "adj. 脆的，易碎的"
+    ],
+    "usphone": "ˈbrɪtl",
+    "ukphone": "ˈbrɪtl"
+  },
+  {
+    "name": "elasticity",
+    "trans": [
+      "n. 弹性"
+    ],
+    "usphone": "ˌiːlæˈstɪsəti",
+    "ukphone": "ˌiːlæˈstɪsəti"
+  },
+  {
+    "name": "stiffness",
+    "trans": [
+      "n. 刚度，刚性"
+    ],
+    "usphone": "ˈstɪfnəs",
+    "ukphone": "ˈstɪfnəs"
+  },
+  {
+    "name": "tensile strength",
+    "trans": [
+      "抗拉强度"
+    ],
+    "usphone": "ˈtensl ˈstreŋθ",
+    "ukphone": "ˈtensaɪl ˈstreŋθ"
+  },
+  {
+    "name": "yield strength",
+    "trans": [
+      "屈服强度"
+    ],
+    "usphone": "ˈjiːld ˈstreŋθ",
+    "ukphone": "ˈjiːld ˈstreŋθ"
+  },
+  {
+    "name": "stress",
+    "trans": [
+      "n. 应力；压力",
+      "v. 强调"
+    ],
+    "usphone": "stres",
+    "ukphone": "stres"
+  },
+  {
+    "name": "strain",
+    "trans": [
+      "n. 应变；拉紧，劳损"
+    ],
+    "usphone": "streɪn",
+    "ukphone": "streɪn"
+  },
+  {
+    "name": "fatigue",
+    "trans": [
+      "n. （材料的）疲劳；疲倦"
+    ],
+    "usphone": "fəˈtiːɡ",
+    "ukphone": "fəˈtiːɡ"
+  },
+  {
+    "name": "creep",
+    "trans": [
+      "n. 蠕变",
+      "v. 悄悄移动，爬行"
+    ],
+    "usphone": "kriːp",
+    "ukphone": "kriːp"
+  },
+  {
+    "name": "wear",
+    "trans": [
+      "n. 磨损",
+      "v. 磨损；穿"
+    ],
+    "usphone": "wer",
+    "ukphone": "weə"
+  },
+  {
+    "name": "corrosion",
+    "trans": [
+      "n. 腐蚀"
+    ],
+    "usphone": "kəˈroʊʒn",
+    "ukphone": "kəˈrəʊʒn"
+  },
+  {
+    "name": "rust",
+    "trans": [
+      "n. 锈，铁锈",
+      "v. 生锈"
+    ],
+    "usphone": "rʌst",
+    "ukphone": "rʌst"
+  },
+  {
+    "name": "crack",
+    "trans": [
+      "n. 裂纹，裂缝",
+      "v. 开裂"
+    ],
+    "usphone": "kræk",
+    "ukphone": "kræk"
+  },
+  {
+    "name": "deformation",
+    "trans": [
+      "n. 变形"
+    ],
+    "usphone": "ˌdiːfɔːrˈmeɪʃn",
+    "ukphone": "ˌdiːfɔːˈmeɪʃn"
+  },
+  {
+    "name": "friction",
+    "trans": [
+      "n. 摩擦，摩擦力"
+    ],
+    "usphone": "ˈfrɪkʃn",
+    "ukphone": "ˈfrɪkʃən"
+  },
+  {
+    "name": "thermal expansion",
+    "trans": [
+      "热膨胀"
+    ],
+    "usphone": "ˈθɜːrml ɪkˈspænʃən",
+    "ukphone": "ˈθɜːml ɪkˈspænʃən"
+  },
+  {
+    "name": "blueprint",
+    "trans": [
+      "n. 图纸，蓝图"
+    ],
+    "usphone": "ˈbluːprɪnt",
+    "ukphone": "ˈbluːprɪnt"
+  },
+  {
+    "name": "technical drawing",
+    "trans": [
+      "工程图，技术制图"
+    ],
+    "usphone": "ˈteknɪkl ˈdrɔːɪŋ",
+    "ukphone": "ˈteknɪkl ˈdrɔːɪŋ"
+  },
+  {
+    "name": "assembly drawing",
+    "trans": [
+      "装配图"
+    ],
+    "usphone": "əˈsembli ˈdrɔːɪŋ",
+    "ukphone": "əˈsembli ˈdrɔːɪŋ"
+  },
+  {
+    "name": "part drawing",
+    "trans": [
+      "零件图"
+    ],
+    "usphone": "ˈpɑːrt ˈdrɔːɪŋ",
+    "ukphone": "ˈpɑːt ˈdrɔːɪŋ"
+  },
+  {
+    "name": "part number",
+    "trans": [
+      "零件号，物料号"
+    ],
+    "usphone": "ˈpɑːrt ˈnʌmbər",
+    "ukphone": "ˈpɑːt ˈnʌmbə"
+  },
+  {
+    "name": "bill of materials",
+    "trans": [
+      "物料清单"
+    ],
+    "usphone": "ˈbɪl əv məˈtɪriəlz",
+    "ukphone": "ˈbɪl əv məˈtɪəriəlz"
+  },
+  {
+    "name": "dimension",
+    "trans": [
+      "n. 尺寸；维度"
+    ],
+    "usphone": "daɪˈmenʃn",
+    "ukphone": "daɪˈmenʃn"
+  },
+  {
+    "name": "tolerance",
+    "trans": [
+      "n. 公差；容忍"
+    ],
+    "usphone": "ˈtɑːlərəns",
+    "ukphone": "ˈtɒlərəns"
+  },
+  {
+    "name": "clearance",
+    "trans": [
+      "n. 间隙；清除"
+    ],
+    "usphone": "ˈklɪrəns",
+    "ukphone": "ˈklɪərəns"
+  },
+  {
+    "name": "clearance fit",
+    "trans": [
+      "间隙配合"
+    ],
+    "usphone": "ˈklɪrəns ˈfɪt",
+    "ukphone": "ˈklɪərəns ˈfɪt"
+  },
+  {
+    "name": "interference fit",
+    "trans": [
+      "过盈配合"
+    ],
+    "usphone": "ˌɪntərˈfɪrəns ˈfɪt",
+    "ukphone": "ˌɪntəˈfɪərəns ˈfɪt"
+  },
+  {
+    "name": "transition fit",
+    "trans": [
+      "过渡配合"
+    ],
+    "usphone": "trænˈzɪʃn ˈfɪt",
+    "ukphone": "trænˈzɪʃn ˈfɪt"
+  },
+  {
+    "name": "datum",
+    "trans": [
+      "n. 基准；数据"
+    ],
+    "usphone": "ˈdeɪtəm",
+    "ukphone": "ˈdeɪtəm"
+  },
+  {
+    "name": "front view",
+    "trans": [
+      "主视图，正视图"
+    ],
+    "usphone": "ˈfrʌnt ˈvjuː",
+    "ukphone": "ˈfrʌnt ˈvjuː"
+  },
+  {
+    "name": "top view",
+    "trans": [
+      "俯视图"
+    ],
+    "usphone": "ˈtɑːp ˈvjuː",
+    "ukphone": "ˈtɒp ˈvjuː"
+  },
+  {
+    "name": "side view",
+    "trans": [
+      "侧视图"
+    ],
+    "usphone": "ˈsaɪd ˈvjuː",
+    "ukphone": "ˈsaɪd ˈvjuː"
+  },
+  {
+    "name": "section view",
+    "trans": [
+      "剖视图"
+    ],
+    "usphone": "ˈsekʃn ˈvjuː",
+    "ukphone": "ˈsekʃn ˈvjuː"
+  },
+  {
+    "name": "scale",
+    "trans": [
+      "n. 比例，比例尺；规模"
+    ],
+    "usphone": "skeɪl",
+    "ukphone": "skeɪl"
+  },
+  {
+    "name": "diameter",
+    "trans": [
+      "n. 直径"
+    ],
+    "usphone": "daɪˈæmɪtər",
+    "ukphone": "daɪˈæmɪtə"
+  },
+  {
+    "name": "radius",
+    "trans": [
+      "n. 半径"
+    ],
+    "usphone": "ˈreɪdiəs",
+    "ukphone": "ˈreɪdiəs"
+  },
+  {
+    "name": "chamfer",
+    "trans": [
+      "n. 倒角",
+      "v. 倒角"
+    ],
+    "usphone": "ˈtʃæmfər",
+    "ukphone": "ˈtʃæmfə"
+  },
+  {
+    "name": "fillet",
+    "trans": [
+      "n. 圆角；（去骨的）鱼片，肉片"
+    ],
+    "usphone": "ˈfɪlɪt",
+    "ukphone": "ˈfɪlɪt"
+  },
+  {
+    "name": "groove",
+    "trans": [
+      "n. 凹槽，沟槽"
+    ],
+    "usphone": "ɡruːv",
+    "ukphone": "ɡruːv"
+  },
+  {
+    "name": "slot",
+    "trans": [
+      "n. 槽，狭槽；时段"
+    ],
+    "usphone": "slɑːt",
+    "ukphone": "slɒt"
+  },
+  {
+    "name": "thread",
+    "trans": [
+      "n. 螺纹；线"
+    ],
+    "usphone": "θred",
+    "ukphone": "θred"
+  },
+  {
+    "name": "pitch",
+    "trans": [
+      "n. 螺距，齿距；音高",
+      "v. 投掷"
+    ],
+    "usphone": "pɪtʃ",
+    "ukphone": "pɪtʃ"
+  },
+  {
+    "name": "flatness",
+    "trans": [
+      "n. 平面度"
+    ],
+    "usphone": "ˈflætnəs",
+    "ukphone": "ˈflætnəs"
+  },
+  {
+    "name": "roundness",
+    "trans": [
+      "n. 圆度"
+    ],
+    "usphone": "ˈraʊndnəs",
+    "ukphone": "ˈraʊndnəs"
+  },
+  {
+    "name": "perpendicularity",
+    "trans": [
+      "n. 垂直度"
+    ],
+    "usphone": "ˌpɜːrpəndɪkjəˈlærəti",
+    "ukphone": "ˌpɜːpəndɪkjəˈlærəti"
+  },
+  {
+    "name": "concentricity",
+    "trans": [
+      "n. 同心度，同轴度"
+    ],
+    "usphone": "ˌkɑːnsenˈtrɪsəti",
+    "ukphone": "ˌkɒnsenˈtrɪsəti"
+  },
+  {
+    "name": "runout",
+    "trans": [
+      "n. 跳动，偏摆"
+    ],
+    "usphone": "ˈrʌnaʊt",
+    "ukphone": "ˈrʌnaʊt"
+  },
+  {
+    "name": "surface roughness",
+    "trans": [
+      "表面粗糙度"
+    ],
+    "usphone": "ˈsɜːrfɪs ˈrʌfnəs",
+    "ukphone": "ˈsɜːfɪs ˈrʌfnəs"
+  },
+  {
+    "name": "workshop",
+    "trans": [
+      "n. 车间；研讨会"
+    ],
+    "usphone": "ˈwɜːrkʃɑːp",
+    "ukphone": "ˈwɜːkʃɒp"
+  },
+  {
+    "name": "shop floor",
+    "trans": [
+      "生产车间，车间现场"
+    ],
+    "usphone": "ˈʃɑːp ˈflɔːr",
+    "ukphone": "ˈʃɒp ˈflɔː"
+  },
+  {
+    "name": "production line",
+    "trans": [
+      "生产线"
+    ],
+    "usphone": "prəˈdʌkʃn ˈlaɪn",
+    "ukphone": "prəˈdʌkʃn ˈlaɪn"
+  },
+  {
+    "name": "mass production",
+    "trans": [
+      "大批量生产"
+    ],
+    "usphone": "ˈmæs prəˈdʌkʃn",
+    "ukphone": "ˈmæs prəˈdʌkʃn"
+  },
+  {
+    "name": "batch",
+    "trans": [
+      "n. 一批，批次"
+    ],
+    "usphone": "bætʃ",
+    "ukphone": "bætʃ"
+  },
+  {
+    "name": "prototype",
+    "trans": [
+      "n. 样机，原型"
+    ],
+    "usphone": "ˈproʊtətaɪp",
+    "ukphone": "ˈprəʊtətaɪp"
+  },
+  {
+    "name": "raw material",
+    "trans": [
+      "原材料"
+    ],
+    "usphone": "ˈrɔː məˈtɪriəl",
+    "ukphone": "ˈrɔː məˈtɪəriəl"
+  },
+  {
+    "name": "semi-finished product",
+    "trans": [
+      "半成品"
+    ],
+    "usphone": "ˌsemiˈfɪnɪʃt ˈprɑːdʌkt",
+    "ukphone": "ˌsemiˈfɪnɪʃt ˈprɒdʌkt"
+  },
+  {
+    "name": "finished product",
+    "trans": [
+      "成品"
+    ],
+    "usphone": "ˈfɪnɪʃt ˈprɑːdʌkt",
+    "ukphone": "ˈfɪnɪʃt ˈprɒdʌkt"
+  },
+  {
+    "name": "work order",
+    "trans": [
+      "工单，生产任务单"
+    ],
+    "usphone": "ˈwɜːrk ˈɔːrdər",
+    "ukphone": "ˈwɜːk ˈɔːdə"
+  },
+  {
+    "name": "standard operating procedure",
+    "trans": [
+      "标准作业程序"
+    ],
+    "usphone": "ˈstændərd ˈɑːpəreɪtɪŋ prəˈsiːdʒər",
+    "ukphone": "ˈstændəd ˈɒpəreɪtɪŋ prəˈsiːdʒə"
+  },
+  {
+    "name": "cycle time",
+    "trans": [
+      "（单件）加工周期，循环时间"
+    ],
+    "usphone": "ˈsaɪkl ˈtaɪm",
+    "ukphone": "ˈsaɪkl ˈtaɪm"
+  },
+  {
+    "name": "throughput",
+    "trans": [
+      "n. （单位时间的）产量，吞吐量"
+    ],
+    "usphone": "ˈθruːpʊt",
+    "ukphone": "ˈθruːpʊt"
+  },
+  {
+    "name": "yield",
+    "trans": [
+      "n. 合格率，产量",
+      "v. 屈服，让步"
+    ],
+    "usphone": "jiːld",
+    "ukphone": "jiːld"
+  },
+  {
+    "name": "defect",
+    "trans": [
+      "n. 缺陷，毛病"
+    ],
+    "usphone": "ˈdiːfekt",
+    "ukphone": "ˈdiːfekt"
+  },
+  {
+    "name": "scrap",
+    "trans": [
+      "n. 废料，废品",
+      "v. 报废"
+    ],
+    "usphone": "skræp",
+    "ukphone": "skræp"
+  },
+  {
+    "name": "rework",
+    "trans": [
+      "v. 返工",
+      "n. 返工"
+    ],
+    "usphone": "ˌriːˈwɜːrk",
+    "ukphone": "ˌriːˈwɜːk"
+  },
+  {
+    "name": "quality control",
+    "trans": [
+      "质量控制，质检"
+    ],
+    "usphone": "ˈkwɑːləti kənˈtroʊl",
+    "ukphone": "ˈkwɒləti kənˈtrəʊl"
+  },
+  {
+    "name": "spot check",
+    "trans": [
+      "抽查，抽检"
+    ],
+    "usphone": "ˈspɑːt ˈtʃek",
+    "ukphone": "ˈspɒt ˈtʃek"
+  },
+  {
+    "name": "preventive maintenance",
+    "trans": [
+      "预防性维护，保养"
+    ],
+    "usphone": "prɪˈventɪv ˈmeɪntənəns",
+    "ukphone": "prɪˈventɪv ˈmeɪntənəns"
+  },
+  {
+    "name": "breakdown",
+    "trans": [
+      "n. 故障，抛锚；崩溃"
+    ],
+    "usphone": "ˈbreɪkdaʊn",
+    "ukphone": "ˈbreɪkdaʊn"
+  },
+  {
+    "name": "downtime",
+    "trans": [
+      "n. 停机时间"
+    ],
+    "usphone": "ˈdaʊntaɪm",
+    "ukphone": "ˈdaʊntaɪm"
+  },
+  {
+    "name": "changeover",
+    "trans": [
+      "n. 换型，换线"
+    ],
+    "usphone": "ˈtʃeɪndʒoʊvər",
+    "ukphone": "ˈtʃeɪndʒəʊvə"
+  },
+  {
+    "name": "spare part",
+    "trans": [
+      "备件，零配件"
+    ],
+    "usphone": "ˈsper ˈpɑːrt",
+    "ukphone": "ˈspeə ˈpɑːt"
+  },
+  {
+    "name": "lean manufacturing",
+    "trans": [
+      "精益生产"
+    ],
+    "usphone": "ˈliːn ˌmænjuˈfæktʃərɪŋ",
+    "ukphone": "ˈliːn ˌmænjuˈfæktʃərɪŋ"
+  },
+  {
+    "name": "automation",
+    "trans": [
+      "n. 自动化"
+    ],
+    "usphone": "ˌɔːtəˈmeɪʃn",
+    "ukphone": "ˌɔːtəˈmeɪʃn"
+  },
+  {
+    "name": "machinist",
+    "trans": [
+      "n. 机械师，机床操作工"
+    ],
+    "usphone": "məˈʃiːnɪst",
+    "ukphone": "məˈʃiːnɪst"
+  },
+  {
+    "name": "welder",
+    "trans": [
+      "n. 焊工"
+    ],
+    "usphone": "ˈweldər",
+    "ukphone": "ˈweldə"
+  },
+  {
+    "name": "foreman",
+    "trans": [
+      "n. 工长，领班"
+    ],
+    "usphone": "ˈfɔːrmən",
+    "ukphone": "ˈfɔːmən"
+  },
+  {
+    "name": "hydraulic",
+    "trans": [
+      "adj. 液压的"
+    ],
+    "usphone": "haɪˈdrɔːlɪk",
+    "ukphone": "haɪˈdrɒlɪk"
+  },
+  {
+    "name": "pneumatic",
+    "trans": [
+      "adj. 气动的，充气的"
+    ],
+    "usphone": "nuːˈmætɪk",
+    "ukphone": "njuːˈmætɪk"
+  },
+  {
+    "name": "pump",
+    "trans": [
+      "n. 泵",
+      "v. 用泵抽"
+    ],
+    "usphone": "pʌmp",
+    "ukphone": "pʌmp"
+  },
+  {
+    "name": "gear pump",
+    "trans": [
+      "齿轮泵"
+    ],
+    "usphone": "ˈɡɪr ˈpʌmp",
+    "ukphone": "ˈɡɪə ˈpʌmp"
+  },
+  {
+    "name": "vacuum pump",
+    "trans": [
+      "真空泵"
+    ],
+    "usphone": "ˈvækjuːm ˈpʌmp",
+    "ukphone": "ˈvækjuːm ˈpʌmp"
+  },
+  {
+    "name": "valve",
+    "trans": [
+      "n. 阀，阀门；（发动机的）气门"
+    ],
+    "usphone": "vælv",
+    "ukphone": "vælv"
+  },
+  {
+    "name": "check valve",
+    "trans": [
+      "止回阀，单向阀"
+    ],
+    "usphone": "ˈtʃek ˈvælv",
+    "ukphone": "ˈtʃek ˈvælv"
+  },
+  {
+    "name": "relief valve",
+    "trans": [
+      "溢流阀，安全阀"
+    ],
+    "usphone": "rɪˈliːf ˈvælv",
+    "ukphone": "rɪˈliːf ˈvælv"
+  },
+  {
+    "name": "solenoid valve",
+    "trans": [
+      "电磁阀"
+    ],
+    "usphone": "ˈsoʊlənɔɪd ˈvælv",
+    "ukphone": "ˈsəʊlənɔɪd ˈvælv"
+  },
+  {
+    "name": "cylinder",
+    "trans": [
+      "n. 气缸，液压缸；圆柱体"
+    ],
+    "usphone": "ˈsɪlɪndər",
+    "ukphone": "ˈsɪlɪndə"
+  },
+  {
+    "name": "air compressor",
+    "trans": [
+      "空气压缩机，空压机"
+    ],
+    "usphone": "ˈer kəmˈpresər",
+    "ukphone": "ˈeə kəmˈpresə"
+  },
+  {
+    "name": "hose",
+    "trans": [
+      "n. 软管"
+    ],
+    "usphone": "hoʊz",
+    "ukphone": "həʊz"
+  },
+  {
+    "name": "pipe fitting",
+    "trans": [
+      "管接头，管件"
+    ],
+    "usphone": "ˈpaɪp ˈfɪtɪŋ",
+    "ukphone": "ˈpaɪp ˈfɪtɪŋ"
+  },
+  {
+    "name": "manifold",
+    "trans": [
+      "n. 歧管，汇流板"
+    ],
+    "usphone": "ˈmænɪfoʊld",
+    "ukphone": "ˈmænɪfəʊld"
+  },
+  {
+    "name": "reservoir",
+    "trans": [
+      "n. 油箱，储液罐；水库"
+    ],
+    "usphone": "ˈrezərvwɑːr",
+    "ukphone": "ˈrezəvwɑː"
+  },
+  {
+    "name": "pressure gauge",
+    "trans": [
+      "压力表"
+    ],
+    "usphone": "ˈpreʃər ˈɡeɪdʒ",
+    "ukphone": "ˈpreʃə ˈɡeɪdʒ"
+  },
+  {
+    "name": "flow rate",
+    "trans": [
+      "流量，流速"
+    ],
+    "usphone": "ˈfloʊ ˈreɪt",
+    "ukphone": "ˈfləʊ ˈreɪt"
+  },
+  {
+    "name": "leakage",
+    "trans": [
+      "n. 泄漏"
+    ],
+    "usphone": "ˈliːkɪdʒ",
+    "ukphone": "ˈliːkɪdʒ"
+  },
+  {
+    "name": "electric motor",
+    "trans": [
+      "电动机，电机"
+    ],
+    "usphone": "ɪˈlektrɪk ˈmoʊtər",
+    "ukphone": "ɪˈlektrɪk ˈməʊtə"
+  },
+  {
+    "name": "servo motor",
+    "trans": [
+      "伺服电机"
+    ],
+    "usphone": "ˈsɜːrvoʊ ˈmoʊtər",
+    "ukphone": "ˈsɜːvəʊ ˈməʊtə"
+  },
+  {
+    "name": "stepper motor",
+    "trans": [
+      "步进电机"
+    ],
+    "usphone": "ˈstepər ˈmoʊtər",
+    "ukphone": "ˈstepə ˈməʊtə"
+  },
+  {
+    "name": "rotor",
+    "trans": [
+      "n. 转子"
+    ],
+    "usphone": "ˈroʊtər",
+    "ukphone": "ˈrəʊtə"
+  },
+  {
+    "name": "stator",
+    "trans": [
+      "n. 定子"
+    ],
+    "usphone": "ˈsteɪtər",
+    "ukphone": "ˈsteɪtə"
+  },
+  {
+    "name": "encoder",
+    "trans": [
+      "n. 编码器"
+    ],
+    "usphone": "ɪnˈkoʊdər",
+    "ukphone": "ɪnˈkəʊdə"
+  },
+  {
+    "name": "sensor",
+    "trans": [
+      "n. 传感器"
+    ],
+    "usphone": "ˈsensər",
+    "ukphone": "ˈsensə"
+  },
+  {
+    "name": "limit switch",
+    "trans": [
+      "限位开关，行程开关"
+    ],
+    "usphone": "ˈlɪmɪt ˈswɪtʃ",
+    "ukphone": "ˈlɪmɪt ˈswɪtʃ"
+  },
+  {
+    "name": "relay",
+    "trans": [
+      "n. 继电器；接力赛",
+      "v. 转达"
+    ],
+    "usphone": "ˈriːleɪ",
+    "ukphone": "ˈriːleɪ"
+  },
+  {
+    "name": "circuit breaker",
+    "trans": [
+      "断路器"
+    ],
+    "usphone": "ˈsɜːrkɪt ˈbreɪkər",
+    "ukphone": "ˈsɜːkɪt ˈbreɪkə"
+  },
+  {
+    "name": "wiring harness",
+    "trans": [
+      "线束"
+    ],
+    "usphone": "ˈwaɪərɪŋ ˈhɑːrnɪs",
+    "ukphone": "ˈwaɪərɪŋ ˈhɑːnɪs"
+  },
+  {
+    "name": "heat exchanger",
+    "trans": [
+      "换热器，热交换器"
+    ],
+    "usphone": "ˈhiːt ɪksˈtʃeɪndʒər",
+    "ukphone": "ˈhiːt ɪksˈtʃeɪndʒə"
+  },
+  {
+    "name": "turbine",
+    "trans": [
+      "n. 涡轮机，汽轮机"
+    ],
+    "usphone": "ˈtɜːrbaɪn",
+    "ukphone": "ˈtɜːbaɪn"
+  },
+  {
+    "name": "engine",
+    "trans": [
+      "n. 发动机"
+    ],
+    "usphone": "ˈendʒɪn",
+    "ukphone": "ˈendʒɪn"
+  },
+  {
+    "name": "internal combustion engine",
+    "trans": [
+      "内燃机"
+    ],
+    "usphone": "ɪnˈtɜːrnl kəmˈbʌstʃən ˈendʒɪn",
+    "ukphone": "ɪnˈtɜːnl kəmˈbʌstʃən ˈendʒɪn"
+  },
+  {
+    "name": "cylinder block",
+    "trans": [
+      "气缸体，缸体"
+    ],
+    "usphone": "ˈsɪlɪndər ˈblɑːk",
+    "ukphone": "ˈsɪlɪndə ˈblɒk"
+  },
+  {
+    "name": "cylinder head",
+    "trans": [
+      "气缸盖，缸盖"
+    ],
+    "usphone": "ˈsɪlɪndər ˈhed",
+    "ukphone": "ˈsɪlɪndə ˈhed"
+  },
+  {
+    "name": "head gasket",
+    "trans": [
+      "气缸垫"
+    ],
+    "usphone": "ˈhed ˈɡæskɪt",
+    "ukphone": "ˈhed ˈɡæskɪt"
+  },
+  {
+    "name": "combustion chamber",
+    "trans": [
+      "燃烧室"
+    ],
+    "usphone": "kəmˈbʌstʃən ˈtʃeɪmbər",
+    "ukphone": "kəmˈbʌstʃən ˈtʃeɪmbə"
+  },
+  {
+    "name": "piston",
+    "trans": [
+      "n. 活塞"
+    ],
+    "usphone": "ˈpɪstən",
+    "ukphone": "ˈpɪstən"
+  },
+  {
+    "name": "piston ring",
+    "trans": [
+      "活塞环"
+    ],
+    "usphone": "ˈpɪstən ˈrɪŋ",
+    "ukphone": "ˈpɪstən ˈrɪŋ"
+  },
+  {
+    "name": "crankshaft",
+    "trans": [
+      "n. 曲轴"
+    ],
+    "usphone": "ˈkræŋkʃæft",
+    "ukphone": "ˈkræŋkʃɑːft"
+  },
+  {
+    "name": "camshaft",
+    "trans": [
+      "n. 凸轮轴"
+    ],
+    "usphone": "ˈkæmʃæft",
+    "ukphone": "ˈkæmʃɑːft"
+  },
+  {
+    "name": "timing chain",
+    "trans": [
+      "正时链条"
+    ],
+    "usphone": "ˈtaɪmɪŋ ˈtʃeɪn",
+    "ukphone": "ˈtaɪmɪŋ ˈtʃeɪn"
+  },
+  {
+    "name": "spark plug",
+    "trans": [
+      "火花塞"
+    ],
+    "usphone": "ˈspɑːrk ˈplʌɡ",
+    "ukphone": "ˈspɑːk ˈplʌɡ"
+  },
+  {
+    "name": "ignition coil",
+    "trans": [
+      "点火线圈"
+    ],
+    "usphone": "ɪɡˈnɪʃən ˈkɔɪl",
+    "ukphone": "ɪɡˈnɪʃən ˈkɔɪl"
+  },
+  {
+    "name": "fuel injector",
+    "trans": [
+      "喷油器，喷油嘴"
+    ],
+    "usphone": "ˈfjuːəl ɪnˈdʒektər",
+    "ukphone": "ˈfjuːəl ɪnˈdʒektə"
+  },
+  {
+    "name": "fuel pump",
+    "trans": [
+      "燃油泵，汽油泵"
+    ],
+    "usphone": "ˈfjuːəl ˈpʌmp",
+    "ukphone": "ˈfjuːəl ˈpʌmp"
+  },
+  {
+    "name": "fuel tank",
+    "trans": [
+      "油箱"
+    ],
+    "usphone": "ˈfjuːəl ˈtæŋk",
+    "ukphone": "ˈfjuːəl ˈtæŋk"
+  },
+  {
+    "name": "throttle",
+    "trans": [
+      "n. 节气门，油门",
+      "v. 掐死"
+    ],
+    "usphone": "ˈθrɑːtl",
+    "ukphone": "ˈθrɒtl"
+  },
+  {
+    "name": "turbocharger",
+    "trans": [
+      "n. 涡轮增压器"
+    ],
+    "usphone": "ˈtɜːrboʊtʃɑːrdʒər",
+    "ukphone": "ˈtɜːbəʊtʃɑːdʒə"
+  },
+  {
+    "name": "carburetor",
+    "trans": [
+      "n. 化油器"
+    ],
+    "usphone": "ˈkɑːrbəreɪtər",
+    "ukphone": "ˌkɑːbəˈretə"
+  },
+  {
+    "name": "air filter",
+    "trans": [
+      "空气滤清器，空滤"
+    ],
+    "usphone": "ˈer ˈfɪltər",
+    "ukphone": "ˈeə ˈfɪltə"
+  },
+  {
+    "name": "oil filter",
+    "trans": [
+      "机油滤清器，机滤"
+    ],
+    "usphone": "ˈɔɪl ˈfɪltər",
+    "ukphone": "ˈɔɪl ˈfɪltə"
+  },
+  {
+    "name": "oil pan",
+    "trans": [
+      "油底壳"
+    ],
+    "usphone": "ˈɔɪl ˈpæn",
+    "ukphone": "ˈɔɪl ˈpæn"
+  },
+  {
+    "name": "engine oil",
+    "trans": [
+      "机油，发动机油"
+    ],
+    "usphone": "ˈendʒɪn ˈɔɪl",
+    "ukphone": "ˈendʒɪn ˈɔɪl"
+  },
+  {
+    "name": "radiator",
+    "trans": [
+      "n. 散热器，水箱；暖气片"
+    ],
+    "usphone": "ˈreɪdieɪtər",
+    "ukphone": "ˈreɪdieɪtə"
+  },
+  {
+    "name": "thermostat",
+    "trans": [
+      "n. 节温器；恒温器"
+    ],
+    "usphone": "ˈθɜːrməstæt",
+    "ukphone": "ˈθɜːməstæt"
+  },
+  {
+    "name": "antifreeze",
+    "trans": [
+      "n. 防冻液"
+    ],
+    "usphone": "ˈæntifriːz",
+    "ukphone": "ˈæntifriːz"
+  },
+  {
+    "name": "alternator",
+    "trans": [
+      "n. （车用）交流发电机"
+    ],
+    "usphone": "ˈɔːltərneɪtər",
+    "ukphone": "ˈɔːltəneɪtə"
+  },
+  {
+    "name": "starter motor",
+    "trans": [
+      "起动机，启动马达"
+    ],
+    "usphone": "ˈstɑːrtər ˈmoʊtər",
+    "ukphone": "ˈstɑːtə ˈməʊtə"
+  },
+  {
+    "name": "exhaust pipe",
+    "trans": [
+      "排气管"
+    ],
+    "usphone": "ɪɡˈzɔːst ˈpaɪp",
+    "ukphone": "ɪɡˈzɔːst ˈpaɪp"
+  },
+  {
+    "name": "muffler",
+    "trans": [
+      "n. 消声器（英式 silencer）；围巾"
+    ],
+    "usphone": "ˈmʌflər",
+    "ukphone": "ˈmʌflə"
+  },
+  {
+    "name": "catalytic converter",
+    "trans": [
+      "三元催化器，催化转化器"
+    ],
+    "usphone": "ˌkætəˈlɪtɪk kənˈvɜːrtər",
+    "ukphone": "ˌkætəˈlɪtɪk kənˈvɜːtə"
+  },
+  {
+    "name": "displacement",
+    "trans": [
+      "n. 排量；位移"
+    ],
+    "usphone": "dɪsˈpleɪsmənt",
+    "ukphone": "dɪsˈpleɪsmənt"
+  },
+  {
+    "name": "horsepower",
+    "trans": [
+      "n. 马力"
+    ],
+    "usphone": "ˈhɔːrspaʊər",
+    "ukphone": "ˈhɔːspaʊə"
+  },
+  {
+    "name": "chassis",
+    "trans": [
+      "n. 底盘"
+    ],
+    "usphone": "ˈʃæsi",
+    "ukphone": "ˈʃæsi"
+  },
+  {
+    "name": "drivetrain",
+    "trans": [
+      "n. （把动力传到车轮的）传动系统"
+    ],
+    "usphone": "ˈdraɪvtreɪn",
+    "ukphone": "ˈdraɪvtreɪn"
+  },
+  {
+    "name": "powertrain",
+    "trans": [
+      "n. 动力总成，动力传动系统"
+    ],
+    "usphone": "ˈpaʊərtreɪn",
+    "ukphone": "ˈpaʊətreɪn"
+  },
+  {
+    "name": "transmission",
+    "trans": [
+      "n. 变速箱，变速器；传播"
+    ],
+    "usphone": "trænzˈmɪʃn",
+    "ukphone": "trænzˈmɪʃn"
+  },
+  {
+    "name": "manual transmission",
+    "trans": [
+      "手动变速箱，手动挡"
+    ],
+    "usphone": "ˈmænjuəl trænzˈmɪʃn",
+    "ukphone": "ˈmænjuəl trænzˈmɪʃn"
+  },
+  {
+    "name": "automatic transmission",
+    "trans": [
+      "自动变速箱，自动挡"
+    ],
+    "usphone": "ˌɔːtəˈmætɪk trænzˈmɪʃn",
+    "ukphone": "ˌɔːtəˈmætɪk trænzˈmɪʃn"
+  },
+  {
+    "name": "clutch",
+    "trans": [
+      "n. 离合器",
+      "v. 紧握"
+    ],
+    "usphone": "klʌtʃ",
+    "ukphone": "klʌtʃ"
+  },
+  {
+    "name": "drive shaft",
+    "trans": [
+      "传动轴"
+    ],
+    "usphone": "ˈdraɪv ˈʃæft",
+    "ukphone": "ˈdraɪv ˈʃɑːft"
+  },
+  {
+    "name": "differential",
+    "trans": [
+      "n. 差速器；差别"
+    ],
+    "usphone": "ˌdɪfəˈrenʃl",
+    "ukphone": "ˌdɪfəˈrenʃl"
+  },
+  {
+    "name": "axle",
+    "trans": [
+      "n. 车轴，车桥"
+    ],
+    "usphone": "ˈæksl",
+    "ukphone": "ˈæksl"
+  },
+  {
+    "name": "front-wheel drive",
+    "trans": [
+      "前轮驱动，前驱"
+    ],
+    "usphone": "ˌfrʌntˈwiːl ˈdraɪv",
+    "ukphone": "ˌfrʌntˈwiːl ˈdraɪv"
+  },
+  {
+    "name": "rear-wheel drive",
+    "trans": [
+      "后轮驱动，后驱"
+    ],
+    "usphone": "ˌrɪrˈwiːl ˈdraɪv",
+    "ukphone": "ˌrɪəˈwiːl ˈdraɪv"
+  },
+  {
+    "name": "four-wheel drive",
+    "trans": [
+      "四轮驱动，四驱"
+    ],
+    "usphone": "ˌfɔːrˈwiːl ˈdraɪv",
+    "ukphone": "ˌfɔːˈwiːl ˈdraɪv"
+  },
+  {
+    "name": "suspension",
+    "trans": [
+      "n. 悬架，悬挂；暂停"
+    ],
+    "usphone": "səˈspenʃn",
+    "ukphone": "səˈspenʃn"
+  },
+  {
+    "name": "shock absorber",
+    "trans": [
+      "减震器，减振器"
+    ],
+    "usphone": "ˈʃɑːk əbˈzɔːrbər",
+    "ukphone": "ˈʃɒk əbˈzɔːbə"
+  },
+  {
+    "name": "coil spring",
+    "trans": [
+      "螺旋弹簧"
+    ],
+    "usphone": "ˈkɔɪl ˈsprɪŋ",
+    "ukphone": "ˈkɔɪl ˈsprɪŋ"
+  },
+  {
+    "name": "control arm",
+    "trans": [
+      "（悬架的）控制臂，摆臂"
+    ],
+    "usphone": "kənˈtroʊl ˈɑːrm",
+    "ukphone": "kənˈtrəʊl ˈɑːm"
+  },
+  {
+    "name": "power steering",
+    "trans": [
+      "动力转向，助力转向"
+    ],
+    "usphone": "ˈpaʊər ˈstɪrɪŋ",
+    "ukphone": "ˈpaʊə ˈstɪərɪŋ"
+  },
+  {
+    "name": "brake",
+    "trans": [
+      "n. 刹车，制动器",
+      "v. 刹车"
+    ],
+    "usphone": "breɪk",
+    "ukphone": "breɪk"
+  },
+  {
+    "name": "brake pad",
+    "trans": [
+      "刹车片"
+    ],
+    "usphone": "ˈbreɪk ˈpæd",
+    "ukphone": "ˈbreɪk ˈpæd"
+  },
+  {
+    "name": "brake disc",
+    "trans": [
+      "刹车盘，制动盘（美式也说 brake rotor）"
+    ],
+    "usphone": "ˈbreɪk ˈdɪsk",
+    "ukphone": "ˈbreɪk ˈdɪsk"
+  },
+  {
+    "name": "brake caliper",
+    "trans": [
+      "制动钳，刹车卡钳"
+    ],
+    "usphone": "ˈbreɪk ˈkælɪpər",
+    "ukphone": "ˈbreɪk ˈkælɪpə"
+  },
+  {
+    "name": "brake fluid",
+    "trans": [
+      "刹车油，制动液"
+    ],
+    "usphone": "ˈbreɪk ˈfluːɪd",
+    "ukphone": "ˈbreɪk ˈfluːɪd"
+  },
+  {
+    "name": "drum brake",
+    "trans": [
+      "鼓式制动器，鼓刹"
+    ],
+    "usphone": "ˈdrʌm ˈbreɪk",
+    "ukphone": "ˈdrʌm ˈbreɪk"
+  },
+  {
+    "name": "parking brake",
+    "trans": [
+      "驻车制动，手刹（英式 handbrake）"
+    ],
+    "usphone": "ˈpɑːrkɪŋ ˈbreɪk",
+    "ukphone": "ˈpɑːkɪŋ ˈbreɪk"
+  },
+  {
+    "name": "anti-lock braking system",
+    "trans": [
+      "防抱死制动系统"
+    ],
+    "usphone": "ˌæntiˈlɑːk ˈbreɪkɪŋ ˈsɪstəm",
+    "ukphone": "ˌæntiˈlɒk ˈbreɪkɪŋ ˈsɪstəm"
+  },
+  {
+    "name": "wheel hub",
+    "trans": [
+      "轮毂（中心与车轴相连的部分）"
+    ],
+    "usphone": "ˈwiːl ˈhʌb",
+    "ukphone": "ˈwiːl ˈhʌb"
+  },
+  {
+    "name": "rim",
+    "trans": [
+      "n. 轮辋，轮圈；边缘"
+    ],
+    "usphone": "rɪm",
+    "ukphone": "rɪm"
+  },
+  {
+    "name": "lug nut",
+    "trans": [
+      "车轮螺母（英式 wheel nut）"
+    ],
+    "usphone": "ˈlʌɡ ˈnʌt",
+    "ukphone": "ˈlʌɡ ˈnʌt"
+  },
+  {
+    "name": "tire",
+    "trans": [
+      "n. 轮胎（英式拼作 tyre）",
+      "v. 使疲倦"
+    ],
+    "usphone": "ˈtaɪər",
+    "ukphone": "ˈtaɪə"
+  },
+  {
+    "name": "tire tread",
+    "trans": [
+      "胎面，胎面花纹"
+    ],
+    "usphone": "ˈtaɪər ˈtred",
+    "ukphone": "ˈtaɪə ˈtred"
+  },
+  {
+    "name": "spare tire",
+    "trans": [
+      "备胎"
+    ],
+    "usphone": "ˈsper ˈtaɪər",
+    "ukphone": "ˈspeə ˈtaɪə"
+  },
+  {
+    "name": "ground clearance",
+    "trans": [
+      "离地间隙"
+    ],
+    "usphone": "ˈɡraʊnd ˈklɪrəns",
+    "ukphone": "ˈɡraʊnd ˈklɪərəns"
+  },
+  {
+    "name": "hood",
+    "trans": [
+      "n. 发动机盖，引擎盖（英式 bonnet）；兜帽"
+    ],
+    "usphone": "hʊd",
+    "ukphone": "hʊd"
+  },
+  {
+    "name": "trunk",
+    "trans": [
+      "n. 后备箱（英式 boot）；树干；象鼻"
+    ],
+    "usphone": "trʌŋk",
+    "ukphone": "trʌŋk"
+  },
+  {
+    "name": "bumper",
+    "trans": [
+      "n. 保险杠"
+    ],
+    "usphone": "ˈbʌmpər",
+    "ukphone": "ˈbʌmpə"
+  },
+  {
+    "name": "fender",
+    "trans": [
+      "n. 翼子板，挡泥板（英式 wing）"
+    ],
+    "usphone": "ˈfendər",
+    "ukphone": "ˈfendə"
+  },
+  {
+    "name": "grille",
+    "trans": [
+      "n. 进气格栅"
+    ],
+    "usphone": "ɡrɪl",
+    "ukphone": "ɡrɪl"
+  },
+  {
+    "name": "windshield",
+    "trans": [
+      "n. 挡风玻璃（英式 windscreen）"
+    ],
+    "usphone": "ˈwɪndʃiːld",
+    "ukphone": "ˈwɪndʃiːld"
+  },
+  {
+    "name": "windshield wiper",
+    "trans": [
+      "雨刮器，雨刷"
+    ],
+    "usphone": "ˈwɪndʃiːld ˈwaɪpər",
+    "ukphone": "ˈwɪndʃiːld ˈwaɪpə"
+  },
+  {
+    "name": "headlight",
+    "trans": [
+      "n. 前大灯，车头灯"
+    ],
+    "usphone": "ˈhedlaɪt",
+    "ukphone": "ˈhedlaɪt"
+  },
+  {
+    "name": "taillight",
+    "trans": [
+      "n. 尾灯"
+    ],
+    "usphone": "ˈteɪllaɪt",
+    "ukphone": "ˈteɪllaɪt"
+  },
+  {
+    "name": "turn signal",
+    "trans": [
+      "转向灯（英式 indicator）"
+    ],
+    "usphone": "ˈtɜːrn ˈsɪɡnl",
+    "ukphone": "ˈtɜːn ˈsɪɡnl"
+  },
+  {
+    "name": "hazard lights",
+    "trans": [
+      "双闪，危险警示灯"
+    ],
+    "usphone": "ˈhæzərd ˈlaɪts",
+    "ukphone": "ˈhæzəd ˈlaɪts"
+  },
+  {
+    "name": "fog light",
+    "trans": [
+      "雾灯"
+    ],
+    "usphone": "ˈfɔːɡ ˈlaɪt",
+    "ukphone": "ˈfɒɡ ˈlaɪt"
+  },
+  {
+    "name": "side mirror",
+    "trans": [
+      "外后视镜，侧后视镜（英式 wing mirror）"
+    ],
+    "usphone": "ˈsaɪd ˈmɪrər",
+    "ukphone": "ˈsaɪd ˈmɪrə"
+  },
+  {
+    "name": "rearview mirror",
+    "trans": [
+      "车内后视镜"
+    ],
+    "usphone": "ˈrɪrvjuː ˈmɪrər",
+    "ukphone": "ˈrɪəvjuː ˈmɪrə"
+  },
+  {
+    "name": "sunroof",
+    "trans": [
+      "n. 天窗"
+    ],
+    "usphone": "ˈsʌnruːf",
+    "ukphone": "ˈsʌnruːf"
+  },
+  {
+    "name": "license plate",
+    "trans": [
+      "车牌（英式 number plate）"
+    ],
+    "usphone": "ˈlaɪsns ˈpleɪt",
+    "ukphone": "ˈlaɪsns ˈpleɪt"
+  },
+  {
+    "name": "steering wheel",
+    "trans": [
+      "方向盘"
+    ],
+    "usphone": "ˈstɪrɪŋ ˈwiːl",
+    "ukphone": "ˈstɪərɪŋ ˈwiːl"
+  },
+  {
+    "name": "dashboard",
+    "trans": [
+      "n. 仪表板，仪表盘"
+    ],
+    "usphone": "ˈdæʃbɔːrd",
+    "ukphone": "ˈdæʃbɔːd"
+  },
+  {
+    "name": "speedometer",
+    "trans": [
+      "n. 车速表"
+    ],
+    "usphone": "spɪˈdɑːmɪtər",
+    "ukphone": "spɪˈdɒmɪtə"
+  },
+  {
+    "name": "tachometer",
+    "trans": [
+      "n. 转速表"
+    ],
+    "usphone": "tæˈkɑːmɪtər",
+    "ukphone": "tæˈkɒmɪtə"
+  },
+  {
+    "name": "odometer",
+    "trans": [
+      "n. 里程表"
+    ],
+    "usphone": "oʊˈdɑːmɪtər",
+    "ukphone": "əʊˈdɒmɪtə"
+  },
+  {
+    "name": "fuel gauge",
+    "trans": [
+      "油量表"
+    ],
+    "usphone": "ˈfjuːəl ˈɡeɪdʒ",
+    "ukphone": "ˈfjuːəl ˈɡeɪdʒ"
+  },
+  {
+    "name": "gear shift",
+    "trans": [
+      "换挡杆（英式 gear lever）"
+    ],
+    "usphone": "ˈɡɪr ˈʃɪft",
+    "ukphone": "ˈɡɪə ˈʃɪft"
+  },
+  {
+    "name": "gas pedal",
+    "trans": [
+      "油门踏板（英式 accelerator）"
+    ],
+    "usphone": "ˈɡæs ˈpedl",
+    "ukphone": "ˈɡæs ˈpedl"
+  },
+  {
+    "name": "brake pedal",
+    "trans": [
+      "刹车踏板"
+    ],
+    "usphone": "ˈbreɪk ˈpedl",
+    "ukphone": "ˈbreɪk ˈpedl"
+  },
+  {
+    "name": "horn",
+    "trans": [
+      "n. 喇叭；（动物的）角"
+    ],
+    "usphone": "hɔːrn",
+    "ukphone": "hɔːn"
+  },
+  {
+    "name": "glove compartment",
+    "trans": [
+      "副驾驶储物箱，手套箱"
+    ],
+    "usphone": "ˈɡlʌv kəmˈpɑːrtmənt",
+    "ukphone": "ˈɡlʌv kəmˈpɑːtmənt"
+  },
+  {
+    "name": "seat belt",
+    "trans": [
+      "安全带"
+    ],
+    "usphone": "ˈsiːt ˈbelt",
+    "ukphone": "ˈsiːt ˈbelt"
+  },
+  {
+    "name": "airbag",
+    "trans": [
+      "n. 安全气囊"
+    ],
+    "usphone": "ˈerbæɡ",
+    "ukphone": "ˈeəbæɡ"
+  },
+  {
+    "name": "headrest",
+    "trans": [
+      "n. 头枕"
+    ],
+    "usphone": "ˈhedrest",
+    "ukphone": "ˈhedrest"
+  },
+  {
+    "name": "child lock",
+    "trans": [
+      "儿童锁"
+    ],
+    "usphone": "ˈtʃaɪld ˈlɑːk",
+    "ukphone": "ˈtʃaɪld ˈlɒk"
+  },
+  {
+    "name": "cruise control",
+    "trans": [
+      "定速巡航"
+    ],
+    "usphone": "ˈkruːz kənˈtroʊl",
+    "ukphone": "ˈkruːz kənˈtrəʊl"
+  },
+  {
+    "name": "mechanic",
+    "trans": [
+      "n. 修车工，机修工"
+    ],
+    "usphone": "məˈkænɪk",
+    "ukphone": "məˈkænɪk"
+  },
+  {
+    "name": "test drive",
+    "trans": [
+      "试驾"
+    ],
+    "usphone": "ˈtest ˈdraɪv",
+    "ukphone": "ˈtest ˈdraɪv"
+  },
+  {
+    "name": "dealership",
+    "trans": [
+      "n. 汽车经销店，4S 店"
+    ],
+    "usphone": "ˈdiːlərʃɪp",
+    "ukphone": "ˈdiːləʃɪp"
+  },
+  {
+    "name": "trade-in",
+    "trans": [
+      "n. 以旧换新，折价旧车"
+    ],
+    "usphone": "ˈtreɪdɪn",
+    "ukphone": "ˈtreɪdɪn"
+  },
+  {
+    "name": "warranty",
+    "trans": [
+      "n. 保修，质保"
+    ],
+    "usphone": "ˈwɔːrənti",
+    "ukphone": "ˈwɒrənti"
+  },
+  {
+    "name": "recall",
+    "trans": [
+      "v. 召回；回忆",
+      "n. 召回"
+    ],
+    "usphone": "rɪˈkɔːl",
+    "ukphone": "rɪˈkɔːl"
+  },
+  {
+    "name": "vehicle inspection",
+    "trans": [
+      "车辆检验，年检"
+    ],
+    "usphone": "ˈviːəkl ɪnˈspekʃn",
+    "ukphone": "ˈviːəkl ɪnˈspekʃn"
+  },
+  {
+    "name": "oil change",
+    "trans": [
+      "换机油"
+    ],
+    "usphone": "ˈɔɪl ˈtʃeɪndʒ",
+    "ukphone": "ˈɔɪl ˈtʃeɪndʒ"
+  },
+  {
+    "name": "tune-up",
+    "trans": [
+      "n. （发动机）调试保养"
+    ],
+    "usphone": "ˈtuːnʌp",
+    "ukphone": "ˈtjuːnʌp"
+  },
+  {
+    "name": "wheel alignment",
+    "trans": [
+      "四轮定位"
+    ],
+    "usphone": "ˈwiːl əˈlaɪnmənt",
+    "ukphone": "ˈwiːl əˈlaɪnmənt"
+  },
+  {
+    "name": "tire rotation",
+    "trans": [
+      "轮胎换位"
+    ],
+    "usphone": "ˈtaɪər roʊˈteɪʃn",
+    "ukphone": "ˈtaɪə rəʊˈteɪʃn"
+  },
+  {
+    "name": "tire pressure",
+    "trans": [
+      "胎压"
+    ],
+    "usphone": "ˈtaɪər ˈpreʃər",
+    "ukphone": "ˈtaɪə ˈpreʃə"
+  },
+  {
+    "name": "flat tire",
+    "trans": [
+      "瘪胎，车胎没气"
+    ],
+    "usphone": "ˈflæt ˈtaɪər",
+    "ukphone": "ˈflæt ˈtaɪə"
+  },
+  {
+    "name": "blowout",
+    "trans": [
+      "n. 爆胎"
+    ],
+    "usphone": "ˈbloʊaʊt",
+    "ukphone": "ˈbləʊaʊt"
+  },
+  {
+    "name": "jack",
+    "trans": [
+      "n. 千斤顶；（扑克牌的）J"
+    ],
+    "usphone": "dʒæk",
+    "ukphone": "dʒæk"
+  },
+  {
+    "name": "jumper cables",
+    "trans": [
+      "跨接线，搭电线（英式 jump leads）"
+    ],
+    "usphone": "ˈdʒʌmpər ˈkeɪbəlz",
+    "ukphone": "ˈdʒʌmpə ˈkeɪbəlz"
+  },
+  {
+    "name": "dead battery",
+    "trans": [
+      "没电的电瓶"
+    ],
+    "usphone": "ˈded ˈbætəri",
+    "ukphone": "ˈded ˈbætri"
+  },
+  {
+    "name": "warning light",
+    "trans": [
+      "警示灯，故障灯"
+    ],
+    "usphone": "ˈwɔːrnɪŋ ˈlaɪt",
+    "ukphone": "ˈwɔːnɪŋ ˈlaɪt"
+  },
+  {
+    "name": "stall",
+    "trans": [
+      "v. （发动机）熄火",
+      "n. 货摊，小隔间"
+    ],
+    "usphone": "stɔːl",
+    "ukphone": "stɔːl"
+  },
+  {
+    "name": "overheat",
+    "trans": [
+      "v. 过热"
+    ],
+    "usphone": "ˌoʊvərˈhiːt",
+    "ukphone": "ˌəʊvəˈhiːt"
+  },
+  {
+    "name": "misfire",
+    "trans": [
+      "v. （发动机）失火，缺火；（枪）打不响"
+    ],
+    "usphone": "ˌmɪsˈfaɪər",
+    "ukphone": "ˌmɪsˈfaɪə"
+  },
+  {
+    "name": "idle",
+    "trans": [
+      "v. 怠速运转",
+      "adj. 闲置的，懒散的"
+    ],
+    "usphone": "ˈaɪdl",
+    "ukphone": "ˈaɪdl"
+  },
+  {
+    "name": "fuel consumption",
+    "trans": [
+      "油耗"
+    ],
+    "usphone": "ˈfjuːəl kənˈsʌmpʃn",
+    "ukphone": "ˈfjuːəl kənˈsʌmpʃn"
+  },
+  {
+    "name": "gas station",
+    "trans": [
+      "加油站（英式 petrol station）"
+    ],
+    "usphone": "ˈɡæs ˈsteɪʃn",
+    "ukphone": "ˈɡæs ˈsteɪʃən"
+  },
+  {
+    "name": "car wash",
+    "trans": [
+      "洗车，洗车店"
+    ],
+    "usphone": "ˈkɑːr ˈwɔːʃ",
+    "ukphone": "ˈkɑː ˈwɒʃ"
+  },
+  {
+    "name": "roadside assistance",
+    "trans": [
+      "道路救援"
+    ],
+    "usphone": "ˈroʊdsaɪd əˈsɪstəns",
+    "ukphone": "ˈrəʊdsaɪd əˈsɪstəns"
+  },
+  {
+    "name": "tow truck",
+    "trans": [
+      "拖车，清障车"
+    ],
+    "usphone": "ˈtoʊ ˈtrʌk",
+    "ukphone": "ˈtəʊ ˈtrʌk"
+  },
+  {
+    "name": "dent",
+    "trans": [
+      "n. 凹痕，瘪痕",
+      "v. 撞瘪"
+    ],
+    "usphone": "dent",
+    "ukphone": "dent"
+  },
+  {
+    "name": "scratch",
+    "trans": [
+      "n. 划痕，刮痕",
+      "v. 刮花；抓挠"
+    ],
+    "usphone": "skrætʃ",
+    "ukphone": "skrætʃ"
+  },
+  {
+    "name": "body shop",
+    "trans": [
+      "车身修理厂，钣金喷漆店"
+    ],
+    "usphone": "ˈbɑːdi ˈʃɑːp",
+    "ukphone": "ˈbɒdi ˈʃɒp"
+  },
+  {
+    "name": "sedan",
+    "trans": [
+      "n. 三厢轿车（英式 saloon）"
+    ],
+    "usphone": "sɪˈdæn",
+    "ukphone": "sɪˈdæn"
+  },
+  {
+    "name": "hatchback",
+    "trans": [
+      "n. 掀背车，两厢车"
+    ],
+    "usphone": "ˈhætʃbæk",
+    "ukphone": "ˈhætʃbæk"
+  },
+  {
+    "name": "SUV",
+    "trans": [
+      "abbr. 运动型多用途汽车"
+    ],
+    "usphone": "ˌesjuːˈviː",
+    "ukphone": "ˌesjuːˈviː"
+  },
+  {
+    "name": "minivan",
+    "trans": [
+      "n. 小型厢式家用车，商务车"
+    ],
+    "usphone": "ˈmɪnivæn",
+    "ukphone": "ˈmɪnivæn"
+  },
+  {
+    "name": "pickup truck",
+    "trans": [
+      "皮卡"
+    ],
+    "usphone": "ˈpɪkʌp ˈtrʌk",
+    "ukphone": "ˈpɪkʌp ˈtrʌk"
+  },
+  {
+    "name": "convertible",
+    "trans": [
+      "n. 敞篷车",
+      "adj. 可转换的"
+    ],
+    "usphone": "kənˈvɜːrtəbl",
+    "ukphone": "kənˈvɜːtəbl"
+  },
+  {
+    "name": "electric vehicle",
+    "trans": [
+      "电动汽车"
+    ],
+    "usphone": "ɪˈlektrɪk ˈviːəkl",
+    "ukphone": "ɪˈlektrɪk ˈviːəkl"
+  },
+  {
+    "name": "hybrid",
+    "trans": [
+      "n. 混合动力汽车；混合物"
+    ],
+    "usphone": "ˈhaɪbrɪd",
+    "ukphone": "ˈhaɪbrɪd"
+  },
+  {
+    "name": "plug-in hybrid",
+    "trans": [
+      "插电式混合动力汽车"
+    ],
+    "usphone": "ˈplʌɡɪn ˈhaɪbrɪd",
+    "ukphone": "ˈplʌɡɪn ˈhaɪbrɪd"
+  },
+  {
+    "name": "battery pack",
+    "trans": [
+      "电池包，电池组"
+    ],
+    "usphone": "ˈbætəri ˈpæk",
+    "ukphone": "ˈbætri ˈpæk"
+  },
+  {
+    "name": "battery cell",
+    "trans": [
+      "电芯，电池单体"
+    ],
+    "usphone": "ˈbætəri ˈsel",
+    "ukphone": "ˈbætri ˈsel"
+  },
+  {
+    "name": "lithium-ion battery",
+    "trans": [
+      "锂离子电池"
+    ],
+    "usphone": "ˌlɪθiəmˈaɪən ˈbætəri",
+    "ukphone": "ˌlɪθiəmˈaɪən ˈbætri"
+  },
+  {
+    "name": "solid-state battery",
+    "trans": [
+      "固态电池"
+    ],
+    "usphone": "ˌsɑːlɪdˈsteɪt ˈbætəri",
+    "ukphone": "ˌsɒlɪdˈsteɪt ˈbætri"
+  },
+  {
+    "name": "battery management system",
+    "trans": [
+      "电池管理系统"
+    ],
+    "usphone": "ˈbætəri ˈmænɪdʒmənt ˈsɪstəm",
+    "ukphone": "ˈbætri ˈmænɪdʒmənt ˈsɪstəm"
+  },
+  {
+    "name": "charging station",
+    "trans": [
+      "充电站"
+    ],
+    "usphone": "ˈtʃɑːrdʒɪŋ ˈsteɪʃn",
+    "ukphone": "ˈtʃɑːdʒɪŋ ˈsteɪʃən"
+  },
+  {
+    "name": "charging port",
+    "trans": [
+      "充电口"
+    ],
+    "usphone": "ˈtʃɑːrdʒɪŋ ˈpɔːrt",
+    "ukphone": "ˈtʃɑːdʒɪŋ ˈpɔːt"
+  },
+  {
+    "name": "fast charging",
+    "trans": [
+      "快充，快速充电"
+    ],
+    "usphone": "ˈfæst ˈtʃɑːrdʒɪŋ",
+    "ukphone": "ˈfɑːst ˈtʃɑːdʒɪŋ"
+  },
+  {
+    "name": "onboard charger",
+    "trans": [
+      "车载充电机"
+    ],
+    "usphone": "ˌɑːnˈbɔːrd ˈtʃɑːrdʒər",
+    "ukphone": "ˌɒnˈbɔːd ˈtʃɑːdʒə"
+  },
+  {
+    "name": "range",
+    "trans": [
+      "n. 续航里程；范围"
+    ],
+    "usphone": "reɪndʒ",
+    "ukphone": "reɪndʒ"
+  },
+  {
+    "name": "range anxiety",
+    "trans": [
+      "里程焦虑，续航焦虑"
+    ],
+    "usphone": "ˈreɪndʒ æŋˈzaɪəti",
+    "ukphone": "ˈreɪndʒ æŋˈzaɪəti"
+  },
+  {
+    "name": "regenerative braking",
+    "trans": [
+      "再生制动，动能回收"
+    ],
+    "usphone": "rɪˈdʒenəreɪtɪv ˈbreɪkɪŋ",
+    "ukphone": "rɪˈdʒenərətɪv ˈbreɪkɪŋ"
+  },
+  {
+    "name": "inverter",
+    "trans": [
+      "n. 逆变器"
+    ],
+    "usphone": "ɪnˈvɜːrtər",
+    "ukphone": "ɪnˈvɜːtə"
+  },
+  {
+    "name": "autonomous driving",
+    "trans": [
+      "自动驾驶"
+    ],
+    "usphone": "ɔːˈtɑːnəməs ˈdraɪvɪŋ",
+    "ukphone": "ɔːˈtɒnəməs ˈdraɪvɪŋ"
+  },
+  {
+    "name": "self-driving car",
+    "trans": [
+      "自动驾驶汽车，无人车"
+    ],
+    "usphone": "ˌselfˈdraɪvɪŋ ˈkɑːr",
+    "ukphone": "ˌselfˈdraɪvɪŋ ˈkɑː"
+  },
+  {
+    "name": "adaptive cruise control",
+    "trans": [
+      "自适应巡航"
+    ],
+    "usphone": "əˈdæptɪv ˈkruːz kənˈtroʊl",
+    "ukphone": "əˈdæptɪv ˈkruːz kənˈtrəʊl"
+  },
+  {
+    "name": "lane departure warning",
+    "trans": [
+      "车道偏离预警"
+    ],
+    "usphone": "ˈleɪn dɪˈpɑːrtʃər ˈwɔːrnɪŋ",
+    "ukphone": "ˈleɪn dɪˈpɑːtʃə ˈwɔːnɪŋ"
+  },
+  {
+    "name": "lidar",
+    "trans": [
+      "n. 激光雷达"
+    ],
+    "usphone": "ˈlaɪdɑːr",
+    "ukphone": "ˈlaɪdɑː"
+  },
+  {
+    "name": "over-the-air update",
+    "trans": [
+      "（汽车软件的）在线升级，空中升级"
+    ],
+    "usphone": "ˌoʊvərðiˈer ˈʌpdeɪt",
+    "ukphone": "ˌəʊvəðiˈeə ˈʌpdeɪt"
+  }
+]

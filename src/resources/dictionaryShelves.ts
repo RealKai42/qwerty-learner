@@ -1090,6 +1090,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'legal-contracts-compliance',
           'cross-border-ecommerce',
           'hardware-semiconductor-ev',
+          'mechanical-automotive',
           'biotech-pharma-clinical',
           'psychology-cognitive-science',
           'math-physics-stem-english',

@@ -7829,6 +7829,15 @@
         "zh": "灯灭了，是因为空气开关跳闸了。",
         "k": "use",
         "m": "“跳闸”说 the breaker tripped"
+      },
+      {
+        "for": [
+          "断路器"
+        ],
+        "en": "The circuit breaker cut the power to the machine.",
+        "zh": "断路器切断了机器的电源。",
+        "k": "use",
+        "m": "家里配电箱里的俗称“空气开关”"
       }
     ]
   },
@@ -121316,5 +121325,727 @@
   "single parent": {
     "en": "He raised two daughters as a single parent.",
     "zh": "他是单亲爸爸，独自养大了两个女儿。"
+  },
+  "hex nut": {
+    "en": "You need a 13 mm wrench for this hex nut.",
+    "zh": "拧这个六角螺母要用 13 毫米的扳手。"
+  },
+  "lock nut": {
+    "en": "A lock nut won't come loose when the machine shakes.",
+    "zh": "机器振动时，锁紧螺母也不会松动。"
+  },
+  "set screw": {
+    "en": "The pulley is held on the shaft by a set screw.",
+    "zh": "皮带轮靠一颗紧定螺钉固定在轴上。"
+  },
+  "dowel pin": {
+    "en": "Two dowel pins keep the plates lined up.",
+    "zh": "两根定位销让两块板保持对齐。",
+    "form": "dowel pins"
+  },
+  "cotter pin": {
+    "en": "Bend the ends of the cotter pin so it can't fall out.",
+    "zh": "把开口销的两端掰弯，它就不会掉出来。"
+  },
+  "ball bearing": {
+    "en": "This wheel turns on a ball bearing.",
+    "zh": "这个轮子靠球轴承转动。"
+  },
+  "roller bearing": {
+    "en": "A roller bearing can carry more weight than a ball bearing.",
+    "zh": "滚子轴承能承受的载荷比球轴承大。"
+  },
+  "thrust bearing": {
+    "en": "A thrust bearing takes the load along the shaft.",
+    "zh": "推力轴承承受沿轴方向的载荷。"
+  },
+  "gear tooth": {
+    "en": "One gear tooth is broken, so the machine makes a loud noise.",
+    "zh": "有一个轮齿断了，所以机器噪音很大。"
+  },
+  "spur gear": {
+    "en": "A spur gear is cheap to make but noisy at high speed.",
+    "zh": "直齿轮造价低，但高速时噪音大。"
+  },
+  "helical gear": {
+    "en": "A helical gear runs more quietly than a spur gear.",
+    "zh": "斜齿轮运转起来比直齿轮安静。"
+  },
+  "bevel gear": {
+    "en": "A bevel gear is used when two shafts meet at an angle.",
+    "zh": "两根轴成一定角度相交时，要用锥齿轮。"
+  },
+  "worm gear": {
+    "en": "A worm gear gives a large speed reduction in a small space.",
+    "zh": "蜗轮能在很小的空间里大幅减速。"
+  },
+  "planetary gear": {
+    "en": "Planetary gears turn around a sun gear in the center.",
+    "zh": "行星齿轮围着中间的太阳轮转。",
+    "form": "planetary gears"
+  },
+  "rack and pinion": {
+    "en": "The rack and pinion turns rotation into straight-line motion.",
+    "zh": "齿轮齿条把旋转变成直线运动。"
+  },
+  "gear ratio": {
+    "en": "The gear ratio is three to one.",
+    "zh": "传动比是三比一。"
+  },
+  "timing belt": {
+    "en": "The timing belt should be changed every 60,000 miles.",
+    "zh": "正时皮带应该每六万英里换一次。"
+  },
+  "connecting rod": {
+    "en": "The connecting rod joins the piston to the crankshaft.",
+    "zh": "连杆把活塞和曲轴连在一起。"
+  },
+  "lead screw": {
+    "en": "Turning the lead screw moves the table.",
+    "zh": "转动丝杠，工作台就会移动。"
+  },
+  "linear guide": {
+    "en": "The table slides smoothly on a linear guide.",
+    "zh": "工作台在直线导轨上平稳滑动。"
+  },
+  "milling machine": {
+    "en": "He cut the slot on a milling machine.",
+    "zh": "他在铣床上铣出了这个槽。"
+  },
+  "drill press": {
+    "en": "Use the drill press to make straight holes.",
+    "zh": "用台钻来钻垂直的孔。"
+  },
+  "grinding machine": {
+    "en": "The shaft was finished on a grinding machine.",
+    "zh": "这根轴最后是在磨床上加工的。"
+  },
+  "boring machine": {
+    "en": "Large holes are made on a boring machine.",
+    "zh": "大孔在镗床上加工。"
+  },
+  "machining center": {
+    "en": "One machining center can do milling, drilling and tapping.",
+    "zh": "一台加工中心就能完成铣削、钻孔和攻丝。"
+  },
+  "CNC machine": {
+    "en": "She writes programs for a CNC machine.",
+    "zh": "她给数控机床编程序。"
+  },
+  "punch press": {
+    "en": "The punch press makes a hole in every sheet.",
+    "zh": "冲床在每张板上冲一个孔。"
+  },
+  "hydraulic press": {
+    "en": "The hydraulic press bends thick steel plates.",
+    "zh": "这台液压机能压弯厚钢板。"
+  },
+  "press brake": {
+    "en": "He bent the sheet on a press brake.",
+    "zh": "他用折弯机把板材折弯了。"
+  },
+  "laser cutter": {
+    "en": "The laser cutter cuts through steel in seconds.",
+    "zh": "激光切割机几秒钟就能切穿钢板。"
+  },
+  "band saw": {
+    "en": "Cut the bar to length on the band saw.",
+    "zh": "用带锯机把棒料锯到所需长度。"
+  },
+  "injection molding machine": {
+    "en": "This injection molding machine makes bottle caps.",
+    "zh": "这台注塑机生产瓶盖。"
+  },
+  "emergency stop button": {
+    "en": "Hit the emergency stop button if anything goes wrong.",
+    "zh": "一旦出问题，马上按急停按钮。"
+  },
+  "conveyor belt": {
+    "en": "The boxes move along the conveyor belt.",
+    "zh": "箱子沿着传送带往前走。"
+  },
+  "overhead crane": {
+    "en": "Never stand under a load on the overhead crane.",
+    "zh": "千万别站在行车吊着的货物下面。"
+  },
+  "cutting tool": {
+    "en": "A dull cutting tool leaves a rough surface.",
+    "zh": "刀具钝了，加工出来的表面就粗糙。"
+  },
+  "drill bit": {
+    "en": "The drill bit broke inside the hole.",
+    "zh": "钻头断在孔里了。"
+  },
+  "end mill": {
+    "en": "Use a 6 mm end mill for this pocket.",
+    "zh": "铣这个凹腔要用 6 毫米的立铣刀。"
+  },
+  "tool holder": {
+    "en": "The end mill is held in a tool holder.",
+    "zh": "立铣刀装夹在刀柄里。"
+  },
+  "grinding wheel": {
+    "en": "Wear goggles when you use a grinding wheel.",
+    "zh": "用砂轮时要戴护目镜。"
+  },
+  "adjustable wrench": {
+    "en": "An adjustable wrench fits nuts of different sizes.",
+    "zh": "活动扳手能拧不同大小的螺母。"
+  },
+  "socket wrench": {
+    "en": "A socket wrench is faster in tight spaces.",
+    "zh": "在狭窄的地方，套筒扳手更快。"
+  },
+  "torque wrench": {
+    "en": "Tighten the wheel nuts with a torque wrench.",
+    "zh": "用扭力扳手拧紧车轮螺母。"
+  },
+  "Allen wrench": {
+    "en": "The furniture comes with an Allen wrench.",
+    "zh": "这套家具附带一把内六角扳手。"
+  },
+  "needle-nose pliers": {
+    "en": "Pick up the small spring with needle-nose pliers.",
+    "zh": "用尖嘴钳夹起那根小弹簧。"
+  },
+  "soldering iron": {
+    "en": "The tip of the soldering iron is very hot.",
+    "zh": "电烙铁的头非常烫。"
+  },
+  "angle grinder": {
+    "en": "He cut the rusty bolt with an angle grinder.",
+    "zh": "他用角磨机切断了生锈的螺栓。"
+  },
+  "safety goggles": {
+    "en": "Put on your safety goggles before you turn on the machine.",
+    "zh": "开机前先戴上护目镜。"
+  },
+  "hard hat": {
+    "en": "Everyone must wear a hard hat in this area.",
+    "zh": "在这个区域，每个人都必须戴安全帽。"
+  },
+  "vernier caliper": {
+    "en": "The vernier caliper reads 25.4 mm.",
+    "zh": "游标卡尺的读数是 25.4 毫米。"
+  },
+  "dial indicator": {
+    "en": "He used a dial indicator to check the runout.",
+    "zh": "他用百分表检查跳动。"
+  },
+  "feeler gauge": {
+    "en": "Check the gap with a feeler gauge.",
+    "zh": "用塞尺检查间隙。"
+  },
+  "height gauge": {
+    "en": "Mark the line with a height gauge.",
+    "zh": "用高度尺划线。"
+  },
+  "plug gauge": {
+    "en": "If the plug gauge goes in, the hole is big enough.",
+    "zh": "塞规能放进去，说明孔够大。"
+  },
+  "spirit level": {
+    "en": "Put a spirit level on the machine bed.",
+    "zh": "把水平仪放在机床床身上。"
+  },
+  "steel ruler": {
+    "en": "A steel ruler is fine for rough measurements.",
+    "zh": "粗略测量，用钢直尺就行。"
+  },
+  "surface plate": {
+    "en": "Place the part on the surface plate to check if it is flat.",
+    "zh": "把零件放在平板上，检查它平不平。"
+  },
+  "measuring instrument": {
+    "en": "Every measuring instrument is checked once a year.",
+    "zh": "每件量具每年都要检定一次。"
+  },
+  "coordinate measuring machine": {
+    "en": "The coordinate measuring machine checks the shape in 3D.",
+    "zh": "三坐标测量机可以检测零件的立体形状。"
+  },
+  "wire EDM": {
+    "en": "Wire EDM can cut very hard steel.",
+    "zh": "线切割能切很硬的钢。"
+  },
+  "electrical discharge machining": {
+    "en": "Electrical discharge machining uses sparks to shape metal.",
+    "zh": "电火花加工用电火花来加工金属。"
+  },
+  "cutting speed": {
+    "en": "If the cutting speed is too high, the tool gets too hot.",
+    "zh": "切削速度太高，刀具就会过热。"
+  },
+  "feed rate": {
+    "en": "Lower the feed rate to get a better finish.",
+    "zh": "降低进给速度，表面会更光洁。"
+  },
+  "depth of cut": {
+    "en": "Set the depth of cut to 0.5 mm.",
+    "zh": "把切削深度设为 0.5 毫米。"
+  },
+  "spindle speed": {
+    "en": "The spindle speed is 3,000 rpm.",
+    "zh": "主轴转速是每分钟三千转。"
+  },
+  "tool wear": {
+    "en": "We check tool wear after every hundred parts.",
+    "zh": "每加工一百个零件，我们就检查一次刀具磨损。"
+  },
+  "sand casting": {
+    "en": "Sand casting is a cheap way to make large parts.",
+    "zh": "砂型铸造是制造大零件的便宜方法。"
+  },
+  "investment casting": {
+    "en": "Investment casting is used for small parts with complex shapes.",
+    "zh": "熔模铸造用来生产形状复杂的小零件。"
+  },
+  "molten metal": {
+    "en": "Molten metal is poured into the mold.",
+    "zh": "把熔融金属浇进铸型里。"
+  },
+  "deep drawing": {
+    "en": "Metal cans are made by deep drawing.",
+    "zh": "金属罐是用拉深工艺做的。"
+  },
+  "arc welding": {
+    "en": "Protect your eyes during arc welding.",
+    "zh": "电弧焊时要保护好眼睛。"
+  },
+  "spot welding": {
+    "en": "A car body needs thousands of points of spot welding.",
+    "zh": "一个车身要点焊几千个点。"
+  },
+  "welding torch": {
+    "en": "Turn off the welding torch when you take a break.",
+    "zh": "休息时要关掉焊枪。"
+  },
+  "powder metallurgy": {
+    "en": "These small gears are made by powder metallurgy.",
+    "zh": "这些小齿轮是用粉末冶金工艺做的。"
+  },
+  "heat treatment": {
+    "en": "After heat treatment, the gears are much harder.",
+    "zh": "热处理之后，齿轮硬得多。"
+  },
+  "surface treatment": {
+    "en": "The bolts get a surface treatment to stop rust.",
+    "zh": "螺栓要做表面处理来防锈。"
+  },
+  "powder coating": {
+    "en": "The frame has a black powder coating.",
+    "zh": "车架表面是黑色粉末喷涂的。"
+  },
+  "shot peening": {
+    "en": "Shot peening helps springs last longer.",
+    "zh": "喷丸强化能让弹簧更耐用。"
+  },
+  "carbon steel": {
+    "en": "Carbon steel is strong but rusts easily.",
+    "zh": "碳钢很结实，但容易生锈。"
+  },
+  "cast iron": {
+    "en": "The machine bed is made of cast iron.",
+    "zh": "机床床身是铸铁的。"
+  },
+  "tool steel": {
+    "en": "Molds are often made of tool steel.",
+    "zh": "模具常用工具钢制造。"
+  },
+  "aluminum alloy": {
+    "en": "The wheels are made of aluminum alloy to save weight.",
+    "zh": "车轮用铝合金制造，可以减轻重量。"
+  },
+  "composite material": {
+    "en": "Carbon fiber is a light, strong composite material.",
+    "zh": "碳纤维是一种又轻又结实的复合材料。"
+  },
+  "tensile strength": {
+    "en": "This steel has a high tensile strength.",
+    "zh": "这种钢的抗拉强度很高。"
+  },
+  "yield strength": {
+    "en": "Above its yield strength, the metal won't spring back.",
+    "zh": "超过屈服强度，金属就不会弹回原状。"
+  },
+  "technical drawing": {
+    "en": "All sizes are shown on the technical drawing.",
+    "zh": "工程图上标了所有尺寸。"
+  },
+  "assembly drawing": {
+    "en": "The assembly drawing shows how the parts fit together.",
+    "zh": "装配图表示零件是怎么装到一起的。"
+  },
+  "part drawing": {
+    "en": "Make the shaft according to the part drawing.",
+    "zh": "按零件图加工这根轴。"
+  },
+  "part number": {
+    "en": "Tell me the part number and I'll check the stock.",
+    "zh": "把零件号告诉我，我查一下库存。"
+  },
+  "clearance fit": {
+    "en": "With a clearance fit, the shaft turns freely in the hole.",
+    "zh": "采用间隙配合时，轴在孔里能自由转动。"
+  },
+  "interference fit": {
+    "en": "The bearing is held by an interference fit.",
+    "zh": "轴承靠过盈配合固定。"
+  },
+  "transition fit": {
+    "en": "A transition fit may be slightly loose or slightly tight.",
+    "zh": "过渡配合可能略松，也可能略紧。"
+  },
+  "front view": {
+    "en": "Start the drawing with the front view.",
+    "zh": "先从主视图画起。"
+  },
+  "top view": {
+    "en": "The top view shows all four holes.",
+    "zh": "俯视图上能看到四个孔。"
+  },
+  "side view": {
+    "en": "You can see the slot in the side view.",
+    "zh": "从侧视图能看到这个槽。"
+  },
+  "section view": {
+    "en": "The section view shows the inside of the valve.",
+    "zh": "剖视图能看到阀的内部。"
+  },
+  "surface roughness": {
+    "en": "Polishing lowers the surface roughness.",
+    "zh": "抛光能降低表面粗糙度。"
+  },
+  "shop floor": {
+    "en": "He spends most of the day on the shop floor.",
+    "zh": "他一天大部分时间都在车间现场。"
+  },
+  "production line": {
+    "en": "A new production line will open next month.",
+    "zh": "下个月会有一条新生产线投产。"
+  },
+  "semi-finished product": {
+    "en": "Semi-finished products are stored in this area.",
+    "zh": "半成品存放在这个区域。",
+    "form": "semi-finished products"
+  },
+  "finished product": {
+    "en": "Every finished product is checked before it leaves.",
+    "zh": "每件成品出厂前都要检查。"
+  },
+  "standard operating procedure": {
+    "en": "Follow the standard operating procedure step by step.",
+    "zh": "严格按标准作业程序一步步来。"
+  },
+  "cycle time": {
+    "en": "We cut the cycle time from 60 to 45 seconds.",
+    "zh": "我们把加工周期从六十秒缩短到了四十五秒。"
+  },
+  "spot check": {
+    "en": "The manager does a spot check every afternoon.",
+    "zh": "经理每天下午都会抽查。"
+  },
+  "preventive maintenance": {
+    "en": "Preventive maintenance is cheaper than fixing a broken machine.",
+    "zh": "预防性维护比机器坏了再修便宜。"
+  },
+  "lean manufacturing": {
+    "en": "Lean manufacturing is about cutting waste.",
+    "zh": "精益生产的核心是减少浪费。"
+  },
+  "gear pump": {
+    "en": "A gear pump moves the oil through the system.",
+    "zh": "齿轮泵把油送到整个系统里。"
+  },
+  "vacuum pump": {
+    "en": "The vacuum pump takes the air out of the chamber.",
+    "zh": "真空泵把腔体里的空气抽走。"
+  },
+  "check valve": {
+    "en": "A check valve lets oil flow in one direction only.",
+    "zh": "单向阀只让油朝一个方向流。"
+  },
+  "relief valve": {
+    "en": "The relief valve opens when the pressure is too high.",
+    "zh": "压力过高时，安全阀就会打开。"
+  },
+  "solenoid valve": {
+    "en": "The solenoid valve opens when the power is on.",
+    "zh": "通电时，电磁阀就会打开。"
+  },
+  "air compressor": {
+    "en": "The air compressor is too loud.",
+    "zh": "空压机声音太吵了。"
+  },
+  "pipe fitting": {
+    "en": "Water is leaking from the pipe fitting.",
+    "zh": "管接头那里在漏水。"
+  },
+  "pressure gauge": {
+    "en": "The pressure gauge reads six bar.",
+    "zh": "压力表显示六巴。"
+  },
+  "flow rate": {
+    "en": "Turn the valve to change the flow rate.",
+    "zh": "转动阀门来调节流量。"
+  },
+  "electric motor": {
+    "en": "An electric motor drives the fan.",
+    "zh": "风扇由电动机驱动。"
+  },
+  "limit switch": {
+    "en": "The machine stops when it touches the limit switch.",
+    "zh": "机器碰到限位开关就会停下。"
+  },
+  "heat exchanger": {
+    "en": "The heat exchanger cools the hydraulic oil.",
+    "zh": "换热器给液压油降温。"
+  },
+  "internal combustion engine": {
+    "en": "An internal combustion engine burns fuel inside its cylinders.",
+    "zh": "内燃机在气缸里燃烧燃料。"
+  },
+  "cylinder block": {
+    "en": "The cylinder block is made of aluminum.",
+    "zh": "气缸体是铝制的。"
+  },
+  "cylinder head": {
+    "en": "They removed the cylinder head to check the valves.",
+    "zh": "他们拆下气缸盖检查气门。"
+  },
+  "head gasket": {
+    "en": "The engine lost water because of a bad head gasket.",
+    "zh": "气缸垫坏了，发动机因此漏水。"
+  },
+  "combustion chamber": {
+    "en": "Fuel burns in the combustion chamber.",
+    "zh": "燃料在燃烧室里燃烧。"
+  },
+  "piston ring": {
+    "en": "Worn piston rings make the engine burn oil.",
+    "zh": "活塞环磨损会让发动机烧机油。",
+    "form": "piston rings"
+  },
+  "timing chain": {
+    "en": "A timing chain usually lasts longer than a timing belt.",
+    "zh": "正时链条通常比正时皮带耐用。"
+  },
+  "spark plug": {
+    "en": "The car won't start because of a dirty spark plug.",
+    "zh": "火花塞脏了，车子打不着火。"
+  },
+  "ignition coil": {
+    "en": "The mechanic changed one ignition coil.",
+    "zh": "修车工换了一个点火线圈。"
+  },
+  "fuel injector": {
+    "en": "A blocked fuel injector makes the engine run badly.",
+    "zh": "喷油嘴堵了，发动机就会运转不好。"
+  },
+  "fuel pump": {
+    "en": "The fuel pump sends fuel from the tank to the engine.",
+    "zh": "燃油泵把燃油从油箱送到发动机。"
+  },
+  "fuel tank": {
+    "en": "The fuel tank holds fifty liters.",
+    "zh": "油箱能装五十升油。"
+  },
+  "air filter": {
+    "en": "Change the air filter once a year.",
+    "zh": "空气滤清器每年换一次。"
+  },
+  "oil pan": {
+    "en": "There is a hole in the oil pan.",
+    "zh": "油底壳破了一个洞。"
+  },
+  "engine oil": {
+    "en": "Check the engine oil before a long trip.",
+    "zh": "出远门前先检查一下机油。"
+  },
+  "starter motor": {
+    "en": "I turned the key, but the starter motor didn't move.",
+    "zh": "我拧了钥匙，但起动机没动。"
+  },
+  "exhaust pipe": {
+    "en": "Black smoke came out of the exhaust pipe.",
+    "zh": "排气管冒出了黑烟。"
+  },
+  "catalytic converter": {
+    "en": "The catalytic converter cleans the exhaust gas.",
+    "zh": "三元催化器净化尾气。"
+  },
+  "front-wheel drive": {
+    "en": "Most small cars have front-wheel drive.",
+    "zh": "大多数小型车是前驱。"
+  },
+  "rear-wheel drive": {
+    "en": "Rear-wheel drive can be harder to control on ice.",
+    "zh": "在冰面上，后驱车可能更难控制。"
+  },
+  "coil spring": {
+    "en": "One of the coil springs in the suspension is broken.",
+    "zh": "悬架里有一根螺旋弹簧断了。",
+    "form": "coil springs"
+  },
+  "control arm": {
+    "en": "The control arm was bent when I hit a deep hole.",
+    "zh": "车子轧进一个深坑，把控制臂撞弯了。"
+  },
+  "brake pad": {
+    "en": "The brake pads are worn and need to be changed.",
+    "zh": "刹车片磨薄了，需要更换。",
+    "form": "brake pads"
+  },
+  "brake disc": {
+    "en": "The brake disc gets very hot on a long downhill road.",
+    "zh": "长下坡时，刹车盘会变得很烫。"
+  },
+  "brake caliper": {
+    "en": "The brake caliper presses the pads against the disc.",
+    "zh": "制动钳把刹车片压到刹车盘上。"
+  },
+  "brake fluid": {
+    "en": "The mechanic added some brake fluid.",
+    "zh": "修车工加了点刹车油。"
+  },
+  "drum brake": {
+    "en": "Some small cars still have drum brakes at the back.",
+    "zh": "有些小型车的后轮还在用鼓刹。",
+    "form": "drum brakes"
+  },
+  "anti-lock braking system": {
+    "en": "The anti-lock braking system keeps the wheels from locking.",
+    "zh": "防抱死制动系统能防止车轮抱死。"
+  },
+  "wheel hub": {
+    "en": "The wheel is bolted to the wheel hub.",
+    "zh": "车轮用螺栓固定在轮毂上。"
+  },
+  "lug nut": {
+    "en": "Loosen the lug nuts before you raise the car.",
+    "zh": "把车顶起来之前，先拧松车轮螺母。",
+    "form": "lug nuts"
+  },
+  "tire tread": {
+    "en": "The tire tread is worn, so the car slips in the rain.",
+    "zh": "胎面花纹磨平了，下雨天车会打滑。"
+  },
+  "spare tire": {
+    "en": "There is a spare tire under the trunk floor.",
+    "zh": "后备箱地板下有一个备胎。"
+  },
+  "ground clearance": {
+    "en": "An SUV has more ground clearance than a sedan.",
+    "zh": "运动型多用途车的离地间隙比轿车大。"
+  },
+  "windshield wiper": {
+    "en": "The left windshield wiper is broken.",
+    "zh": "左边的雨刮器坏了。"
+  },
+  "hazard lights": {
+    "en": "Turn on your hazard lights if the car breaks down.",
+    "zh": "车子抛锚时，要打开双闪。"
+  },
+  "fog light": {
+    "en": "I turned on the fog lights because I couldn't see the road.",
+    "zh": "我看不清路，就打开了雾灯。",
+    "form": "fog lights"
+  },
+  "side mirror": {
+    "en": "Check your side mirror before you change lanes.",
+    "zh": "变道前先看一下侧后视镜。"
+  },
+  "fuel gauge": {
+    "en": "The fuel gauge shows that the tank is almost empty.",
+    "zh": "油量表显示油快没了。"
+  },
+  "gear shift": {
+    "en": "The gear shift is next to the driver's seat.",
+    "zh": "换挡杆在驾驶座旁边。"
+  },
+  "gas pedal": {
+    "en": "Take your foot off the gas pedal.",
+    "zh": "把脚从油门上松开。"
+  },
+  "child lock": {
+    "en": "The back door won't open because the child lock is on.",
+    "zh": "儿童锁开着，所以后门打不开。"
+  },
+  "cruise control": {
+    "en": "I use cruise control on the highway.",
+    "zh": "上高速时，我会开定速巡航。"
+  },
+  "test drive": {
+    "en": "Can I take this car for a test drive?",
+    "zh": "我能试驾一下这辆车吗？"
+  },
+  "vehicle inspection": {
+    "en": "My car passed its vehicle inspection this morning.",
+    "zh": "我的车今天早上通过了年检。"
+  },
+  "oil change": {
+    "en": "The car needs an oil change every six months.",
+    "zh": "这辆车每半年要换一次机油。"
+  },
+  "wheel alignment": {
+    "en": "The car pulls to the left, so it needs a wheel alignment.",
+    "zh": "车子往左跑偏，需要做四轮定位。"
+  },
+  "tire rotation": {
+    "en": "A tire rotation helps the tires wear evenly.",
+    "zh": "轮胎换位能让轮胎磨损均匀。"
+  },
+  "tire pressure": {
+    "en": "Check your tire pressure once a month.",
+    "zh": "每个月检查一次胎压。"
+  },
+  "jumper cables": {
+    "en": "Do you have jumper cables? My battery is dead.",
+    "zh": "你有搭电线吗？我的电瓶没电了。"
+  },
+  "dead battery": {
+    "en": "I left the lights on and woke up to a dead battery.",
+    "zh": "我忘了关车灯，早上起来电瓶就没电了。"
+  },
+  "warning light": {
+    "en": "A red warning light came on.",
+    "zh": "一个红色故障灯亮了。"
+  },
+  "body shop": {
+    "en": "The body shop will fix the dent and paint the door.",
+    "zh": "钣金喷漆店会修好凹痕，再给车门喷漆。"
+  },
+  "pickup truck": {
+    "en": "He carries his tools in a pickup truck.",
+    "zh": "他用皮卡拉工具。"
+  },
+  "plug-in hybrid": {
+    "en": "A plug-in hybrid can run on electricity for short trips.",
+    "zh": "插电混动车跑短途可以只用电。"
+  },
+  "battery cell": {
+    "en": "The pack has more than a hundred battery cells.",
+    "zh": "这个电池包里有一百多个电芯。",
+    "form": "battery cells"
+  },
+  "lithium-ion battery": {
+    "en": "My phone and my car both use a lithium-ion battery.",
+    "zh": "我的手机和车用的都是锂离子电池。"
+  },
+  "charging port": {
+    "en": "The charging port is on the left side of the car.",
+    "zh": "充电口在车的左侧。"
+  },
+  "autonomous driving": {
+    "en": "The company is testing autonomous driving in the city.",
+    "zh": "这家公司正在市区测试自动驾驶。"
+  },
+  "self-driving car": {
+    "en": "A self-driving car stopped to let us cross.",
+    "zh": "一辆无人车停下来，让我们过马路。"
+  },
+  "lane departure warning": {
+    "en": "The lane departure warning beeps if you cross the line.",
+    "zh": "车子压线时，车道偏离预警会嘀嘀响。"
   }
 }
