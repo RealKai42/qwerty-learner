@@ -1,0 +1,339 @@
+[
+  {
+    "id": "fr-connecteurs-le-discours-de-jeanne",
+    "language": "fr",
+    "dict": "french-connectors",
+    "from": "de nos jours",
+    "to": "en effet",
+    "title": "Le discours de Jeanne",
+    "titleZh": "让娜的演讲",
+    "words": {
+      "il s'agit de": "这是关于……，涉及；重要的是（无人称，+ 名词或动词不定式）",
+      "c'est-à-dire": "也就是说，即",
+      "en premier lieu": "第一，首先（正式）",
+      "en second lieu": "第二，其次（正式，接在第一点之后）",
+      "notamment": "尤其是，其中包括（举出最突出的例子）",
+      "on entend souvent dire que": "常听人说……（引出要讨论的看法）",
+      "certes": "当然，诚然",
+      "toutefois": "然而，不过",
+      "il faut souligner que": "必须强调（+ 直陈式）",
+      "par conséquent": "因此，所以（较正式）",
+      "selon": "根据，按照",
+      "le sondage": "民意调查",
+      "la majorité de": "大多数（+ 带限定词的名词）",
+      "plus précisément": "更确切地说",
+      "il est possible que": "有可能（+ 虚拟式）",
+      "quoi qu'il en soit": "无论如何，不管怎样",
+      "il vaut mieux": "最好（+ 动词不定式；接从句时 que + 虚拟式）",
+      "en effet": "的确；因为（用事实证实、解释前面的话，不表转折）"
+    },
+    "text": [
+      [
+        {
+          "en": "Chers parents, merci d'être venus dans le salon.",
+          "zh": "亲爱的爸爸妈妈，感谢你们来到客厅。"
+        },
+        {
+          "en": "Ce soir, il s'agit de notre avenir, c'est-à-dire d'un chien.",
+          "zh": "今晚要谈的是我们的未来，也就是说，一只狗。"
+        },
+        {
+          "en": "En premier lieu, un chien protège la maison.",
+          "zh": "第一，狗能看家。"
+        },
+        {
+          "en": "En second lieu, il fait marcher toute la famille, notamment papa.",
+          "zh": "第二，它能让全家人都走走路，尤其是爸爸。"
+        }
+      ],
+      [
+        {
+          "en": "On entend souvent dire que les enfants oublient vite leurs promesses.",
+          "zh": "常听人说，孩子很快就会忘记自己的承诺。"
+        },
+        {
+          "en": "Certes, mon poisson rouge n'a pas vécu longtemps.",
+          "zh": "诚然，我的金鱼没活多久。"
+        },
+        {
+          "en": "Toutefois, il faut souligner que j'avais seulement cinq ans.",
+          "zh": "不过，必须强调，我那时才五岁。"
+        },
+        {
+          "en": "Aujourd'hui, j'ai dix ans ; par conséquent, je suis très sérieuse.",
+          "zh": "如今我十岁了，因此我非常认真。"
+        }
+      ],
+      [
+        {
+          "en": "Selon mon sondage, la majorité de la famille veut un chien.",
+          "zh": "根据我的民意调查，家里大多数人想要一只狗。"
+        },
+        {
+          "en": "Plus précisément, mon petit frère et moi avons voté deux fois.",
+          "zh": "更确切地说，我和弟弟投了两次票。"
+        },
+        {
+          "en": "Il est possible que vous ayez encore des doutes.",
+          "zh": "你们有可能还有疑虑。"
+        },
+        {
+          "en": "Quoi qu'il en soit, il vaut mieux décider avant le dîner.",
+          "zh": "无论如何，最好在晚饭前决定。"
+        },
+        {
+          "en": "En effet, le chien est déjà dans ma chambre, et il a très faim.",
+          "zh": "因为狗已经在我的房间里了，而且非常饿。"
+        }
+      ]
+    ],
+    "forms": {
+      "s'agit": "il s'agit de",
+      "c'est-à-dire": "c'est-à-dire",
+      "premier": "en premier lieu",
+      "second": "en second lieu",
+      "notamment": "notamment",
+      "entend": "on entend souvent dire que",
+      "souvent": "on entend souvent dire que",
+      "dire": "on entend souvent dire que",
+      "certes": "certes",
+      "toutefois": "toutefois",
+      "faut": "il faut souligner que",
+      "souligner": "il faut souligner que",
+      "conséquent": "par conséquent",
+      "selon": "selon",
+      "sondage": "le sondage",
+      "majorité": "la majorité de",
+      "plus": "plus précisément",
+      "précisément": "plus précisément",
+      "possible": "il est possible que",
+      "quoi": "quoi qu'il en soit",
+      "qu'il": "quoi qu'il en soit",
+      "soit": "quoi qu'il en soit",
+      "vaut": "il vaut mieux",
+      "mieux": "il vaut mieux",
+      "effet": "en effet"
+    }
+  },
+  {
+    "id": "fr-connecteurs-lettre-a-mes-voisins",
+    "language": "fr",
+    "dict": "french-connectors",
+    "from": "avoir pour conséquence",
+    "to": "désormais",
+    "title": "Lettre à mes voisins",
+    "titleZh": "给邻居们的一封信",
+    "words": {
+      "à propos de": "关于，说到（+ 名词，口语书面都可用）",
+      "il paraît que": "听说，据说（+ 直陈式）",
+      "de plus en plus": "越来越（+ 形容词或副词；+ de + 名词）",
+      "surtout": "尤其；千万",
+      "il est vrai que": "的确，诚然（先让步，后文常接转折）",
+      "cependant": "然而，可是",
+      "en aucun cas": "绝不，无论如何都不（与 ne 连用）",
+      "c'est pourquoi": "所以，这就是为什么（+ 直陈式）",
+      "grâce à": "多亏，由于（+ 名词，指好的原因）",
+      "à la fois": "既……又……，同时（+ A et B）",
+      "bien entendu": "当然，不用说",
+      "désormais": "从今以后",
+      "sauf si": "除非（+ 直陈式）",
+      "en cas de": "如果发生，遇到……时（+ 名词，不加冠词）",
+      "au lieu de": "不……反而，代替（+ 名词或动词不定式）",
+      "d'ailleurs": "再说，况且（顺带补一个证据）",
+      "au cas où": "万一（+ 条件式）"
+    },
+    "text": [
+      [
+        {
+          "en": "Chers voisins, je vous écris à propos de ma trompette.",
+          "zh": "亲爱的邻居们，我写信给你们，是想说说我的小号。"
+        },
+        {
+          "en": "Il paraît que vous l'entendez de plus en plus souvent, surtout le dimanche matin.",
+          "zh": "听说你们越来越经常听到它，尤其是星期天早上。"
+        },
+        {
+          "en": "Il est vrai que je joue fort, et je vous demande pardon.",
+          "zh": "我的确吹得很响，请你们原谅。"
+        }
+      ],
+      [
+        {
+          "en": "Cependant, je ne veux en aucun cas vous déranger.",
+          "zh": "然而，我绝不想打扰你们。"
+        },
+        {
+          "en": "Mon orchestre donne un concert en juin ; c'est pourquoi je joue tous les jours.",
+          "zh": "我的乐队六月要开一场音乐会，所以我每天都吹。"
+        },
+        {
+          "en": "Grâce à la musique, je me sens à la fois plus calme et moins seul.",
+          "zh": "多亏了音乐，我觉得自己既更平静，又不那么孤单。"
+        },
+        {
+          "en": "Bien entendu, vous avez aussi le droit de dormir.",
+          "zh": "当然，你们也有睡觉的权利。"
+        }
+      ],
+      [
+        {
+          "en": "Désormais, je jouerai donc à la cave, sauf si elle est fermée.",
+          "zh": "所以，从今以后我会在地下室吹，除非那里锁着门。"
+        },
+        {
+          "en": "En cas de bruit, venez me voir au lieu de frapper au mur.",
+          "zh": "如果有噪音，请来找我，而不要敲墙。"
+        },
+        {
+          "en": "D'ailleurs, la personne qui frappe au mur a un excellent rythme.",
+          "zh": "再说，敲墙的那个人节奏感好极了。"
+        },
+        {
+          "en": "Au cas où cette personne chercherait un orchestre, nous n'avons pas encore de batteur.",
+          "zh": "万一这个人在找乐队，我们还没有鼓手。"
+        }
+      ],
+      [
+        {
+          "en": "À bientôt, Olivier, troisième étage.",
+          "zh": "回头见，四楼的奥利维耶。"
+        }
+      ]
+    ],
+    "forms": {
+      "propos": "à propos de",
+      "paraît": "il paraît que",
+      "surtout": "surtout",
+      "vrai": "il est vrai que",
+      "cependant": "cependant",
+      "aucun": "en aucun cas",
+      "c'est": "c'est pourquoi",
+      "pourquoi": "c'est pourquoi",
+      "grâce": "grâce à",
+      "fois": "à la fois",
+      "bien": "bien entendu",
+      "entendu": "bien entendu",
+      "désormais": "désormais",
+      "sauf": "sauf si",
+      "lieu": "au lieu de",
+      "d'ailleurs": "d'ailleurs"
+    }
+  },
+  {
+    "id": "fr-connecteurs-faut-il-repondre-tout-de-suite",
+    "language": "fr",
+    "dict": "french-connectors",
+    "from": "à la suite de",
+    "to": "tout compte fait",
+    "title": "Faut-il répondre tout de suite ?",
+    "titleZh": "必须马上回复吗？",
+    "words": {
+      "de nos jours": "如今，当今（常放句首）",
+      "je trouve que": "我觉得（+ 直陈式，说感受和评价）",
+      "voire": "甚至，乃至（程度更进一步，较正式）",
+      "prenons l'exemple de": "我们以……为例",
+      "dès que": "一……就（+ 直陈式）",
+      "avant de": "在……之前（+ 动词不定式，前后主语相同）",
+      "du coup": "（口语）所以，结果",
+      "alors que": "而，却（+ 直陈式，表对比）；正当……时",
+      "je ne pense pas que": "我不认为（+ 虚拟式）",
+      "au contraire": "恰恰相反（否定前面的说法）",
+      "lorsque": "当……的时候（元音前写成 -'）",
+      "néanmoins": "然而，尽管如此（书面语）",
+      "pas forcément": "不一定，未必",
+      "même si": "即使，虽然（+ 直陈式，不接虚拟式）",
+      "à mon avis": "依我看，我认为（后面不加 que）",
+      "au moins": "至少（多用于数量）",
+      "en fin de compte": "说到底，最终（权衡之后）",
+      "quant à": "至于",
+      "par contre": "但是，相反（对比，比较口语）"
+    },
+    "text": [
+      [
+        {
+          "en": "De nos jours, nous recevons des messages du matin au soir.",
+          "zh": "如今，我们从早到晚都在收信息。"
+        },
+        {
+          "en": "Je trouve que nous répondons trop vite, voire sans réfléchir.",
+          "zh": "我觉得我们回复得太快，甚至不假思索。"
+        }
+      ],
+      [
+        {
+          "en": "Prenons l'exemple de ma collègue Sonia.",
+          "zh": "我们以我的同事索尼娅为例。"
+        },
+        {
+          "en": "Dès que son téléphone sonne, elle arrête tout.",
+          "zh": "手机一响，她就停下手头的一切。"
+        },
+        {
+          "en": "Un jour, elle a répondu \"oui\" à son cousin avant de lire sa question.",
+          "zh": "有一天，她还没看表弟的问题，就回答了“好”。"
+        },
+        {
+          "en": "Du coup, elle a organisé son mariage, alors qu'elle déteste les fêtes.",
+          "zh": "结果，她筹办了他的婚礼，而她却讨厌聚会。"
+        }
+      ],
+      [
+        {
+          "en": "Je ne pense pas que le téléphone soit le vrai problème.",
+          "zh": "我不认为手机是真正的问题。"
+        },
+        {
+          "en": "Au contraire, il est très utile lorsque quelqu'un a besoin de nous.",
+          "zh": "恰恰相反，当有人需要我们时，它非常有用。"
+        },
+        {
+          "en": "Néanmoins, un message n'est pas forcément urgent, même si l'écran s'allume.",
+          "zh": "尽管如此，即使屏幕亮了，信息也未必紧急。"
+        },
+        {
+          "en": "À mon avis, on peut attendre au moins une heure.",
+          "zh": "依我看，可以至少等一个小时。"
+        },
+        {
+          "en": "En fin de compte, une bonne réponse vaut mieux qu'une réponse rapide.",
+          "zh": "说到底，好的回复胜过快的回复。"
+        }
+      ],
+      [
+        {
+          "en": "Quant à Sonia, elle répond maintenant deux jours plus tard.",
+          "zh": "至于索尼娅，她现在过两天才回复。"
+        },
+        {
+          "en": "Par contre, son cousin a trouvé une solution : il sonne à sa porte.",
+          "zh": "但是，她的表弟找到了办法：他直接来按她家的门铃。"
+        }
+      ]
+    ],
+    "forms": {
+      "nos": "de nos jours",
+      "trouve": "je trouve que",
+      "voire": "voire",
+      "prenons": "prenons l'exemple de",
+      "l'exemple": "prenons l'exemple de",
+      "dès": "dès que",
+      "avant": "avant de",
+      "coup": "du coup",
+      "alors": "alors que",
+      "qu'elle": "alors que",
+      "pense": "je ne pense pas que",
+      "contraire": "au contraire",
+      "lorsque": "lorsque",
+      "néanmoins": "néanmoins",
+      "forcément": "pas forcément",
+      "même": "même si",
+      "mon": "à mon avis",
+      "avis": "à mon avis",
+      "moins": "au moins",
+      "fin": "en fin de compte",
+      "compte": "en fin de compte",
+      "quant": "quant à",
+      "contre": "par contre"
+    }
+  }
+]

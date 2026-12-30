@@ -355,6 +355,8 @@ CEFR C1、C2 词汇选自 Octanove Learning Inc. 的 [Octanove Vocabulary Profil
 
 其余 11 本韩语词典（留学生活、点餐、购物、看病、追剧、论文、职场、惯用语、外来语、汉字词、不规则变化）的写法、分写、词性和汉字，按《韩国语基础词典》和韩国国立国语院的[《우리말샘》](https://opendict.korean.go.kr)核对，两部词典都按 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 使用，惯用语和俗语也选自《韩国语基础词典》。中文释义和例句由 AI 写成。
 
+「法语常用词」和「法语进阶词」的选词和顺序参考 Boris New 和 Christophe Pallier 的 [Lexique 3.83](http://www.lexique.org) 词频，按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 使用；「西班牙语常用词」和「西班牙语进阶词」参考 [spanish_data](https://github.com/doozan/spanish_data) 的词频表，它由 [FrequencyWords](https://github.com/hermitdave/FrequencyWords) 整理而来，按 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 使用。我们去掉了人名、字母和粗话，补了一些词，顺序围着短文调整过；中文释义和例句是另外写的。这六本词典也按同样的协议提供。
+
 部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。部分西班牙语、法语单词的读音（`public/sounds/es`、`public/sounds/fr`）也这样合成：西班牙语用 [davefx](https://github.com/OHF-Voice/voice-datasets) 音色（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)），法语用以 [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) 录音训练的音色（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
 
 「每日五词」的题目由 AI 编写、另由 AI 审过，单词的难度级别来自 CEFR-J Wordlist 1.5（东京外国语大学投野由纪夫研究室编制，可免费用于研究和商业用途，需注明出处），说明见 [src/resources/clueGuess](./src/resources/clueGuess/README.md)。

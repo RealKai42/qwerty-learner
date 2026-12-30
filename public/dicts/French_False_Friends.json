@@ -1,0 +1,1550 @@
+[
+  {
+    "name": "actuellement",
+    "trans": [
+      "副. 目前，现在（不是“实际上”）"
+    ]
+  },
+  {
+    "name": "actuel",
+    "trans": [
+      "形. 目前的，当前的（阴性词尾 -elle；不是“实际的”）"
+    ]
+  },
+  {
+    "name": "éventuellement",
+    "trans": [
+      "副. 可能，必要时（不是“最终”）"
+    ]
+  },
+  {
+    "name": "éventuel",
+    "trans": [
+      "形. 可能有的（阴性词尾 -elle；不是“最后的”）"
+    ]
+  },
+  {
+    "name": "définitivement",
+    "trans": [
+      "副. 永久地，不再改变地（不是“肯定”）"
+    ]
+  },
+  {
+    "name": "effectivement",
+    "trans": [
+      "副. 确实，的确（不是“有效地”）"
+    ]
+  },
+  {
+    "name": "couramment",
+    "trans": [
+      "副. 流利地（不是“目前”）"
+    ]
+  },
+  {
+    "name": "incessamment",
+    "trans": [
+      "副. 马上，即刻（不是“不停地”）"
+    ]
+  },
+  {
+    "name": "sensiblement",
+    "trans": [
+      "副. 明显地；大致上（不是“明智地”）"
+    ]
+  },
+  {
+    "name": "largement",
+    "trans": [
+      "副. 绰绰有余地；广泛地（不是“主要地”）"
+    ]
+  },
+  {
+    "name": "justement",
+    "trans": [
+      "副. 正好，恰恰（不是“公正地”）"
+    ]
+  },
+  {
+    "name": "la journée",
+    "trans": [
+      "名. 白天，一整天（不是“旅程”）"
+    ]
+  },
+  {
+    "name": "le délai",
+    "trans": [
+      "名. 期限（不是“耽搁”）"
+    ]
+  },
+  {
+    "name": "la date",
+    "trans": [
+      "名. 日期（不是“约会”）"
+    ]
+  },
+  {
+    "name": "la librairie",
+    "trans": [
+      "名. 书店（不是“图书馆”）"
+    ]
+  },
+  {
+    "name": "le libraire",
+    "trans": [
+      "名. 书店老板，书商（阳性，阴性同形；不是“图书管理员”）"
+    ]
+  },
+  {
+    "name": "la cave",
+    "trans": [
+      "名. 地窖，地下室（不是“山洞”）"
+    ]
+  },
+  {
+    "name": "la place",
+    "trans": [
+      "名. 座位；广场；空间（不是泛指的“地方”）"
+    ]
+  },
+  {
+    "name": "le collège",
+    "trans": [
+      "名. 初中（不是“大学”）"
+    ]
+  },
+  {
+    "name": "le stage",
+    "trans": [
+      "名. 实习（不是“舞台”）"
+    ]
+  },
+  {
+    "name": "la location",
+    "trans": [
+      "名. 租赁，出租（不是“位置”）"
+    ]
+  },
+  {
+    "name": "la pièce",
+    "trans": [
+      "名. 房间；硬币；一出戏（不是“一片”）"
+    ]
+  },
+  {
+    "name": "l'entrée",
+    "trans": [
+      "名. 入口；前菜（阴性；不是“主菜”）"
+    ]
+  },
+  {
+    "name": "le magasin",
+    "trans": [
+      "名. 商店（不是“杂志”）"
+    ]
+  },
+  {
+    "name": "le square",
+    "trans": [
+      "名. 街心小公园（不是“正方形”）"
+    ]
+  },
+  {
+    "name": "le pressing",
+    "trans": [
+      "名. 干洗店（不是“紧迫的”）"
+    ]
+  },
+  {
+    "name": "le car",
+    "trans": [
+      "名. 长途客车，大巴（不是“小汽车”）"
+    ]
+  },
+  {
+    "name": "la circulation",
+    "trans": [
+      "名. 交通，车流（不只是“循环”）"
+    ]
+  },
+  {
+    "name": "la correspondance",
+    "trans": [
+      "名. 换乘；通信（不只是“书信”）"
+    ]
+  },
+  {
+    "name": "l'issue",
+    "trans": [
+      "名. 出口；结局（阴性；不是“问题”）"
+    ]
+  },
+  {
+    "name": "l'hôtel de ville",
+    "trans": [
+      "名. 市政府大楼（阳性；不是“旅馆”）"
+    ]
+  },
+  {
+    "name": "le parent",
+    "trans": [
+      "名. 亲戚；父亲或母亲（不只指“父母”）"
+    ]
+  },
+  {
+    "name": "le patron",
+    "trans": [
+      "名. 老板（阴性 -ne；不是“顾客”）"
+    ]
+  },
+  {
+    "name": "le chef",
+    "trans": [
+      "名. 上司，头儿；主厨（不只是“厨师”）"
+    ]
+  },
+  {
+    "name": "le professeur",
+    "trans": [
+      "名. 老师（中小学也用；不只是“教授”）"
+    ]
+  },
+  {
+    "name": "le physicien",
+    "trans": [
+      "名. 物理学家（阴性 -ne；不是“医生”）"
+    ]
+  },
+  {
+    "name": "le médecin",
+    "trans": [
+      "名. 医生（阳性，也可指女性；不是“药”）"
+    ]
+  },
+  {
+    "name": "le gendre",
+    "trans": [
+      "名. 女婿（不是“性别”）"
+    ]
+  },
+  {
+    "name": "le conducteur",
+    "trans": [
+      "名. 驾驶员，司机（阴性词尾 -trice；不是“乐队指挥”）"
+    ]
+  },
+  {
+    "name": "l'éditeur",
+    "trans": [
+      "名. 出版商，出版人（阳性；阴性词尾 -trice；不是“编辑”）"
+    ]
+  },
+  {
+    "name": "le cadre",
+    "trans": [
+      "名. 管理人员；画框（不是“一群干部”）"
+    ]
+  },
+  {
+    "name": "le comédien",
+    "trans": [
+      "名. 演员（阴性 -ne；不只是“喜剧演员”）"
+    ]
+  },
+  {
+    "name": "le pensionnaire",
+    "trans": [
+      "名. 寄宿生；寄宿的人（阳性，阴性同形；不是“领养老金的人”）"
+    ]
+  },
+  {
+    "name": "le célibataire",
+    "trans": [
+      "名. 单身的人（阳性，阴性同形；不是“禁欲者”）"
+    ]
+  },
+  {
+    "name": "la monnaie",
+    "trans": [
+      "名. 零钱；货币（不是泛指的“钱”）"
+    ]
+  },
+  {
+    "name": "le crayon",
+    "trans": [
+      "名. 铅笔（不是“蜡笔”）"
+    ]
+  },
+  {
+    "name": "la caution",
+    "trans": [
+      "名. 押金（不是“小心”）"
+    ]
+  },
+  {
+    "name": "l'addition",
+    "trans": [
+      "名. 账单；加法（阴性；不只是“增加”）"
+    ]
+  },
+  {
+    "name": "la recette",
+    "trans": [
+      "名. 菜谱；收入（不是“收据”）"
+    ]
+  },
+  {
+    "name": "les chips",
+    "trans": [
+      "名. 薯片（阴性复数；不是“薯条”）"
+    ]
+  },
+  {
+    "name": "le tarif",
+    "trans": [
+      "名. 价目，收费标准（不是“关税”）"
+    ]
+  },
+  {
+    "name": "l'occasion",
+    "trans": [
+      "名. 机会；二手货（阴性；不只是“场合”）"
+    ]
+  },
+  {
+    "name": "la chance",
+    "trans": [
+      "名. 运气（不是“机会”）"
+    ]
+  },
+  {
+    "name": "le coin",
+    "trans": [
+      "名. 角落；街角（不是“硬币”）"
+    ]
+  },
+  {
+    "name": "la balance",
+    "trans": [
+      "名. 秤（不是“平衡”）"
+    ]
+  },
+  {
+    "name": "la fabrique",
+    "trans": [
+      "名. 工厂，作坊（不是“布料”）"
+    ]
+  },
+  {
+    "name": "les fournitures",
+    "trans": [
+      "名. 用品（阴性复数；不是“家具”）"
+    ]
+  },
+  {
+    "name": "le procès",
+    "trans": [
+      "名. 诉讼，官司（单复数同形；不是“过程”）"
+    ]
+  },
+  {
+    "name": "la sentence",
+    "trans": [
+      "名. 判决（不是“句子”）"
+    ]
+  },
+  {
+    "name": "le préjudice",
+    "trans": [
+      "名. 损害，损失（不是“偏见”）"
+    ]
+  },
+  {
+    "name": "l'évidence",
+    "trans": [
+      "名. 显而易见的事（阴性；不是“证据”）"
+    ]
+  },
+  {
+    "name": "la franchise",
+    "trans": [
+      "名. 坦率（不只是“特许经营”）"
+    ]
+  },
+  {
+    "name": "la conférence",
+    "trans": [
+      "名. 讲座，演讲（不只是“大型会议”）"
+    ]
+  },
+  {
+    "name": "la lecture",
+    "trans": [
+      "名. 阅读，读书（不是“讲座”）"
+    ]
+  },
+  {
+    "name": "la phrase",
+    "trans": [
+      "名. 句子（不是“短语”）"
+    ]
+  },
+  {
+    "name": "le roman",
+    "trans": [
+      "名. 长篇小说（不是“罗马人”）"
+    ]
+  },
+  {
+    "name": "la nouvelle",
+    "trans": [
+      "名. 消息；短篇小说（不是“长篇小说”）"
+    ]
+  },
+  {
+    "name": "la licence",
+    "trans": [
+      "名. 学士学位；许可（不是“驾照”）"
+    ]
+  },
+  {
+    "name": "la note",
+    "trans": [
+      "名. 分数，成绩；笔记（不是“便条”）"
+    ]
+  },
+  {
+    "name": "la copie",
+    "trans": [
+      "名. 答卷；副本（不只是“复印件”）"
+    ]
+  },
+  {
+    "name": "la formation",
+    "trans": [
+      "名. 培训（不只是“形成”）"
+    ]
+  },
+  {
+    "name": "la notice",
+    "trans": [
+      "名. 说明书（不是“通知”）"
+    ]
+  },
+  {
+    "name": "l'agenda",
+    "trans": [
+      "名. 日程本，记事本（阳性；不是“议程”）"
+    ]
+  },
+  {
+    "name": "le résumé",
+    "trans": [
+      "名. 摘要，概要（不是“简历”）"
+    ]
+  },
+  {
+    "name": "le physique",
+    "trans": [
+      "名. 外貌，身材（不是“物理学”）"
+    ]
+  },
+  {
+    "name": "la médecine",
+    "trans": [
+      "名. 医学（不是“药”）"
+    ]
+  },
+  {
+    "name": "la réplique",
+    "trans": [
+      "名. 台词；回嘴（不只是“复制品”）"
+    ]
+  },
+  {
+    "name": "la partition",
+    "trans": [
+      "名. 乐谱（不是“隔断”）"
+    ]
+  },
+  {
+    "name": "la figure",
+    "trans": [
+      "名. 脸（不是“数字”）"
+    ]
+  },
+  {
+    "name": "le front",
+    "trans": [
+      "名. 额头；前线（不是“前面”）"
+    ]
+  },
+  {
+    "name": "la ride",
+    "trans": [
+      "名. 皱纹（不是“骑行”）"
+    ]
+  },
+  {
+    "name": "la chair",
+    "trans": [
+      "名. 肉，果肉（不是“椅子”）"
+    ]
+  },
+  {
+    "name": "le bras",
+    "trans": [
+      "名. 手臂（单复数同形；不是“胸罩”）"
+    ]
+  },
+  {
+    "name": "le raisin",
+    "trans": [
+      "名. 葡萄（不是“葡萄干”）"
+    ]
+  },
+  {
+    "name": "la prune",
+    "trans": [
+      "名. 李子（不是“西梅干”）"
+    ]
+  },
+  {
+    "name": "le pain",
+    "trans": [
+      "名. 面包（不是“疼痛”）"
+    ]
+  },
+  {
+    "name": "le lard",
+    "trans": [
+      "名. 肥肉，五花肉（不是“猪油”）"
+    ]
+  },
+  {
+    "name": "la liqueur",
+    "trans": [
+      "名. 利口酒，甜酒（不是泛指的“烈酒”）"
+    ]
+  },
+  {
+    "name": "la casserole",
+    "trans": [
+      "名. 有柄深锅（不是“砂锅菜”）"
+    ]
+  },
+  {
+    "name": "la nappe",
+    "trans": [
+      "名. 桌布（不是“小睡”）"
+    ]
+  },
+  {
+    "name": "la veste",
+    "trans": [
+      "名. 短外套，夹克（不是“背心”）"
+    ]
+  },
+  {
+    "name": "la robe",
+    "trans": [
+      "名. 连衣裙（不只是“长袍”）"
+    ]
+  },
+  {
+    "name": "le costume",
+    "trans": [
+      "名. 男式西装；戏装（不只是“演出服”）"
+    ]
+  },
+  {
+    "name": "le smoking",
+    "trans": [
+      "名. 男式晚礼服（不是“吸烟”）"
+    ]
+  },
+  {
+    "name": "le slip",
+    "trans": [
+      "名. 三角内裤（不是“滑倒”）"
+    ]
+  },
+  {
+    "name": "les baskets",
+    "trans": [
+      "名. 运动鞋（阴性复数；不是“篮子”）"
+    ]
+  },
+  {
+    "name": "le tissu",
+    "trans": [
+      "名. 布料（不是“纸巾”）"
+    ]
+  },
+  {
+    "name": "le talon",
+    "trans": [
+      "名. 脚后跟；鞋跟（不是“爪子”）"
+    ]
+  },
+  {
+    "name": "la commode",
+    "trans": [
+      "名. 五斗柜（不是“马桶”）"
+    ]
+  },
+  {
+    "name": "le store",
+    "trans": [
+      "名. 遮光帘，百叶窗（不是“商店”）"
+    ]
+  },
+  {
+    "name": "la caméra",
+    "trans": [
+      "名. 摄像机（不是“照相机”）"
+    ]
+  },
+  {
+    "name": "le photographe",
+    "trans": [
+      "名. 摄影师（阳性，阴性同形；不是“照片”）"
+    ]
+  },
+  {
+    "name": "le ressort",
+    "trans": [
+      "名. 弹簧（不是“度假村”）"
+    ]
+  },
+  {
+    "name": "le récipient",
+    "trans": [
+      "名. 容器（不是“收件人”）"
+    ]
+  },
+  {
+    "name": "le pétrole",
+    "trans": [
+      "名. 石油（不是“汽油”）"
+    ]
+  },
+  {
+    "name": "l'essence",
+    "trans": [
+      "名. 汽油；本质（阴性；第一个意思最常用）"
+    ]
+  },
+  {
+    "name": "l'étiquette",
+    "trans": [
+      "名. 标签（阴性；不只是“礼节”）"
+    ]
+  },
+  {
+    "name": "le préservatif",
+    "trans": [
+      "名. 避孕套（不是“防腐剂”）"
+    ]
+  },
+  {
+    "name": "l'intoxication",
+    "trans": [
+      "名. 中毒（阴性；不是“醉酒”）"
+    ]
+  },
+  {
+    "name": "l'agonie",
+    "trans": [
+      "名. 临终，弥留（阴性；不是“剧痛”）"
+    ]
+  },
+  {
+    "name": "la déception",
+    "trans": [
+      "名. 失望（不是“欺骗”）"
+    ]
+  },
+  {
+    "name": "la confidence",
+    "trans": [
+      "名. 知心话，秘密（不是“自信”）"
+    ]
+  },
+  {
+    "name": "l'humeur",
+    "trans": [
+      "名. 心情（阴性；不是“幽默”）"
+    ]
+  },
+  {
+    "name": "la peine",
+    "trans": [
+      "名. 难过；辛苦（不是“疼痛”）"
+    ]
+  },
+  {
+    "name": "le grief",
+    "trans": [
+      "名. 不满，抱怨（不是“悲伤”）"
+    ]
+  },
+  {
+    "name": "l'injure",
+    "trans": [
+      "名. 辱骂，骂人的话（阴性；不是“受伤”）"
+    ]
+  },
+  {
+    "name": "la misère",
+    "trans": [
+      "名. 贫困（不是“痛苦”）"
+    ]
+  },
+  {
+    "name": "le hasard",
+    "trans": [
+      "名. 偶然，巧合（不是“危险”）"
+    ]
+  },
+  {
+    "name": "l'avis",
+    "trans": [
+      "名. 看法，意见（阳性，单复数同形；不是“忠告”）"
+    ]
+  },
+  {
+    "name": "l'avertissement",
+    "trans": [
+      "名. 警告（阳性；不是“广告”）"
+    ]
+  },
+  {
+    "name": "l'assistance",
+    "trans": [
+      "名. 观众，在场的人；援助（阴性；第一个意思容易忽略）"
+    ]
+  },
+  {
+    "name": "l'affluence",
+    "trans": [
+      "名. 人流，拥挤的人群（阴性；不是“富裕”）"
+    ]
+  },
+  {
+    "name": "l'allure",
+    "trans": [
+      "名. 速度；样子，风度（阴性；不是“诱惑力”）"
+    ]
+  },
+  {
+    "name": "l'apologie",
+    "trans": [
+      "名. 颂扬，辩护（阴性；不是“道歉”）"
+    ]
+  },
+  {
+    "name": "le contrôle",
+    "trans": [
+      "名. 检查；小测验（不只是“控制”）"
+    ]
+  },
+  {
+    "name": "la réunion",
+    "trans": [
+      "名. 会议（不只是“重聚”）"
+    ]
+  },
+  {
+    "name": "le journal",
+    "trans": [
+      "名. 报纸；日记（复数词尾 -aux；不是“学术期刊”）"
+    ]
+  },
+  {
+    "name": "la publicité",
+    "trans": [
+      "名. 广告（不只是“宣传度”）"
+    ]
+  },
+  {
+    "name": "la propriété",
+    "trans": [
+      "名. 房产，地产；所有权；特性（不是“得体”）"
+    ]
+  },
+  {
+    "name": "la propreté",
+    "trans": [
+      "名. 干净，清洁（不是“财产”）"
+    ]
+  },
+  {
+    "name": "rester",
+    "trans": [
+      "动. 留下，待着；仍然是（不是“休息”）"
+    ]
+  },
+  {
+    "name": "blesser",
+    "trans": [
+      "动. 弄伤；伤害（感情）（不是“祝福”）"
+    ]
+  },
+  {
+    "name": "assister à",
+    "trans": [
+      "短语. 出席，在场观看（不是“协助”）"
+    ]
+  },
+  {
+    "name": "passer un examen",
+    "trans": [
+      "短语. 参加考试（不是“考试及格”）"
+    ]
+  },
+  {
+    "name": "attendre",
+    "trans": [
+      "动. 等，等候（不是“出席”）"
+    ]
+  },
+  {
+    "name": "demander",
+    "trans": [
+      "动. 要，请求；问（语气没有“强求”那么重）"
+    ]
+  },
+  {
+    "name": "supporter",
+    "trans": [
+      "动. 忍受（不是“支持”）"
+    ]
+  },
+  {
+    "name": "prétendre",
+    "trans": [
+      "动. 声称（不是“假装”）"
+    ]
+  },
+  {
+    "name": "réaliser",
+    "trans": [
+      "动. 实现，完成；意识到（第一个意思容易忽略）"
+    ]
+  },
+  {
+    "name": "ignorer",
+    "trans": [
+      "动. 不知道（不只是“不理睬”）"
+    ]
+  },
+  {
+    "name": "introduire",
+    "trans": [
+      "动. 插入，放进（不规则；介绍人认识不用它）"
+    ]
+  },
+  {
+    "name": "travailler",
+    "trans": [
+      "动. 工作，干活（不是“旅行”）"
+    ]
+  },
+  {
+    "name": "crier",
+    "trans": [
+      "动. 喊叫（不是“哭”）"
+    ]
+  },
+  {
+    "name": "décevoir",
+    "trans": [
+      "动. 使失望（不规则；不是“欺骗”）"
+    ]
+  },
+  {
+    "name": "achever",
+    "trans": [
+      "动. 完成，结束（变位时拼写有变化；不是“取得成就”）"
+    ]
+  },
+  {
+    "name": "avertir",
+    "trans": [
+      "动. 通知，提醒（不是“做广告”）"
+    ]
+  },
+  {
+    "name": "assumer",
+    "trans": [
+      "动. 承担（责任）（不是“假定”）"
+    ]
+  },
+  {
+    "name": "chasser",
+    "trans": [
+      "动. 打猎；赶走（不是“追赶”）"
+    ]
+  },
+  {
+    "name": "commander",
+    "trans": [
+      "动. 点（菜），订购（不只是“命令”）"
+    ]
+  },
+  {
+    "name": "contrôler",
+    "trans": [
+      "动. 检查，查验（不只是“控制”）"
+    ]
+  },
+  {
+    "name": "défendre",
+    "trans": [
+      "动. 禁止；保卫（第一个意思容易忽略）"
+    ]
+  },
+  {
+    "name": "dresser",
+    "trans": [
+      "动. 竖起，搭起；驯（动物）（不是“穿衣”）"
+    ]
+  },
+  {
+    "name": "embrasser",
+    "trans": [
+      "动. 亲吻（不只是“拥抱”）"
+    ]
+  },
+  {
+    "name": "fixer",
+    "trans": [
+      "动. 固定；定下（时间）；盯着（不是“修理”）"
+    ]
+  },
+  {
+    "name": "garder",
+    "trans": [
+      "动. 保留，保管；照看（不只是“守卫”）"
+    ]
+  },
+  {
+    "name": "labourer",
+    "trans": [
+      "动. 耕地，犁地（不是泛指“劳动”）"
+    ]
+  },
+  {
+    "name": "marcher",
+    "trans": [
+      "动. 走路；（机器）运转（不是“行军”）"
+    ]
+  },
+  {
+    "name": "partir",
+    "trans": [
+      "动. 离开，出发（不规则；不是“分开”）"
+    ]
+  },
+  {
+    "name": "prévenir",
+    "trans": [
+      "动. 事先告知；预防（不规则；第一个意思容易忽略）"
+    ]
+  },
+  {
+    "name": "quitter",
+    "trans": [
+      "动. 离开（不是“放弃、戒掉”）"
+    ]
+  },
+  {
+    "name": "rater",
+    "trans": [
+      "动. 错过，没赶上；搞砸（不是“打分”）"
+    ]
+  },
+  {
+    "name": "remarquer",
+    "trans": [
+      "动. 注意到（不是“发表评论”）"
+    ]
+  },
+  {
+    "name": "rentrer",
+    "trans": [
+      "动. 回家，回来（不是“租”）"
+    ]
+  },
+  {
+    "name": "reporter",
+    "trans": [
+      "动. 推迟，延期（不是“报道”）"
+    ]
+  },
+  {
+    "name": "résumer",
+    "trans": [
+      "动. 概括，总结（不是“继续”）"
+    ]
+  },
+  {
+    "name": "retirer",
+    "trans": [
+      "动. 取出；脱下（不是“退休”）"
+    ]
+  },
+  {
+    "name": "sortir",
+    "trans": [
+      "动. 出去，出来（不规则；不是“分类”）"
+    ]
+  },
+  {
+    "name": "supplier",
+    "trans": [
+      "动. 恳求（不是“供应”）"
+    ]
+  },
+  {
+    "name": "trier",
+    "trans": [
+      "动. 分类，挑拣（不是“尝试”）"
+    ]
+  },
+  {
+    "name": "traîner",
+    "trans": [
+      "动. 拖，拉；闲逛（不是“训练”）"
+    ]
+  },
+  {
+    "name": "user",
+    "trans": [
+      "动. 磨损，用旧（不是“使用”）"
+    ]
+  },
+  {
+    "name": "contempler",
+    "trans": [
+      "动. 凝视，欣赏（不是“打算”）"
+    ]
+  },
+  {
+    "name": "délivrer",
+    "trans": [
+      "动. 解救；颁发（证件）（不是“送货”）"
+    ]
+  },
+  {
+    "name": "ranger",
+    "trans": [
+      "动. 收拾，整理（变位时拼写有变化；不是“范围”）"
+    ]
+  },
+  {
+    "name": "injurier",
+    "trans": [
+      "动. 辱骂（不是“弄伤”）"
+    ]
+  },
+  {
+    "name": "disposer de",
+    "trans": [
+      "短语. 拥有，可支配（不是“丢掉”）"
+    ]
+  },
+  {
+    "name": "sensible",
+    "trans": [
+      "形. 敏感的，感情细腻的（不是“明智的”）"
+    ]
+  },
+  {
+    "name": "large",
+    "trans": [
+      "形. 宽的（不是“大的”）"
+    ]
+  },
+  {
+    "name": "propre",
+    "trans": [
+      "形. 干净的；自己的（不是“合适的”）"
+    ]
+  },
+  {
+    "name": "gentil",
+    "trans": [
+      "形. 亲切的，和善的（阴性 -le；不是“温和轻柔的”）"
+    ]
+  },
+  {
+    "name": "ancien",
+    "trans": [
+      "形. 以前的，前任的；古老的（阴性 -ne；第一个意思容易忽略）"
+    ]
+  },
+  {
+    "name": "confus",
+    "trans": [
+      "形. 难为情的，过意不去的；混乱的（不只是“糊涂的”）"
+    ]
+  },
+  {
+    "name": "commode",
+    "trans": [
+      "形. 方便的，好用的（不是“马桶”）"
+    ]
+  },
+  {
+    "name": "sympathique",
+    "trans": [
+      "形. 讨人喜欢的，友善的（不是“同情的”）"
+    ]
+  },
+  {
+    "name": "versatile",
+    "trans": [
+      "形. 反复无常的（不是“多才多艺的”）"
+    ]
+  },
+  {
+    "name": "mondain",
+    "trans": [
+      "形. 社交界的，上流社会的（不是“平凡的”）"
+    ]
+  },
+  {
+    "name": "compréhensif",
+    "trans": [
+      "形. 善解人意的，体谅人的（阴性词尾 -ve；不是“全面的”）"
+    ]
+  },
+  {
+    "name": "consistant",
+    "trans": [
+      "形. （饭菜）实在的，管饱的；浓稠的（不是“一致的”）"
+    ]
+  },
+  {
+    "name": "fastidieux",
+    "trans": [
+      "形. 枯燥乏味的（阴性词尾 -se；不是“挑剔的”）"
+    ]
+  },
+  {
+    "name": "formidable",
+    "trans": [
+      "形. 极好的，了不起的（不是“可怕的”）"
+    ]
+  },
+  {
+    "name": "terrible",
+    "trans": [
+      "形. 很棒的（口语）；可怕的（不只是“可怕的”）"
+    ]
+  },
+  {
+    "name": "génial",
+    "trans": [
+      "形. 太棒的；天才的（阳性复数词尾 -aux；不是“和蔼的”）"
+    ]
+  },
+  {
+    "name": "important",
+    "trans": [
+      "形. （数量、金额）大的；重要的（不只是“重要的”）"
+    ]
+  },
+  {
+    "name": "lunatique",
+    "trans": [
+      "形. 喜怒无常的（不是“疯的”）"
+    ]
+  },
+  {
+    "name": "maniaque",
+    "trans": [
+      "形. 有洁癖的，过分讲究的（不是“疯狂的”）"
+    ]
+  },
+  {
+    "name": "marron",
+    "trans": [
+      "形. 栗色的，棕色的（不变形；不是“紫红色的”）"
+    ]
+  },
+  {
+    "name": "officieux",
+    "trans": [
+      "形. 非正式的，未经官方宣布的（阴性词尾 -se；不是“爱管闲事的”）"
+    ]
+  },
+  {
+    "name": "onéreux",
+    "trans": [
+      "形. 昂贵的（阴性词尾 -se；不是“繁重的”）"
+    ]
+  },
+  {
+    "name": "rude",
+    "trans": [
+      "形. 艰苦的，严酷的（不是“没礼貌的”）"
+    ]
+  },
+  {
+    "name": "sage",
+    "trans": [
+      "形. 听话的，乖的；明智的（第一个意思容易忽略）"
+    ]
+  },
+  {
+    "name": "sale",
+    "trans": [
+      "形. 脏的（不是“打折”）"
+    ]
+  },
+  {
+    "name": "spirituel",
+    "trans": [
+      "形. 风趣的，机智的；精神的（阴性词尾 -elle；第一个意思容易忽略）"
+    ]
+  },
+  {
+    "name": "susceptible",
+    "trans": [
+      "形. 爱生气的，敏感易怒的；可能……的（+ de）（不只是“易受影响的”）"
+    ]
+  },
+  {
+    "name": "ultérieur",
+    "trans": [
+      "形. 以后的，日后的（不是“别有用心的”）"
+    ]
+  },
+  {
+    "name": "valable",
+    "trans": [
+      "形. 有效的；站得住脚的（不是“值钱的”）"
+    ]
+  },
+  {
+    "name": "trivial",
+    "trans": [
+      "形. 粗俗的（阳性复数词尾 -aux；不只是“琐碎的”）"
+    ]
+  },
+  {
+    "name": "ponctuel",
+    "trans": [
+      "形. 个别的，一次性的；准时的（阴性词尾 -elle；第一个意思容易忽略）"
+    ]
+  },
+  {
+    "name": "pathétique",
+    "trans": [
+      "形. 感人的，悲怆的（不只是“可悲的”）"
+    ]
+  },
+  {
+    "name": "inhabité",
+    "trans": [
+      "形. 无人居住的（不是“有人住的”）"
+    ]
+  },
+  {
+    "name": "impotent",
+    "trans": [
+      "形. 行动不便的（不是“无能的”）"
+    ]
+  },
+  {
+    "name": "l'appartement",
+    "trans": [
+      "名. 公寓，套房（阳性；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "l'adresse",
+    "trans": [
+      "名. 地址（阴性；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "l'enveloppe",
+    "trans": [
+      "名. 信封（阴性；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le développement",
+    "trans": [
+      "名. 发展（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le gouvernement",
+    "trans": [
+      "名. 政府（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "l'environnement",
+    "trans": [
+      "名. 环境（阳性；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "l'équipement",
+    "trans": [
+      "名. 装备，设备（阳性；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "l'exemple",
+    "trans": [
+      "名. 例子（阳性；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "l'exercice",
+    "trans": [
+      "名. 练习；锻炼（阳性；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le mariage",
+    "trans": [
+      "名. 婚礼；婚姻（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le bagage",
+    "trans": [
+      "名. 行李（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le langage",
+    "trans": [
+      "名. 语言，表达方式（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le comité",
+    "trans": [
+      "名. 委员会（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la danse",
+    "trans": [
+      "名. 舞蹈，跳舞（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la réponse",
+    "trans": [
+      "名. 回答，答复（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la défense",
+    "trans": [
+      "名. 保卫；辩护（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la tendance",
+    "trans": [
+      "名. 趋势，倾向（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "l'indépendance",
+    "trans": [
+      "名. 独立（阴性；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la connexion",
+    "trans": [
+      "名. （网络）连接（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la réflexion",
+    "trans": [
+      "名. 思考；想法（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la recommandation",
+    "trans": [
+      "名. 推荐；建议（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la ressource",
+    "trans": [
+      "名. 资源（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la littérature",
+    "trans": [
+      "名. 文学（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le caractère",
+    "trans": [
+      "名. 性格；字，字符（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le rythme",
+    "trans": [
+      "名. 节奏（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la mémoire",
+    "trans": [
+      "名. 记忆力；记忆（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le mouvement",
+    "trans": [
+      "名. 动作；运动（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la personnalité",
+    "trans": [
+      "名. 个性；名人（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "l'ennemi",
+    "trans": [
+      "名. 敌人（阳性；阴性 -e；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "l'hôpital",
+    "trans": [
+      "名. 医院（阳性；复数词尾 -aux；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la forêt",
+    "trans": [
+      "名. 森林（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la girafe",
+    "trans": [
+      "名. 长颈鹿（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "la carotte",
+    "trans": [
+      "名. 胡萝卜（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "l'alcool",
+    "trans": [
+      "名. 酒，酒精（阳性；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le chocolat",
+    "trans": [
+      "名. 巧克力（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le dictionnaire",
+    "trans": [
+      "名. 词典（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le secrétaire",
+    "trans": [
+      "名. 秘书（阳性，阴性同形；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le critère",
+    "trans": [
+      "名. 标准（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le trafic",
+    "trans": [
+      "名. 交通（流量）；非法买卖（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "le futur",
+    "trans": [
+      "名. 未来（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "responsable",
+    "trans": [
+      "形. 负责的，有责任心的（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "indépendant",
+    "trans": [
+      "形. 独立的（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "confortable",
+    "trans": [
+      "形. 舒适的（拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "agressif",
+    "trans": [
+      "形. 好斗的，有攻击性的（阴性词尾 -ve；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "traditionnel",
+    "trans": [
+      "形. 传统的（阴性词尾 -elle；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "professionnel",
+    "trans": [
+      "形. 职业的，专业的（阴性词尾 -elle；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "personnel",
+    "trans": [
+      "形. 个人的（阴性词尾 -elle；拼写和英语不同）"
+    ]
+  },
+  {
+    "name": "raisonnable",
+    "trans": [
+      "形. 合理的；理智的（拼写和英语不同）"
+    ]
+  }
+]

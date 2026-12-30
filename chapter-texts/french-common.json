@@ -1,0 +1,2700 @@
+[
+  {
+    "id": "fr-roi-qui-ne-dormait-pas",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "la fois",
+    "to": "si",
+    "title": "Le roi qui ne dormait pas",
+    "titleZh": "睡不着的国王",
+    "words": {
+      "la fois": "次，回；倍（复数同形）",
+      "le roi": "国王",
+      "très": "很，非常",
+      "riche": "富有的；丰富的（+ en）",
+      "malheureux": "不幸的，不快乐的（复数同形；阴性词尾 -se）",
+      "le mois": "月（复数同形）",
+      "ne": "不，没有（与 pas 等连用；元音前写成 -'）",
+      "dormir": "睡觉（不规则）",
+      "mille": "一千（复数同形）",
+      "celui": "这个，那个（代替前面的阳性名词；阴性词尾 -lle；复数词尾 -ux）",
+      "guérir": "治好；痊愈",
+      "dire": "说，告诉（不规则）",
+      "le médecin": "医生",
+      "planter": "种，栽",
+      "le prêtre": "神父，祭司",
+      "la prière": "祈祷；请求",
+      "le sorcier": "巫师（阴性词尾 -ère）",
+      "brûler": "燃烧；烧坏，烫伤",
+      "la plume": "羽毛；笔尖",
+      "le": "这个，那个（用于阳性名词前；阴性词尾 -a；复数 -s；元音前写成 -'）；他，它",
+      "de": "……的；从……来",
+      "la colère": "愤怒",
+      "vieux": "老的，旧的（元音前词尾用 -eil；阴性词尾 -eille；阳性复数同形）",
+      "le paysan": "农民（阴性 -ne）",
+      "le château": "城堡（复数 -x）",
+      "tout": "所有的，整个（阳性复数词尾 -s；阴性 -e）；一切；非常",
+      "l'horreur": "恐惧；厌恶；可怕的事（阴性）",
+      "obéir": "服从，听话（à）",
+      "le jardin": "花园",
+      "la soupe": "汤",
+      "le lit": "床",
+      "douze": "十二",
+      "l'heure": "小时；时间，点钟（阴性）",
+      "vouloir": "想，想要（不规则）",
+      "prêt": "准备好的（+ à）",
+      "maintenant": "现在"
+    },
+    "text": [
+      [
+        {
+          "en": "Il était une fois un roi très riche, mais très malheureux.",
+          "zh": "从前有一位国王，非常富有，却很不快乐。"
+        },
+        {
+          "en": "Depuis un mois, il ne dormait plus.",
+          "zh": "一个月来，他睡不着觉。"
+        },
+        {
+          "en": "\"Je donnerai mille pièces d'or à celui qui me guérira !\", dit-il.",
+          "zh": "“谁能治好我，我就给他一千枚金币！”他说。"
+        }
+      ],
+      [
+        {
+          "en": "Les médecins lui ont fait boire des plantes amères.",
+          "zh": "医生们让他喝苦苦的草药。"
+        },
+        {
+          "en": "Un prêtre a dit une prière, et un sorcier a brûlé des plumes.",
+          "zh": "神父念了祈祷词，巫师烧了羽毛。"
+        },
+        {
+          "en": "Rien n'a marché. Le roi tremblait de colère et de fatigue.",
+          "zh": "什么都没有用。国王又气又累，浑身发抖。"
+        }
+      ],
+      [
+        {
+          "en": "Un matin, une vieille paysanne est entrée au château.",
+          "zh": "一天早上，一位老农妇走进城堡。"
+        },
+        {
+          "en": "\"Donnez-moi votre couronne et prenez cette pelle\", a-t-elle dit.",
+          "zh": "“把王冠给我，拿着这把铲子。”她说。"
+        },
+        {
+          "en": "Toute la cour a poussé un cri d'horreur.",
+          "zh": "满朝的人都惊恐地叫了起来。"
+        },
+        {
+          "en": "Mais le roi, désespéré, a obéi.",
+          "zh": "可是绝望的国王照做了。"
+        }
+      ],
+      [
+        {
+          "en": "Il a creusé la terre du jardin jusqu'au soir, sous un soleil terrible.",
+          "zh": "他在烈日下挖花园里的土，一直挖到晚上。"
+        },
+        {
+          "en": "Puis il a mangé une soupe et il est tombé sur son lit.",
+          "zh": "然后他喝了一碗汤，倒在床上。"
+        },
+        {
+          "en": "Il a dormi douze heures. Le lendemain, la vieille femme n'a pas voulu d'or.",
+          "zh": "他睡了十二个小时。第二天，老妇人不要金子。"
+        },
+        {
+          "en": "\"Votre jardin est prêt\", a-t-elle dit. \"Maintenant, il faut planter les carottes.\"",
+          "zh": "“您的园子整好了，”她说，“现在该种胡萝卜了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "fois": "la fois",
+      "roi": "le roi",
+      "très": "très",
+      "riche": "riche",
+      "malheureux": "malheureux",
+      "mois": "le mois",
+      "ne": "ne",
+      "dormait": "dormir",
+      "mille": "mille",
+      "celui": "celui",
+      "guérira": "guérir",
+      "dit-il": "dire",
+      "médecins": "le médecin",
+      "prêtre": "le prêtre",
+      "dit": "dire",
+      "prière": "la prière",
+      "sorcier": "le sorcier",
+      "brûlé": "brûler",
+      "plumes": "la plume",
+      "n'a": "ne",
+      "le": "le",
+      "de": "de",
+      "colère": "la colère",
+      "vieille": "vieux",
+      "paysanne": "le paysan",
+      "château": "le château",
+      "toute": "tout",
+      "d'horreur": "l'horreur",
+      "obéi": "obéir",
+      "jardin": "le jardin",
+      "soupe": "la soupe",
+      "lit": "le lit",
+      "dormi": "dormir",
+      "douze": "douze",
+      "heures": "l'heure",
+      "voulu": "vouloir",
+      "prêt": "prêt",
+      "maintenant": "maintenant",
+      "planter": "planter"
+    }
+  },
+  {
+    "id": "fr-chat-sur-le-toit",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "depuis",
+    "to": "gagner",
+    "title": "Le chat sur le toit",
+    "titleZh": "屋顶上的猫",
+    "words": {
+      "depuis": "自从，……以来",
+      "le chat": "猫（阴性 -te）",
+      "être": "是；在（不规则）",
+      "le toit": "屋顶",
+      "il": "他，它（阳性）",
+      "le cri": "叫声，喊声",
+      "terrible": "可怕的；极厉害的",
+      "le quartier": "街区",
+      "dehors": "在外面；外面（阳性）",
+      "avoir": "有（不规则）",
+      "la peur": "害怕",
+      "pauvre": "贫穷的；可怜的",
+      "falloir": "必须，应该；需要（无人称，不规则）",
+      "sauver": "救",
+      "le voisin": "邻居（阴性 -e）",
+      "mais": "但是",
+      "casser": "打碎，弄坏",
+      "heureusement": "幸好",
+      "le tas": "堆；（口语）许多（复数同形）",
+      "la fille": "女孩；女儿",
+      "tourner": "转弯；转动；拍摄",
+      "la tête": "头",
+      "leur": "他们的，她们的（复数 -s）；给他们，对他们",
+      "le camion": "卡车",
+      "son": "他的，她的（用于阳性名词和元音开头的阴性名词前；阴性词尾 -a；复数词尾 -es）",
+      "grimper": "爬，攀登",
+      "haut": "高的；高",
+      "l'animal": "动物（阳性；复数词尾 -aux）",
+      "rentrer": "回家，回来（复合过去时用 être）",
+      "par": "经过，从；每；被；用",
+      "la fenêtre": "窗户",
+      "comment": "怎么，怎样",
+      "descendre": "下来，下（车、楼）（复合过去时用 être）",
+      "la voix": "声音，嗓音（复数同形）",
+      "faible": "虚弱的；弱的"
+    },
+    "text": [
+      [
+        {
+          "en": "Depuis une heure, le chat de madame Petit est assis sur le toit.",
+          "zh": "一个小时了，珀蒂太太的猫一直坐在屋顶上。"
+        },
+        {
+          "en": "Il pousse des cris terribles, et tout le quartier est dehors.",
+          "zh": "它叫得很凄惨，整个街区的人都出来了。"
+        },
+        {
+          "en": "\"Il a peur, le pauvre ! Il faut le sauver !\", dit la vieille dame.",
+          "zh": "“可怜的，它害怕！得救救它！”老太太说。"
+        }
+      ],
+      [
+        {
+          "en": "Un voisin courageux monte à l'échelle, mais un barreau casse.",
+          "zh": "一位勇敢的邻居爬上梯子，可是一级横档断了。"
+        },
+        {
+          "en": "Heureusement, il tombe dans un tas de feuilles.",
+          "zh": "幸好他掉进了一堆树叶里。"
+        },
+        {
+          "en": "Une petite fille montre un poisson au chat. Il tourne la tête.",
+          "zh": "一个小女孩拿鱼给猫看，它把头扭了过去。"
+        }
+      ],
+      [
+        {
+          "en": "Enfin, les pompiers arrivent avec leur gros camion rouge.",
+          "zh": "终于，消防员开着红色的大卡车来了。"
+        },
+        {
+          "en": "Le plus jeune met son casque et grimpe jusqu'en haut.",
+          "zh": "最年轻的一位戴上头盔，一直爬到顶上。"
+        },
+        {
+          "en": "Doucement, il tend la main. Le chat le regarde avec mépris.",
+          "zh": "他轻轻地伸出手。猫轻蔑地看着他。"
+        }
+      ],
+      [
+        {
+          "en": "Puis l'animal se lève, saute sur le balcon, sur le mur, et rentre par la fenêtre.",
+          "zh": "然后它站起来，跳到阳台上，跳到墙上，从窗户回家了。"
+        },
+        {
+          "en": "En bas, personne ne parle.",
+          "zh": "下面没有人说话。"
+        },
+        {
+          "en": "\"Et moi, comment je descends ?\", demande le pompier d'une voix faible.",
+          "zh": "“那我怎么下去？”消防员小声问。"
+        },
+        {
+          "en": "\"J'ai le vertige.\"",
+          "zh": "“我恐高。”"
+        }
+      ]
+    ],
+    "forms": {
+      "depuis": "depuis",
+      "chat": "le chat",
+      "est": "être",
+      "toit": "le toit",
+      "il": "il",
+      "cris": "le cri",
+      "terribles": "terrible",
+      "quartier": "le quartier",
+      "dehors": "dehors",
+      "a": "avoir",
+      "peur": "la peur",
+      "pauvre": "pauvre",
+      "faut": "falloir",
+      "sauver": "sauver",
+      "voisin": "le voisin",
+      "mais": "mais",
+      "casse": "casser",
+      "heureusement": "heureusement",
+      "tas": "le tas",
+      "fille": "la fille",
+      "tourne": "tourner",
+      "tête": "la tête",
+      "leur": "leur",
+      "camion": "le camion",
+      "son": "son",
+      "grimpe": "grimper",
+      "haut": "haut",
+      "l'animal": "l'animal",
+      "rentre": "rentrer",
+      "par": "par",
+      "fenêtre": "la fenêtre",
+      "comment": "comment",
+      "descends": "descendre",
+      "voix": "la voix",
+      "faible": "faible",
+      "j'ai": "avoir"
+    }
+  },
+  {
+    "id": "fr-cles-perdues",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "huit",
+    "to": "bientôt",
+    "title": "Les clés de Julien",
+    "titleZh": "朱利安的钥匙",
+    "words": {
+      "huit": "八",
+      "moins": "更少，较不；减",
+      "et": "和，而且",
+      "plus": "更，更多；不再（与 ne 连用）",
+      "la clé": "钥匙",
+      "fouiller": "翻找；搜查",
+      "le sac": "包，袋子",
+      "réfléchir": "思考（+ à）",
+      "un": "一个（用于阳性名词前；阴性 -e）",
+      "hier": "昨天",
+      "je": "我（元音前写成 -'）",
+      "sept": "七",
+      "poser": "放；提出（问题）",
+      "la course": "跑步，赛跑；（复数）购物",
+      "la bière": "啤酒",
+      "regarder": "看",
+      "sous": "在……下面",
+      "le retard": "迟到，延误",
+      "le patron": "老板（阴性 -ne）",
+      "tuer": "杀死",
+      "boire": "喝（不规则）",
+      "le verre": "玻璃杯；玻璃",
+      "le lait": "奶，牛奶",
+      "avant": "在……之前；以前",
+      "partir": "离开，出发（不规则；复合过去时用 être）",
+      "rester": "留，待；剩下（复合过去时用 être）",
+      "immobile": "不动的",
+      "là": "那里；这里",
+      "entre": "在……之间",
+      "l'œuf": "蛋，鸡蛋（阳性）",
+      "elles": "她们，它们",
+      "marcher": "走路；（机器）运转",
+      "la bouteille": "瓶子",
+      "sûrement": "肯定，很可能",
+      "le manteau": "大衣（复数 -x）"
+    },
+    "text": [
+      [
+        {
+          "en": "Il est huit heures moins cinq, et Julien ne trouve plus ses clés.",
+          "zh": "差五分八点，朱利安找不到钥匙了。"
+        },
+        {
+          "en": "Il a déjà fouillé ses poches, son sac et tous les tiroirs.",
+          "zh": "口袋、包和所有的抽屉他都翻过了。"
+        },
+        {
+          "en": "\"Réfléchis un peu\", dit sa femme. \"Qu'est-ce que tu as fait hier soir ?\"",
+          "zh": "“好好想想，”妻子说，“你昨晚做了什么？”"
+        }
+      ],
+      [
+        {
+          "en": "\"Je suis rentré vers sept heures, j'ai posé les courses et j'ai ouvert une bière.\"",
+          "zh": "“我七点左右回来，放下买的东西，开了一瓶啤酒。”"
+        },
+        {
+          "en": "Il regarde sous le lit, derrière la télé et même dans la poubelle.",
+          "zh": "他看了床底下、电视后面，甚至垃圾桶。"
+        },
+        {
+          "en": "Il ne trouve qu'une vieille chaussette et une pièce de deux euros.",
+          "zh": "他只找到一只旧袜子和一枚两欧元硬币。"
+        }
+      ],
+      [
+        {
+          "en": "\"Je vais encore être en retard ! Mon patron va me tuer.\"",
+          "zh": "“我又要迟到了！老板会杀了我的。”"
+        },
+        {
+          "en": "\"Bois au moins un verre de lait avant de partir\", dit sa femme.",
+          "zh": "“走之前至少喝杯牛奶。”妻子说。"
+        },
+        {
+          "en": "Elle ouvre le frigo et reste immobile.",
+          "zh": "她打开冰箱，愣住了。"
+        },
+        {
+          "en": "Les clés sont là, entre le beurre et les œufs.",
+          "zh": "钥匙就在那里，在黄油和鸡蛋中间。"
+        }
+      ],
+      [
+        {
+          "en": "\"Elles sont froides, mais elles marchent\", dit Julien en riant.",
+          "zh": "“凉是凉，还能用。”朱利安笑着说。"
+        },
+        {
+          "en": "\"Et la bière ?\", demande sa femme.",
+          "zh": "“那啤酒呢？”妻子问。"
+        },
+        {
+          "en": "Julien devient rouge. La bouteille est sûrement dans son manteau.",
+          "zh": "朱利安脸红了。酒瓶肯定在他的大衣里。"
+        }
+      ]
+    ],
+    "forms": {
+      "huit": "huit",
+      "moins": "moins",
+      "et": "et",
+      "plus": "plus",
+      "clés": "la clé",
+      "fouillé": "fouiller",
+      "sac": "le sac",
+      "réfléchis": "réfléchir",
+      "un": "un",
+      "hier": "hier",
+      "je": "je",
+      "sept": "sept",
+      "posé": "poser",
+      "courses": "la course",
+      "bière": "la bière",
+      "regarde": "regarder",
+      "sous": "sous",
+      "retard": "le retard",
+      "patron": "le patron",
+      "tuer": "tuer",
+      "bois": "boire",
+      "verre": "le verre",
+      "lait": "le lait",
+      "avant": "avant",
+      "partir": "partir",
+      "reste": "rester",
+      "immobile": "immobile",
+      "là": "là",
+      "entre": "entre",
+      "œufs": "l'œuf",
+      "elles": "elles",
+      "marchent": "marcher",
+      "bouteille": "la bouteille",
+      "sûrement": "sûrement",
+      "manteau": "le manteau"
+    }
+  },
+  {
+    "id": "fr-peur-de-lavion",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "détester",
+    "to": "le maître",
+    "title": "La peur de l'avion",
+    "titleZh": "害怕坐飞机",
+    "words": {
+      "détester": "讨厌",
+      "l'avion": "飞机（阳性）",
+      "la sœur": "姐妹",
+      "se": "自己（与动词连用；元音前写成 -'）",
+      "se marier": "结婚（+ avec）（复合过去时用 être）",
+      "à": "在；到；（钟点）在",
+      "s'asseoir": "坐下（不规则；复合过去时用 être）",
+      "près": "近（+ de）",
+      "elle": "她，它（阴性）",
+      "serrer": "握紧，抱紧；（衣服）紧",
+      "fort": "强壮的；擅长的；大声地；很",
+      "le siège": "座位；总部；（议会）席位",
+      "le vol": "航班，飞行；偷窃",
+      "demander": "要求；问（+ à）",
+      "croire": "相信；认为（不规则）",
+      "lui": "他（强调或用于介词后）；给他，给她",
+      "expliquer": "解释",
+      "le bruit": "噪音，声音",
+      "le mouvement": "动作，运动",
+      "l'aile": "翅膀；机翼（阴性）",
+      "normal": "正常的（阳性复数词尾 -aux）",
+      "le nuage": "云",
+      "nous": "我们",
+      "secouer": "摇，抖动",
+      "respirer": "呼吸",
+      "mieux": "更好；最好",
+      "la question": "问题",
+      "beaucoup": "很，非常；许多（+ de）",
+      "la chose": "东西；事情",
+      "le pilote": "飞行员；赛车手（阳性，阴性同形）",
+      "vingt": "二十",
+      "jamais": "从不，从来没有（与 ne 连用）",
+      "trembler": "发抖；震动",
+      "ici": "这里",
+      "pas": "不，没有（与 ne 连用）"
+    },
+    "text": [
+      [
+        {
+          "en": "Nadia déteste l'avion, mais sa sœur se marie à Montréal.",
+          "zh": "纳迪娅讨厌坐飞机，可是妹妹要在蒙特利尔结婚。"
+        },
+        {
+          "en": "Assise près du hublot, elle serre très fort les bras de son siège.",
+          "zh": "她坐在窗边，紧紧抓着座椅的扶手。"
+        },
+        {
+          "en": "\"C'est votre premier vol ?\", demande l'homme à côté d'elle.",
+          "zh": "“您第一次坐飞机吗？”旁边的男人问。"
+        }
+      ],
+      [
+        {
+          "en": "\"Non, mais chaque fois je crois que je vais mourir\", répond-elle.",
+          "zh": "“不是，可每次我都觉得自己要死了。”她回答。"
+        },
+        {
+          "en": "L'homme sourit. Il lui explique le bruit des moteurs et le mouvement des ailes.",
+          "zh": "男人笑了，给她解释发动机的声音和机翼的动作。"
+        },
+        {
+          "en": "\"Ça, c'est normal. Et ça aussi. Les nuages nous secouent un peu, c'est tout.\"",
+          "zh": "“这个是正常的，那个也是。云层让我们晃一晃，仅此而已。”"
+        }
+      ],
+      [
+        {
+          "en": "Petit à petit, Nadia respire mieux. Elle pose même quelques questions.",
+          "zh": "渐渐地，纳迪娅呼吸顺畅了，甚至还问了几个问题。"
+        },
+        {
+          "en": "\"Vous savez beaucoup de choses. Vous êtes ingénieur ?\"",
+          "zh": "“您懂得真多，您是工程师吗？”"
+        },
+        {
+          "en": "\"Pilote\", dit-il. \"Depuis vingt ans.\"",
+          "zh": "“飞行员，”他说，“二十年了。”"
+        },
+        {
+          "en": "\"Alors vous n'avez jamais peur, vous !\"",
+          "zh": "“那您从来不害怕吧！”"
+        }
+      ],
+      [
+        {
+          "en": "L'homme regarde ses mains. Elles tremblent un peu.",
+          "zh": "男人看看自己的手，手在微微发抖。"
+        },
+        {
+          "en": "\"Devant, jamais. Mais ici, derrière, je ne vois pas la route.\"",
+          "zh": "“坐在前面从来不怕。可坐在后面这儿，我看不见路。”"
+        },
+        {
+          "en": "Nadia lui prend la main jusqu'à l'atterrissage.",
+          "zh": "纳迪娅握住他的手，一直到降落。"
+        }
+      ]
+    ],
+    "forms": {
+      "déteste": "détester",
+      "l'avion": "l'avion",
+      "sœur": "la sœur",
+      "se": "se",
+      "marie": "se marier",
+      "à": "à",
+      "assise": "s'asseoir",
+      "près": "près",
+      "elle": "elle",
+      "serre": "serrer",
+      "fort": "fort",
+      "siège": "le siège",
+      "vol": "le vol",
+      "demande": "demander",
+      "d'elle": "elle",
+      "crois": "croire",
+      "répond-elle": "elle",
+      "lui": "lui",
+      "explique": "expliquer",
+      "bruit": "le bruit",
+      "mouvement": "le mouvement",
+      "ailes": "l'aile",
+      "normal": "normal",
+      "nuages": "le nuage",
+      "nous": "nous",
+      "secouent": "secouer",
+      "respire": "respirer",
+      "mieux": "mieux",
+      "questions": "la question",
+      "beaucoup": "beaucoup",
+      "choses": "la chose",
+      "pilote": "le pilote",
+      "vingt": "vingt",
+      "jamais": "jamais",
+      "tremblent": "trembler",
+      "ici": "ici",
+      "pas": "pas",
+      "jusqu'à": "à"
+    }
+  },
+  {
+    "id": "fr-rendez-vous-manque",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "samedi",
+    "to": "l'épaule",
+    "title": "Deux cafés",
+    "titleZh": "两家咖啡馆",
+    "words": {
+      "samedi": "星期六（阳性）",
+      "le café": "咖啡；咖啡馆",
+      "la gare": "火车站",
+      "le rendez-vous": "约会，预约（复数同形）",
+      "propre": "干净的；自己的",
+      "acheter": "买（变位时拼写有变化）",
+      "la rose": "玫瑰；粉色的",
+      "venir": "来（不规则；复合过去时用 être）",
+      "le numéro": "号码；（报刊的）期",
+      "changer": "改变；更换（+ de）（变位时拼写有变化）",
+      "l'avis": "意见，看法；通知（阳性；复数同形）",
+      "penser": "想，认为；想着（+ à）",
+      "quatre": "四",
+      "payer": "付款（变位时拼写有变化）",
+      "la pluie": "雨",
+      "autre": "另外的，别的；另一个",
+      "le cœur": "心脏；心",
+      "battre": "打，打败；（心脏）跳动（不规则）",
+      "traverser": "穿过",
+      "la rue": "街，马路",
+      "en": "在，去（阴性国家）；在（某年、某月）；其中的，一些",
+      "même": "相同的；甚至",
+      "jeune": "年轻的；年轻人",
+      "la femme": "女人；妻子",
+      "pousser": "推；生长",
+      "la porte": "门",
+      "l'air": "空气；神情（阳性）",
+      "furieux": "狂怒的（复数同形；阴性词尾 -se）",
+      "éclater": "爆炸，爆裂；爆发",
+      "aller": "去；（身体、情况）怎么样（不规则；复合过去时用 être）",
+      "le cinéma": "电影院；电影",
+      "répondre": "回答（+ à）",
+      "y": "那里，那儿",
+      "seul": "独自的；唯一的",
+      "dans": "在……里面；（多久）以后"
+    },
+    "text": [
+      [
+        {
+          "en": "Samedi, à trois heures, Thomas attend Alice au Café de la Gare.",
+          "zh": "星期六三点，托马斯在“车站咖啡馆”等爱丽丝。"
+        },
+        {
+          "en": "C'est leur premier rendez-vous. Il a mis une chemise propre et acheté une rose.",
+          "zh": "这是他们第一次约会。他穿了件干净衬衫，还买了一枝玫瑰。"
+        },
+        {
+          "en": "Trois heures vingt. Elle ne vient pas, et il n'a pas son numéro.",
+          "zh": "三点二十分，她没有来，而他没有她的号码。"
+        }
+      ],
+      [
+        {
+          "en": "\"Elle a changé d'avis\", pense-t-il avec tristesse.",
+          "zh": "“她改主意了。”他难过地想。"
+        },
+        {
+          "en": "À quatre heures, il paie son café et sort sous la pluie.",
+          "zh": "四点，他付了咖啡钱，走进雨里。"
+        },
+        {
+          "en": "De l'autre côté de la place, il voit une autre enseigne : \"Café de la Gare\".",
+          "zh": "在广场的另一边，他看见另一块招牌：“车站咖啡馆”。"
+        }
+      ],
+      [
+        {
+          "en": "Son cœur bat plus vite. Il traverse la rue en courant.",
+          "zh": "他的心跳加快了，他跑着穿过马路。"
+        },
+        {
+          "en": "Au même moment, une jeune femme pousse la porte et sort, l'air furieux.",
+          "zh": "就在这时，一个年轻女子推门出来，满脸怒气。"
+        },
+        {
+          "en": "\"Alice ! Je t'attendais en face !\"",
+          "zh": "“爱丽丝！我在对面等你呢！”"
+        },
+        {
+          "en": "\"En face ? Mais moi, j'étais ici depuis une heure !\"",
+          "zh": "“对面？可我在这儿等了一个小时！”"
+        }
+      ],
+      [
+        {
+          "en": "Ils se regardent, sous la pluie, et éclatent de rire.",
+          "zh": "他们在雨里互相看着，大笑起来。"
+        },
+        {
+          "en": "\"On va où, alors ?\", demande Thomas.",
+          "zh": "“那我们去哪儿？”托马斯问。"
+        },
+        {
+          "en": "\"Au cinéma\", répond Alice. \"Il n'y en a qu'un seul dans cette ville.\"",
+          "zh": "“去电影院，”爱丽丝回答，“这座城里只有一家。”"
+        }
+      ]
+    ],
+    "forms": {
+      "samedi": "samedi",
+      "café": "le café",
+      "gare": "la gare",
+      "rendez-vous": "le rendez-vous",
+      "propre": "propre",
+      "acheté": "acheter",
+      "rose": "la rose",
+      "vient": "venir",
+      "numéro": "le numéro",
+      "changé": "changer",
+      "d'avis": "l'avis",
+      "pense-t-il": "penser",
+      "quatre": "quatre",
+      "paie": "payer",
+      "pluie": "la pluie",
+      "l'autre": "autre",
+      "autre": "autre",
+      "cœur": "le cœur",
+      "bat": "battre",
+      "traverse": "traverser",
+      "rue": "la rue",
+      "en": "en",
+      "même": "même",
+      "jeune": "jeune",
+      "femme": "la femme",
+      "pousse": "pousser",
+      "porte": "la porte",
+      "l'air": "l'air",
+      "furieux": "furieux",
+      "éclatent": "éclater",
+      "va": "aller",
+      "cinéma": "le cinéma",
+      "répond": "répondre",
+      "n'y": "y",
+      "seul": "seul",
+      "dans": "dans"
+    }
+  },
+  {
+    "id": "fr-tresor-du-grand-pere",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "le trésor",
+    "to": "l'agent",
+    "title": "Le trésor du grand-père",
+    "titleZh": "爷爷的宝藏",
+    "words": {
+      "le trésor": "宝藏，财宝",
+      "ce": "这，那；这个，那个（元音前加 -t；阴性 -tte；复数 -s）",
+      "mystérieux": "神秘的（复数同形；阴性词尾 -se）",
+      "dix": "十",
+      "l'or": "金，黄金（阳性）",
+      "qui": "谁；……的（人、物）",
+      "cacher": "藏；隐瞒",
+      "moi": "我（强调或用于介词后）",
+      "creuser": "挖",
+      "prendre": "拿；乘坐；吃，喝（不规则）",
+      "le travail": "工作（复数词尾 -aux）",
+      "ils": "他们，它们",
+      "soulever": "举起，抬起；引起（现在时 e 变 è）",
+      "la pierre": "石头",
+      "couper": "切；剪；切断",
+      "remplir": "填写；装满",
+      "la terre": "土地，地；（大写）地球",
+      "l'os": "骨头（阳性，复数同形）",
+      "continuer": "继续（+ à）",
+      "vous": "你们；您",
+      "crier": "喊叫",
+      "l'ombre": "阴影，阴凉处；影子（阴性）",
+      "le soir": "晚上",
+      "couvrir": "盖，覆盖（不规则）",
+      "étrange": "奇怪的",
+      "merci": "谢谢",
+      "comprendre": "懂，理解；包括（不规则）",
+      "jeter": "扔；扔掉（变位时拼写有变化）",
+      "août": "八月（阳性，不用冠词）",
+      "plein": "满的（+ de）",
+      "rouge": "红色的；红色（阳性）",
+      "brillant": "闪亮的；出色的",
+      "voilà": "那是，这就是；瞧，……来了",
+      "mentir": "说谎（不规则）"
+    },
+    "text": [
+      [
+        {
+          "en": "\"Il y a un trésor dans ce jardin\", dit le grand-père d'une voix mystérieuse.",
+          "zh": "“这个花园里有宝藏。”爷爷神秘地说。"
+        },
+        {
+          "en": "Léo et Manon, dix et huit ans, ouvrent de grands yeux.",
+          "zh": "十岁的莱奥和八岁的玛农瞪大了眼睛。"
+        },
+        {
+          "en": "\"De l'or ? Des bijoux ? Qui l'a caché ?\"",
+          "zh": "“是金子吗？珠宝吗？谁藏的？”"
+        },
+        {
+          "en": "\"Un pirate, sans doute. Moi, je suis trop vieux pour creuser.\"",
+          "zh": "“大概是海盗吧。我太老了，挖不动了。”"
+        }
+      ],
+      [
+        {
+          "en": "Tout de suite, les enfants prennent des outils et se mettent au travail.",
+          "zh": "孩子们马上拿起工具干了起来。"
+        },
+        {
+          "en": "Ils soulèvent des pierres, coupent des racines et remplissent des seaux de terre.",
+          "zh": "他们搬开石头，切断树根，装满一桶桶土。"
+        },
+        {
+          "en": "À midi, ils trouvent un clou, un os et une vieille cuillère.",
+          "zh": "中午，他们找到一颗钉子、一根骨头和一把旧勺子。"
+        },
+        {
+          "en": "\"Continuez, vous êtes tout près !\", crie le grand-père, assis à l'ombre.",
+          "zh": "“继续，就快到了！”坐在阴凉处的爷爷喊道。"
+        }
+      ],
+      [
+        {
+          "en": "Le soir, ils sont couverts de boue, et il n'y a pas de trésor.",
+          "zh": "傍晚，他们满身是泥，却没有宝藏。"
+        },
+        {
+          "en": "\"C'est étrange\", dit le grand-père. \"En tout cas, merci pour le potager.\"",
+          "zh": "“真奇怪，”爷爷说，“不管怎样，谢谢你们翻好了菜地。”"
+        },
+        {
+          "en": "Les enfants comprennent enfin et lui jettent de l'eau.",
+          "zh": "孩子们终于明白了，朝他泼水。"
+        }
+      ],
+      [
+        {
+          "en": "En août, ils reviennent. Le jardin est plein de tomates rouges et brillantes.",
+          "zh": "八月，他们又来了。花园里满是红艳艳的西红柿。"
+        },
+        {
+          "en": "\"Voilà\", dit le grand-père. \"Je ne mens jamais.\"",
+          "zh": "“瞧，”爷爷说，“我从不说谎。”"
+        }
+      ]
+    ],
+    "forms": {
+      "trésor": "le trésor",
+      "ce": "ce",
+      "mystérieuse": "mystérieux",
+      "dix": "dix",
+      "l'or": "l'or",
+      "qui": "qui",
+      "caché": "cacher",
+      "moi": "moi",
+      "creuser": "creuser",
+      "prennent": "prendre",
+      "travail": "le travail",
+      "ils": "ils",
+      "soulèvent": "soulever",
+      "pierres": "la pierre",
+      "coupent": "couper",
+      "remplissent": "remplir",
+      "terre": "la terre",
+      "os": "l'os",
+      "continuez": "continuer",
+      "vous": "vous",
+      "crie": "crier",
+      "l'ombre": "l'ombre",
+      "soir": "le soir",
+      "couverts": "couvrir",
+      "étrange": "étrange",
+      "merci": "merci",
+      "comprennent": "comprendre",
+      "jettent": "jeter",
+      "août": "août",
+      "plein": "plein",
+      "rouges": "rouge",
+      "brillantes": "brillant",
+      "voilà": "voilà",
+      "mens": "mentir"
+    }
+  },
+  {
+    "id": "fr-loup-du-village",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "le matin",
+    "to": "bête",
+    "title": "Le loup du village",
+    "titleZh": "村里的狼",
+    "words": {
+      "le matin": "早上，上午",
+      "janvier": "一月（阳性）",
+      "découvrir": "发现（不规则）",
+      "la trace": "痕迹，足迹",
+      "le loup": "狼",
+      "annoncer": "宣布；预告（变位时拼写有变化）",
+      "le client": "顾客，客户（阴性 -e）",
+      "faire": "做（不规则）",
+      "le tour": "一圈；（轮到的）次序",
+      "le déjeuner": "午饭",
+      "le parent": "父亲或母亲；亲戚（复数时指父母）",
+      "garder": "保留；看管，照看",
+      "l'enfant": "孩子（阳性，阴性同形）",
+      "organiser": "组织，安排",
+      "la réunion": "会议；聚会",
+      "le chasseur": "猎人（阴性词尾 -se）",
+      "le fusil": "步枪，猎枪",
+      "entendre": "听见",
+      "hurler": "吼叫，嚎叫",
+      "jurer": "发誓；骂人",
+      "voir": "看见；见面（不规则）",
+      "jaune": "黄色的；黄色（阳性）",
+      "ajouter": "添加；补充说",
+      "l'église": "教堂（阴性）",
+      "vers": "朝，向；大约",
+      "approcher": "靠近；临近",
+      "le souffle": "呼吸，气息；风",
+      "viser": "瞄准；以……为目标",
+      "petit": "小的；矮的",
+      "avec": "和……一起；用",
+      "immense": "巨大的，广阔的",
+      "la botte": "靴子；捆，束",
+      "la lampe": "灯",
+      "quand": "什么时候；当……时",
+      "tomber": "摔倒，落下（复合过去时用 être）"
+    },
+    "text": [
+      [
+        {
+          "en": "Un matin de janvier, le boulanger découvre des traces énormes dans la neige.",
+          "zh": "一月的一个早上，面包师在雪地里发现了巨大的脚印。"
+        },
+        {
+          "en": "\"C'est un loup !\", annonce-t-il à ses clients.",
+          "zh": "“是狼！”他对顾客们宣布。"
+        },
+        {
+          "en": "La nouvelle fait le tour du village avant le déjeuner.",
+          "zh": "午饭前，消息就传遍了全村。"
+        }
+      ],
+      [
+        {
+          "en": "Les parents gardent leurs enfants à la maison.",
+          "zh": "父母们把孩子留在家里。"
+        },
+        {
+          "en": "Le maire organise une réunion, et deux chasseurs sortent leurs fusils.",
+          "zh": "村长召集会议，两个猎人拿出了猎枪。"
+        },
+        {
+          "en": "\"Je l'ai entendu hurler cette nuit\", jure la pharmacienne.",
+          "zh": "“我昨晚听见它嚎叫了。”药剂师发誓说。"
+        },
+        {
+          "en": "\"Moi, j'ai vu ses yeux jaunes\", ajoute le facteur.",
+          "zh": "“我看见了它的黄眼睛。”邮递员补充说。"
+        }
+      ],
+      [
+        {
+          "en": "La nuit suivante, dix hommes attendent dans le froid, derrière l'église.",
+          "zh": "第二天夜里，十个男人冒着寒冷，等在教堂后面。"
+        },
+        {
+          "en": "Vers deux heures, une ombre s'approche lentement.",
+          "zh": "两点左右，一个黑影慢慢走近。"
+        },
+        {
+          "en": "Les chasseurs retiennent leur souffle et visent.",
+          "zh": "猎人们屏住呼吸，瞄准了。"
+        },
+        {
+          "en": "\"Ne tirez pas !\", crie une petite voix.",
+          "zh": "“别开枪！”一个细小的声音喊道。"
+        }
+      ],
+      [
+        {
+          "en": "C'est la vieille Marthe, avec d'immenses bottes et une lampe.",
+          "zh": "是老玛尔特，穿着巨大的靴子，提着一盏灯。"
+        },
+        {
+          "en": "\"Ce sont celles de mon pauvre mari\", explique-t-elle. \"Les miennes prennent l'eau.\"",
+          "zh": "“这是我去世的丈夫的靴子，”她解释说，“我的那双漏水。”"
+        },
+        {
+          "en": "\"Et le hurlement ?\"",
+          "zh": "“那嚎叫声呢？”"
+        },
+        {
+          "en": "\"Ça, c'est quand je suis tombée.\"",
+          "zh": "“那是我摔倒的时候。”"
+        }
+      ]
+    ],
+    "forms": {
+      "matin": "le matin",
+      "janvier": "janvier",
+      "découvre": "découvrir",
+      "traces": "la trace",
+      "loup": "le loup",
+      "annonce-t-il": "annoncer",
+      "clients": "le client",
+      "fait": "faire",
+      "tour": "le tour",
+      "déjeuner": "le déjeuner",
+      "parents": "le parent",
+      "gardent": "garder",
+      "enfants": "l'enfant",
+      "organise": "organiser",
+      "réunion": "la réunion",
+      "chasseurs": "le chasseur",
+      "fusils": "le fusil",
+      "entendu": "entendre",
+      "hurler": "hurler",
+      "jure": "jurer",
+      "vu": "voir",
+      "jaunes": "jaune",
+      "ajoute": "ajouter",
+      "l'église": "l'église",
+      "vers": "vers",
+      "s'approche": "approcher",
+      "souffle": "le souffle",
+      "visent": "viser",
+      "petite": "petit",
+      "avec": "avec",
+      "d'immenses": "immense",
+      "bottes": "la botte",
+      "lampe": "la lampe",
+      "quand": "quand",
+      "tombée": "tomber"
+    }
+  },
+  {
+    "id": "fr-bague-du-marie",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "la minute",
+    "to": "fier",
+    "title": "La bague",
+    "titleZh": "戒指",
+    "words": {
+      "la minute": "分钟",
+      "épouser": "和……结婚",
+      "perdre": "丢失；输",
+      "la poche": "口袋",
+      "certain": "确定的；某个，某些",
+      "le frère": "兄弟",
+      "comme": "像，如同；因为；作为",
+      "la chemise": "衬衫",
+      "chercher": "寻找",
+      "partout": "到处",
+      "la voiture": "汽车；车厢",
+      "la chaise": "椅子",
+      "le milieu": "中间；环境（复数 -x）",
+      "la fleur": "花",
+      "la musique": "音乐",
+      "commencer": "开始（+ à）（变位时拼写有变化）",
+      "le bras": "手臂，胳膊（复数同形）",
+      "le père": "父亲",
+      "beau": "美的，好看的；（天气）晴朗的（元音前用 bel；阴性词尾 -lle；复数 -x）",
+      "l'ange": "天使（阳性）",
+      "avaler": "吞，咽下",
+      "que": "什么；（引出从句）；比（元音前写成 -'）",
+      "le fond": "底部；尽里面",
+      "la salle": "厅，室",
+      "alors": "那么；当时",
+      "premier": "第一的（阴性词尾 -ère）",
+      "le rang": "排，行；等级",
+      "le doigt": "手指",
+      "mettre": "放；穿上，戴上（不规则）",
+      "mon": "我的（用于阳性名词和元音开头的阴性名词前；阴性词尾 -a；复数词尾 -es）",
+      "pour": "为了，给；对于",
+      "le mariage": "婚礼；婚姻",
+      "rire": "笑（不规则）；笑（阳性）",
+      "la larme": "眼泪",
+      "doucement": "轻轻地；慢慢地"
+    },
+    "text": [
+      [
+        {
+          "en": "Dans dix minutes, Karim va épouser Sophie, et il a perdu la bague.",
+          "zh": "再过十分钟，卡里姆就要和索菲结婚了，可他把戒指弄丢了。"
+        },
+        {
+          "en": "\"Elle était dans ma poche ce matin, j'en suis certain !\", dit-il à son frère.",
+          "zh": "“今天早上还在我口袋里，我敢肯定！”他对哥哥说。"
+        },
+        {
+          "en": "Son visage est blanc comme sa chemise.",
+          "zh": "他的脸白得像衬衫一样。"
+        }
+      ],
+      [
+        {
+          "en": "Ils cherchent partout : dans la voiture, sous les chaises, au milieu des fleurs.",
+          "zh": "他们到处找：车里、椅子下面、花丛中。"
+        },
+        {
+          "en": "La musique commence. La mariée entre au bras de son père, belle comme un ange.",
+          "zh": "音乐响起。新娘挽着父亲的手臂走进来，美得像天使。"
+        },
+        {
+          "en": "Karim avale sa salive. Que va-t-il lui dire ?",
+          "zh": "卡里姆咽了咽口水。他要对她说什么呢？"
+        }
+      ],
+      [
+        {
+          "en": "Le moment arrive. \"La bague, s'il vous plaît\", dit le maire.",
+          "zh": "时候到了。“请拿出戒指。”市长说。"
+        },
+        {
+          "en": "Silence. Quelqu'un tousse au fond de la salle.",
+          "zh": "一片寂静。大厅后面有人咳嗽。"
+        },
+        {
+          "en": "Alors, au premier rang, le petit neveu de Karim lève le doigt.",
+          "zh": "这时，第一排，卡里姆的小侄子举起了手。"
+        },
+        {
+          "en": "\"Tonton, je l'ai mise à mon ours, pour jouer au mariage.\"",
+          "zh": "“叔叔，我把它戴在我的小熊身上了，我们在玩结婚。”"
+        }
+      ],
+      [
+        {
+          "en": "Toute la salle rit, et Sophie essuie une larme.",
+          "zh": "全场都笑了，索菲擦去一滴眼泪。"
+        },
+        {
+          "en": "\"Et l'ours\", demande-t-elle doucement, \"il a dit oui ?\"",
+          "zh": "“那小熊呢，”她温柔地问，“它说愿意了吗？”"
+        },
+        {
+          "en": "\"Non\", répond l'enfant. \"Il veut réfléchir.\"",
+          "zh": "“没有，”孩子回答，“它要考虑考虑。”"
+        }
+      ]
+    ],
+    "forms": {
+      "minutes": "la minute",
+      "épouser": "épouser",
+      "perdu": "perdre",
+      "poche": "la poche",
+      "certain": "certain",
+      "frère": "le frère",
+      "comme": "comme",
+      "chemise": "la chemise",
+      "cherchent": "chercher",
+      "partout": "partout",
+      "voiture": "la voiture",
+      "chaises": "la chaise",
+      "milieu": "le milieu",
+      "fleurs": "la fleur",
+      "musique": "la musique",
+      "commence": "commencer",
+      "bras": "le bras",
+      "père": "le père",
+      "belle": "beau",
+      "ange": "l'ange",
+      "avale": "avaler",
+      "que": "que",
+      "fond": "le fond",
+      "salle": "la salle",
+      "alors": "alors",
+      "premier": "premier",
+      "rang": "le rang",
+      "doigt": "le doigt",
+      "mise": "mettre",
+      "mon": "mon",
+      "pour": "pour",
+      "mariage": "le mariage",
+      "rit": "rire",
+      "larme": "la larme",
+      "doucement": "doucement"
+    }
+  },
+  {
+    "id": "fr-lapin-du-magicien",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "dernier",
+    "to": "le bar",
+    "title": "Le lapin du magicien",
+    "titleZh": "魔术师的兔子",
+    "words": {
+      "dernier": "最后的；上一个的（阴性词尾 -ère）",
+      "la main": "手",
+      "lent": "慢的",
+      "la moitié": "一半",
+      "montrer": "给……看，指出",
+      "le chapeau": "帽子（复数 -x）",
+      "public": "公共的，公立的（阴性词尾 -que）；观众，公众（阳性）",
+      "rien": "什么也没有（与 ne 连用）",
+      "dedans": "在里面",
+      "frapper": "敲（+ à）；打",
+      "le coup": "击，打；一下，一次",
+      "disparaître": "消失；失踪（不规则）",
+      "le lapin": "兔子",
+      "la goutte": "滴，水滴",
+      "couler": "流；沉没",
+      "sur": "在……上；关于",
+      "le front": "额头；前线",
+      "soudain": "突然；突然的",
+      "troisième": "第三的",
+      "le genou": "膝盖（复数 -x）",
+      "fou": "疯狂的；疯子（阴性词尾 -lle）",
+      "incroyable": "难以置信的",
+      "l'homme": "男人；人，人类（阳性）",
+      "saluer": "打招呼，问好",
+      "l'artiste": "艺术家；艺人（阳性，阴性同形）",
+      "révéler": "揭露，透露（现在时 é 变 è）",
+      "le secret": "秘密",
+      "donner": "给",
+      "gros": "大的，粗的；胖的（阴性 -se；阳性复数同形）",
+      "on": "我们（口语）；人们，有人",
+      "recommencer": "重新开始；又做（变位时拼写有变化）",
+      "demain": "明天"
+    },
+    "text": [
+      [
+        {
+          "en": "Le grand Mirador fait son dernier spectacle ce soir.",
+          "zh": "伟大的米拉多今晚进行最后一场演出。"
+        },
+        {
+          "en": "Il est vieux, ses mains sont lentes, et la salle est à moitié vide.",
+          "zh": "他老了，手脚慢了，剧场里也有一半空着。"
+        },
+        {
+          "en": "Il montre son chapeau noir au public. \"Rien dedans, rien dessous !\"",
+          "zh": "他把黑帽子给观众看。“里面没有，下面也没有！”"
+        }
+      ],
+      [
+        {
+          "en": "Il frappe trois coups et met la main dans le chapeau.",
+          "zh": "他敲了三下，把手伸进帽子里。"
+        },
+        {
+          "en": "Son sourire disparaît. Le lapin n'est pas là.",
+          "zh": "他的笑容消失了。兔子不在里面。"
+        },
+        {
+          "en": "Il cherche encore, et des gouttes de sueur coulent sur son front.",
+          "zh": "他又找了找，汗珠从额头上流下来。"
+        }
+      ],
+      [
+        {
+          "en": "Soudain, une dame du troisième rang pousse un cri.",
+          "zh": "突然，第三排的一位女士叫了起来。"
+        },
+        {
+          "en": "Le lapin blanc est assis sur ses genoux et mange les fleurs de son chapeau.",
+          "zh": "白兔正坐在她的膝盖上，吃她帽子上的花。"
+        },
+        {
+          "en": "Le public se lève et applaudit comme un fou.",
+          "zh": "观众站起来，疯狂地鼓掌。"
+        },
+        {
+          "en": "\"Incroyable ! Comment avez-vous fait ?\", crie un homme.",
+          "zh": "“不可思议！您是怎么做到的？”一个男人喊道。"
+        }
+      ],
+      [
+        {
+          "en": "Le magicien salue, une main sur le cœur.",
+          "zh": "魔术师一手按着胸口，鞠了一躬。"
+        },
+        {
+          "en": "\"Un artiste ne révèle jamais ses secrets\", dit-il.",
+          "zh": "“艺术家从不透露秘密。”他说。"
+        },
+        {
+          "en": "Dans sa loge, il donne une grosse carotte au lapin.",
+          "zh": "在化妆间里，他给了兔子一根大胡萝卜。"
+        },
+        {
+          "en": "\"Merci, mon vieux\", murmure-t-il. \"On recommence demain ?\"",
+          "zh": "“谢谢你，老伙计，”他低声说，“明天再来一次？”"
+        }
+      ]
+    ],
+    "forms": {
+      "dernier": "dernier",
+      "mains": "la main",
+      "lentes": "lent",
+      "moitié": "la moitié",
+      "montre": "montrer",
+      "chapeau": "le chapeau",
+      "public": "public",
+      "rien": "rien",
+      "dedans": "dedans",
+      "frappe": "frapper",
+      "coups": "le coup",
+      "main": "la main",
+      "disparaît": "disparaître",
+      "lapin": "le lapin",
+      "gouttes": "la goutte",
+      "coulent": "couler",
+      "sur": "sur",
+      "front": "le front",
+      "soudain": "soudain",
+      "troisième": "troisième",
+      "genoux": "le genou",
+      "fou": "fou",
+      "incroyable": "incroyable",
+      "homme": "l'homme",
+      "salue": "saluer",
+      "artiste": "l'artiste",
+      "révèle": "révéler",
+      "secrets": "le secret",
+      "donne": "donner",
+      "grosse": "gros",
+      "on": "on",
+      "recommence": "recommencer",
+      "demain": "demain"
+    }
+  },
+  {
+    "id": "fr-nuit-en-prison",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "ancien",
+    "to": "le juge",
+    "title": "Une nuit en prison",
+    "titleZh": "监狱一夜",
+    "words": {
+      "ancien": "古老的；从前的（阴性 -ne）",
+      "la prison": "监狱",
+      "le professeur": "老师；教授",
+      "l'histoire": "历史；故事（阴性）",
+      "visiter": "参观（地方）",
+      "l'étage": "楼层（阳性）",
+      "la cellule": "细胞；牢房",
+      "sombre": "昏暗的；深色的",
+      "le fer": "铁",
+      "pouvoir": "能，可以（不规则）；权力（阳性）",
+      "le moment": "时刻，一会儿",
+      "énorme": "巨大的",
+      "déjà": "已经；曾经",
+      "le téléphone": "电话",
+      "la nuit": "夜，夜里",
+      "la faim": "饿，饥饿",
+      "courir": "跑（不规则）",
+      "le rat": "老鼠，大鼠",
+      "passer": "经过；度过；参加（考试）",
+      "le temps": "时间；天气（复数同形）",
+      "le mur": "墙",
+      "la date": "日期",
+      "écrire": "写（不规则）",
+      "le courage": "勇气",
+      "arriver": "到达；发生（复合过去时用 être）",
+      "le gardien": "看守人，门卫；守门员（阴性 -ne）",
+      "ouvrir": "打开；开门（不规则）",
+      "la surprise": "惊喜，意外",
+      "le dieu": "神；（首字母大写）上帝（复数 -x）",
+      "libre": "自由的；空闲的",
+      "monsieur": "先生（阳性；复数前后都变）",
+      "prêter": "借（出）（+ à）",
+      "votre": "你们的，您的（复数词尾 -os）"
+    },
+    "text": [
+      [
+        {
+          "en": "L'ancienne prison de la ville est aujourd'hui un musée.",
+          "zh": "城里的老监狱如今是一座博物馆。"
+        },
+        {
+          "en": "Paul, professeur d'histoire, visite seul le deuxième étage.",
+          "zh": "历史老师保罗独自参观三楼。"
+        },
+        {
+          "en": "Il entre dans une cellule sombre et s'assoit sur le lit de fer.",
+          "zh": "他走进一间阴暗的牢房，坐在铁床上。"
+        },
+        {
+          "en": "\"Comment pouvait-on vivre ici ?\", se demande-t-il.",
+          "zh": "“人怎么能在这里生活呢？”他心想。"
+        }
+      ],
+      [
+        {
+          "en": "À ce moment-là, la porte se ferme avec un bruit énorme.",
+          "zh": "就在这时，门砰的一声关上了。"
+        },
+        {
+          "en": "Il pousse, il tire, il frappe. Rien à faire.",
+          "zh": "他推，他拉，他敲，都没有用。"
+        },
+        {
+          "en": "Le musée est déjà fermé, et son téléphone n'a plus de batterie.",
+          "zh": "博物馆已经关门，他的手机也没电了。"
+        }
+      ],
+      [
+        {
+          "en": "La nuit tombe. Paul a froid, il a faim, et il entend courir des rats.",
+          "zh": "天黑了。保罗又冷又饿，还听见老鼠在跑。"
+        },
+        {
+          "en": "Pour passer le temps, il lit les noms gravés sur le mur.",
+          "zh": "为了打发时间，他读墙上刻着的名字。"
+        },
+        {
+          "en": "Sous une date de 1892, quelqu'un a écrit : \"Courage, le matin arrive toujours.\"",
+          "zh": "在 1892 年的一个日期下面，有人写着：“鼓起勇气，早晨总会到来。”"
+        }
+      ],
+      [
+        {
+          "en": "À huit heures, la gardienne ouvre la porte et pousse un cri de surprise.",
+          "zh": "八点，女看守打开门，惊讶地叫了起来。"
+        },
+        {
+          "en": "\"Vous êtes resté toute la nuit ? Mon Dieu, vous êtes libre, monsieur !\"",
+          "zh": "“您在这儿待了一整夜？天哪，您自由了，先生！”"
+        },
+        {
+          "en": "\"Une minute\", dit Paul. \"Prêtez-moi votre stylo. Je dois répondre à quelqu'un.\"",
+          "zh": "“等一下，”保罗说，“借我您的笔用用，我得给一个人回信。”"
+        }
+      ]
+    ],
+    "forms": {
+      "l'ancienne": "ancien",
+      "prison": "la prison",
+      "professeur": "le professeur",
+      "d'histoire": "l'histoire",
+      "visite": "visiter",
+      "étage": "l'étage",
+      "cellule": "la cellule",
+      "sombre": "sombre",
+      "fer": "le fer",
+      "pouvait-on": "pouvoir",
+      "moment-là": "le moment",
+      "énorme": "énorme",
+      "déjà": "déjà",
+      "téléphone": "le téléphone",
+      "nuit": "la nuit",
+      "faim": "la faim",
+      "courir": "courir",
+      "rats": "le rat",
+      "passer": "passer",
+      "temps": "le temps",
+      "mur": "le mur",
+      "date": "la date",
+      "écrit": "écrire",
+      "courage": "le courage",
+      "arrive": "arriver",
+      "gardienne": "le gardien",
+      "ouvre": "ouvrir",
+      "surprise": "la surprise",
+      "dieu": "le dieu",
+      "libre": "libre",
+      "monsieur": "monsieur",
+      "prêtez-moi": "prêter",
+      "votre": "votre"
+    }
+  },
+  {
+    "id": "fr-chauffeur-de-taxi",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "le taxi",
+    "to": "la base",
+    "title": "L'homme célèbre",
+    "titleZh": "名人",
+    "words": {
+      "le taxi": "出租车",
+      "vite": "快",
+      "connaître": "认识；了解（不规则）",
+      "le visage": "脸",
+      "la télé": "（口语）电视",
+      "non": "不，不是",
+      "enfin": "终于；最后",
+      "oui": "是，对",
+      "savoir": "知道；会（不规则）；知识（阳性）",
+      "jouer": "玩；演奏（+ de）；打（球）（+ à）",
+      "le policier": "警察（阴性词尾 -ère）；侦探的",
+      "la série": "系列；电视剧",
+      "jeudi": "星期四（阳性）",
+      "peu": "少，不多（+ de）",
+      "vendre": "卖",
+      "le ministre": "部长",
+      "froid": "冷的；冷（阳性）",
+      "longtemps": "很久",
+      "devant": "在……前面；前面（阳性）",
+      "quoi": "什么（用于介词后或口语）",
+      "arrêter": "停止（+ de）；逮捕",
+      "le moteur": "发动机",
+      "retourner": "回去，再去（复合过去时用 être）；翻转",
+      "lentement": "慢慢地",
+      "ah": "啊，哦",
+      "grand": "高的；大的",
+      "sourire": "微笑（不规则）；微笑（阳性）",
+      "ça": "这个，那个",
+      "l'an": "年；岁（阳性）",
+      "parler": "说，讲（+ de）",
+      "le trou": "洞，窟窿",
+      "la route": "公路；路途"
+    },
+    "text": [
+      [
+        {
+          "en": "Un homme avec des lunettes noires monte dans le taxi de Farid.",
+          "zh": "一个戴墨镜的男人上了法里德的出租车。"
+        },
+        {
+          "en": "\"À l'aéroport, vite, s'il vous plaît.\"",
+          "zh": "“去机场，请快一点。”"
+        },
+        {
+          "en": "Farid le regarde dans le rétroviseur. Il connaît ce visage.",
+          "zh": "法里德从后视镜里看着他。他认识这张脸。"
+        }
+      ],
+      [
+        {
+          "en": "\"Vous passez à la télé, non ?\", demande-t-il enfin.",
+          "zh": "“您上过电视，对吧？”他终于问道。"
+        },
+        {
+          "en": "L'homme soupire. \"Oui, quelquefois.\"",
+          "zh": "男人叹了口气。“是的，有时候。”"
+        },
+        {
+          "en": "\"Je le savais ! Vous jouez le policier dans cette série du jeudi !\"",
+          "zh": "“我就知道！您在星期四那部电视剧里演警察！”"
+        },
+        {
+          "en": "\"Non\", répond l'homme, un peu vexé.",
+          "zh": "“不是。”男人有点不高兴地回答。"
+        }
+      ],
+      [
+        {
+          "en": "\"Alors vous êtes chanteur ? Cuisinier ? Vous vendez des matelas ?\"",
+          "zh": "“那您是歌手？厨师？您是卖床垫的？”"
+        },
+        {
+          "en": "\"Je suis ministre\", dit l'homme d'une voix froide.",
+          "zh": "“我是部长。”男人冷冷地说。"
+        },
+        {
+          "en": "Farid réfléchit longtemps. Ils arrivent devant l'aéroport.",
+          "zh": "法里德想了很久。他们到了机场门口。"
+        }
+      ],
+      [
+        {
+          "en": "\"Ministre de quoi ?\"",
+          "zh": "“什么部的部长？”"
+        },
+        {
+          "en": "\"Des Transports.\"",
+          "zh": "“交通部。”"
+        },
+        {
+          "en": "Farid arrête le moteur et se retourne lentement.",
+          "zh": "法里德关掉发动机，慢慢转过身来。"
+        },
+        {
+          "en": "\"Ah, enfin !\", dit-il avec un grand sourire. \"Ça fait dix ans que je veux vous parler des trous dans cette route.\"",
+          "zh": "“啊，总算等到了！”他笑容满面地说，“这条路上的坑，我想跟您谈了十年了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "taxi": "le taxi",
+      "vite": "vite",
+      "connaît": "connaître",
+      "visage": "le visage",
+      "télé": "la télé",
+      "non": "non",
+      "enfin": "enfin",
+      "oui": "oui",
+      "savais": "savoir",
+      "jouez": "jouer",
+      "policier": "le policier",
+      "série": "la série",
+      "jeudi": "jeudi",
+      "peu": "peu",
+      "vendez": "vendre",
+      "ministre": "le ministre",
+      "froide": "froid",
+      "longtemps": "longtemps",
+      "devant": "devant",
+      "quoi": "quoi",
+      "arrête": "arrêter",
+      "moteur": "le moteur",
+      "retourne": "retourner",
+      "lentement": "lentement",
+      "ah": "ah",
+      "grand": "grand",
+      "sourire": "sourire",
+      "ça": "ça",
+      "ans": "l'an",
+      "parler": "parler",
+      "trous": "le trou",
+      "route": "la route"
+    }
+  },
+  {
+    "id": "fr-fantome-de-lhotel",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "le fantôme",
+    "to": "entourer",
+    "title": "Le fantôme de la chambre 12",
+    "titleZh": "12 号房的鬼",
+    "words": {
+      "le fantôme": "鬼，幽灵",
+      "la chambre": "卧室；（旅馆）房间",
+      "prévenir": "通知，提醒；预防（不规则）",
+      "l'hôtel": "旅馆，酒店（阳性）",
+      "mal": "不好，糟；疼痛；坏事（阳性，复数词尾 -aux）",
+      "la personne": "人；没有人（与 ne 连用，不加冠词）",
+      "deux": "二",
+      "l'étudiant": "大学生（阳性；阴性 -e）",
+      "coûter": "价格为，值",
+      "le prix": "价格；奖（复数同形）",
+      "parfait": "完美的",
+      "minuit": "午夜十二点（阳性）",
+      "la lumière": "光；灯光",
+      "tu": "你",
+      "murmurer": "低声说",
+      "la gorge": "喉咙",
+      "sec": "干的，干燥的（阴性词尾 -èche）",
+      "le vent": "风",
+      "le drap": "床单",
+      "l'œil": "眼睛（阳性；复数写法不同，y- 开头）",
+      "le vêtement": "衣服",
+      "la chaussure": "鞋",
+      "briller": "发光，闪耀",
+      "le tapis": "地毯（复数同形）",
+      "la table": "桌子",
+      "quel": "哪个，什么；多么（阴性 -le）",
+      "bon": "好的；好吃的（阴性 -ne）",
+      "la journée": "白天，一天",
+      "la neige": "雪",
+      "le contraire": "相反，反面",
+      "l'année": "年；学年（阴性）"
+    },
+    "text": [
+      [
+        {
+          "en": "\"Il y a un fantôme dans la chambre douze\", prévient la patronne de l'hôtel.",
+          "zh": "“十二号房里有鬼。”旅馆老板娘提醒说。"
+        },
+        {
+          "en": "\"Il est vieux et poli. Il ne fait de mal à personne.\"",
+          "zh": "“他又老又有礼貌，从不伤害人。”"
+        },
+        {
+          "en": "Les deux étudiants rient. La chambre coûte moitié prix, c'est parfait.",
+          "zh": "两个大学生笑了。房间半价，太好了。"
+        }
+      ],
+      [
+        {
+          "en": "À minuit, une porte grince, et une lumière pâle passe sous le lit.",
+          "zh": "半夜，一扇门吱呀作响，一道淡淡的光从床下闪过。"
+        },
+        {
+          "en": "\"Tu as entendu ?\", murmure Lucas, la gorge sèche.",
+          "zh": "“你听见了吗？”卢卡斯嗓子发干，低声说。"
+        },
+        {
+          "en": "\"C'est le vent\", répond Hugo, mais il cache sa tête sous le drap.",
+          "zh": "“是风。”雨果回答，可他把头藏到了被单下面。"
+        }
+      ],
+      [
+        {
+          "en": "Au matin, ils n'en croient pas leurs yeux.",
+          "zh": "早上，他们简直不敢相信自己的眼睛。"
+        },
+        {
+          "en": "Leurs vêtements sont pliés, leurs chaussures brillent, et le tapis est propre.",
+          "zh": "他们的衣服叠好了，鞋子闪闪发亮，地毯也干净了。"
+        },
+        {
+          "en": "Sur la table, il y a un petit mot d'une écriture ancienne.",
+          "zh": "桌上有一张字条，字体很古老。"
+        },
+        {
+          "en": "\"Quel désordre, messieurs ! Bonne journée.\"",
+          "zh": "“真乱啊，先生们！祝你们愉快。”"
+        }
+      ],
+      [
+        {
+          "en": "Ils descendent payer, blancs comme la neige.",
+          "zh": "他们下楼付账，脸白得像雪。"
+        },
+        {
+          "en": "\"Vous partez déjà ?\", demande la patronne.",
+          "zh": "“你们这就走了吗？”老板娘问。"
+        },
+        {
+          "en": "\"Au contraire\", dit Hugo. \"On reste jusqu'à la fin de l'année.\"",
+          "zh": "“正相反，”雨果说，“我们要住到年底。”"
+        }
+      ]
+    ],
+    "forms": {
+      "fantôme": "le fantôme",
+      "chambre": "la chambre",
+      "prévient": "prévenir",
+      "l'hôtel": "l'hôtel",
+      "mal": "mal",
+      "personne": "la personne",
+      "deux": "deux",
+      "étudiants": "l'étudiant",
+      "coûte": "coûter",
+      "prix": "le prix",
+      "parfait": "parfait",
+      "minuit": "minuit",
+      "lumière": "la lumière",
+      "tu": "tu",
+      "murmure": "murmurer",
+      "gorge": "la gorge",
+      "sèche": "sec",
+      "vent": "le vent",
+      "drap": "le drap",
+      "yeux": "l'œil",
+      "vêtements": "le vêtement",
+      "chaussures": "la chaussure",
+      "brillent": "briller",
+      "tapis": "le tapis",
+      "table": "la table",
+      "quel": "quel",
+      "bonne": "bon",
+      "journée": "la journée",
+      "neige": "la neige",
+      "contraire": "le contraire",
+      "l'année": "l'année"
+    }
+  },
+  {
+    "id": "fr-pari-de-mamie",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "trois",
+    "to": "la queue",
+    "title": "Le pari de Mamie",
+    "titleZh": "奶奶的赌约",
+    "words": {
+      "trois": "三",
+      "le garçon": "男孩",
+      "la boule": "球",
+      "la place": "座位；广场；位置",
+      "le village": "村庄",
+      "échanger": "交换（变位时拼写有变化）",
+      "madame": "女士，夫人（阴性；复数前后都变）",
+      "l'argent": "钱；银（阳性）",
+      "oh": "哦，啊",
+      "parier": "打赌",
+      "la dame": "女士",
+      "loin": "远（+ de）",
+      "deuxième": "第二的",
+      "meilleur": "更好的；最好的",
+      "la chance": "运气；机会",
+      "étonner": "使惊讶",
+      "proposer": "提议（+ de）；提供",
+      "hésiter": "犹豫（+ à）",
+      "puis": "然后，接着",
+      "accepter": "接受；同意（+ de）",
+      "retirer": "取出；脱掉，拿掉",
+      "contre": "反对；靠着",
+      "toucher": "碰，摸；感动；领（钱）",
+      "l'effort": "努力（阳性）",
+      "vider": "倒空，清空",
+      "le silence": "安静，沉默",
+      "le champion": "冠军（阴性 -ne）",
+      "ranger": "整理，收拾（变位时拼写有变化）",
+      "le billet": "票；钞票",
+      "offrir": "送（礼物）；提供（不规则）",
+      "la glace": "冰激凌；冰；镜子"
+    },
+    "text": [
+      [
+        {
+          "en": "Trois garçons jouent aux boules sur la place du village.",
+          "zh": "三个男孩在村里的广场上玩滚球。"
+        },
+        {
+          "en": "Une vieille femme les regarde depuis un banc, son panier à la main.",
+          "zh": "一位老妇人提着篮子，坐在长椅上看着他们。"
+        },
+        {
+          "en": "\"Je peux essayer ?\", demande-t-elle.",
+          "zh": "“我能试试吗？”她问。"
+        }
+      ],
+      [
+        {
+          "en": "Les garçons échangent un regard amusé.",
+          "zh": "男孩们好笑地互相看了一眼。"
+        },
+        {
+          "en": "\"Bien sûr, madame, mais nous, on joue pour de l'argent\", dit le plus grand.",
+          "zh": "“当然可以，太太，不过我们是赌钱的。”最高的那个说。"
+        },
+        {
+          "en": "\"Oh, je n'ai que dix euros. Allez, je les parie.\"",
+          "zh": "“哦，我只有十欧元。来吧，我赌了。”"
+        }
+      ],
+      [
+        {
+          "en": "La première boule de la vieille dame tombe très loin. Les garçons sourient.",
+          "zh": "老太太的第一个球落得很远，男孩们笑了。"
+        },
+        {
+          "en": "La deuxième est meilleure. \"Quelle chance !\", dit-elle, étonnée.",
+          "zh": "第二个好一些。“运气真好！”她惊讶地说。"
+        },
+        {
+          "en": "\"On double ?\", propose le grand. Elle hésite, puis elle accepte.",
+          "zh": "“加倍？”大个子提议。她犹豫了一下，然后答应了。"
+        }
+      ],
+      [
+        {
+          "en": "Alors elle retire sa veste et frotte la boule contre sa robe.",
+          "zh": "这时她脱下外套，把球在裙子上擦了擦。"
+        },
+        {
+          "en": "Clac ! Clac ! Elle touche deux boules sur deux, sans effort.",
+          "zh": "啪！啪！她两个球全中，毫不费力。"
+        },
+        {
+          "en": "Les garçons vident leurs poches en silence.",
+          "zh": "男孩们默默地掏空了口袋。"
+        }
+      ],
+      [
+        {
+          "en": "\"Mais qui êtes-vous ?\", demande enfin le plus jeune.",
+          "zh": "“您到底是谁？”最小的那个终于问道。"
+        },
+        {
+          "en": "\"Championne de France, 1974\", dit-elle en rangeant les billets. \"Venez, je vous offre une glace.\"",
+          "zh": "“1974 年法国冠军，”她收起钞票说，“来，我请你们吃冰淇淋。”"
+        }
+      ]
+    ],
+    "forms": {
+      "trois": "trois",
+      "garçons": "le garçon",
+      "boules": "la boule",
+      "place": "la place",
+      "village": "le village",
+      "échangent": "échanger",
+      "madame": "madame",
+      "l'argent": "l'argent",
+      "oh": "oh",
+      "parie": "parier",
+      "boule": "la boule",
+      "dame": "la dame",
+      "loin": "loin",
+      "deuxième": "deuxième",
+      "meilleure": "meilleur",
+      "chance": "la chance",
+      "étonnée": "étonner",
+      "propose": "proposer",
+      "hésite": "hésiter",
+      "puis": "puis",
+      "accepte": "accepter",
+      "retire": "retirer",
+      "contre": "contre",
+      "touche": "toucher",
+      "effort": "l'effort",
+      "vident": "vider",
+      "silence": "le silence",
+      "championne": "le champion",
+      "rangeant": "ranger",
+      "billets": "le billet",
+      "offre": "offrir",
+      "glace": "la glace"
+    }
+  },
+  {
+    "id": "fr-petit-temoin",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "voler",
+    "to": "l'après-midi",
+    "title": "Le petit témoin",
+    "titleZh": "小证人",
+    "words": {
+      "voler": "飞；偷",
+      "la caisse": "收银台；箱子",
+      "le fruit": "水果",
+      "la police": "警察，警方",
+      "interroger": "提问，询问（变位时拼写有变化）",
+      "le témoin": "目击者，证人",
+      "la barbe": "胡子，络腮胡",
+      "affirmer": "断言，肯定地说",
+      "l'inspecteur": "检查员；警探（阳性；阴性词尾 -trice）",
+      "fermer": "关，关闭",
+      "attraper": "抓住；染上（病）",
+      "tirer": "拉；射击，射门",
+      "cinq": "五",
+      "bleu": "蓝色的；蓝色（阳性）",
+      "noir": "黑色的；黑色（阳性）",
+      "sûr": "确定的（+ de）；安全的",
+      "bas": "低的，矮的（阴性 -se）",
+      "se lever": "起床；站起来（变位时拼写有变化；复合过去时用 être）",
+      "la foule": "人群",
+      "baisser": "降低；下降",
+      "avancer": "前进；提前（变位时拼写有变化）",
+      "le pied": "脚",
+      "essayer": "试，尝试（+ de）；试穿（变位时拼写有变化）",
+      "la jambe": "腿",
+      "joli": "漂亮的，好看的",
+      "où": "哪里",
+      "manger": "吃（变位时拼写有变化）",
+      "autant": "同样多，一样地"
+    },
+    "text": [
+      [
+        {
+          "en": "On a volé la caisse du marchand de fruits, et la police interroge les témoins.",
+          "zh": "水果商的钱箱被偷了，警察在询问证人。"
+        },
+        {
+          "en": "\"Il était grand, avec une barbe\", dit une dame.",
+          "zh": "“他个子很高，留着胡子。”一位女士说。"
+        },
+        {
+          "en": "\"Pas du tout ! Il était petit et chauve\", affirme un monsieur.",
+          "zh": "“根本不是！他又矮又秃。”一位先生肯定地说。"
+        }
+      ],
+      [
+        {
+          "en": "L'inspecteur ferme son carnet. Avec ça, il n'attrapera personne.",
+          "zh": "警探合上了本子。靠这些，他谁也抓不到。"
+        },
+        {
+          "en": "Quelqu'un tire sur sa manche. C'est une fillette de cinq ans.",
+          "zh": "有人拉他的袖子，是一个五岁的小女孩。"
+        },
+        {
+          "en": "\"Moi, je l'ai vu. Il avait une chaussure bleue et une chaussure noire.\"",
+          "zh": "“我看见他了。他一只鞋是蓝的，一只鞋是黑的。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Tu es sûre ? Et son visage ?\"",
+          "zh": "“你确定吗？他的脸呢？”"
+        },
+        {
+          "en": "\"Je ne sais pas. Je suis petite, je regarde en bas.\"",
+          "zh": "“不知道。我个子小，我往下看。”"
+        },
+        {
+          "en": "L'inspecteur sourit et lève les yeux vers la foule.",
+          "zh": "警探笑了，抬眼看向人群。"
+        },
+        {
+          "en": "Puis il les baisse, et il avance lentement en regardant les pieds.",
+          "zh": "然后他垂下眼睛，看着人们的脚慢慢往前走。"
+        }
+      ],
+      [
+        {
+          "en": "Près de la fontaine, un homme essaie de cacher sa jambe gauche.",
+          "zh": "喷泉旁边，一个男人想把左腿藏起来。"
+        },
+        {
+          "en": "\"Monsieur, votre chaussure est très jolie\", dit l'inspecteur. \"Où est l'autre ?\"",
+          "zh": "“先生，您的鞋很漂亮，”警探说，“另一只呢？”"
+        },
+        {
+          "en": "Ce soir-là, la fillette mange autant de fraises qu'elle veut.",
+          "zh": "那天晚上，小女孩想吃多少草莓就吃多少。"
+        }
+      ]
+    ],
+    "forms": {
+      "volé": "voler",
+      "caisse": "la caisse",
+      "fruits": "le fruit",
+      "police": "la police",
+      "interroge": "interroger",
+      "témoins": "le témoin",
+      "barbe": "la barbe",
+      "affirme": "affirmer",
+      "l'inspecteur": "l'inspecteur",
+      "ferme": "fermer",
+      "n'attrapera": "attraper",
+      "tire": "tirer",
+      "cinq": "cinq",
+      "bleue": "bleu",
+      "noire": "noir",
+      "sûre": "sûr",
+      "bas": "bas",
+      "lève": "se lever",
+      "foule": "la foule",
+      "baisse": "baisser",
+      "avance": "avancer",
+      "pieds": "le pied",
+      "essaie": "essayer",
+      "jambe": "la jambe",
+      "jolie": "joli",
+      "où": "où",
+      "mange": "manger",
+      "autant": "autant"
+    }
+  },
+  {
+    "id": "fr-vieux-capitaine",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "le capitaine",
+    "to": "le quart",
+    "title": "Le vieux capitaine",
+    "titleZh": "老船长",
+    "words": {
+      "le capitaine": "船长；队长；上尉",
+      "raconter": "讲述",
+      "le voyage": "旅行",
+      "le port": "港口",
+      "l'île": "岛（阴性）",
+      "sans": "没有，不带",
+      "écouter": "听",
+      "la bouche": "嘴",
+      "ouvert": "开着的；开放的",
+      "le jour": "天，日子；白天",
+      "inviter": "邀请",
+      "nouveau": "新的（元音前词尾用 -el；阴性词尾 -elle；复数 -x）",
+      "le bateau": "船（复数 -x）",
+      "le conseil": "建议；委员会",
+      "devenir": "变成，成为（不规则；复合过去时用 être）",
+      "pâle": "苍白的；浅色的",
+      "monter": "上去，登上（复合过去时用 être）；安装",
+      "la mer": "海",
+      "calme": "安静的；冷静的",
+      "pourtant": "然而，可是",
+      "malade": "生病的；病人",
+      "accrocher": "挂，钩住",
+      "le bord": "边，岸",
+      "le côté": "边，侧；方面",
+      "la vérité": "真相，真话",
+      "avouer": "承认，坦白",
+      "sentir": "闻到；感觉；有……气味（不规则）",
+      "seulement": "只，仅仅",
+      "le poisson": "鱼"
+    },
+    "text": [
+      [
+        {
+          "en": "Le capitaine Morel raconte ses voyages au café du port.",
+          "zh": "莫雷尔船长在港口的咖啡馆讲他的航行。"
+        },
+        {
+          "en": "Il a vu des tempêtes, des baleines, des îles sans nom.",
+          "zh": "他见过暴风雨、鲸鱼和没有名字的岛屿。"
+        },
+        {
+          "en": "Les enfants l'écoutent, la bouche ouverte.",
+          "zh": "孩子们张着嘴听他讲。"
+        }
+      ],
+      [
+        {
+          "en": "Un jour, on l'invite sur le nouveau bateau des pêcheurs.",
+          "zh": "有一天，有人邀请他登上渔民的新船。"
+        },
+        {
+          "en": "\"Venez avec nous, capitaine ! Vous nous donnerez des conseils.\"",
+          "zh": "“船长，和我们一起来吧！您给我们些建议。”"
+        },
+        {
+          "en": "Le vieil homme devient pâle, mais tout le monde le regarde. Il monte.",
+          "zh": "老人脸色发白，可大家都看着他。他上了船。"
+        }
+      ],
+      [
+        {
+          "en": "La mer est calme. Pourtant, après cinq minutes, il est déjà malade.",
+          "zh": "海面很平静，可是五分钟后他就难受了。"
+        },
+        {
+          "en": "Il s'accroche au bord et ferme les yeux.",
+          "zh": "他抓住船边，闭上了眼睛。"
+        },
+        {
+          "en": "Le patron du bateau s'assoit à côté de lui.",
+          "zh": "船老大在他身边坐下。"
+        },
+        {
+          "en": "\"Capitaine, dites-moi la vérité. Où avez-vous navigué ?\"",
+          "zh": "“船长，跟我说实话。您在哪里航行过？”"
+        }
+      ],
+      [
+        {
+          "en": "\"Dans les livres\", avoue le vieux. \"J'étais bibliothécaire.\"",
+          "zh": "“在书里，”老人承认，“我以前是图书管理员。”"
+        },
+        {
+          "en": "Le marin garde le silence, puis il éclate de rire.",
+          "zh": "水手沉默了一会儿，然后放声大笑。"
+        },
+        {
+          "en": "\"Gardez votre secret. Mes histoires à moi sentent seulement le poisson.\"",
+          "zh": "“守住您的秘密吧。我自己的故事只有鱼腥味。”"
+        },
+        {
+          "en": "\"Et ce soir, racontez-nous encore la baleine.\"",
+          "zh": "“今晚再给我们讲讲那头鲸鱼。”"
+        }
+      ]
+    ],
+    "forms": {
+      "capitaine": "le capitaine",
+      "raconte": "raconter",
+      "voyages": "le voyage",
+      "port": "le port",
+      "îles": "l'île",
+      "sans": "sans",
+      "l'écoutent": "écouter",
+      "bouche": "la bouche",
+      "ouverte": "ouvert",
+      "jour": "le jour",
+      "l'invite": "inviter",
+      "nouveau": "nouveau",
+      "bateau": "le bateau",
+      "conseils": "le conseil",
+      "devient": "devenir",
+      "pâle": "pâle",
+      "monte": "monter",
+      "mer": "la mer",
+      "calme": "calme",
+      "pourtant": "pourtant",
+      "malade": "malade",
+      "s'accroche": "accrocher",
+      "bord": "le bord",
+      "côté": "le côté",
+      "vérité": "la vérité",
+      "avoue": "avouer",
+      "sentent": "sentir",
+      "seulement": "seulement",
+      "poisson": "le poisson",
+      "racontez-nous": "raconter"
+    }
+  },
+  {
+    "id": "fr-discours-du-maire",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "aujourd'hui",
+    "to": "bravo",
+    "title": "Le discours du maire",
+    "titleZh": "市长的演讲",
+    "words": {
+      "aujourd'hui": "今天；如今",
+      "attendre": "等待",
+      "le soleil": "太阳；阳光",
+      "le discours": "演讲，讲话（复数同形）",
+      "la veste": "外套，上衣",
+      "sortir": "出去（不规则；复合过去时用 être）；拿出",
+      "la feuille": "叶子；（一张）纸",
+      "cher": "贵的；亲爱的（阴性词尾 -ère）",
+      "l'ami": "朋友（阳性；阴性 -e）",
+      "le papier": "纸；（复数）证件",
+      "bouger": "动，移动（变位时拼写有变化）",
+      "le bébé": "婴儿，宝宝",
+      "la liste": "名单，清单",
+      "l'eau": "水（阴性，复数 -x）",
+      "enlever": "脱下；拿掉（变位时拼写有变化）",
+      "la montre": "手表",
+      "court": "短的",
+      "le monde": "世界；人们",
+      "sauter": "跳；跳过",
+      "le costume": "西装；戏服",
+      "la page": "页",
+      "l'avenir": "未来，将来（阳性）",
+      "la ville": "城市",
+      "trouver": "找到；觉得",
+      "le lendemain": "第二天",
+      "la photo": "照片；摄影",
+      "le journal": "报纸；日记（复数词尾 -aux）",
+      "le pays": "国家（复数同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "Aujourd'hui, le maire inaugure la nouvelle piscine.",
+          "zh": "今天，市长为新游泳池揭幕。"
+        },
+        {
+          "en": "Trois cents personnes attendent au soleil, et les enfants sont déjà en maillot de bain.",
+          "zh": "三百人在太阳下等着，孩子们已经换上了泳衣。"
+        },
+        {
+          "en": "Le maire monte sur l'estrade et cherche son discours dans sa veste.",
+          "zh": "市长走上讲台，在外套里找演讲稿。"
+        }
+      ],
+      [
+        {
+          "en": "Il sort une feuille, met ses lunettes et commence à lire.",
+          "zh": "他拿出一张纸，戴上眼镜，念了起来。"
+        },
+        {
+          "en": "\"Chers amis, deux kilos de pommes de terre, du beurre et du papier toilette.\"",
+          "zh": "“亲爱的朋友们，两公斤土豆、黄油和卫生纸。”"
+        },
+        {
+          "en": "Personne ne bouge. Un bébé rit.",
+          "zh": "没有人动。一个婴儿笑了。"
+        },
+        {
+          "en": "Le maire retourne la feuille. Rien. C'est la liste de sa femme.",
+          "zh": "市长把纸翻过来，什么也没有。这是他妻子的清单。"
+        }
+      ],
+      [
+        {
+          "en": "Il devient rouge, regarde l'eau bleue, puis les enfants.",
+          "zh": "他脸红了，看看蓝色的水，又看看孩子们。"
+        },
+        {
+          "en": "Alors il enlève ses chaussures, sa cravate et sa montre.",
+          "zh": "于是他脱掉鞋子，摘下领带和手表。"
+        },
+        {
+          "en": "\"Mon discours est court\", dit-il. \"Tout le monde à l'eau !\"",
+          "zh": "“我的演讲很短，”他说，“大家下水吧！”"
+        },
+        {
+          "en": "Et il saute dans la piscine avec son costume.",
+          "zh": "他穿着西装跳进了泳池。"
+        }
+      ],
+      [
+        {
+          "en": "Au même moment, au supermarché, sa femme lit une belle page sur l'avenir de la ville.",
+          "zh": "与此同时，他的妻子正在超市里读一篇关于城市未来的漂亮文章。"
+        },
+        {
+          "en": "Elle ne trouve pas les pommes de terre.",
+          "zh": "她没有找到土豆。"
+        },
+        {
+          "en": "Le lendemain, la photo est dans tous les journaux du pays.",
+          "zh": "第二天，全国的报纸都登了那张照片。"
+        }
+      ]
+    ],
+    "forms": {
+      "aujourd'hui": "aujourd'hui",
+      "attendent": "attendre",
+      "soleil": "le soleil",
+      "discours": "le discours",
+      "veste": "la veste",
+      "sort": "sortir",
+      "feuille": "la feuille",
+      "chers": "cher",
+      "amis": "l'ami",
+      "papier": "le papier",
+      "bouge": "bouger",
+      "bébé": "le bébé",
+      "liste": "la liste",
+      "l'eau": "l'eau",
+      "enlève": "enlever",
+      "montre": "la montre",
+      "court": "court",
+      "monde": "le monde",
+      "saute": "sauter",
+      "costume": "le costume",
+      "page": "la page",
+      "l'avenir": "l'avenir",
+      "ville": "la ville",
+      "trouve": "trouver",
+      "lendemain": "le lendemain",
+      "photo": "la photo",
+      "journaux": "le journal",
+      "pays": "le pays"
+    }
+  },
+  {
+    "id": "fr-voleur-de-livres",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "chaque",
+    "to": "la fumée",
+    "title": "Le voleur de livres",
+    "titleZh": "偷书的人",
+    "words": {
+      "chaque": "每个，每",
+      "lundi": "星期一（阳性）",
+      "le livre": "书",
+      "le roman": "长篇小说",
+      "l'étoile": "星星（阴性）",
+      "appeler": "叫；打电话给（变位时拼写有变化）",
+      "le mari": "丈夫",
+      "la semaine": "星期，周",
+      "suivant": "下面的，下一个的",
+      "intérieur": "里面的，内部的；内部（阳性）",
+      "la carte": "卡片；地图；菜单",
+      "magnifique": "非常美的，壮丽的",
+      "pleurer": "哭",
+      "la fin": "结尾，结束",
+      "revenir": "回来（不规则；复合过去时用 être）",
+      "trop": "太，过于",
+      "triste": "悲伤的，难过的",
+      "le pardon": "原谅；（打扰了）对不起",
+      "curieux": "好奇的；奇怪的（阴性词尾 -se）",
+      "le dimanche": "星期天",
+      "éteindre": "关（灯、电器）；熄灭（不规则）",
+      "derrière": "在……后面；后面（阳性）",
+      "le ménage": "家务，打扫",
+      "rapporter": "带回；汇报；带来收益",
+      "toujours": "总是；仍然",
+      "bien": "好；很；财产，善（阳性）",
+      "finir": "结束，完成（+ de）",
+      "le magasin": "商店"
+    },
+    "text": [
+      [
+        {
+          "en": "Chaque lundi, il manque un livre dans la petite librairie d'Agnès.",
+          "zh": "每个星期一，阿涅丝的小书店里都会少一本书。"
+        },
+        {
+          "en": "Un roman, un recueil de poèmes, puis un gros livre sur les étoiles.",
+          "zh": "一本小说，一本诗集，然后是一本关于星星的厚书。"
+        },
+        {
+          "en": "\"Je devrais appeler la police\", dit-elle à son mari.",
+          "zh": "“我该报警。”她对丈夫说。"
+        }
+      ],
+      [
+        {
+          "en": "Mais la semaine suivante, le roman est de nouveau à sa place.",
+          "zh": "可是下个星期，那本小说又回到了原处。"
+        },
+        {
+          "en": "À l'intérieur, il y a une petite carte : \"Magnifique. J'ai pleuré à la fin.\"",
+          "zh": "里面有一张小卡片：“太美了。结尾我哭了。”"
+        },
+        {
+          "en": "Les poèmes reviennent aussi. \"Un peu trop tristes pour moi, pardon.\"",
+          "zh": "诗集也回来了。“对我来说有点太悲伤，抱歉。”"
+        }
+      ],
+      [
+        {
+          "en": "Agnès est curieuse. Le dimanche soir, elle éteint la lumière et attend.",
+          "zh": "阿涅丝很好奇。星期天晚上，她关了灯等着。"
+        },
+        {
+          "en": "Vers onze heures, la porte de derrière s'ouvre sans bruit.",
+          "zh": "十一点左右，后门悄悄地开了。"
+        },
+        {
+          "en": "C'est la femme de ménage, une dame timide d'une soixantaine d'années.",
+          "zh": "是清洁工，一位六十来岁、很腼腆的女士。"
+        }
+      ],
+      [
+        {
+          "en": "\"Je les rapporte toujours\", dit-elle, la tête basse. \"Ils sont trop chers pour moi.\"",
+          "zh": "“我每次都还回来，”她低着头说，“这些书对我来说太贵了。”"
+        },
+        {
+          "en": "Agnès pense aux petites cartes. Elle les a toutes gardées.",
+          "zh": "阿涅丝想到了那些小卡片。她把它们全都留着。"
+        },
+        {
+          "en": "\"Le livre sur les étoiles, il est bien ?\", demande-t-elle.",
+          "zh": "“那本关于星星的书好看吗？”她问。"
+        },
+        {
+          "en": "\"Je n'ai pas fini.\"",
+          "zh": "“我还没看完。”"
+        },
+        {
+          "en": "\"Alors finissez-le. Et écrivez-moi une carte pour chaque livre du magasin.\"",
+          "zh": "“那就看完吧。然后给店里的每本书都写一张卡片。”"
+        }
+      ]
+    ],
+    "forms": {
+      "chaque": "chaque",
+      "lundi": "lundi",
+      "livre": "le livre",
+      "roman": "le roman",
+      "étoiles": "l'étoile",
+      "appeler": "appeler",
+      "mari": "le mari",
+      "semaine": "la semaine",
+      "suivante": "suivant",
+      "l'intérieur": "intérieur",
+      "carte": "la carte",
+      "magnifique": "magnifique",
+      "pleuré": "pleurer",
+      "fin": "la fin",
+      "reviennent": "revenir",
+      "trop": "trop",
+      "tristes": "triste",
+      "pardon": "le pardon",
+      "curieuse": "curieux",
+      "dimanche": "le dimanche",
+      "éteint": "éteindre",
+      "derrière": "derrière",
+      "ménage": "le ménage",
+      "rapporte": "rapporter",
+      "toujours": "toujours",
+      "cartes": "la carte",
+      "bien": "bien",
+      "fini": "finir",
+      "finissez-le": "finir",
+      "magasin": "le magasin"
+    }
+  },
+  {
+    "id": "fr-lettre-damour",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "vivre",
+    "to": "l'essence",
+    "title": "Une lettre d'amour",
+    "titleZh": "一封情书",
+    "words": {
+      "vivre": "生活，居住；活着（不规则）",
+      "recevoir": "收到；接待（不规则）",
+      "la lettre": "信；字母",
+      "lire": "读，看（书）（不规则）",
+      "la ligne": "线；线路；行",
+      "l'amour": "爱，爱情（阳性）",
+      "me": "我（宾语，元音前写成 -'）",
+      "manquer": "错过；缺少；使想念",
+      "vérifier": "检查，核实",
+      "l'adresse": "地址（阴性）",
+      "le nom": "名字，姓；名称",
+      "devoir": "应该，必须；欠（不规则）",
+      "le bout": "尽头，末端；一小块",
+      "midi": "中午十二点（阳性）",
+      "notre": "我们的（复数词尾 -os）",
+      "le lac": "湖",
+      "le cheveu": "头发（复数 -x）",
+      "blanc": "白色的；白色（阳性）（阴性 -he）",
+      "le regard": "目光，眼神",
+      "inquiet": "担心的，不安的（阴性词尾 -ète）",
+      "chez": "在……家；在……那里",
+      "tendre": "递，伸出；拉紧；温柔的；嫩的",
+      "mourir": "死（不规则；复合过去时用 être）",
+      "le printemps": "春天（复数同形）",
+      "le hasard": "偶然，巧合",
+      "la maison": "房子；家",
+      "vide": "空的",
+      "prochain": "下一个的"
+    },
+    "text": [
+      [
+        {
+          "en": "Le facteur donne une enveloppe rose à monsieur Garnier.",
+          "zh": "邮递员把一个粉红色信封交给加尼埃先生。"
+        },
+        {
+          "en": "Il a soixante-dix ans, il vit seul, et il ne reçoit que des factures.",
+          "zh": "他七十岁，一个人住，平时只收到账单。"
+        },
+        {
+          "en": "Il ouvre la lettre et lit la première ligne : \"Mon amour, tu me manques.\"",
+          "zh": "他打开信，读了第一行：“亲爱的，我想你。”"
+        }
+      ],
+      [
+        {
+          "en": "Il vérifie l'enveloppe. C'est bien son adresse, mais ce n'est pas son nom.",
+          "zh": "他看了看信封。地址是他家的，名字却不是他的。"
+        },
+        {
+          "en": "Il devrait s'arrêter là. Il lit quand même jusqu'au bout.",
+          "zh": "他本该就此打住，却还是读到了最后。"
+        },
+        {
+          "en": "\"Je t'attendrai samedi à midi, sur notre banc, près du lac. Louise.\"",
+          "zh": "“星期六中午，我在湖边我们的长椅上等你。路易丝。”"
+        }
+      ],
+      [
+        {
+          "en": "Samedi, monsieur Garnier met sa plus belle cravate et va au lac.",
+          "zh": "星期六，加尼埃先生系上最好看的领带，去了湖边。"
+        },
+        {
+          "en": "Une dame aux cheveux blancs est assise sur le banc, le regard inquiet.",
+          "zh": "一位白发女士坐在长椅上，目光不安。"
+        },
+        {
+          "en": "\"Madame, votre lettre est arrivée chez moi\", dit-il en lui tendant l'enveloppe.",
+          "zh": "“夫人，您的信寄到我家了。”他说着把信封递给她。"
+        }
+      ],
+      [
+        {
+          "en": "Elle la prend et sourit tristement.",
+          "zh": "她接过信，悲伤地笑了笑。"
+        },
+        {
+          "en": "\"C'est pour mon mari. Il est mort il y a trois ans. Je lui écris chaque printemps.\"",
+          "zh": "“这是写给我丈夫的。他三年前去世了。每年春天我都给他写信。”"
+        },
+        {
+          "en": "\"J'écris un numéro au hasard. Je croyais que cette maison était vide.\"",
+          "zh": "“门牌号是我随便写的。我以为那座房子没人住。”"
+        }
+      ],
+      [
+        {
+          "en": "Ils regardent les canards en silence.",
+          "zh": "他们默默地看着鸭子。"
+        },
+        {
+          "en": "\"L'année prochaine\", dit enfin monsieur Garnier, \"mettez le même numéro. Je vous répondrai.\"",
+          "zh": "“明年，”加尼埃先生终于说，“请写同样的号码。我会给您回信。”"
+        }
+      ]
+    ],
+    "forms": {
+      "vit": "vivre",
+      "reçoit": "recevoir",
+      "lettre": "la lettre",
+      "lit": "lire",
+      "ligne": "la ligne",
+      "amour": "l'amour",
+      "me": "me",
+      "manques": "manquer",
+      "vérifie": "vérifier",
+      "adresse": "l'adresse",
+      "nom": "le nom",
+      "devrait": "devoir",
+      "bout": "le bout",
+      "midi": "midi",
+      "notre": "notre",
+      "lac": "le lac",
+      "cheveux": "le cheveu",
+      "blancs": "blanc",
+      "regard": "le regard",
+      "inquiet": "inquiet",
+      "chez": "chez",
+      "tendant": "tendre",
+      "mort": "mourir",
+      "printemps": "le printemps",
+      "hasard": "le hasard",
+      "maison": "la maison",
+      "vide": "vide",
+      "prochaine": "prochain"
+    }
+  },
+  {
+    "id": "fr-chute-sur-scene",
+    "language": "fr",
+    "dict": "french-common",
+    "from": "le rôle",
+    "to": "la cuisse",
+    "title": "La chute",
+    "titleZh": "摔倒",
+    "words": {
+      "le rôle": "角色；作用",
+      "entrer": "进入（复合过去时用 être）",
+      "répéter": "重复；排练（变位时拼写有变化）",
+      "le geste": "手势，动作",
+      "le miroir": "镜子",
+      "la mère": "母亲",
+      "la scène": "舞台；一幕，场景",
+      "grave": "严重的；严肃的",
+      "le héros": "英雄；主人公（阴性词尾 -ïne；复数同形）",
+      "le fils": "儿子（复数同形）",
+      "le dos": "背（复数同形）",
+      "droit": "右边的；直的；直直地",
+      "long": "长的（阴性 -ue）",
+      "la robe": "连衣裙",
+      "briser": "打碎，打破",
+      "le sol": "地面；土壤",
+      "nerveux": "紧张的，焦躁的（阴性词尾 -se；阳性复数同形）",
+      "relever": "扶起，抬起；提高；（se）站起来（现在时 e 变 è）",
+      "aussi": "也；同样",
+      "le mot": "词；几句话，便条",
+      "la pièce": "房间；硬币；戏剧；件",
+      "silencieux": "安静的，沉默的（复数同形；阴性词尾 -se）",
+      "les gens": "人们（复数）",
+      "après": "在……之后；之后",
+      "le spectacle": "演出，表演",
+      "la soirée": "晚上（整段时间）；晚会",
+      "la seconde": "秒；高中一年级",
+      "encore": "还，仍然；再"
+    },
+    "text": [
+      [
+        {
+          "en": "Clara a un tout petit rôle : elle entre, elle pose un plateau et elle sort.",
+          "zh": "克拉拉的角色很小：进来，放下托盘，出去。"
+        },
+        {
+          "en": "Elle répète ce geste depuis des semaines devant son miroir.",
+          "zh": "几个星期来，她一直对着镜子练习这个动作。"
+        },
+        {
+          "en": "Sa mère, son père et son ancien professeur sont dans la salle.",
+          "zh": "她的妈妈、爸爸和以前的老师都在剧场里。"
+        }
+      ],
+      [
+        {
+          "en": "La scène est grave : le héros vient de perdre son fils.",
+          "zh": "这场戏很沉重：主人公刚失去了儿子。"
+        },
+        {
+          "en": "Clara entre, le dos droit, et marche sur sa longue robe.",
+          "zh": "克拉拉挺直腰背走进来，踩到了自己的长裙。"
+        },
+        {
+          "en": "Elle tombe. Les verres volent et se brisent sur le sol.",
+          "zh": "她摔倒了。杯子飞出去，在地上摔得粉碎。"
+        }
+      ],
+      [
+        {
+          "en": "Un rire nerveux monte dans le public.",
+          "zh": "观众席里响起一阵紧张的笑声。"
+        },
+        {
+          "en": "Alors le vieux comédien s'arrête, la regarde et lui tend la main.",
+          "zh": "这时，老演员停下来，看着她，向她伸出手。"
+        },
+        {
+          "en": "\"Relève-toi, mon enfant\", dit-il doucement. \"Moi aussi, je suis tombé aujourd'hui.\"",
+          "zh": "“站起来，孩子，”他轻声说，“我今天也摔倒了。”"
+        },
+        {
+          "en": "Ces mots ne sont pas dans la pièce. La salle devient silencieuse, et des gens pleurent.",
+          "zh": "剧本里没有这些话。全场安静下来，有人哭了。"
+        }
+      ],
+      [
+        {
+          "en": "Après le spectacle, Clara demande pardon au metteur en scène.",
+          "zh": "演出结束后，克拉拉向导演道歉。"
+        },
+        {
+          "en": "\"Pardon de quoi ?\", répond-il. \"C'était le plus beau moment de la soirée.\"",
+          "zh": "“道什么歉？”他回答，“那是今晚最美的一刻。”"
+        },
+        {
+          "en": "Il réfléchit une seconde. \"Demain, tu tombes encore. Mais cette fois, avec des verres en plastique.\"",
+          "zh": "他想了一秒钟。“明天你接着摔。不过这次用塑料杯子。”"
+        }
+      ]
+    ],
+    "forms": {
+      "rôle": "le rôle",
+      "entre": "entrer",
+      "répète": "répéter",
+      "geste": "le geste",
+      "miroir": "le miroir",
+      "mère": "la mère",
+      "scène": "la scène",
+      "grave": "grave",
+      "héros": "le héros",
+      "fils": "le fils",
+      "dos": "le dos",
+      "droit": "droit",
+      "longue": "long",
+      "robe": "la robe",
+      "brisent": "briser",
+      "sol": "le sol",
+      "nerveux": "nerveux",
+      "relève-toi": "relever",
+      "aussi": "aussi",
+      "mots": "le mot",
+      "pièce": "la pièce",
+      "silencieuse": "silencieux",
+      "gens": "les gens",
+      "après": "après",
+      "spectacle": "le spectacle",
+      "soirée": "la soirée",
+      "seconde": "la seconde",
+      "encore": "encore"
+    }
+  }
+]

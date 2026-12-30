@@ -1,0 +1,1664 @@
+[
+  {
+    "name": "avoir un coup de barre",
+    "trans": [
+      "短语. 突然很累，一下子没了精神（口语；字面：挨了一棍子）"
+    ]
+  },
+  {
+    "name": "avoir un coup de pompe",
+    "trans": [
+      "短语. 突然累得没力气（口语；字面：挨了一下打气筒）"
+    ]
+  },
+  {
+    "name": "être sur les rotules",
+    "trans": [
+      "短语. 累垮，精疲力尽（口语；字面：用膝盖骨撑着）"
+    ]
+  },
+  {
+    "name": "être au bout du rouleau",
+    "trans": [
+      "短语. 身心耗尽，撑不下去（口语；字面：到了纸卷的尽头）"
+    ]
+  },
+  {
+    "name": "n'en pouvoir plus",
+    "trans": [
+      "短语. 受不了了，撑不住了（字面：再也不能了）"
+    ]
+  },
+  {
+    "name": "être à plat",
+    "trans": [
+      "短语. 浑身没劲；（轮胎、电池）没气，没电（字面：瘪平了）"
+    ]
+  },
+  {
+    "name": "être à bout",
+    "trans": [
+      "短语. 忍到极限，精神撑不住了（字面：在尽头）"
+    ]
+  },
+  {
+    "name": "dormir debout",
+    "trans": [
+      "短语. 困得睁不开眼（字面：站着睡觉）"
+    ]
+  },
+  {
+    "name": "piquer du nez",
+    "trans": [
+      "短语. 打瞌睡，头直往下点（口语；字面：鼻子朝下栽）"
+    ]
+  },
+  {
+    "name": "tomber de sommeil",
+    "trans": [
+      "短语. 困极了（字面：因为困而倒下）"
+    ]
+  },
+  {
+    "name": "ne pas fermer l'œil",
+    "trans": [
+      "短语. 一夜没合眼，睡不着（字面：没闭上眼）"
+    ]
+  },
+  {
+    "name": "passer une nuit blanche",
+    "trans": [
+      "短语. 熬通宵，整夜没睡（字面：过一个白色的夜）"
+    ]
+  },
+  {
+    "name": "dormir sur ses deux oreilles",
+    "trans": [
+      "短语. 放心睡，高枕无忧（字面：枕着两只耳朵睡）"
+    ]
+  },
+  {
+    "name": "dormir comme une souche",
+    "trans": [
+      "短语. 睡得死沉（字面：睡得像树桩）"
+    ]
+  },
+  {
+    "name": "dormir comme un bébé",
+    "trans": [
+      "短语. 睡得很香（字面：睡得像婴儿）"
+    ]
+  },
+  {
+    "name": "faire la grasse matinée",
+    "trans": [
+      "短语. 睡懒觉（字面：过一个肥胖的上午）"
+    ]
+  },
+  {
+    "name": "recharger les batteries",
+    "trans": [
+      "短语. 休息充电，恢复精力（字面：给电池充电）"
+    ]
+  },
+  {
+    "name": "tomber dans les pommes",
+    "trans": [
+      "短语. 晕倒，昏过去（口语；字面：掉进苹果堆里）"
+    ]
+  },
+  {
+    "name": "tourner de l'œil",
+    "trans": [
+      "短语. 晕过去（口语；字面：翻眼珠）"
+    ]
+  },
+  {
+    "name": "ne pas être dans son assiette",
+    "trans": [
+      "短语. 身体不舒服，状态不好（字面：不在自己的盘子里）"
+    ]
+  },
+  {
+    "name": "avoir une mine de papier mâché",
+    "trans": [
+      "短语. 脸色惨白，气色很差（字面：有一张纸浆脸）"
+    ]
+  },
+  {
+    "name": "avoir la tête qui tourne",
+    "trans": [
+      "短语. 头晕（字面：脑袋在转）"
+    ]
+  },
+  {
+    "name": "avoir la gueule de bois",
+    "trans": [
+      "短语. 宿醉，酒后头疼难受（口语；字面：有一张木头嘴）"
+    ]
+  },
+  {
+    "name": "avoir un chat dans la gorge",
+    "trans": [
+      "短语. 嗓子沙哑，喉咙里像卡了东西（字面：喉咙里有只猫）"
+    ]
+  },
+  {
+    "name": "avoir des fourmis dans les jambes",
+    "trans": [
+      "短语. 腿发麻（字面：腿里有蚂蚁）"
+    ]
+  },
+  {
+    "name": "avoir la chair de poule",
+    "trans": [
+      "短语. 起鸡皮疙瘩（字面：有母鸡的肉）"
+    ]
+  },
+  {
+    "name": "avoir l'estomac noué",
+    "trans": [
+      "短语. 紧张得胃发紧（字面：胃打了结）"
+    ]
+  },
+  {
+    "name": "être en pleine forme",
+    "trans": [
+      "短语. 精神很好，身体很棒（字面：处在满满的状态里）"
+    ]
+  },
+  {
+    "name": "avoir la pêche",
+    "trans": [
+      "短语. 精力充沛，劲头十足（口语；字面：有桃子）"
+    ]
+  },
+  {
+    "name": "avoir la patate",
+    "trans": [
+      "短语. 精神十足，状态很好（口语；字面：有土豆）"
+    ]
+  },
+  {
+    "name": "reprendre du poil de la bête",
+    "trans": [
+      "短语. 恢复元气，重新振作（字面：重新拿到野兽的毛）"
+    ]
+  },
+  {
+    "name": "se sentir revivre",
+    "trans": [
+      "短语. 感觉又活过来了（字面：感到自己重新活着）"
+    ]
+  },
+  {
+    "name": "être aux anges",
+    "trans": [
+      "短语. 高兴极了（字面：在天使那里）"
+    ]
+  },
+  {
+    "name": "être sur un petit nuage",
+    "trans": [
+      "短语. 幸福得飘飘然（字面：在一小朵云上）"
+    ]
+  },
+  {
+    "name": "sauter de joie",
+    "trans": [
+      "短语. 高兴得跳起来（字面：因喜悦而跳）"
+    ]
+  },
+  {
+    "name": "avoir le sourire jusqu'aux oreilles",
+    "trans": [
+      "短语. 笑得合不拢嘴（字面：笑容咧到耳朵）"
+    ]
+  },
+  {
+    "name": "se fendre la poire",
+    "trans": [
+      "短语. 哈哈大笑，笑得很开心（口语；字面：把自己的梨劈开）"
+    ]
+  },
+  {
+    "name": "être mort de rire",
+    "trans": [
+      "短语. 笑死了（口语；字面：笑死）"
+    ]
+  },
+  {
+    "name": "avoir le fou rire",
+    "trans": [
+      "短语. 笑个不停，忍不住狂笑（字面：有疯狂的笑）"
+    ]
+  },
+  {
+    "name": "avoir les yeux qui brillent",
+    "trans": [
+      "短语. 两眼放光，满心欢喜（字面：眼睛在发亮）"
+    ]
+  },
+  {
+    "name": "avoir le cafard",
+    "trans": [
+      "短语. 心情低落，闷闷不乐（口语；字面：有蟑螂）"
+    ]
+  },
+  {
+    "name": "broyer du noir",
+    "trans": [
+      "短语. 闷闷不乐，尽往坏处想（字面：研磨黑颜料）"
+    ]
+  },
+  {
+    "name": "avoir le moral à zéro",
+    "trans": [
+      "短语. 情绪低到极点（字面：士气是零）"
+    ]
+  },
+  {
+    "name": "avoir le moral dans les chaussettes",
+    "trans": [
+      "短语. 情绪非常低落（口语；字面：士气掉进了袜子里）"
+    ]
+  },
+  {
+    "name": "avoir un coup de blues",
+    "trans": [
+      "短语. 一时情绪低落，有点伤感（口语；字面：挨了一下蓝调）"
+    ]
+  },
+  {
+    "name": "avoir le cœur gros",
+    "trans": [
+      "短语. 心里难过，想哭（字面：心变大了）"
+    ]
+  },
+  {
+    "name": "en avoir gros sur le cœur",
+    "trans": [
+      "短语. 满肚子委屈，心里憋得难受（字面：心上压着很多）"
+    ]
+  },
+  {
+    "name": "pleurer comme une madeleine",
+    "trans": [
+      "短语. 哭得稀里哗啦（字面：哭得像抹大拉的马利亚）"
+    ]
+  },
+  {
+    "name": "avoir la gorge serrée",
+    "trans": [
+      "短语. 难过或激动得说不出话（字面：喉咙被勒紧）"
+    ]
+  },
+  {
+    "name": "remonter le moral",
+    "trans": [
+      "短语. 给人打气，让人心情好起来（+ à；字面：把士气往上提）"
+    ]
+  },
+  {
+    "name": "en avoir marre",
+    "trans": [
+      "短语. 受够了，烦透了（口语）（+ de）"
+    ]
+  },
+  {
+    "name": "en avoir assez",
+    "trans": [
+      "短语. 受够了，不想再忍（+ de；字面：已经有足够了）"
+    ]
+  },
+  {
+    "name": "en avoir ras le bol",
+    "trans": [
+      "短语. 烦透了，忍无可忍（口语；字面：碗已经满到边）"
+    ]
+  },
+  {
+    "name": "en avoir plein le dos",
+    "trans": [
+      "短语. 受够了，厌烦极了（口语；字面：背上堆满了）"
+    ]
+  },
+  {
+    "name": "en avoir jusque-là",
+    "trans": [
+      "短语. 忍到头了（口语；常把手举到头顶；字面：已经到这儿了）"
+    ]
+  },
+  {
+    "name": "être de mauvais poil",
+    "trans": [
+      "短语. 心情不好，脾气很冲（口语；字面：毛长得不好）"
+    ]
+  },
+  {
+    "name": "se lever du pied gauche",
+    "trans": [
+      "短语. 一早起来就心情不好（字面：左脚先下床）"
+    ]
+  },
+  {
+    "name": "faire la tête",
+    "trans": [
+      "短语. 赌气，板着脸不理人（字面：做脑袋）"
+    ]
+  },
+  {
+    "name": "tirer la tronche",
+    "trans": [
+      "短语. 拉长着脸，不高兴（口语；字面：拉着脸）"
+    ]
+  },
+  {
+    "name": "se mettre en colère",
+    "trans": [
+      "短语. 发火，生气（字面：把自己放进怒气里）"
+    ]
+  },
+  {
+    "name": "piquer une crise",
+    "trans": [
+      "短语. 大发脾气，突然发作（口语；字面：扎出一场危机）"
+    ]
+  },
+  {
+    "name": "péter un câble",
+    "trans": [
+      "短语. 突然失控发飙（口语；字面：崩断一根电缆）"
+    ]
+  },
+  {
+    "name": "sortir de ses gonds",
+    "trans": [
+      "短语. 大怒，气得失控（字面：从门铰链上脱开）"
+    ]
+  },
+  {
+    "name": "être hors de soi",
+    "trans": [
+      "短语. 气极了，怒不可遏（字面：在自己外面）"
+    ]
+  },
+  {
+    "name": "voir rouge",
+    "trans": [
+      "短语. 怒火中烧（字面：看见红色）"
+    ]
+  },
+  {
+    "name": "être vert de rage",
+    "trans": [
+      "短语. 气得脸发青（字面：因愤怒而变绿）"
+    ]
+  },
+  {
+    "name": "prendre la mouche",
+    "trans": [
+      "短语. 为小事突然生气（字面：抓苍蝇）"
+    ]
+  },
+  {
+    "name": "être soupe au lait",
+    "trans": [
+      "短语. 一点就着，脾气急（字面：像牛奶汤）"
+    ]
+  },
+  {
+    "name": "courir sur le haricot",
+    "trans": [
+      "短语. 惹人烦，让人受不了（口语；字面：在豆子上跑）"
+    ]
+  },
+  {
+    "name": "taper sur les nerfs",
+    "trans": [
+      "短语. 让人心烦，惹人恼火（字面：敲打神经）"
+    ]
+  },
+  {
+    "name": "casser les pieds",
+    "trans": [
+      "短语. 烦人，缠着人不放（口语；+ à；字面：弄断脚）"
+    ]
+  },
+  {
+    "name": "avoir la trouille",
+    "trans": [
+      "短语. 害怕，胆怯（口语）"
+    ]
+  },
+  {
+    "name": "avoir une peur bleue de",
+    "trans": [
+      "短语. 怕得要命（字面：有一种蓝色的怕）"
+    ]
+  },
+  {
+    "name": "avoir le trac",
+    "trans": [
+      "短语. （上台、考试前）紧张，怯场"
+    ]
+  },
+  {
+    "name": "donner froid dans le dos",
+    "trans": [
+      "短语. 让人背脊发凉，令人害怕（字面：让背上发冷）"
+    ]
+  },
+  {
+    "name": "se faire un sang d'encre",
+    "trans": [
+      "短语. 担心得要命（字面：把自己的血变成墨水）"
+    ]
+  },
+  {
+    "name": "se faire du souci",
+    "trans": [
+      "短语. 担心，操心（+ pour；字面：给自己做忧虑）"
+    ]
+  },
+  {
+    "name": "se prendre la tête",
+    "trans": [
+      "短语. 想太多，自寻烦恼；吵起来（口语；字面：抓住自己的头）"
+    ]
+  },
+  {
+    "name": "avoir le cœur sur la main",
+    "trans": [
+      "短语. 心地善良，慷慨大方（字面：心放在手上）"
+    ]
+  },
+  {
+    "name": "avoir la main verte",
+    "trans": [
+      "短语. 很会养花种菜（字面：有绿色的手）"
+    ]
+  },
+  {
+    "name": "avoir la grosse tête",
+    "trans": [
+      "短语. 自以为了不起，骄傲自大（口语；字面：有个大脑袋）"
+    ]
+  },
+  {
+    "name": "avoir les chevilles qui enflent",
+    "trans": [
+      "短语. 自我膨胀，自吹自擂（口语；字面：脚踝肿起来）"
+    ]
+  },
+  {
+    "name": "avoir bon dos",
+    "trans": [
+      "短语. 成了现成的借口，被拿来背锅（字面：有好背）"
+    ]
+  },
+  {
+    "name": "avoir un poil dans la main",
+    "trans": [
+      "短语. 懒得要命（口语；字面：手心里长了根毛）"
+    ]
+  },
+  {
+    "name": "avoir la tête dans les nuages",
+    "trans": [
+      "短语. 心不在焉，爱走神（字面：脑袋在云里）"
+    ]
+  },
+  {
+    "name": "être dans la lune",
+    "trans": [
+      "短语. 走神，发呆（字面：在月亮上）"
+    ]
+  },
+  {
+    "name": "avoir la tête sur les épaules",
+    "trans": [
+      "短语. 头脑清醒，稳重可靠（字面：脑袋长在肩膀上）"
+    ]
+  },
+  {
+    "name": "avoir les pieds sur terre",
+    "trans": [
+      "短语. 脚踏实地，讲实际（字面：脚踩在地上）"
+    ]
+  },
+  {
+    "name": "avoir un grain",
+    "trans": [
+      "短语. 有点疯疯癫癫（口语；字面：有一颗粒）"
+    ]
+  },
+  {
+    "name": "avoir la bougeotte",
+    "trans": [
+      "短语. 坐不住，总想到处跑（口语）"
+    ]
+  },
+  {
+    "name": "être un jeu d'enfant",
+    "trans": [
+      "短语. 轻而易举（字面：是小孩的游戏）"
+    ]
+  },
+  {
+    "name": "avoir une faim de loup",
+    "trans": [
+      "短语. 饿极了（字面：有狼一样的饥饿）"
+    ]
+  },
+  {
+    "name": "manger sur le pouce",
+    "trans": [
+      "短语. 随便快速吃几口（字面：在大拇指上吃）"
+    ]
+  },
+  {
+    "name": "pleuvoir des cordes",
+    "trans": [
+      "短语. 下倾盆大雨（字面：下绳子）"
+    ]
+  },
+  {
+    "name": "cracher le morceau",
+    "trans": [
+      "短语. 终于说出实情，招了（口语；字面：把那块东西吐出来）"
+    ]
+  },
+  {
+    "name": "tomber à pic",
+    "trans": [
+      "短语. 来得正是时候（字面：垂直落下）"
+    ]
+  },
+  {
+    "name": "être trempé jusqu'aux os",
+    "trans": [
+      "短语. 浑身湿透（字面：一直湿到骨头）"
+    ]
+  },
+  {
+    "name": "passer l'éponge",
+    "trans": [
+      "短语. 既往不咎，不再计较（字面：用海绵擦过去）"
+    ]
+  },
+  {
+    "name": "mourir de chaud",
+    "trans": [
+      "短语. 热死了（字面：因热而死）"
+    ]
+  },
+  {
+    "name": "être fier comme un coq",
+    "trans": [
+      "短语. 得意扬扬，神气十足（字面：像公鸡一样骄傲）"
+    ]
+  },
+  {
+    "name": "être bavard comme une pie",
+    "trans": [
+      "短语. 话特别多（字面：像喜鹊一样爱说话）"
+    ]
+  },
+  {
+    "name": "être têtu comme une mule",
+    "trans": [
+      "短语. 倔得很，不听劝（字面：像骡子一样倔）"
+    ]
+  },
+  {
+    "name": "être malin comme un singe",
+    "trans": [
+      "短语. 机灵得很（字面：像猴子一样机灵）"
+    ]
+  },
+  {
+    "name": "être rusé comme un renard",
+    "trans": [
+      "短语. 狡猾得很（字面：像狐狸一样狡猾）"
+    ]
+  },
+  {
+    "name": "être doux comme un agneau",
+    "trans": [
+      "短语. 温顺得很（字面：像羊羔一样温和）"
+    ]
+  },
+  {
+    "name": "être myope comme une taupe",
+    "trans": [
+      "短语. 近视得很厉害（字面：像鼹鼠一样近视）"
+    ]
+  },
+  {
+    "name": "être mauvaise langue",
+    "trans": [
+      "短语. 爱说人坏话，嘴损（字面：是坏舌头）"
+    ]
+  },
+  {
+    "name": "être un ours",
+    "trans": [
+      "短语. 不爱跟人来往，孤僻（口语；字面：是一头熊）"
+    ]
+  },
+  {
+    "name": "être une poule mouillée",
+    "trans": [
+      "短语. 胆小鬼（字面：是淋湿的母鸡）"
+    ]
+  },
+  {
+    "name": "être un pot de colle",
+    "trans": [
+      "短语. 黏人，甩不掉（口语；字面：是一罐胶水）"
+    ]
+  },
+  {
+    "name": "être bien dans sa peau",
+    "trans": [
+      "短语. 自信自在，接受自己（字面：在自己皮肤里很舒服）"
+    ]
+  },
+  {
+    "name": "être mal dans sa peau",
+    "trans": [
+      "短语. 不自在，对自己不满意（字面：在自己皮肤里不舒服）"
+    ]
+  },
+  {
+    "name": "être vieux jeu",
+    "trans": [
+      "短语. 老派，思想过时（字面：是旧玩法）"
+    ]
+  },
+  {
+    "name": "être tiré par les cheveux",
+    "trans": [
+      "短语. 牵强，说不通（字面：被拽着头发拉来）"
+    ]
+  },
+  {
+    "name": "ne pas avoir froid aux yeux",
+    "trans": [
+      "短语. 胆子大，什么都不怕（字面：眼睛不冷）"
+    ]
+  },
+  {
+    "name": "avoir du culot",
+    "trans": [
+      "短语. 脸皮厚，胆子大（口语）"
+    ]
+  },
+  {
+    "name": "avoir l'esprit mal tourné",
+    "trans": [
+      "短语. 总往歪处想（字面：脑子转歪了）"
+    ]
+  },
+  {
+    "name": "avoir du pain sur la planche",
+    "trans": [
+      "短语. 有一大堆活要干（字面：案板上有面包）"
+    ]
+  },
+  {
+    "name": "être débordé de travail",
+    "trans": [
+      "短语. 工作多得忙不过来（字面：被工作淹没）"
+    ]
+  },
+  {
+    "name": "avoir la tête sous l'eau",
+    "trans": [
+      "短语. 忙得喘不过气（口语；字面：头在水下）"
+    ]
+  },
+  {
+    "name": "courir partout",
+    "trans": [
+      "短语. 忙得团团转（字面：到处跑）"
+    ]
+  },
+  {
+    "name": "faire d'une pierre deux coups",
+    "trans": [
+      "短语. 一举两得，一箭双雕（字面：一块石头打两下）"
+    ]
+  },
+  {
+    "name": "mettre les bouchées doubles",
+    "trans": [
+      "短语. 加倍努力，加快进度（字面：一口吃两口的量）"
+    ]
+  },
+  {
+    "name": "mettre la main à la pâte",
+    "trans": [
+      "短语. 亲自动手，一起干活（字面：把手放进面团里）"
+    ]
+  },
+  {
+    "name": "donner un coup de main",
+    "trans": [
+      "短语. 帮一把，搭把手（+ à；字面：给一下手）"
+    ]
+  },
+  {
+    "name": "se serrer les coudes",
+    "trans": [
+      "短语. 团结互助，互相支持（字面：手肘挨紧）"
+    ]
+  },
+  {
+    "name": "prendre le taureau par les cornes",
+    "trans": [
+      "短语. 迎难而上，正面解决问题（字面：抓住公牛的角）"
+    ]
+  },
+  {
+    "name": "retrousser ses manches",
+    "trans": [
+      "短语. 卷起袖子大干一场（字面：卷起自己的袖子）"
+    ]
+  },
+  {
+    "name": "se casser la tête",
+    "trans": [
+      "短语. 绞尽脑汁，费尽心思（口语；字面：弄破自己的头）"
+    ]
+  },
+  {
+    "name": "se creuser la tête",
+    "trans": [
+      "短语. 绞尽脑汁，苦苦思索（口语；字面：挖自己的头）"
+    ]
+  },
+  {
+    "name": "faire des pieds et des mains",
+    "trans": [
+      "短语. 想尽办法，费尽周折（字面：手脚并用）"
+    ]
+  },
+  {
+    "name": "ne pas lever le petit doigt",
+    "trans": [
+      "短语. 一点忙也不帮（字面：连小指都不抬）"
+    ]
+  },
+  {
+    "name": "se tourner les pouces",
+    "trans": [
+      "短语. 无所事事，闲着（口语；字面：转大拇指）"
+    ]
+  },
+  {
+    "name": "ne rien faire de ses dix doigts",
+    "trans": [
+      "短语. 什么活也不干，游手好闲（字面：十根手指什么也不做）"
+    ]
+  },
+  {
+    "name": "avoir la flemme",
+    "trans": [
+      "短语. 懒得动，不想干（口语）（+ de）"
+    ]
+  },
+  {
+    "name": "sécher les cours",
+    "trans": [
+      "短语. 逃课（口语；字面：把课晒干）"
+    ]
+  },
+  {
+    "name": "faire le pont",
+    "trans": [
+      "短语. 连休，把节日和周末之间的工作日也休掉（字面：搭桥）"
+    ]
+  },
+  {
+    "name": "prendre un verre",
+    "trans": [
+      "短语. 喝一杯，喝点东西（字面：拿一个杯子）"
+    ]
+  },
+  {
+    "name": "se la couler douce",
+    "trans": [
+      "短语. 过得悠闲自在，享清福（口语；字面：让生活温柔地流淌）"
+    ]
+  },
+  {
+    "name": "coûter les yeux de la tête",
+    "trans": [
+      "短语. 贵得要命（字面：要花掉脑袋上的眼睛）"
+    ]
+  },
+  {
+    "name": "coûter un bras",
+    "trans": [
+      "短语. 贵得离谱（口语；字面：要花掉一条胳膊）"
+    ]
+  },
+  {
+    "name": "être hors de prix",
+    "trans": [
+      "短语. 贵得离谱（字面：在价格之外）"
+    ]
+  },
+  {
+    "name": "jeter l'argent par les fenêtres",
+    "trans": [
+      "短语. 乱花钱，挥霍（字面：把钱从窗户扔出去）"
+    ]
+  },
+  {
+    "name": "être fauché comme les blés",
+    "trans": [
+      "短语. 穷得叮当响，身无分文（口语；字面：像麦子一样被割光）"
+    ]
+  },
+  {
+    "name": "être à sec",
+    "trans": [
+      "短语. 没钱了，手头空了（口语；字面：干涸了）"
+    ]
+  },
+  {
+    "name": "être dans le rouge",
+    "trans": [
+      "短语. 账户透支；情况告急（字面：在红色里）"
+    ]
+  },
+  {
+    "name": "joindre les deux bouts",
+    "trans": [
+      "短语. 勉强维持生活，收支相抵（字面：把两头接上）"
+    ]
+  },
+  {
+    "name": "arrondir ses fins de mois",
+    "trans": [
+      "短语. 赚点外快贴补家用（字面：把月底凑圆）"
+    ]
+  },
+  {
+    "name": "se serrer la ceinture",
+    "trans": [
+      "短语. 勒紧裤腰带，省吃俭用（字面：把腰带系紧）"
+    ]
+  },
+  {
+    "name": "mettre de l'argent de côté",
+    "trans": [
+      "短语. 存钱，攒钱（字面：把钱放到一边）"
+    ]
+  },
+  {
+    "name": "avoir les moyens",
+    "trans": [
+      "短语. 有钱，负担得起（+ de；字面：有手段）"
+    ]
+  },
+  {
+    "name": "rouler sur l'or",
+    "trans": [
+      "短语. 非常有钱（字面：在金子上滚）"
+    ]
+  },
+  {
+    "name": "faire une bonne affaire",
+    "trans": [
+      "短语. 买得划算，捡了便宜（字面：做一桩好生意）"
+    ]
+  },
+  {
+    "name": "être donné",
+    "trans": [
+      "短语. 便宜得像白送（口语；常用否定；字面：是送的）"
+    ]
+  },
+  {
+    "name": "valoir le coup",
+    "trans": [
+      "短语. 值得，划得来（口语；字面：值那一下）"
+    ]
+  },
+  {
+    "name": "en avoir pour son argent",
+    "trans": [
+      "短语. 钱花得值（字面：得到与钱相当的东西）"
+    ]
+  },
+  {
+    "name": "payer les pots cassés",
+    "trans": [
+      "短语. 替别人收拾烂摊子，承担损失（字面：赔打碎的罐子）"
+    ]
+  },
+  {
+    "name": "se faire avoir",
+    "trans": [
+      "短语. 上当，被骗（口语）"
+    ]
+  },
+  {
+    "name": "se faire rouler",
+    "trans": [
+      "短语. 被人坑，上当受骗（口语；字面：让人滚着走）"
+    ]
+  },
+  {
+    "name": "faire un froid de canard",
+    "trans": [
+      "短语. 冷得刺骨（口语；字面：是鸭子那种冷）"
+    ]
+  },
+  {
+    "name": "se peler",
+    "trans": [
+      "短语. 冻得要命（口语；字面：脱皮）"
+    ]
+  },
+  {
+    "name": "claquer des dents",
+    "trans": [
+      "短语. 冷得或怕得牙齿打战（字面：把牙齿碰得啪啪响）"
+    ]
+  },
+  {
+    "name": "faire un temps de chien",
+    "trans": [
+      "短语. 天气糟透了（口语；字面：是狗的天气）"
+    ]
+  },
+  {
+    "name": "prendre un coup de soleil",
+    "trans": [
+      "短语. 晒伤（字面：挨太阳一下）"
+    ]
+  },
+  {
+    "name": "avoir l'estomac dans les talons",
+    "trans": [
+      "短语. 饿得前胸贴后背（字面：胃掉到脚后跟里）"
+    ]
+  },
+  {
+    "name": "avoir les crocs",
+    "trans": [
+      "短语. 很饿（口语；字面：有獠牙）"
+    ]
+  },
+  {
+    "name": "avoir un petit creux",
+    "trans": [
+      "短语. 有点饿，想吃点东西（字面：有个小洞）"
+    ]
+  },
+  {
+    "name": "manger comme quatre",
+    "trans": [
+      "短语. 吃得特别多（字面：吃得像四个人）"
+    ]
+  },
+  {
+    "name": "avoir un appétit d'oiseau",
+    "trans": [
+      "短语. 食量很小（字面：有鸟的胃口）"
+    ]
+  },
+  {
+    "name": "se régaler",
+    "trans": [
+      "短语. 吃得很香，大饱口福"
+    ]
+  },
+  {
+    "name": "s'en lécher les doigts",
+    "trans": [
+      "短语. 好吃得舔手指（字面：为此舔自己的手指）"
+    ]
+  },
+  {
+    "name": "mettre l'eau à la bouche",
+    "trans": [
+      "短语. 让人流口水，勾起食欲（字面：把水放进嘴里）"
+    ]
+  },
+  {
+    "name": "avoir un bon coup de fourchette",
+    "trans": [
+      "短语. 胃口好，很能吃（字面：叉子用得好）"
+    ]
+  },
+  {
+    "name": "boire comme un trou",
+    "trans": [
+      "短语. 喝酒喝得很凶（口语；字面：喝得像个洞）"
+    ]
+  },
+  {
+    "name": "avoir un verre dans le nez",
+    "trans": [
+      "短语. 有几分醉意（口语；字面：鼻子里有个杯子）"
+    ]
+  },
+  {
+    "name": "se prendre le bec",
+    "trans": [
+      "短语. 拌嘴，争吵（口语；字面：互相抓住嘴）"
+    ]
+  },
+  {
+    "name": "tenir sa langue",
+    "trans": [
+      "短语. 守口如瓶，管住嘴（字面：抓住自己的舌头）"
+    ]
+  },
+  {
+    "name": "perdre son temps",
+    "trans": [
+      "短语. 浪费时间（字面：丢掉自己的时间）"
+    ]
+  },
+  {
+    "name": "tourner autour du pot",
+    "trans": [
+      "短语. 拐弯抹角，不说正题（字面：绕着罐子转）"
+    ]
+  },
+  {
+    "name": "vider son sac",
+    "trans": [
+      "短语. 把心里话全倒出来（字面：把自己的包倒空）"
+    ]
+  },
+  {
+    "name": "avoir une dent contre",
+    "trans": [
+      "短语. 对……怀恨在心，记恨（字面：有一颗牙对着）"
+    ]
+  },
+  {
+    "name": "avoir quelqu'un dans le nez",
+    "trans": [
+      "短语. 看某人不顺眼（口语；字面：鼻子里有某个人）"
+    ]
+  },
+  {
+    "name": "en vouloir à",
+    "trans": [
+      "短语. 怨恨，生……的气（+ 人）"
+    ]
+  },
+  {
+    "name": "s'entendre comme chien et chat",
+    "trans": [
+      "短语. 水火不容，老是吵架（字面：相处得像狗和猫）"
+    ]
+  },
+  {
+    "name": "couper les ponts",
+    "trans": [
+      "短语. 断绝来往（+ avec；字面：把桥切断）"
+    ]
+  },
+  {
+    "name": "claquer la porte",
+    "trans": [
+      "短语. 愤然离开，摔门而去（字面：用力关门）"
+    ]
+  },
+  {
+    "name": "mettre de l'huile sur le feu",
+    "trans": [
+      "短语. 火上浇油（字面：往火上加油）"
+    ]
+  },
+  {
+    "name": "chercher la petite bête",
+    "trans": [
+      "短语. 吹毛求疵，鸡蛋里挑骨头（字面：找小虫子）"
+    ]
+  },
+  {
+    "name": "couper les cheveux en quatre",
+    "trans": [
+      "短语. 钻牛角尖，过分较真（字面：把头发切成四份）"
+    ]
+  },
+  {
+    "name": "faire tout un plat de",
+    "trans": [
+      "短语. 小题大做（口语；字面：做成一整道菜）"
+    ]
+  },
+  {
+    "name": "en faire toute une histoire",
+    "trans": [
+      "短语. 小题大做，大惊小怪（字面：弄成一整个故事）"
+    ]
+  },
+  {
+    "name": "enterrer la hache de guerre",
+    "trans": [
+      "短语. 休战，言归于好（字面：把战斧埋起来）"
+    ]
+  },
+  {
+    "name": "faire le premier pas",
+    "trans": [
+      "短语. 主动迈出第一步（字面：走第一步）"
+    ]
+  },
+  {
+    "name": "recoller les morceaux",
+    "trans": [
+      "短语. 修复关系，重归于好（字面：把碎片重新粘起来）"
+    ]
+  },
+  {
+    "name": "couper la poire en deux",
+    "trans": [
+      "短语. 各让一步，折中（字面：把梨切成两半）"
+    ]
+  },
+  {
+    "name": "mettre de l'eau dans son vin",
+    "trans": [
+      "短语. 让步，放低要求（字面：往自己的酒里兑水）"
+    ]
+  },
+  {
+    "name": "arrondir les angles",
+    "trans": [
+      "短语. 缓和矛盾，打圆场（字面：把棱角磨圆）"
+    ]
+  },
+  {
+    "name": "être sur la même longueur d'onde",
+    "trans": [
+      "短语. 想法一致，很合拍（字面：在同一个波长上）"
+    ]
+  },
+  {
+    "name": "s'entendre à merveille",
+    "trans": [
+      "短语. 相处得非常好（字面：相处得像奇迹）"
+    ]
+  },
+  {
+    "name": "être copains comme cochons",
+    "trans": [
+      "短语. 要好得不得了（口语；字面：好得像猪）"
+    ]
+  },
+  {
+    "name": "avoir le coup de foudre",
+    "trans": [
+      "短语. 一见钟情（+ pour；字面：被雷击中）"
+    ]
+  },
+  {
+    "name": "avoir un faible pour",
+    "trans": [
+      "短语. 对……情有独钟，特别偏爱（字面：对……有弱点）"
+    ]
+  },
+  {
+    "name": "poser un lapin",
+    "trans": [
+      "短语. 放鸽子，失约（口语；+ à；字面：放一只兔子）"
+    ]
+  },
+  {
+    "name": "filer à l'anglaise",
+    "trans": [
+      "短语. 不辞而别，偷偷溜走（字面：像英国人那样溜走）"
+    ]
+  },
+  {
+    "name": "être comme les doigts de la main",
+    "trans": [
+      "短语. 亲密无间（字面：像手上的手指）"
+    ]
+  },
+  {
+    "name": "se ressembler comme deux gouttes d'eau",
+    "trans": [
+      "短语. 长得一模一样（字面：像两滴水一样相像）"
+    ]
+  },
+  {
+    "name": "laisser tomber",
+    "trans": [
+      "短语. 放弃，算了；抛下不管（字面：让它掉下）"
+    ]
+  },
+  {
+    "name": "baisser les bras",
+    "trans": [
+      "短语. 放弃，认输（字面：放下手臂）"
+    ]
+  },
+  {
+    "name": "jeter l'éponge",
+    "trans": [
+      "短语. 认输，放弃（字面：把海绵扔出去）"
+    ]
+  },
+  {
+    "name": "donner sa langue au chat",
+    "trans": [
+      "短语. 猜不出来，认输求答案（字面：把舌头给猫）"
+    ]
+  },
+  {
+    "name": "tomber à l'eau",
+    "trans": [
+      "短语. 泡汤，落空（字面：掉进水里）"
+    ]
+  },
+  {
+    "name": "faire chou blanc",
+    "trans": [
+      "短语. 白跑一趟，一无所获（字面：做白色的卷心菜）"
+    ]
+  },
+  {
+    "name": "rater le coche",
+    "trans": [
+      "短语. 错失良机（字面：没赶上马车）"
+    ]
+  },
+  {
+    "name": "se planter",
+    "trans": [
+      "短语. 搞错，搞砸，考砸（口语；字面：把自己栽进地里）"
+    ]
+  },
+  {
+    "name": "mettre la charrue avant les bœufs",
+    "trans": [
+      "短语. 本末倒置，顺序颠倒（字面：把犁放在牛前面）"
+    ]
+  },
+  {
+    "name": "vendre la peau de l'ours",
+    "trans": [
+      "短语. 高兴得太早，事没成就先算计（字面：先卖熊皮）"
+    ]
+  },
+  {
+    "name": "être mal barré",
+    "trans": [
+      "短语. 开局不妙，看样子要糟（口语；字面：舵没掌好）"
+    ]
+  },
+  {
+    "name": "être dans le pétrin",
+    "trans": [
+      "短语. 陷入困境，惹上麻烦（口语；字面：在揉面槽里）"
+    ]
+  },
+  {
+    "name": "être dans la galère",
+    "trans": [
+      "短语. 处境艰难，日子不好过（口语；字面：在划桨船上）"
+    ]
+  },
+  {
+    "name": "réussir haut la main",
+    "trans": [
+      "短语. 轻松通过，大获成功（字面：高举着手成功）"
+    ]
+  },
+  {
+    "name": "marcher comme sur des roulettes",
+    "trans": [
+      "短语. 进展顺利（口语；字面：像在小轮子上走）"
+    ]
+  },
+  {
+    "name": "avoir le vent en poupe",
+    "trans": [
+      "短语. 势头正好，一帆风顺（字面：船尾有风）"
+    ]
+  },
+  {
+    "name": "faire un carton",
+    "trans": [
+      "短语. 大获成功，大受欢迎（口语；字面：做一个纸箱）"
+    ]
+  },
+  {
+    "name": "faire un tabac",
+    "trans": [
+      "短语. 大受欢迎，一炮而红（口语；字面：做一次烟草）"
+    ]
+  },
+  {
+    "name": "décrocher la lune",
+    "trans": [
+      "短语. 做到不可能的事（字面：把月亮摘下来）"
+    ]
+  },
+  {
+    "name": "tenir le coup",
+    "trans": [
+      "短语. 撑住，坚持下去（口语；字面：顶住那一下）"
+    ]
+  },
+  {
+    "name": "avoir de la chance",
+    "trans": [
+      "短语. 运气好（字面：有好运）"
+    ]
+  },
+  {
+    "name": "avoir du bol",
+    "trans": [
+      "短语. 运气好，走运（口语；字面：有碗）"
+    ]
+  },
+  {
+    "name": "croiser les doigts",
+    "trans": [
+      "短语. 祈求好运（字面：把手指交叉）"
+    ]
+  },
+  {
+    "name": "toucher du bois",
+    "trans": [
+      "短语. 老天保佑，但愿好运继续（字面：摸木头）"
+    ]
+  },
+  {
+    "name": "passer entre les mailles du filet",
+    "trans": [
+      "短语. 侥幸躲过，漏网（字面：从网眼里穿过）"
+    ]
+  },
+  {
+    "name": "l'échapper belle",
+    "trans": [
+      "短语. 侥幸逃过一劫，好险"
+    ]
+  },
+  {
+    "name": "mettre les pieds dans le plat",
+    "trans": [
+      "短语. 说话冒失，直接捅破尴尬话题（字面：把脚踩进盘子里）"
+    ]
+  },
+  {
+    "name": "ne pas mâcher ses mots",
+    "trans": [
+      "短语. 直言不讳（字面：不咀嚼自己的话）"
+    ]
+  },
+  {
+    "name": "avoir sur le bout de la langue",
+    "trans": [
+      "短语. 话到嘴边想不起来（字面：在舌尖上有）"
+    ]
+  },
+  {
+    "name": "couper la parole",
+    "trans": [
+      "短语. 打断别人说话（+ à；字面：把话切断）"
+    ]
+  },
+  {
+    "name": "parler dans le vide",
+    "trans": [
+      "短语. 白说，没人听（字面：对着空处说话）"
+    ]
+  },
+  {
+    "name": "avoir le dernier mot",
+    "trans": [
+      "短语. 吵架时最后一句总得归自己，占上风（字面：拥有最后一个词）"
+    ]
+  },
+  {
+    "name": "passer du coq à l'âne",
+    "trans": [
+      "短语. 说话东拉西扯，突然换话题（字面：从公鸡跳到驴）"
+    ]
+  },
+  {
+    "name": "vendre la mèche",
+    "trans": [
+      "短语. 泄露秘密，说漏嘴（字面：出卖火药引线）"
+    ]
+  },
+  {
+    "name": "raconter des salades",
+    "trans": [
+      "短语. 胡说，编瞎话（口语；字面：讲沙拉）"
+    ]
+  },
+  {
+    "name": "mener en bateau",
+    "trans": [
+      "短语. 哄骗，耍弄（字面：带去坐船）"
+    ]
+  },
+  {
+    "name": "faire marcher",
+    "trans": [
+      "短语. 逗人，捉弄（口语；字面：让人走路）"
+    ]
+  },
+  {
+    "name": "prendre au pied de la lettre",
+    "trans": [
+      "短语. 照字面理解，太当真（字面：按字母的脚来理解）"
+    ]
+  },
+  {
+    "name": "appeler un chat un chat",
+    "trans": [
+      "短语. 有什么说什么，直话直说（字面：管猫叫猫）"
+    ]
+  },
+  {
+    "name": "mettre la puce à l'oreille",
+    "trans": [
+      "短语. 让人起疑心（+ à；字面：把跳蚤放到耳朵上）"
+    ]
+  },
+  {
+    "name": "poser une colle",
+    "trans": [
+      "短语. 出难题，问住（口语；+ à；字面：放一瓶胶水）"
+    ]
+  },
+  {
+    "name": "changer de disque",
+    "trans": [
+      "短语. 换个话题，别老说同一件事（口语；字面：换张唱片）"
+    ]
+  },
+  {
+    "name": "passer un coup de fil",
+    "trans": [
+      "短语. 打个电话（口语；+ à；字面：过一下线）"
+    ]
+  },
+  {
+    "name": "prendre des gants",
+    "trans": [
+      "短语. 说话小心委婉（字面：戴手套）"
+    ]
+  },
+  {
+    "name": "être à la bourre",
+    "trans": [
+      "短语. 要迟到了，赶时间（口语）"
+    ]
+  },
+  {
+    "name": "arriver comme un cheveu sur la soupe",
+    "trans": [
+      "短语. 来得不是时候，很突兀（字面：像汤上的一根头发那样来）"
+    ]
+  },
+  {
+    "name": "faire la queue",
+    "trans": [
+      "短语. 排队（字面：做尾巴）"
+    ]
+  },
+  {
+    "name": "prendre son temps",
+    "trans": [
+      "短语. 慢慢来，不着急（字面：拿自己的时间）"
+    ]
+  },
+  {
+    "name": "gagner du temps",
+    "trans": [
+      "短语. 节省时间；拖延时间（字面：赢得时间）"
+    ]
+  },
+  {
+    "name": "tuer le temps",
+    "trans": [
+      "短语. 消磨时间（字面：杀时间）"
+    ]
+  },
+  {
+    "name": "remettre à plus tard",
+    "trans": [
+      "短语. 往后拖，推迟（字面：重新放到更晚）"
+    ]
+  },
+  {
+    "name": "ne pas voir le temps passer",
+    "trans": [
+      "短语. 没觉得时间过去，时间过得飞快（字面：没看见时间走过）"
+    ]
+  },
+  {
+    "name": "être simple comme bonjour",
+    "trans": [
+      "短语. 非常简单（字面：像说你好一样简单）"
+    ]
+  },
+  {
+    "name": "être du gâteau",
+    "trans": [
+      "短语. 小菜一碟（口语；字面：是蛋糕）"
+    ]
+  },
+  {
+    "name": "les doigts dans le nez",
+    "trans": [
+      "短语. 轻轻松松，毫不费力（口语；字面：手指插在鼻孔里）"
+    ]
+  },
+  {
+    "name": "être dur à avaler",
+    "trans": [
+      "短语. 难以接受，难以相信（字面：很难咽下去）"
+    ]
+  },
+  {
+    "name": "être la croix et la bannière",
+    "trans": [
+      "短语. 难如登天，特别麻烦（字面：是十字架和旗幡）"
+    ]
+  },
+  {
+    "name": "donner du fil à retordre",
+    "trans": [
+      "短语. 给人添麻烦，让人伤脑筋（+ à；字面：给人线去捻）"
+    ]
+  },
+  {
+    "name": "ne pas être sorti de l'auberge",
+    "trans": [
+      "短语. 麻烦还没完，离解决还早（字面：还没走出客栈）"
+    ]
+  },
+  {
+    "name": "chercher midi à quatorze heures",
+    "trans": [
+      "短语. 把简单的事想复杂（字面：在十四点找中午）"
+    ]
+  },
+  {
+    "name": "y perdre son latin",
+    "trans": [
+      "短语. 完全搞糊涂了（字面：在里面丢掉自己的拉丁语）"
+    ]
+  },
+  {
+    "name": "être largué",
+    "trans": [
+      "短语. 完全跟不上，听不懂（口语；字面：被抛下）"
+    ]
+  },
+  {
+    "name": "connaître comme sa poche",
+    "trans": [
+      "短语. 对……了如指掌（字面：熟得像自己的口袋）"
+    ]
+  },
+  {
+    "name": "apprendre par cœur",
+    "trans": [
+      "短语. 背下来，熟记（字面：用心学）"
+    ]
+  },
+  {
+    "name": "avoir une mémoire de poisson rouge",
+    "trans": [
+      "短语. 记性很差，转眼就忘（口语；字面：有金鱼的记忆）"
+    ]
+  },
+  {
+    "name": "avoir un trou de mémoire",
+    "trans": [
+      "短语. 一时想不起来，忽然忘了（字面：记忆里有个洞）"
+    ]
+  },
+  {
+    "name": "s'en ficher",
+    "trans": [
+      "短语. 不在乎，无所谓（口语；+ de）"
+    ]
+  },
+  {
+    "name": "être au taquet",
+    "trans": [
+      "短语. 全力以赴，干劲拉满（口语；字面：顶到限位块）"
+    ]
+  },
+  {
+    "name": "avoir d'autres chats à fouetter",
+    "trans": [
+      "短语. 有更要紧的事要做（字面：有别的猫要抽打）"
+    ]
+  },
+  {
+    "name": "se mêler de ses oignons",
+    "trans": [
+      "短语. 少管闲事，管好自己（口语；字面：管自己的洋葱）"
+    ]
+  },
+  {
+    "name": "être au courant",
+    "trans": [
+      "短语. 知道，了解情况（+ de；字面：在水流里）"
+    ]
+  }
+]

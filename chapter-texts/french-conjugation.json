@@ -1,0 +1,395 @@
+[
+  {
+    "id": "fr-conjugaison-demain-je-courrai",
+    "language": "fr",
+    "dict": "french-conjugation",
+    "from": "je suis",
+    "to": "j'ouvrirai",
+    "title": "Demain, je courrai",
+    "titleZh": "明天我就跑步",
+    "words": {
+      "je vis": "vivre 的现在时，je；生活",
+      "il lit": "lire 的现在时，il；读",
+      "je me lèverai": "se lever 的简单将来时，je；起床，站起来",
+      "je courrai": "courir 的简单将来时，je；跑",
+      "il dit": "dire 的现在时，il；说",
+      "je boirai": "boire 的简单将来时，je；喝",
+      "je mangerai": "manger 的简单将来时，je；吃",
+      "j'étudierai": "étudier 的简单将来时，je；学习，研究",
+      "il pleuvra": "pleuvoir 的简单将来时，il；下雨（无人称）",
+      "je dis": "dire 的现在时，je；说",
+      "je prendrai": "prendre 的简单将来时，je；吃，喝；乘坐；拿",
+      "il répond": "répondre 的现在时，il；回答（+ à）",
+      "il met": "mettre 的现在时，il；穿；放",
+      "je devrai": "devoir 的简单将来时，je；应该，必须",
+      "tu seras": "être 的简单将来时，tu；是；在",
+      "je ris": "rire 的现在时，je；笑",
+      "je crois": "croire 的现在时，je；相信；认为",
+      "je vois": "voir 的现在时，je；看见",
+      "il pleut": "pleuvoir 的现在时，il；下雨（无人称）",
+      "il dort": "dormir 的现在时，il；睡觉",
+      "il sourit": "sourire 的现在时，il；微笑",
+      "nous commencerons": "commencer 的简单将来时，nous；开始",
+      "je prends": "prendre 的现在时，je；拿；乘坐；吃，喝",
+      "je cours": "courir 的现在时，je；跑"
+    },
+    "text": [
+      [
+        {
+          "en": "Je vis avec mon ami Samuel dans un petit appartement.",
+          "zh": "我和朋友萨米埃尔住在一套小公寓里。"
+        },
+        {
+          "en": "Ce dimanche soir, sur le canapé, il lit un article sur la santé.",
+          "zh": "这个星期天晚上，他在沙发上读一篇关于健康的文章。"
+        },
+        {
+          "en": "\"Demain, je me lèverai à six heures et je courrai !\" dit-il.",
+          "zh": "“明天我六点起床，去跑步！”他说。"
+        },
+        {
+          "en": "\"Je boirai de l'eau, je mangerai des légumes et j'étudierai le chinois.\"",
+          "zh": "“我要喝水，吃蔬菜，还要学中文。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Il pleuvra demain\", dis-je.",
+          "zh": "“明天会下雨。”我说。"
+        },
+        {
+          "en": "\"Je prendrai mon parapluie\", répond-il.",
+          "zh": "“我会带上我的雨伞。”他回答。"
+        },
+        {
+          "en": "Puis il met son réveil dans la cuisine.",
+          "zh": "然后他把闹钟放到厨房里。"
+        },
+        {
+          "en": "\"Comme ça, je devrai me lever. Tu seras fier de moi !\"",
+          "zh": "“这样我就非起来不可了。你会为我骄傲的！”"
+        },
+        {
+          "en": "Je ris, mais je crois un peu à son projet.",
+          "zh": "我笑了，不过对他的计划还是有点相信的。"
+        }
+      ],
+      [
+        {
+          "en": "Lundi, à six heures, le réveil sonne très fort.",
+          "zh": "星期一六点，闹钟响得震天。"
+        },
+        {
+          "en": "C'est moi qui vais l'éteindre.",
+          "zh": "去把它关掉的人是我。"
+        },
+        {
+          "en": "Je vois par la fenêtre qu'il pleut.",
+          "zh": "我从窗户看见外面在下雨。"
+        },
+        {
+          "en": "Samuel dort sur le canapé, en chaussures de sport, avec son parapluie.",
+          "zh": "萨米埃尔睡在沙发上，穿着运动鞋，抱着他的雨伞。"
+        }
+      ],
+      [
+        {
+          "en": "Il ouvre un œil et sourit : \"Nous commencerons lundi prochain.\"",
+          "zh": "他睁开一只眼，微微一笑：“我们下星期一开始。”"
+        },
+        {
+          "en": "Nous ? Je prends son parapluie et je cours au parc, tout seul.",
+          "zh": "我们？我拿起他的雨伞，一个人跑去了公园。"
+        }
+      ]
+    ],
+    "forms": {
+      "vis": "je vis",
+      "lit": "il lit",
+      "lèverai": "je me lèverai",
+      "courrai": "je courrai",
+      "dit-il": "il dit",
+      "boirai": "je boirai",
+      "mangerai": "je mangerai",
+      "j'étudierai": "j'étudierai",
+      "pleuvra": "il pleuvra",
+      "dis-je": "je dis",
+      "prendrai": "je prendrai",
+      "répond-il": "il répond",
+      "met": "il met",
+      "devrai": "je devrai",
+      "seras": "tu seras",
+      "ris": "je ris",
+      "crois": "je crois",
+      "vois": "je vois",
+      "pleut": "il pleut",
+      "dort": "il dort",
+      "sourit": "il sourit",
+      "commencerons": "nous commencerons",
+      "prends": "je prends",
+      "cours": "je cours"
+    }
+  },
+  {
+    "id": "fr-conjugaison-un-chien-peut-etre",
+    "language": "fr",
+    "dict": "french-conjugation",
+    "from": "j'attendrai",
+    "to": "que je mette",
+    "title": "Un chien, peut-être",
+    "titleZh": "也许养条狗",
+    "words": {
+      "nous voudrions": "vouloir 的条件式现在时，nous；想要",
+      "il serait": "être 的条件式现在时，il；是；在",
+      "il aurait": "avoir 的条件式现在时，il；有",
+      "il paierait": "payer 的条件式现在时，il；付钱（y 也可以不变 i）",
+      "je pourrais": "pouvoir 的条件式现在时，je；能，可以",
+      "qu'il pleuve": "pleuvoir 的虚拟式现在时，il；下雨（无人称）",
+      "je ferais": "faire 的条件式现在时，je；做",
+      "j'achèterais": "acheter 的条件式现在时，je；买",
+      "il tiendrait": "tenir 的条件式现在时，il；放得下；拿着，握住",
+      "qu'il soit": "être 的虚拟式现在时，il；是；在",
+      "il vaudrait": "valoir 的条件式现在时，il；值；（与 mieux 连用）最好",
+      "que nous ayons": "avoir 的虚拟式现在时，nous；有",
+      "nous pourrions": "pouvoir 的条件式现在时，nous；能，可以",
+      "je voudrais": "vouloir 的条件式现在时，je；想要",
+      "que vous soyez": "être 的虚拟式现在时，vous；是；在",
+      "tu devrais": "devoir 的条件式现在时，tu；应该，必须",
+      "que nous partions": "partir 的虚拟式现在时，nous；离开，出发",
+      "il faudrait": "falloir 的条件式现在时，il；必须，应该；需要（无人称）",
+      "que je dise": "dire 的虚拟式现在时，je；说",
+      "qu'il ait": "avoir 的虚拟式现在时，il；有",
+      "qu'il puisse": "pouvoir 的虚拟式现在时，il；能，可以",
+      "que j'aille": "aller 的虚拟式现在时，je；去",
+      "que je prenne": "prendre 的虚拟式现在时，je；乘坐；拿；吃，喝",
+      "je dirais": "dire 的条件式现在时，je；说"
+    },
+    "text": [
+      [
+        {
+          "en": "\"Nous voudrions un chien. Il serait notre ami !\" annoncent Zoé et Tom.",
+          "zh": "“我们想要一条狗。它会是我们的朋友！”佐伊和汤姆宣布。"
+        },
+        {
+          "en": "\"Qui aurait le temps ? Qui paierait sa nourriture ?\" demande maman.",
+          "zh": "“谁会有时间？谁来付它的饭钱？”妈妈问。"
+        },
+        {
+          "en": "\"Je pourrais le sortir, bien qu'il pleuve souvent\", dit Tom.",
+          "zh": "“我可以带它出去，虽然经常下雨。”汤姆说。"
+        },
+        {
+          "en": "\"Moi, je ferais le ménage et j'achèterais sa laisse\", ajoute Zoé.",
+          "zh": "“我来打扫卫生，还给它买牵狗绳。”佐伊补充说。"
+        }
+      ],
+      [
+        {
+          "en": "\"Il ne tiendrait pas dans notre salon\", répond papa.",
+          "zh": "“我们的客厅容不下它。”爸爸回答。"
+        },
+        {
+          "en": "\"Je doute qu'il soit heureux. Il vaudrait mieux que nous ayons un poisson.\"",
+          "zh": "“我怀疑它不会开心。我们最好还是养条鱼。”"
+        },
+        {
+          "en": "\"Nous pourrions aller au refuge, juste pour voir\", propose maman.",
+          "zh": "“我们可以去动物收容所，只是去看看。”妈妈提议。"
+        }
+      ],
+      [
+        {
+          "en": "Au refuge, papa répète : \"Je voudrais que vous soyez raisonnables.\"",
+          "zh": "在收容所，爸爸又说了一遍：“我希望你们理智一点。”"
+        },
+        {
+          "en": "Un vieux chien pose la tête sur sa main.",
+          "zh": "一条老狗把头搁在了他的手上。"
+        },
+        {
+          "en": "\"Tu devrais le caresser\", dit Zoé.",
+          "zh": "“你应该摸摸它。”佐伊说。"
+        },
+        {
+          "en": "\"Avant que nous partions, il faudrait que je lui dise au revoir\", murmure-t-il.",
+          "zh": "“我们走之前，我得跟它说声再见。”他小声说。"
+        }
+      ],
+      [
+        {
+          "en": "Une heure plus tard, papa est toujours là.",
+          "zh": "一个小时后，爸爸还在那里。"
+        },
+        {
+          "en": "\"J'ai peur qu'il ait froid et ne puisse pas dormir.\"",
+          "zh": "“我怕它会冷，怕它睡不着。”"
+        },
+        {
+          "en": "\"Il faut que j'aille signer les papiers et que je prenne un congé !\"",
+          "zh": "“我得去签文件，还得请个假！”"
+        },
+        {
+          "en": "Maman sourit : \"Je dirais que c'est un beau poisson.\"",
+          "zh": "妈妈笑了：“我看，这是一条漂亮的鱼。”"
+        }
+      ]
+    ],
+    "forms": {
+      "voudrions": "nous voudrions",
+      "serait": "il serait",
+      "aurait": "il aurait",
+      "paierait": "il paierait",
+      "pourrais": "je pourrais",
+      "pleuve": "qu'il pleuve",
+      "ferais": "je ferais",
+      "j'achèterais": "j'achèterais",
+      "tiendrait": "il tiendrait",
+      "soit": "qu'il soit",
+      "vaudrait": "il vaudrait",
+      "ayons": "que nous ayons",
+      "pourrions": "nous pourrions",
+      "voudrais": "je voudrais",
+      "soyez": "que vous soyez",
+      "devrais": "tu devrais",
+      "partions": "que nous partions",
+      "faudrait": "il faudrait",
+      "dise": "que je dise",
+      "ait": "qu'il ait",
+      "puisse": "qu'il puisse",
+      "j'aille": "que j'aille",
+      "prenne": "que je prenne",
+      "dirais": "je dirais"
+    }
+  },
+  {
+    "id": "fr-conjugaison-les-sorties-de-papi",
+    "language": "fr",
+    "dict": "french-conjugation",
+    "from": "que je dise",
+    "to": "éteint",
+    "title": "Les sorties de papi",
+    "titleZh": "爷爷夜里去哪儿",
+    "words": {
+      "il disait": "dire 的未完成过去时，il；说",
+      "il dormait": "dormir 的未完成过去时，il；睡觉",
+      "il mettait": "mettre 的未完成过去时，il；放；穿",
+      "nous étions": "être 的未完成过去时，nous；是；在",
+      "attendu": "attendre 的过去分词；等",
+      "sorti": "sortir 的过去分词；出去（不带宾语时用 être）",
+      "suivi": "suivre 的过去分词；跟着；关注；上（课）",
+      "il pleuvait": "pleuvoir 的未完成过去时，il；下雨（无人称）",
+      "il faisait": "faire 的未完成过去时，il；（天气）是；做",
+      "il était": "être 的未完成过去时，il；是；在",
+      "j'avais": "avoir 的未完成过去时，je；有",
+      "pris": "prendre 的过去分词；拿；乘坐；吃，喝",
+      "disparu": "disparaître 的过去分词；消失，不见",
+      "couru": "courir 的过去分词；跑",
+      "ouvert": "ouvrir 的过去分词；打开",
+      "découvert": "découvrir 的过去分词；发现",
+      "ri": "rire 的过去分词；笑",
+      "vu": "voir 的过去分词；看见",
+      "devenu": "devenir 的过去分词；变成，变得（复合过去时用 être）",
+      "dit": "dire 的过去分词；说",
+      "promis": "promettre 的过去分词；答应，承诺",
+      "tenu": "tenir 的过去分词；拿着，握住；遵守（诺言）",
+      "offert": "offrir 的过去分词；赠送",
+      "appris": "apprendre 的过去分词；学，学习；得知"
+    },
+    "text": [
+      [
+        {
+          "en": "Mon grand-père disait toujours qu'il dormait comme un bébé.",
+          "zh": "我爷爷总说他睡得像婴儿一样香。"
+        },
+        {
+          "en": "Pourtant, le mardi soir, il mettait son beau manteau et partait.",
+          "zh": "可是每到星期二晚上，他就穿上他那件漂亮大衣出门。"
+        },
+        {
+          "en": "Mon frère et moi, nous étions très curieux.",
+          "zh": "我和我兄弟都非常好奇。"
+        },
+        {
+          "en": "Un soir, nous avons attendu derrière notre porte.",
+          "zh": "一天晚上，我们躲在自己的房门后等着。"
+        }
+      ],
+      [
+        {
+          "en": "Papi est sorti sans bruit, et nous l'avons suivi.",
+          "zh": "爷爷悄悄出了门，我们跟了上去。"
+        },
+        {
+          "en": "Il pleuvait, il faisait froid, tout était noir, et j'avais peur.",
+          "zh": "下着雨，天很冷，到处一片漆黑，我很害怕。"
+        },
+        {
+          "en": "Papi a pris une petite rue, puis a disparu.",
+          "zh": "爷爷走进一条小街，然后就不见了。"
+        },
+        {
+          "en": "Nous avons couru, et j'ai ouvert une porte bleue.",
+          "zh": "我们跑过去，我打开了一扇蓝色的门。"
+        }
+      ],
+      [
+        {
+          "en": "Derrière, nous avons découvert papi : il dansait le tango avec la boulangère !",
+          "zh": "门后，我们发现了爷爷：他正在和面包店老板娘跳探戈！"
+        },
+        {
+          "en": "Nous avons ri, et quand il a vu son public, papi est devenu tout rouge.",
+          "zh": "我们笑了，爷爷看见自己的观众，满脸通红。"
+        },
+        {
+          "en": "\"C'est une surprise pour votre grand-mère\", a-t-il dit.",
+          "zh": "“这是给你们奶奶的惊喜。”他说。"
+        },
+        {
+          "en": "Nous avons promis le silence, et nous avons tenu parole.",
+          "zh": "我们答应保密，也守住了诺言。"
+        }
+      ],
+      [
+        {
+          "en": "Le jour de leur anniversaire de mariage, il a offert une danse à mamie.",
+          "zh": "结婚纪念日那天，他送给奶奶一支舞。"
+        },
+        {
+          "en": "Mais elle dansait encore mieux que lui !",
+          "zh": "可是她跳得比他还好！"
+        },
+        {
+          "en": "\"Moi, j'ai appris le jeudi, avec la boulangère\", a-t-elle avoué.",
+          "zh": "“我是每星期四学的，也是跟面包店老板娘。”她坦白说。"
+        }
+      ]
+    ],
+    "forms": {
+      "disait": "il disait",
+      "dormait": "il dormait",
+      "mettait": "il mettait",
+      "étions": "nous étions",
+      "attendu": "attendu",
+      "sorti": "sorti",
+      "suivi": "suivi",
+      "pleuvait": "il pleuvait",
+      "faisait": "il faisait",
+      "était": "il était",
+      "j'avais": "j'avais",
+      "pris": "pris",
+      "disparu": "disparu",
+      "couru": "couru",
+      "ouvert": "ouvert",
+      "découvert": "découvert",
+      "ri": "ri",
+      "vu": "vu",
+      "devenu": "devenu",
+      "dit": "dit",
+      "promis": "promis",
+      "tenu": "tenu",
+      "offert": "offert",
+      "appris": "appris"
+    }
+  }
+]

@@ -1,0 +1,407 @@
+[
+  {
+    "id": "es-cocina-el-cuaderno-negro",
+    "language": "es",
+    "dict": "spanish-food",
+    "from": "una mesa para dos",
+    "to": "el cava",
+    "title": "El cuaderno negro",
+    "titleZh": "黑色笔记本",
+    "words": {
+      "una mesa para dos": "两人桌",
+      "a nombre de": "以……的名字（预订）",
+      "la carta": "菜单；信；纸牌",
+      "el camarero": "服务员（阴性 -a）",
+      "el entrante": "开胃菜，前菜",
+      "la croqueta": "炸奶油丸子",
+      "casero": "自家做的；家常的",
+      "el jamón ibérico": "伊比利亚火腿（复数第一个词 -es，不带重音符号）",
+      "para chuparse los dedos": "（口语）好吃得不得了",
+      "el pulpo": "章鱼",
+      "a la brasa": "炭火烤的",
+      "la gamba": "虾",
+      "al ajillo": "蒜油煎煮的",
+      "el solomillo": "里脊",
+      "al punto": "（肉）五分熟，火候正好",
+      "la merluza": "无须鳕",
+      "al horno": "烤箱烤的",
+      "el postre": "饭后甜点",
+      "el flan": "焦糖布丁",
+      "la nata": "鲜奶油",
+      "la copa": "高脚杯；（一杯）酒；奖杯",
+      "el cava": "卡瓦起泡酒",
+      "el sabor": "味道",
+      "la cuenta": "账单；账户",
+      "invitar": "请客；邀请",
+      "pagar a medias": "各付一半（变位时拼写有变化）",
+      "la propina": "小费"
+    },
+    "text": [
+      [
+        {
+          "en": "Tenemos una mesa para dos a nombre de mi hermano Andrés.",
+          "zh": "我们用我兄弟安德烈斯的名字订了一张两人桌。"
+        },
+        {
+          "en": "Andrés abre un cuaderno negro y copia la carta entera.",
+          "zh": "安德烈斯打开一个黑色笔记本，把整份菜单都抄了下来。"
+        },
+        {
+          "en": "El camarero ve el cuaderno y se pone nervioso.",
+          "zh": "服务员看见笔记本，紧张起来。"
+        }
+      ],
+      [
+        {
+          "en": "\"De entrante, croquetas caseras y jamón ibérico\", nos dice.",
+          "zh": "“前菜是自家做的炸奶油丸子和伊比利亚火腿。”他对我们说。"
+        },
+        {
+          "en": "No las hemos pedido, pero están para chuparse los dedos.",
+          "zh": "丸子不是我们点的，可是好吃得不得了。"
+        },
+        {
+          "en": "Después llegan pulpo a la brasa y gambas al ajillo.",
+          "zh": "然后上来的是炭烤章鱼和蒜油虾。"
+        },
+        {
+          "en": "Yo pido solomillo al punto; mi hermano, merluza al horno.",
+          "zh": "我点了五分熟的里脊，我兄弟点了烤无须鳕。"
+        },
+        {
+          "en": "De postre, el cocinero nos trae flan con nata y dos copas de cava.",
+          "zh": "甜点是厨师给我们端来的加鲜奶油的焦糖布丁，还有两杯卡瓦起泡酒。"
+        },
+        {
+          "en": "\"¿Le gusta el sabor, señor?\", pregunta muy serio.",
+          "zh": "“先生，您喜欢这个味道吗？”他很严肃地问。"
+        }
+      ],
+      [
+        {
+          "en": "Al final pido la cuenta, pero el camarero no la trae.",
+          "zh": "最后我要买单，服务员却不拿账单来。"
+        },
+        {
+          "en": "\"Hoy invita la casa; esperamos su artículo\", me dice en voz baja.",
+          "zh": "“今天本店请客，我们等着看他的文章。”他小声对我说。"
+        },
+        {
+          "en": "¡Creen que mi hermano es crítico gastronómico!",
+          "zh": "他们以为我兄弟是美食评论家！"
+        },
+        {
+          "en": "Andrés se pone rojo y enseña el cuaderno: estudia chino y traduce platos.",
+          "zh": "安德烈斯脸红了，把笔记本给他们看：他在学中文，在翻译菜名。"
+        },
+        {
+          "en": "El camarero se ríe, pagamos a medias y dejamos una buena propina.",
+          "zh": "服务员笑了，我们各付一半，还留下一笔不少的小费。"
+        }
+      ]
+    ],
+    "forms": {
+      "mesa": "una mesa para dos",
+      "nombre": "a nombre de",
+      "carta": "la carta",
+      "camarero": "el camarero",
+      "entrante": "el entrante",
+      "croquetas": "la croqueta",
+      "caseras": "casero",
+      "jamón": "el jamón ibérico",
+      "ibérico": "el jamón ibérico",
+      "chuparse": "para chuparse los dedos",
+      "dedos": "para chuparse los dedos",
+      "pulpo": "el pulpo",
+      "brasa": "a la brasa",
+      "gambas": "la gamba",
+      "ajillo": "al ajillo",
+      "solomillo": "el solomillo",
+      "punto": "al punto",
+      "merluza": "la merluza",
+      "horno": "al horno",
+      "postre": "el postre",
+      "flan": "el flan",
+      "nata": "la nata",
+      "copas": "la copa",
+      "cava": "el cava",
+      "sabor": "el sabor",
+      "cuenta": "la cuenta",
+      "invita": "invitar",
+      "pagamos": "pagar a medias",
+      "medias": "pagar a medias",
+      "propina": "la propina"
+    }
+  },
+  {
+    "id": "es-cocina-cuatro-invitados",
+    "language": "es",
+    "dict": "spanish-food",
+    "from": "el pimiento",
+    "to": "la nevera",
+    "title": "Cuatro invitados",
+    "titleZh": "四位客人",
+    "words": {
+      "el cordero": "羊羔肉；羊羔",
+      "el queso fresco": "鲜奶酪",
+      "la tarta": "蛋糕，馅饼",
+      "la almendra": "杏仁，扁桃仁",
+      "la carnicería": "肉店",
+      "vegetariano": "素食的；素食者（阴性 -a）",
+      "el puesto": "摊位；职位；名次",
+      "la berenjena": "茄子",
+      "el calabacín": "西葫芦（复数 -es，不带重音符号）",
+      "el champiñón": "口蘑（复数 -es，不带重音符号）",
+      "celíaco": "患乳糜泻的（不能吃麸质）；乳糜泻患者（阴性 -a）",
+      "la harina": "面粉",
+      "sin lactosa": "无乳糖的",
+      "alérgico": "过敏的（+ a）",
+      "el fruto seco": "坚果，干果",
+      "la frutería": "水果店",
+      "la sandía": "西瓜",
+      "el melocotón": "桃子（复数 -es，不带重音符号）",
+      "maduro": "成熟的",
+      "servir": "端上，盛，倒；有用（+ para）（现在时 e 变 i）",
+      "el gazpacho": "西班牙番茄冷汤",
+      "sin gluten": "无麸质的",
+      "la verdura": "蔬菜",
+      "a la plancha": "铁板煎的",
+      "la nevera": "冰箱",
+      "el jamón serrano": "塞拉诺火腿（白猪生火腿）（复数第一个词 -es，不带重音符号）",
+      "buen provecho": "祝你胃口好，慢用",
+      "el bocadillo": "（长棍面包）三明治"
+    },
+    "text": [
+      [
+        {
+          "en": "Un sábado de julio, Rosa hace una cena para cuatro compañeros.",
+          "zh": "七月的一个星期六，罗莎要为四个同事做一顿晚饭。"
+        },
+        {
+          "en": "En su lista hay cordero, queso fresco y una tarta de almendras.",
+          "zh": "她的清单上有羊羔肉、鲜奶酪和一个杏仁蛋糕。"
+        },
+        {
+          "en": "Está en la carnicería cuando recibe el primer mensaje.",
+          "zh": "她正在肉店，收到了第一条消息。"
+        }
+      ],
+      [
+        {
+          "en": "\"Perdona, soy vegetariana\", escribe Marta.",
+          "zh": "“不好意思，我吃素。”玛尔塔写道。"
+        },
+        {
+          "en": "Rosa va a otro puesto y compra berenjenas, calabacines y champiñones.",
+          "zh": "罗莎去了另一个摊位，买了茄子、西葫芦和口蘑。"
+        },
+        {
+          "en": "Luego escribe Pablo: es celíaco y no puede comer harina de trigo.",
+          "zh": "接着巴勃罗来消息：他有乳糜泻，不能吃小麦面粉。"
+        },
+        {
+          "en": "Inés lo toma todo sin lactosa.",
+          "zh": "伊内丝吃什么都要无乳糖的。"
+        },
+        {
+          "en": "Y Luis es alérgico a los frutos secos.",
+          "zh": "路易斯呢，对坚果过敏。"
+        },
+        {
+          "en": "\"Adiós al queso y a la tarta\", piensa Rosa.",
+          "zh": "“再见了，奶酪和蛋糕。”罗莎心想。"
+        }
+      ],
+      [
+        {
+          "en": "En la frutería compra una sandía y unos melocotones muy maduros.",
+          "zh": "她在水果店买了一个西瓜和一些熟透的桃子。"
+        },
+        {
+          "en": "Por la noche sirve gazpacho sin gluten y las verduras a la plancha.",
+          "zh": "晚上她端上无麸质的番茄冷汤和铁板煎蔬菜。"
+        },
+        {
+          "en": "Todos dan las gracias y se van a las once.",
+          "zh": "大家道了谢，十一点走了。"
+        }
+      ],
+      [
+        {
+          "en": "Entonces Rosa abre la nevera y saca el jamón serrano.",
+          "zh": "这时罗莎打开冰箱，拿出塞拉诺火腿。"
+        },
+        {
+          "en": "\"¡Buen provecho!\", se dice, y se come un bocadillo enorme.",
+          "zh": "“祝你好胃口！”她对自己说，然后吃掉了一个巨大的三明治。"
+        }
+      ]
+    ],
+    "forms": {
+      "cordero": "el cordero",
+      "fresco": "el queso fresco",
+      "tarta": "la tarta",
+      "almendras": "la almendra",
+      "carnicería": "la carnicería",
+      "vegetariana": "vegetariano",
+      "puesto": "el puesto",
+      "berenjenas": "la berenjena",
+      "calabacines": "el calabacín",
+      "champiñones": "el champiñón",
+      "celíaco": "celíaco",
+      "harina": "la harina",
+      "lactosa": "sin lactosa",
+      "alérgico": "alérgico",
+      "frutos": "el fruto seco",
+      "secos": "el fruto seco",
+      "frutería": "la frutería",
+      "sandía": "la sandía",
+      "melocotones": "el melocotón",
+      "maduros": "maduro",
+      "sirve": "servir",
+      "gazpacho": "el gazpacho",
+      "gluten": "sin gluten",
+      "verduras": "la verdura",
+      "plancha": "a la plancha",
+      "nevera": "la nevera",
+      "jamón": "el jamón serrano",
+      "serrano": "el jamón serrano",
+      "buen": "buen provecho",
+      "provecho": "buen provecho",
+      "bocadillo": "el bocadillo"
+    }
+  },
+  {
+    "id": "es-cocina-las-lentejas-de-la-abuela",
+    "language": "es",
+    "dict": "spanish-food",
+    "from": "el vermú",
+    "to": "el cacahuete",
+    "title": "Las lentejas de la abuela",
+    "titleZh": "奶奶的小扁豆",
+    "words": {
+      "la lenteja": "小扁豆",
+      "la receta": "菜谱；处方",
+      "pelar": "削皮，剥皮",
+      "la cebolla": "洋葱",
+      "la zanahoria": "胡萝卜",
+      "picar": "切碎，剁碎；叮，咬；辣（变位时拼写有变化）",
+      "el ajo": "大蒜",
+      "sofreír": "小火油炒（现在时 e 变 i；不规则）",
+      "la cazuela": "炖锅，砂锅",
+      "el chorro": "一股，（淋上的）一点（液体）",
+      "el aceite de oliva": "橄榄油",
+      "echar": "放入，倒入；扔",
+      "el chorizo": "红椒香肠",
+      "el laurel": "月桂叶；月桂树",
+      "la cucharadita": "一小勺，一茶匙（的量）",
+      "el pimentón": "红椒粉（复数 -es，不带重音符号）",
+      "añadir": "添加；补充说",
+      "el caldo": "高汤，清汤",
+      "a fuego lento": "用小火",
+      "probar": "尝；试；证明（现在时 o 变 ue）",
+      "soso": "淡的，没味道的；乏味的",
+      "la pizca": "一小撮，一点点",
+      "la sal": "盐",
+      "el bote": "罐，瓶（装酱、豆类等）；小船",
+      "el supermercado": "超市",
+      "calentar": "加热；热身（现在时 e 变 ie）",
+      "la olla": "汤锅，深锅"
+    },
+    "text": [
+      [
+        {
+          "en": "Nico quiere hacer las lentejas de su abuela para unos amigos.",
+          "zh": "尼科想给几个朋友做奶奶拿手的小扁豆。"
+        },
+        {
+          "en": "No tiene la receta, así que llama a la abuela por teléfono.",
+          "zh": "他没有菜谱，就给奶奶打电话。"
+        },
+        {
+          "en": "\"Pela una cebolla y una zanahoria, y pica dos ajos\", dice ella.",
+          "zh": "“洋葱和胡萝卜各削一个，再切碎两瓣大蒜。”奶奶说。"
+        },
+        {
+          "en": "\"Luego sofríe todo en la cazuela con un chorro de aceite de oliva\".",
+          "zh": "“然后全放进炖锅里，加一点橄榄油，小火炒一炒。”"
+        },
+        {
+          "en": "\"¿Cuánto es un chorro, abuela?\", pregunta Nico.",
+          "zh": "“奶奶，一点是多少？”尼科问。"
+        },
+        {
+          "en": "\"Lo normal, hijo\", contesta ella.",
+          "zh": "“正常的量呀，孩子。”她回答。"
+        }
+      ],
+      [
+        {
+          "en": "Nico echa chorizo, una hoja de laurel y una cucharadita de pimentón.",
+          "zh": "尼科放进红椒香肠、一片月桂叶和一小勺红椒粉。"
+        },
+        {
+          "en": "Añade las lentejas y el caldo, y lo cocina a fuego lento.",
+          "zh": "他加入小扁豆和高汤，用小火煮。"
+        },
+        {
+          "en": "Una hora más tarde lo prueba: está soso.",
+          "zh": "一小时后他尝了尝：没味道。"
+        },
+        {
+          "en": "Pone una pizca de sal, pero las lentejas siguen duras.",
+          "zh": "他放了一小撮盐，可小扁豆还是硬的。"
+        }
+      ],
+      [
+        {
+          "en": "\"Abuela, ¿cuál es tu secreto?\", pregunta desesperado.",
+          "zh": "“奶奶，你的秘诀是什么？”他绝望地问。"
+        },
+        {
+          "en": "\"Las mías son de bote, hijo; las compro en el supermercado\".",
+          "zh": "“我的是罐装的，孩子，我在超市买的。”"
+        },
+        {
+          "en": "Nico baja corriendo, compra tres y los calienta en una olla.",
+          "zh": "尼科跑下楼，买了三罐，倒进汤锅里加热。"
+        },
+        {
+          "en": "Sus amigos repiten dos veces y le piden la receta.",
+          "zh": "朋友们又添了两次，还向他要菜谱。"
+        }
+      ]
+    ],
+    "forms": {
+      "lentejas": "la lenteja",
+      "receta": "la receta",
+      "pela": "pelar",
+      "cebolla": "la cebolla",
+      "zanahoria": "la zanahoria",
+      "pica": "picar",
+      "ajos": "el ajo",
+      "sofríe": "sofreír",
+      "cazuela": "la cazuela",
+      "chorro": "el chorro",
+      "aceite": "el aceite de oliva",
+      "oliva": "el aceite de oliva",
+      "echa": "echar",
+      "chorizo": "el chorizo",
+      "laurel": "el laurel",
+      "cucharadita": "la cucharadita",
+      "pimentón": "el pimentón",
+      "añade": "añadir",
+      "caldo": "el caldo",
+      "fuego": "a fuego lento",
+      "lento": "a fuego lento",
+      "prueba": "probar",
+      "soso": "soso",
+      "pizca": "la pizca",
+      "sal": "la sal",
+      "bote": "el bote",
+      "supermercado": "el supermercado",
+      "calienta": "calentar",
+      "olla": "la olla"
+    }
+  }
+]

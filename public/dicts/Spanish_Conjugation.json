@@ -1,0 +1,3128 @@
+[
+  {
+    "name": "soy",
+    "trans": [
+      "动. ser 的现在时，yo；是"
+    ]
+  },
+  {
+    "name": "eres",
+    "trans": [
+      "动. ser 的现在时，tú；是"
+    ]
+  },
+  {
+    "name": "sois",
+    "trans": [
+      "动. ser 的现在时，vosotros；是"
+    ]
+  },
+  {
+    "name": "son",
+    "trans": [
+      "动. ser 的现在时，ellos；是"
+    ]
+  },
+  {
+    "name": "estoy",
+    "trans": [
+      "动. estar 的现在时，yo；在，处于"
+    ]
+  },
+  {
+    "name": "estás",
+    "trans": [
+      "动. estar 的现在时，tú；在，处于"
+    ]
+  },
+  {
+    "name": "está",
+    "trans": [
+      "动. estar 的现在时，él；在，处于"
+    ]
+  },
+  {
+    "name": "estáis",
+    "trans": [
+      "动. estar 的现在时，vosotros；在，处于"
+    ]
+  },
+  {
+    "name": "están",
+    "trans": [
+      "动. estar 的现在时，ellos；在，处于"
+    ]
+  },
+  {
+    "name": "voy",
+    "trans": [
+      "动. ir 的现在时，yo；去"
+    ]
+  },
+  {
+    "name": "vas",
+    "trans": [
+      "动. ir 的现在时，tú；去"
+    ]
+  },
+  {
+    "name": "va",
+    "trans": [
+      "动. ir 的现在时，él；去"
+    ]
+  },
+  {
+    "name": "vamos",
+    "trans": [
+      "动. ir 的现在时，nosotros；去"
+    ]
+  },
+  {
+    "name": "vais",
+    "trans": [
+      "动. ir 的现在时，vosotros；去"
+    ]
+  },
+  {
+    "name": "hay",
+    "trans": [
+      "动. haber 的现在时，无人称；有，存在"
+    ]
+  },
+  {
+    "name": "he",
+    "trans": [
+      "动. haber 的现在时，yo；助动词，构成完成时"
+    ]
+  },
+  {
+    "name": "has",
+    "trans": [
+      "动. haber 的现在时，tú；助动词，构成完成时"
+    ]
+  },
+  {
+    "name": "hemos",
+    "trans": [
+      "动. haber 的现在时，nosotros；助动词，构成完成时"
+    ]
+  },
+  {
+    "name": "habéis",
+    "trans": [
+      "动. haber 的现在时，vosotros；助动词，构成完成时"
+    ]
+  },
+  {
+    "name": "han",
+    "trans": [
+      "动. haber 的现在时，ellos；助动词，构成完成时"
+    ]
+  },
+  {
+    "name": "tengo",
+    "trans": [
+      "动. tener 的现在时，yo；有"
+    ]
+  },
+  {
+    "name": "tienes",
+    "trans": [
+      "动. tener 的现在时，tú；有"
+    ]
+  },
+  {
+    "name": "tiene",
+    "trans": [
+      "动. tener 的现在时，él；有"
+    ]
+  },
+  {
+    "name": "tenéis",
+    "trans": [
+      "动. tener 的现在时，vosotros；有"
+    ]
+  },
+  {
+    "name": "tienen",
+    "trans": [
+      "动. tener 的现在时，ellos；有"
+    ]
+  },
+  {
+    "name": "vengo",
+    "trans": [
+      "动. venir 的现在时，yo；来"
+    ]
+  },
+  {
+    "name": "vienes",
+    "trans": [
+      "动. venir 的现在时，tú；来"
+    ]
+  },
+  {
+    "name": "venís",
+    "trans": [
+      "动. venir 的现在时，vosotros；来"
+    ]
+  },
+  {
+    "name": "hago",
+    "trans": [
+      "动. hacer 的现在时，yo；做"
+    ]
+  },
+  {
+    "name": "hacéis",
+    "trans": [
+      "动. hacer 的现在时，vosotros；做"
+    ]
+  },
+  {
+    "name": "digo",
+    "trans": [
+      "动. decir 的现在时，yo；说"
+    ]
+  },
+  {
+    "name": "dice",
+    "trans": [
+      "动. decir 的现在时，él；说"
+    ]
+  },
+  {
+    "name": "decís",
+    "trans": [
+      "动. decir 的现在时，vosotros；说"
+    ]
+  },
+  {
+    "name": "pongo",
+    "trans": [
+      "动. poner 的现在时，yo；放"
+    ]
+  },
+  {
+    "name": "salgo",
+    "trans": [
+      "动. salir 的现在时，yo；离开，出门"
+    ]
+  },
+  {
+    "name": "traigo",
+    "trans": [
+      "动. traer 的现在时，yo；带来"
+    ]
+  },
+  {
+    "name": "caigo",
+    "trans": [
+      "动. caerse 的现在时，yo；摔倒（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "oigo",
+    "trans": [
+      "动. oír 的现在时，yo；听见"
+    ]
+  },
+  {
+    "name": "oyes",
+    "trans": [
+      "动. oír 的现在时，tú；听见"
+    ]
+  },
+  {
+    "name": "oyen",
+    "trans": [
+      "动. oír 的现在时，ellos；听见"
+    ]
+  },
+  {
+    "name": "sé",
+    "trans": [
+      "动. saber 的现在时，yo；知道"
+    ]
+  },
+  {
+    "name": "veo",
+    "trans": [
+      "动. ver 的现在时，yo；看见"
+    ]
+  },
+  {
+    "name": "veis",
+    "trans": [
+      "动. ver 的现在时，vosotros；看见"
+    ]
+  },
+  {
+    "name": "doy",
+    "trans": [
+      "动. dar 的现在时，yo；给"
+    ]
+  },
+  {
+    "name": "dais",
+    "trans": [
+      "动. dar 的现在时，vosotros；给"
+    ]
+  },
+  {
+    "name": "conozco",
+    "trans": [
+      "动. conocer 的现在时，yo；认识"
+    ]
+  },
+  {
+    "name": "conduzco",
+    "trans": [
+      "动. conducir 的现在时，yo；开车"
+    ]
+  },
+  {
+    "name": "traduzco",
+    "trans": [
+      "动. traducir 的现在时，yo；翻译"
+    ]
+  },
+  {
+    "name": "parezco",
+    "trans": [
+      "动. parecerse 的现在时，yo；长得像（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "agradezco",
+    "trans": [
+      "动. agradecer 的现在时，yo；感谢"
+    ]
+  },
+  {
+    "name": "cojo",
+    "trans": [
+      "动. coger 的现在时，yo；乘坐，拿"
+    ]
+  },
+  {
+    "name": "recojo",
+    "trans": [
+      "动. recoger 的现在时，yo；接，收拾"
+    ]
+  },
+  {
+    "name": "elijo",
+    "trans": [
+      "动. elegir 的现在时，yo；选择"
+    ]
+  },
+  {
+    "name": "elige",
+    "trans": [
+      "动. elegir 的现在时，él；选择"
+    ]
+  },
+  {
+    "name": "quepo",
+    "trans": [
+      "动. caber 的现在时，yo；装得下"
+    ]
+  },
+  {
+    "name": "quiero",
+    "trans": [
+      "动. querer 的现在时，yo；想要"
+    ]
+  },
+  {
+    "name": "quieres",
+    "trans": [
+      "动. querer 的现在时，tú；想要"
+    ]
+  },
+  {
+    "name": "queréis",
+    "trans": [
+      "动. querer 的现在时，vosotros；想要"
+    ]
+  },
+  {
+    "name": "pienso",
+    "trans": [
+      "动. pensar 的现在时，yo；想，认为"
+    ]
+  },
+  {
+    "name": "empiezo",
+    "trans": [
+      "动. empezar 的现在时，yo；开始"
+    ]
+  },
+  {
+    "name": "empieza",
+    "trans": [
+      "动. empezar 的现在时，él；开始"
+    ]
+  },
+  {
+    "name": "cierran",
+    "trans": [
+      "动. cerrar 的现在时，ellos；关门"
+    ]
+  },
+  {
+    "name": "entiendo",
+    "trans": [
+      "动. entender 的现在时，yo；明白"
+    ]
+  },
+  {
+    "name": "entendéis",
+    "trans": [
+      "动. entender 的现在时，vosotros；明白"
+    ]
+  },
+  {
+    "name": "pierdo",
+    "trans": [
+      "动. perder 的现在时，yo；丢失"
+    ]
+  },
+  {
+    "name": "prefiero",
+    "trans": [
+      "动. preferir 的现在时，yo；更喜欢"
+    ]
+  },
+  {
+    "name": "preferís",
+    "trans": [
+      "动. preferir 的现在时，vosotros；更喜欢"
+    ]
+  },
+  {
+    "name": "siento",
+    "trans": [
+      "动. sentir 的现在时，yo；感到抱歉，感觉"
+    ]
+  },
+  {
+    "name": "despierto",
+    "trans": [
+      "动. despertarse 的现在时，yo；醒来（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "miente",
+    "trans": [
+      "动. mentir 的现在时，él；说谎"
+    ]
+  },
+  {
+    "name": "nieva",
+    "trans": [
+      "动. nevar 的现在时，无人称；下雪"
+    ]
+  },
+  {
+    "name": "puedo",
+    "trans": [
+      "动. poder 的现在时，yo；能，可以"
+    ]
+  },
+  {
+    "name": "puedes",
+    "trans": [
+      "动. poder 的现在时，tú；能，可以"
+    ]
+  },
+  {
+    "name": "podéis",
+    "trans": [
+      "动. poder 的现在时，vosotros；能，可以"
+    ]
+  },
+  {
+    "name": "vuelvo",
+    "trans": [
+      "动. volver 的现在时，yo；回来"
+    ]
+  },
+  {
+    "name": "vuelve",
+    "trans": [
+      "动. volver 的现在时，él；回来"
+    ]
+  },
+  {
+    "name": "duermo",
+    "trans": [
+      "动. dormir 的现在时，yo；睡觉"
+    ]
+  },
+  {
+    "name": "dormís",
+    "trans": [
+      "动. dormir 的现在时，vosotros；睡觉"
+    ]
+  },
+  {
+    "name": "encuentro",
+    "trans": [
+      "动. encontrar 的现在时，yo；找到"
+    ]
+  },
+  {
+    "name": "cuesta",
+    "trans": [
+      "动. costar 的现在时，él；价钱是"
+    ]
+  },
+  {
+    "name": "cuestan",
+    "trans": [
+      "动. costar 的现在时，ellos；价钱是"
+    ]
+  },
+  {
+    "name": "recuerdo",
+    "trans": [
+      "动. recordar 的现在时，yo；记得"
+    ]
+  },
+  {
+    "name": "acuesto",
+    "trans": [
+      "动. acostarse 的现在时，yo；上床睡觉（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "suelo",
+    "trans": [
+      "动. soler 的现在时，yo；通常，惯常"
+    ]
+  },
+  {
+    "name": "llueve",
+    "trans": [
+      "动. llover 的现在时，无人称；下雨"
+    ]
+  },
+  {
+    "name": "duele",
+    "trans": [
+      "动. doler 的现在时，él；疼"
+    ]
+  },
+  {
+    "name": "duelen",
+    "trans": [
+      "动. doler 的现在时，ellos；疼"
+    ]
+  },
+  {
+    "name": "juego",
+    "trans": [
+      "动. jugar 的现在时，yo；玩，打（球）"
+    ]
+  },
+  {
+    "name": "jugáis",
+    "trans": [
+      "动. jugar 的现在时，vosotros；玩，打（球）"
+    ]
+  },
+  {
+    "name": "huele",
+    "trans": [
+      "动. oler 的现在时，él；闻起来"
+    ]
+  },
+  {
+    "name": "pido",
+    "trans": [
+      "动. pedir 的现在时，yo；点（菜），请求"
+    ]
+  },
+  {
+    "name": "pedís",
+    "trans": [
+      "动. pedir 的现在时，vosotros；点（菜），请求"
+    ]
+  },
+  {
+    "name": "sigo",
+    "trans": [
+      "动. seguir 的现在时，yo；继续"
+    ]
+  },
+  {
+    "name": "sigue",
+    "trans": [
+      "动. seguir 的现在时，él；继续"
+    ]
+  },
+  {
+    "name": "repito",
+    "trans": [
+      "动. repetir 的现在时，yo；重复"
+    ]
+  },
+  {
+    "name": "sirven",
+    "trans": [
+      "动. servir 的现在时，ellos；供应（饭菜），有用"
+    ]
+  },
+  {
+    "name": "río",
+    "trans": [
+      "动. reírse 的现在时，yo；笑（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "corrijo",
+    "trans": [
+      "动. corregir 的现在时，yo；改正"
+    ]
+  },
+  {
+    "name": "consigo",
+    "trans": [
+      "动. conseguir 的现在时，yo；做到，得到"
+    ]
+  },
+  {
+    "name": "continúo",
+    "trans": [
+      "动. continuar 的现在时，yo；继续"
+    ]
+  },
+  {
+    "name": "envío",
+    "trans": [
+      "动. enviar 的现在时，yo；寄，发送"
+    ]
+  },
+  {
+    "name": "actúa",
+    "trans": [
+      "动. actuar 的现在时，él；演出，行动"
+    ]
+  },
+  {
+    "name": "reúnen",
+    "trans": [
+      "动. reunirse 的现在时，ellos；聚会，开会（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "prohíben",
+    "trans": [
+      "动. prohibir 的现在时，ellos；禁止"
+    ]
+  },
+  {
+    "name": "construyen",
+    "trans": [
+      "动. construir 的现在时，ellos；建造"
+    ]
+  },
+  {
+    "name": "incluye",
+    "trans": [
+      "动. incluir 的现在时，él；包括"
+    ]
+  },
+  {
+    "name": "habláis",
+    "trans": [
+      "动. hablar 的现在时，vosotros；说（语言），说话"
+    ]
+  },
+  {
+    "name": "coméis",
+    "trans": [
+      "动. comer 的现在时，vosotros；吃，吃午饭"
+    ]
+  },
+  {
+    "name": "vivís",
+    "trans": [
+      "动. vivir 的现在时，vosotros；住"
+    ]
+  },
+  {
+    "name": "hablando",
+    "trans": [
+      "动. hablar 的副动词；说话"
+    ]
+  },
+  {
+    "name": "comiendo",
+    "trans": [
+      "动. comer 的副动词；吃"
+    ]
+  },
+  {
+    "name": "diciendo",
+    "trans": [
+      "动. decir 的副动词；说"
+    ]
+  },
+  {
+    "name": "pidiendo",
+    "trans": [
+      "动. pedir 的副动词；请求，点（菜）"
+    ]
+  },
+  {
+    "name": "siguiendo",
+    "trans": [
+      "动. seguir 的副动词；跟随，继续"
+    ]
+  },
+  {
+    "name": "repitiendo",
+    "trans": [
+      "动. repetir 的副动词；重复"
+    ]
+  },
+  {
+    "name": "sirviendo",
+    "trans": [
+      "动. servir 的副动词；端上（饭菜）"
+    ]
+  },
+  {
+    "name": "mintiendo",
+    "trans": [
+      "动. mentir 的副动词；说谎"
+    ]
+  },
+  {
+    "name": "viniendo",
+    "trans": [
+      "动. venir 的副动词；来"
+    ]
+  },
+  {
+    "name": "vistiendo",
+    "trans": [
+      "动. vestirse 的副动词；穿衣服（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "durmiendo",
+    "trans": [
+      "动. dormir 的副动词；睡觉"
+    ]
+  },
+  {
+    "name": "muriendo",
+    "trans": [
+      "动. morirse 的副动词；死（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "leyendo",
+    "trans": [
+      "动. leer 的副动词；读"
+    ]
+  },
+  {
+    "name": "oyendo",
+    "trans": [
+      "动. oír 的副动词；听"
+    ]
+  },
+  {
+    "name": "trayendo",
+    "trans": [
+      "动. traer 的副动词；带来"
+    ]
+  },
+  {
+    "name": "cayendo",
+    "trans": [
+      "动. caer 的副动词；落下"
+    ]
+  },
+  {
+    "name": "creyendo",
+    "trans": [
+      "动. creer 的副动词；相信"
+    ]
+  },
+  {
+    "name": "yendo",
+    "trans": [
+      "动. ir 的副动词；去，走"
+    ]
+  },
+  {
+    "name": "construyendo",
+    "trans": [
+      "动. construir 的副动词；建造"
+    ]
+  },
+  {
+    "name": "riendo",
+    "trans": [
+      "动. reírse 的副动词；笑（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "friendo",
+    "trans": [
+      "动. freír 的副动词；油炸，煎"
+    ]
+  },
+  {
+    "name": "sido",
+    "trans": [
+      "动. ser 的过去分词；是"
+    ]
+  },
+  {
+    "name": "ido",
+    "trans": [
+      "动. ir 的过去分词；去"
+    ]
+  },
+  {
+    "name": "leído",
+    "trans": [
+      "动. leer 的过去分词；读"
+    ]
+  },
+  {
+    "name": "oído",
+    "trans": [
+      "动. oír 的过去分词；听见"
+    ]
+  },
+  {
+    "name": "traído",
+    "trans": [
+      "动. traer 的过去分词；带来"
+    ]
+  },
+  {
+    "name": "caído",
+    "trans": [
+      "动. caerse 的过去分词；掉下，摔倒（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "creído",
+    "trans": [
+      "动. creer 的过去分词；相信"
+    ]
+  },
+  {
+    "name": "abierto",
+    "trans": [
+      "动. abrir 的过去分词；打开"
+    ]
+  },
+  {
+    "name": "dicho",
+    "trans": [
+      "动. decir 的过去分词；说"
+    ]
+  },
+  {
+    "name": "hecho",
+    "trans": [
+      "动. hacer 的过去分词；做"
+    ]
+  },
+  {
+    "name": "escrito",
+    "trans": [
+      "动. escribir 的过去分词；写"
+    ]
+  },
+  {
+    "name": "descrito",
+    "trans": [
+      "动. describir 的过去分词；描述"
+    ]
+  },
+  {
+    "name": "puesto",
+    "trans": [
+      "动. poner 的过去分词；放"
+    ]
+  },
+  {
+    "name": "propuesto",
+    "trans": [
+      "动. proponer 的过去分词；提议"
+    ]
+  },
+  {
+    "name": "visto",
+    "trans": [
+      "动. ver 的过去分词；看见"
+    ]
+  },
+  {
+    "name": "previsto",
+    "trans": [
+      "动. prever 的过去分词；预见，预料"
+    ]
+  },
+  {
+    "name": "vuelto",
+    "trans": [
+      "动. volver 的过去分词；回来"
+    ]
+  },
+  {
+    "name": "devuelto",
+    "trans": [
+      "动. devolver 的过去分词；归还"
+    ]
+  },
+  {
+    "name": "envuelto",
+    "trans": [
+      "动. envolver 的过去分词；包装"
+    ]
+  },
+  {
+    "name": "roto",
+    "trans": [
+      "动. romper 的过去分词；打破"
+    ]
+  },
+  {
+    "name": "resuelto",
+    "trans": [
+      "动. resolver 的过去分词；解决"
+    ]
+  },
+  {
+    "name": "muerto",
+    "trans": [
+      "动. morirse 的过去分词；死（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "cubierto",
+    "trans": [
+      "动. cubrir 的过去分词；覆盖"
+    ]
+  },
+  {
+    "name": "descubierto",
+    "trans": [
+      "动. descubrir 的过去分词；发现"
+    ]
+  },
+  {
+    "name": "impreso",
+    "trans": [
+      "动. imprimir 的过去分词；打印（另有规则形式）"
+    ]
+  },
+  {
+    "name": "frito",
+    "trans": [
+      "动. freír 的过去分词；油炸，煎（另有规则形式）"
+    ]
+  },
+  {
+    "name": "satisfecho",
+    "trans": [
+      "动. satisfacer 的过去分词；使满意，满足"
+    ]
+  },
+  {
+    "name": "hablé",
+    "trans": [
+      "动. hablar 的简单过去时，yo；说话"
+    ]
+  },
+  {
+    "name": "habló",
+    "trans": [
+      "动. hablar 的简单过去时，él；说话"
+    ]
+  },
+  {
+    "name": "compraste",
+    "trans": [
+      "动. comprar 的简单过去时，tú；买"
+    ]
+  },
+  {
+    "name": "comprasteis",
+    "trans": [
+      "动. comprar 的简单过去时，vosotros；买"
+    ]
+  },
+  {
+    "name": "comí",
+    "trans": [
+      "动. comer 的简单过去时，yo；吃"
+    ]
+  },
+  {
+    "name": "comió",
+    "trans": [
+      "动. comer 的简单过去时，él；吃"
+    ]
+  },
+  {
+    "name": "viví",
+    "trans": [
+      "动. vivir 的简单过去时，yo；住，生活"
+    ]
+  },
+  {
+    "name": "vivió",
+    "trans": [
+      "动. vivir 的简单过去时，él；住，生活"
+    ]
+  },
+  {
+    "name": "salí",
+    "trans": [
+      "动. salir 的简单过去时，yo；离开，出去"
+    ]
+  },
+  {
+    "name": "salió",
+    "trans": [
+      "动. salir 的简单过去时，él；离开，出去"
+    ]
+  },
+  {
+    "name": "perdí",
+    "trans": [
+      "动. perder 的简单过去时，yo；错过，丢失"
+    ]
+  },
+  {
+    "name": "volvió",
+    "trans": [
+      "动. volver 的简单过去时，él；回来"
+    ]
+  },
+  {
+    "name": "nació",
+    "trans": [
+      "动. nacer 的简单过去时，él；出生"
+    ]
+  },
+  {
+    "name": "busqué",
+    "trans": [
+      "动. buscar 的简单过去时，yo；找"
+    ]
+  },
+  {
+    "name": "llegué",
+    "trans": [
+      "动. llegar 的简单过去时，yo；到达"
+    ]
+  },
+  {
+    "name": "pagué",
+    "trans": [
+      "动. pagar 的简单过去时，yo；付钱"
+    ]
+  },
+  {
+    "name": "jugué",
+    "trans": [
+      "动. jugar 的简单过去时，yo；玩，打（球）"
+    ]
+  },
+  {
+    "name": "entregué",
+    "trans": [
+      "动. entregar 的简单过去时，yo；交"
+    ]
+  },
+  {
+    "name": "apagué",
+    "trans": [
+      "动. apagar 的简单过去时，yo；关（灯、电器）"
+    ]
+  },
+  {
+    "name": "saqué",
+    "trans": [
+      "动. sacar 的简单过去时，yo；取出，拿出"
+    ]
+  },
+  {
+    "name": "toqué",
+    "trans": [
+      "动. tocar 的简单过去时，yo；弹奏，触摸"
+    ]
+  },
+  {
+    "name": "expliqué",
+    "trans": [
+      "动. explicar 的简单过去时，yo；解释"
+    ]
+  },
+  {
+    "name": "aparqué",
+    "trans": [
+      "动. aparcar 的简单过去时，yo；停车"
+    ]
+  },
+  {
+    "name": "equivoqué",
+    "trans": [
+      "动. equivocarse 的简单过去时，yo；弄错（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "empecé",
+    "trans": [
+      "动. empezar 的简单过去时，yo；开始"
+    ]
+  },
+  {
+    "name": "almorcé",
+    "trans": [
+      "动. almorzar 的简单过去时，yo；吃午饭"
+    ]
+  },
+  {
+    "name": "crucé",
+    "trans": [
+      "动. cruzar 的简单过去时，yo；穿过"
+    ]
+  },
+  {
+    "name": "organicé",
+    "trans": [
+      "动. organizar 的简单过去时，yo；组织"
+    ]
+  },
+  {
+    "name": "averigüé",
+    "trans": [
+      "动. averiguar 的简单过去时，yo；查明，弄清"
+    ]
+  },
+  {
+    "name": "fui",
+    "trans": [
+      "动. ir 的简单过去时，yo；去（和 ser 同形）"
+    ]
+  },
+  {
+    "name": "fuiste",
+    "trans": [
+      "动. ir 的简单过去时，tú；去（和 ser 同形）"
+    ]
+  },
+  {
+    "name": "fuimos",
+    "trans": [
+      "动. ir 的简单过去时，nosotros；去（和 ser 同形）"
+    ]
+  },
+  {
+    "name": "fuisteis",
+    "trans": [
+      "动. ir 的简单过去时，vosotros；去（和 ser 同形）"
+    ]
+  },
+  {
+    "name": "fue",
+    "trans": [
+      "动. ser 的简单过去时，él；是（和 ir 同形）"
+    ]
+  },
+  {
+    "name": "fueron",
+    "trans": [
+      "动. ser 的简单过去时，ellos；是（和 ir 同形）"
+    ]
+  },
+  {
+    "name": "diste",
+    "trans": [
+      "动. dar 的简单过去时，tú；给"
+    ]
+  },
+  {
+    "name": "dio",
+    "trans": [
+      "动. dar 的简单过去时，él；给"
+    ]
+  },
+  {
+    "name": "disteis",
+    "trans": [
+      "动. dar 的简单过去时，vosotros；给"
+    ]
+  },
+  {
+    "name": "dieron",
+    "trans": [
+      "动. dar 的简单过去时，ellos；给"
+    ]
+  },
+  {
+    "name": "vi",
+    "trans": [
+      "动. ver 的简单过去时，yo；看见，看"
+    ]
+  },
+  {
+    "name": "vio",
+    "trans": [
+      "动. ver 的简单过去时，él；看见，看"
+    ]
+  },
+  {
+    "name": "visteis",
+    "trans": [
+      "动. ver 的简单过去时，vosotros；看见，看"
+    ]
+  },
+  {
+    "name": "estuve",
+    "trans": [
+      "动. estar 的简单过去时，yo；在，处于"
+    ]
+  },
+  {
+    "name": "estuviste",
+    "trans": [
+      "动. estar 的简单过去时，tú；在，处于"
+    ]
+  },
+  {
+    "name": "estuvo",
+    "trans": [
+      "动. estar 的简单过去时，él；在，处于"
+    ]
+  },
+  {
+    "name": "estuvimos",
+    "trans": [
+      "动. estar 的简单过去时，nosotros；在，处于"
+    ]
+  },
+  {
+    "name": "tuve",
+    "trans": [
+      "动. tener 的简单过去时，yo；有"
+    ]
+  },
+  {
+    "name": "tuviste",
+    "trans": [
+      "动. tener 的简单过去时，tú；有"
+    ]
+  },
+  {
+    "name": "tuvo",
+    "trans": [
+      "动. tener 的简单过去时，él；有"
+    ]
+  },
+  {
+    "name": "tuvieron",
+    "trans": [
+      "动. tener 的简单过去时，ellos；有"
+    ]
+  },
+  {
+    "name": "anduve",
+    "trans": [
+      "动. andar 的简单过去时，yo；走路"
+    ]
+  },
+  {
+    "name": "hice",
+    "trans": [
+      "动. hacer 的简单过去时，yo；做"
+    ]
+  },
+  {
+    "name": "hiciste",
+    "trans": [
+      "动. hacer 的简单过去时，tú；做"
+    ]
+  },
+  {
+    "name": "hizo",
+    "trans": [
+      "动. hacer 的简单过去时，él；做"
+    ]
+  },
+  {
+    "name": "hicisteis",
+    "trans": [
+      "动. hacer 的简单过去时，vosotros；做"
+    ]
+  },
+  {
+    "name": "hicieron",
+    "trans": [
+      "动. hacer 的简单过去时，ellos；做"
+    ]
+  },
+  {
+    "name": "vine",
+    "trans": [
+      "动. venir 的简单过去时，yo；来"
+    ]
+  },
+  {
+    "name": "vino",
+    "trans": [
+      "动. venir 的简单过去时，él；来"
+    ]
+  },
+  {
+    "name": "vinieron",
+    "trans": [
+      "动. venir 的简单过去时，ellos；来"
+    ]
+  },
+  {
+    "name": "dije",
+    "trans": [
+      "动. decir 的简单过去时，yo；说"
+    ]
+  },
+  {
+    "name": "dijiste",
+    "trans": [
+      "动. decir 的简单过去时，tú；说"
+    ]
+  },
+  {
+    "name": "dijo",
+    "trans": [
+      "动. decir 的简单过去时，él；说"
+    ]
+  },
+  {
+    "name": "dijeron",
+    "trans": [
+      "动. decir 的简单过去时，ellos；说"
+    ]
+  },
+  {
+    "name": "puse",
+    "trans": [
+      "动. poner 的简单过去时，yo；放"
+    ]
+  },
+  {
+    "name": "puso",
+    "trans": [
+      "动. poner 的简单过去时，él；放"
+    ]
+  },
+  {
+    "name": "pusieron",
+    "trans": [
+      "动. poner 的简单过去时，ellos；放"
+    ]
+  },
+  {
+    "name": "pude",
+    "trans": [
+      "动. poder 的简单过去时，yo；能，可以"
+    ]
+  },
+  {
+    "name": "pudo",
+    "trans": [
+      "动. poder 的简单过去时，él；能，可以"
+    ]
+  },
+  {
+    "name": "pudimos",
+    "trans": [
+      "动. poder 的简单过去时，nosotros；能，可以"
+    ]
+  },
+  {
+    "name": "pudieron",
+    "trans": [
+      "动. poder 的简单过去时，ellos；能，可以"
+    ]
+  },
+  {
+    "name": "quise",
+    "trans": [
+      "动. querer 的简单过去时，yo；想，愿意"
+    ]
+  },
+  {
+    "name": "quiso",
+    "trans": [
+      "动. querer 的简单过去时，él；想，愿意"
+    ]
+  },
+  {
+    "name": "supe",
+    "trans": [
+      "动. saber 的简单过去时，yo；得知，知道"
+    ]
+  },
+  {
+    "name": "supo",
+    "trans": [
+      "动. saber 的简单过去时，él；得知，知道"
+    ]
+  },
+  {
+    "name": "hubo",
+    "trans": [
+      "动. haber 的简单过去时，无人称；有，发生"
+    ]
+  },
+  {
+    "name": "cupo",
+    "trans": [
+      "动. caber 的简单过去时，él；装得下"
+    ]
+  },
+  {
+    "name": "traje",
+    "trans": [
+      "动. traer 的简单过去时，yo；带来"
+    ]
+  },
+  {
+    "name": "trajo",
+    "trans": [
+      "动. traer 的简单过去时，él；带来"
+    ]
+  },
+  {
+    "name": "trajeron",
+    "trans": [
+      "动. traer 的简单过去时，ellos；带来"
+    ]
+  },
+  {
+    "name": "conduje",
+    "trans": [
+      "动. conducir 的简单过去时，yo；开车"
+    ]
+  },
+  {
+    "name": "condujo",
+    "trans": [
+      "动. conducir 的简单过去时，él；开车"
+    ]
+  },
+  {
+    "name": "condujeron",
+    "trans": [
+      "动. conducir 的简单过去时，ellos；开车"
+    ]
+  },
+  {
+    "name": "tradujo",
+    "trans": [
+      "动. traducir 的简单过去时，él；翻译"
+    ]
+  },
+  {
+    "name": "pidió",
+    "trans": [
+      "动. pedir 的简单过去时，él；点（菜），请求"
+    ]
+  },
+  {
+    "name": "pidieron",
+    "trans": [
+      "动. pedir 的简单过去时，ellos；点（菜），请求"
+    ]
+  },
+  {
+    "name": "sirvió",
+    "trans": [
+      "动. servir 的简单过去时，él；端上，供应"
+    ]
+  },
+  {
+    "name": "siguió",
+    "trans": [
+      "动. seguir 的简单过去时，él；继续"
+    ]
+  },
+  {
+    "name": "repitió",
+    "trans": [
+      "动. repetir 的简单过去时，él；重复"
+    ]
+  },
+  {
+    "name": "consiguió",
+    "trans": [
+      "动. conseguir 的简单过去时，él；得到，做到"
+    ]
+  },
+  {
+    "name": "consiguieron",
+    "trans": [
+      "动. conseguir 的简单过去时，ellos；得到，做到"
+    ]
+  },
+  {
+    "name": "eligió",
+    "trans": [
+      "动. elegir 的简单过去时，él；选择"
+    ]
+  },
+  {
+    "name": "sintió",
+    "trans": [
+      "动. sentirse 的简单过去时，él；感觉（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "prefirió",
+    "trans": [
+      "动. preferir 的简单过去时，él；宁愿，更喜欢"
+    ]
+  },
+  {
+    "name": "despidió",
+    "trans": [
+      "动. despedirse 的简单过去时，él；告别（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "divirtieron",
+    "trans": [
+      "动. divertirse 的简单过去时，ellos；玩得开心（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "durmió",
+    "trans": [
+      "动. dormir 的简单过去时，él；睡觉"
+    ]
+  },
+  {
+    "name": "durmieron",
+    "trans": [
+      "动. dormir 的简单过去时，ellos；睡觉"
+    ]
+  },
+  {
+    "name": "murió",
+    "trans": [
+      "动. morir 的简单过去时，él；死"
+    ]
+  },
+  {
+    "name": "sonrió",
+    "trans": [
+      "动. sonreír 的简单过去时，él；微笑"
+    ]
+  },
+  {
+    "name": "leí",
+    "trans": [
+      "动. leer 的简单过去时，yo；读"
+    ]
+  },
+  {
+    "name": "leyó",
+    "trans": [
+      "动. leer 的简单过去时，él；读"
+    ]
+  },
+  {
+    "name": "leyeron",
+    "trans": [
+      "动. leer 的简单过去时，ellos；读"
+    ]
+  },
+  {
+    "name": "oí",
+    "trans": [
+      "动. oír 的简单过去时，yo；听见"
+    ]
+  },
+  {
+    "name": "oyó",
+    "trans": [
+      "动. oír 的简单过去时，él；听见"
+    ]
+  },
+  {
+    "name": "caí",
+    "trans": [
+      "动. caerse 的简单过去时，yo；摔倒，掉下（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "cayó",
+    "trans": [
+      "动. caerse 的简单过去时，él；摔倒，掉下（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "cayeron",
+    "trans": [
+      "动. caerse 的简单过去时，ellos；摔倒，掉下（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "creyó",
+    "trans": [
+      "动. creer 的简单过去时，él；相信"
+    ]
+  },
+  {
+    "name": "construyeron",
+    "trans": [
+      "动. construir 的简单过去时，ellos；建造"
+    ]
+  },
+  {
+    "name": "destruyó",
+    "trans": [
+      "动. destruir 的简单过去时，él；毁坏"
+    ]
+  },
+  {
+    "name": "huyó",
+    "trans": [
+      "动. huir 的简单过去时，él；逃跑"
+    ]
+  },
+  {
+    "name": "trabajaba",
+    "trans": [
+      "动. trabajar 的未完成过去时，yo 或 él；工作"
+    ]
+  },
+  {
+    "name": "estaba",
+    "trans": [
+      "动. estar 的未完成过去时，yo 或 él；在，处于"
+    ]
+  },
+  {
+    "name": "estábamos",
+    "trans": [
+      "动. estar 的未完成过去时，nosotros；在，处于"
+    ]
+  },
+  {
+    "name": "jugábamos",
+    "trans": [
+      "动. jugar 的未完成过去时，nosotros；玩，打（球）"
+    ]
+  },
+  {
+    "name": "jugabais",
+    "trans": [
+      "动. jugar 的未完成过去时，vosotros；玩，打（球）"
+    ]
+  },
+  {
+    "name": "tenía",
+    "trans": [
+      "动. tener 的未完成过去时，yo 或 él；有"
+    ]
+  },
+  {
+    "name": "teníamos",
+    "trans": [
+      "动. tener 的未完成过去时，nosotros；有"
+    ]
+  },
+  {
+    "name": "teníais",
+    "trans": [
+      "动. tener 的未完成过去时，vosotros；有"
+    ]
+  },
+  {
+    "name": "había",
+    "trans": [
+      "动. haber 的未完成过去时，无人称；有，存在"
+    ]
+  },
+  {
+    "name": "hacía",
+    "trans": [
+      "动. hacer 的未完成过去时，yo 或 él；做"
+    ]
+  },
+  {
+    "name": "decía",
+    "trans": [
+      "动. decir 的未完成过去时，yo 或 él；说"
+    ]
+  },
+  {
+    "name": "quería",
+    "trans": [
+      "动. querer 的未完成过去时，yo 或 él；想，想要"
+    ]
+  },
+  {
+    "name": "podía",
+    "trans": [
+      "动. poder 的未完成过去时，yo 或 él；能，可以"
+    ]
+  },
+  {
+    "name": "sabía",
+    "trans": [
+      "动. saber 的未完成过去时，yo 或 él；知道"
+    ]
+  },
+  {
+    "name": "vivíamos",
+    "trans": [
+      "动. vivir 的未完成过去时，nosotros；住"
+    ]
+  },
+  {
+    "name": "leía",
+    "trans": [
+      "动. leer 的未完成过去时，yo 或 él；读"
+    ]
+  },
+  {
+    "name": "solía",
+    "trans": [
+      "动. soler 的未完成过去时，yo 或 él；通常，惯常"
+    ]
+  },
+  {
+    "name": "era",
+    "trans": [
+      "动. ser 的未完成过去时，yo 或 él；是"
+    ]
+  },
+  {
+    "name": "eras",
+    "trans": [
+      "动. ser 的未完成过去时，tú；是"
+    ]
+  },
+  {
+    "name": "éramos",
+    "trans": [
+      "动. ser 的未完成过去时，nosotros；是"
+    ]
+  },
+  {
+    "name": "erais",
+    "trans": [
+      "动. ser 的未完成过去时，vosotros；是"
+    ]
+  },
+  {
+    "name": "eran",
+    "trans": [
+      "动. ser 的未完成过去时，ellos；是"
+    ]
+  },
+  {
+    "name": "iba",
+    "trans": [
+      "动. ir 的未完成过去时，yo 或 él；去"
+    ]
+  },
+  {
+    "name": "ibas",
+    "trans": [
+      "动. ir 的未完成过去时，tú；去"
+    ]
+  },
+  {
+    "name": "íbamos",
+    "trans": [
+      "动. ir 的未完成过去时，nosotros；去"
+    ]
+  },
+  {
+    "name": "ibais",
+    "trans": [
+      "动. ir 的未完成过去时，vosotros；去"
+    ]
+  },
+  {
+    "name": "veía",
+    "trans": [
+      "动. ver 的未完成过去时，yo 或 él；看，看见"
+    ]
+  },
+  {
+    "name": "veíamos",
+    "trans": [
+      "动. verse 的未完成过去时，nosotros；见面（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "hablaré",
+    "trans": [
+      "动. hablar 的将来时，yo；说话"
+    ]
+  },
+  {
+    "name": "será",
+    "trans": [
+      "动. ser 的将来时，él；是"
+    ]
+  },
+  {
+    "name": "estaré",
+    "trans": [
+      "动. estar 的将来时，yo；在，处于"
+    ]
+  },
+  {
+    "name": "estarás",
+    "trans": [
+      "动. estar 的将来时，tú；在，处于"
+    ]
+  },
+  {
+    "name": "iré",
+    "trans": [
+      "动. ir 的将来时，yo；去"
+    ]
+  },
+  {
+    "name": "iremos",
+    "trans": [
+      "动. ir 的将来时，nosotros；去"
+    ]
+  },
+  {
+    "name": "iréis",
+    "trans": [
+      "动. ir 的将来时，vosotros；去"
+    ]
+  },
+  {
+    "name": "verás",
+    "trans": [
+      "动. ver 的将来时，tú；看见，看"
+    ]
+  },
+  {
+    "name": "veremos",
+    "trans": [
+      "动. ver 的将来时，nosotros；看见，看"
+    ]
+  },
+  {
+    "name": "volveré",
+    "trans": [
+      "动. volver 的将来时，yo；回来"
+    ]
+  },
+  {
+    "name": "llegará",
+    "trans": [
+      "动. llegar 的将来时，él；到达"
+    ]
+  },
+  {
+    "name": "oirás",
+    "trans": [
+      "动. oír 的将来时，tú；听见"
+    ]
+  },
+  {
+    "name": "comeréis",
+    "trans": [
+      "动. comer 的将来时，vosotros；吃，吃午饭"
+    ]
+  },
+  {
+    "name": "habrá",
+    "trans": [
+      "动. haber 的将来时，无人称；有，存在"
+    ]
+  },
+  {
+    "name": "tendré",
+    "trans": [
+      "动. tener 的将来时，yo；有"
+    ]
+  },
+  {
+    "name": "tendrás",
+    "trans": [
+      "动. tener 的将来时，tú；有"
+    ]
+  },
+  {
+    "name": "tendrá",
+    "trans": [
+      "动. tener 的将来时，él；有"
+    ]
+  },
+  {
+    "name": "tendréis",
+    "trans": [
+      "动. tener 的将来时，vosotros；有"
+    ]
+  },
+  {
+    "name": "vendré",
+    "trans": [
+      "动. venir 的将来时，yo；来"
+    ]
+  },
+  {
+    "name": "vendrán",
+    "trans": [
+      "动. venir 的将来时，ellos；来"
+    ]
+  },
+  {
+    "name": "haré",
+    "trans": [
+      "动. hacer 的将来时，yo；做"
+    ]
+  },
+  {
+    "name": "harás",
+    "trans": [
+      "动. hacer 的将来时，tú；做"
+    ]
+  },
+  {
+    "name": "hará",
+    "trans": [
+      "动. hacer 的将来时，él；做"
+    ]
+  },
+  {
+    "name": "haréis",
+    "trans": [
+      "动. hacer 的将来时，vosotros；做"
+    ]
+  },
+  {
+    "name": "diré",
+    "trans": [
+      "动. decir 的将来时，yo；说"
+    ]
+  },
+  {
+    "name": "dirá",
+    "trans": [
+      "动. decir 的将来时，él；说"
+    ]
+  },
+  {
+    "name": "pondré",
+    "trans": [
+      "动. poner 的将来时，yo；放"
+    ]
+  },
+  {
+    "name": "saldremos",
+    "trans": [
+      "动. salir 的将来时，nosotros；离开，出发"
+    ]
+  },
+  {
+    "name": "saldrá",
+    "trans": [
+      "动. salir 的将来时，él；离开，出发"
+    ]
+  },
+  {
+    "name": "podré",
+    "trans": [
+      "动. poder 的将来时，yo；能，可以"
+    ]
+  },
+  {
+    "name": "podremos",
+    "trans": [
+      "动. poder 的将来时，nosotros；能，可以"
+    ]
+  },
+  {
+    "name": "podréis",
+    "trans": [
+      "动. poder 的将来时，vosotros；能，可以"
+    ]
+  },
+  {
+    "name": "querrá",
+    "trans": [
+      "动. querer 的将来时，él；想要，愿意"
+    ]
+  },
+  {
+    "name": "querrán",
+    "trans": [
+      "动. querer 的将来时，ellos；想要，愿意"
+    ]
+  },
+  {
+    "name": "sabré",
+    "trans": [
+      "动. saber 的将来时，yo；知道"
+    ]
+  },
+  {
+    "name": "sabremos",
+    "trans": [
+      "动. saber 的将来时，nosotros；知道"
+    ]
+  },
+  {
+    "name": "valdrá",
+    "trans": [
+      "动. valer 的将来时，él；值，价钱是"
+    ]
+  },
+  {
+    "name": "cabrán",
+    "trans": [
+      "动. caber 的将来时，ellos；装得下"
+    ]
+  },
+  {
+    "name": "gustaría",
+    "trans": [
+      "动. gustar 的条件式，él；使喜欢"
+    ]
+  },
+  {
+    "name": "deberías",
+    "trans": [
+      "动. deber 的条件式，tú；应该"
+    ]
+  },
+  {
+    "name": "compraría",
+    "trans": [
+      "动. comprar 的条件式，yo 或 él；买"
+    ]
+  },
+  {
+    "name": "sería",
+    "trans": [
+      "动. ser 的条件式，yo 或 él；是"
+    ]
+  },
+  {
+    "name": "iría",
+    "trans": [
+      "动. ir 的条件式，yo 或 él；去"
+    ]
+  },
+  {
+    "name": "iríamos",
+    "trans": [
+      "动. ir 的条件式，nosotros；去"
+    ]
+  },
+  {
+    "name": "estaríais",
+    "trans": [
+      "动. estar 的条件式，vosotros；在，处于"
+    ]
+  },
+  {
+    "name": "habría",
+    "trans": [
+      "动. haber 的条件式，无人称；有，存在"
+    ]
+  },
+  {
+    "name": "tendría",
+    "trans": [
+      "动. tener 的条件式，yo 或 él；有"
+    ]
+  },
+  {
+    "name": "tendríamos",
+    "trans": [
+      "动. tener 的条件式，nosotros；有"
+    ]
+  },
+  {
+    "name": "podría",
+    "trans": [
+      "动. poder 的条件式，yo 或 él；能，可以"
+    ]
+  },
+  {
+    "name": "podrías",
+    "trans": [
+      "动. poder 的条件式，tú；能，可以"
+    ]
+  },
+  {
+    "name": "podríamos",
+    "trans": [
+      "动. poder 的条件式，nosotros；能，可以"
+    ]
+  },
+  {
+    "name": "podríais",
+    "trans": [
+      "动. poder 的条件式，vosotros；能，可以"
+    ]
+  },
+  {
+    "name": "haría",
+    "trans": [
+      "动. hacer 的条件式，yo 或 él；做"
+    ]
+  },
+  {
+    "name": "harías",
+    "trans": [
+      "动. hacer 的条件式，tú；做"
+    ]
+  },
+  {
+    "name": "haríais",
+    "trans": [
+      "动. hacer 的条件式，vosotros；做"
+    ]
+  },
+  {
+    "name": "diría",
+    "trans": [
+      "动. decir 的条件式，yo 或 él；说"
+    ]
+  },
+  {
+    "name": "pondría",
+    "trans": [
+      "动. poner 的条件式，yo 或 él；放"
+    ]
+  },
+  {
+    "name": "saldría",
+    "trans": [
+      "动. salir 的条件式，yo 或 él；离开，出去"
+    ]
+  },
+  {
+    "name": "vendría",
+    "trans": [
+      "动. venir 的条件式，yo 或 él；来"
+    ]
+  },
+  {
+    "name": "vendríais",
+    "trans": [
+      "动. venir 的条件式，vosotros；来"
+    ]
+  },
+  {
+    "name": "querría",
+    "trans": [
+      "动. querer 的条件式，yo 或 él；想要，愿意"
+    ]
+  },
+  {
+    "name": "querríais",
+    "trans": [
+      "动. querer 的条件式，vosotros；想要，愿意"
+    ]
+  },
+  {
+    "name": "sabría",
+    "trans": [
+      "动. saber 的条件式，yo 或 él；知道，会"
+    ]
+  },
+  {
+    "name": "sabrías",
+    "trans": [
+      "动. saber 的条件式，tú；知道，会"
+    ]
+  },
+  {
+    "name": "valdría",
+    "trans": [
+      "动. valer 的条件式，él；值"
+    ]
+  },
+  {
+    "name": "cabría",
+    "trans": [
+      "动. caber 的条件式，él；装得下"
+    ]
+  },
+  {
+    "name": "espera",
+    "trans": [
+      "动. esperar 的肯定命令式，tú；等"
+    ]
+  },
+  {
+    "name": "cierra",
+    "trans": [
+      "动. cerrar 的肯定命令式，tú；关"
+    ]
+  },
+  {
+    "name": "piensa",
+    "trans": [
+      "动. pensar 的肯定命令式，tú；想，思考"
+    ]
+  },
+  {
+    "name": "duerme",
+    "trans": [
+      "动. dormir 的肯定命令式，tú；睡觉"
+    ]
+  },
+  {
+    "name": "pide",
+    "trans": [
+      "动. pedir 的肯定命令式，tú；请求，点（菜）"
+    ]
+  },
+  {
+    "name": "oye",
+    "trans": [
+      "动. oír 的肯定命令式，tú；听"
+    ]
+  },
+  {
+    "name": "di",
+    "trans": [
+      "动. decir 的肯定命令式，tú；说"
+    ]
+  },
+  {
+    "name": "dime",
+    "trans": [
+      "动. decir 的肯定命令式，tú；告诉我（+ me）"
+    ]
+  },
+  {
+    "name": "decid",
+    "trans": [
+      "动. decir 的肯定命令式，vosotros；说"
+    ]
+  },
+  {
+    "name": "dígame",
+    "trans": [
+      "动. decir 的肯定命令式，usted；告诉我（+ me）"
+    ]
+  },
+  {
+    "name": "haz",
+    "trans": [
+      "动. hacer 的肯定命令式，tú；做"
+    ]
+  },
+  {
+    "name": "hazlo",
+    "trans": [
+      "动. hacer 的肯定命令式，tú；做这件事（+ lo）"
+    ]
+  },
+  {
+    "name": "haced",
+    "trans": [
+      "动. hacer 的肯定命令式，vosotros；做"
+    ]
+  },
+  {
+    "name": "pon",
+    "trans": [
+      "动. poner 的肯定命令式，tú；放"
+    ]
+  },
+  {
+    "name": "ponte",
+    "trans": [
+      "动. ponerse 的肯定命令式，tú；穿上"
+    ]
+  },
+  {
+    "name": "poned",
+    "trans": [
+      "动. poner 的肯定命令式，vosotros；放"
+    ]
+  },
+  {
+    "name": "sal",
+    "trans": [
+      "动. salir 的肯定命令式，tú；离开，出去"
+    ]
+  },
+  {
+    "name": "ten",
+    "trans": [
+      "动. tener 的肯定命令式，tú；拿着，有"
+    ]
+  },
+  {
+    "name": "ven",
+    "trans": [
+      "动. venir 的肯定命令式，tú；来"
+    ]
+  },
+  {
+    "name": "venid",
+    "trans": [
+      "动. venir 的肯定命令式，vosotros；来"
+    ]
+  },
+  {
+    "name": "ve",
+    "trans": [
+      "动. ir 的肯定命令式，tú；去"
+    ]
+  },
+  {
+    "name": "id",
+    "trans": [
+      "动. ir 的肯定命令式，vosotros；去"
+    ]
+  },
+  {
+    "name": "vete",
+    "trans": [
+      "动. irse 的肯定命令式，tú；走开，离开"
+    ]
+  },
+  {
+    "name": "sed",
+    "trans": [
+      "动. ser 的肯定命令式，vosotros；是"
+    ]
+  },
+  {
+    "name": "dame",
+    "trans": [
+      "动. dar 的肯定命令式，tú；给我（+ me）"
+    ]
+  },
+  {
+    "name": "tráeme",
+    "trans": [
+      "动. traer 的肯定命令式，tú；给我带来（+ me）"
+    ]
+  },
+  {
+    "name": "hablad",
+    "trans": [
+      "动. hablar 的肯定命令式，vosotros；说话"
+    ]
+  },
+  {
+    "name": "abrid",
+    "trans": [
+      "动. abrir 的肯定命令式，vosotros；打开"
+    ]
+  },
+  {
+    "name": "siéntate",
+    "trans": [
+      "动. sentarse 的肯定命令式，tú；坐下"
+    ]
+  },
+  {
+    "name": "sentaos",
+    "trans": [
+      "动. sentarse 的肯定命令式，vosotros；坐下"
+    ]
+  },
+  {
+    "name": "siéntese",
+    "trans": [
+      "动. sentarse 的肯定命令式，usted；坐下"
+    ]
+  },
+  {
+    "name": "levántate",
+    "trans": [
+      "动. levantarse 的肯定命令式，tú；起床，站起来"
+    ]
+  },
+  {
+    "name": "levantaos",
+    "trans": [
+      "动. levantarse 的肯定命令式，vosotros；起床，站起来"
+    ]
+  },
+  {
+    "name": "callaos",
+    "trans": [
+      "动. callarse 的肯定命令式，vosotros；安静，闭嘴"
+    ]
+  },
+  {
+    "name": "siga",
+    "trans": [
+      "动. seguir 的肯定命令式，usted；继续"
+    ]
+  },
+  {
+    "name": "tuerza",
+    "trans": [
+      "动. torcer 的肯定命令式，usted；拐弯"
+    ]
+  },
+  {
+    "name": "perdone",
+    "trans": [
+      "动. perdonar 的肯定命令式，usted；原谅"
+    ]
+  },
+  {
+    "name": "oiga",
+    "trans": [
+      "动. oír 的肯定命令式，usted；听"
+    ]
+  },
+  {
+    "name": "hables",
+    "trans": [
+      "动. hablar 的虚拟式现在时，tú；说话"
+    ]
+  },
+  {
+    "name": "coma",
+    "trans": [
+      "动. comer 的虚拟式现在时，yo 或 él；吃"
+    ]
+  },
+  {
+    "name": "comáis",
+    "trans": [
+      "动. comer 的虚拟式现在时，vosotros；吃"
+    ]
+  },
+  {
+    "name": "sea",
+    "trans": [
+      "动. ser 的虚拟式现在时，yo 或 él；是"
+    ]
+  },
+  {
+    "name": "seas",
+    "trans": [
+      "动. ser 的虚拟式现在时，tú；是"
+    ]
+  },
+  {
+    "name": "seáis",
+    "trans": [
+      "动. ser 的虚拟式现在时，vosotros；是"
+    ]
+  },
+  {
+    "name": "esté",
+    "trans": [
+      "动. estar 的虚拟式现在时，yo 或 él；在，处于"
+    ]
+  },
+  {
+    "name": "estés",
+    "trans": [
+      "动. estar 的虚拟式现在时，tú；在，处于"
+    ]
+  },
+  {
+    "name": "estéis",
+    "trans": [
+      "动. estar 的虚拟式现在时，vosotros；在，处于"
+    ]
+  },
+  {
+    "name": "vaya",
+    "trans": [
+      "动. ir 的虚拟式现在时，yo 或 él；去"
+    ]
+  },
+  {
+    "name": "vayas",
+    "trans": [
+      "动. ir 的虚拟式现在时，tú；去"
+    ]
+  },
+  {
+    "name": "vayáis",
+    "trans": [
+      "动. ir 的虚拟式现在时，vosotros；去"
+    ]
+  },
+  {
+    "name": "haya",
+    "trans": [
+      "动. haber 的虚拟式现在时，无人称；有，存在"
+    ]
+  },
+  {
+    "name": "dé",
+    "trans": [
+      "动. dar 的虚拟式现在时，yo 或 él；给"
+    ]
+  },
+  {
+    "name": "des",
+    "trans": [
+      "动. dar 的虚拟式现在时，tú；给"
+    ]
+  },
+  {
+    "name": "deis",
+    "trans": [
+      "动. dar 的虚拟式现在时，vosotros；给"
+    ]
+  },
+  {
+    "name": "veas",
+    "trans": [
+      "动. ver 的虚拟式现在时，tú；看见，看"
+    ]
+  },
+  {
+    "name": "veáis",
+    "trans": [
+      "动. ver 的虚拟式现在时，vosotros；看见，看"
+    ]
+  },
+  {
+    "name": "sepa",
+    "trans": [
+      "动. saber 的虚拟式现在时，yo 或 él；知道"
+    ]
+  },
+  {
+    "name": "sepas",
+    "trans": [
+      "动. saber 的虚拟式现在时，tú；知道"
+    ]
+  },
+  {
+    "name": "tenga",
+    "trans": [
+      "动. tener 的虚拟式现在时，yo 或 él；有"
+    ]
+  },
+  {
+    "name": "tengas",
+    "trans": [
+      "动. tener 的虚拟式现在时，tú；有"
+    ]
+  },
+  {
+    "name": "tengáis",
+    "trans": [
+      "动. tener 的虚拟式现在时，vosotros；有"
+    ]
+  },
+  {
+    "name": "venga",
+    "trans": [
+      "动. venir 的虚拟式现在时，yo 或 él；来"
+    ]
+  },
+  {
+    "name": "vengas",
+    "trans": [
+      "动. venir 的虚拟式现在时，tú；来"
+    ]
+  },
+  {
+    "name": "hagas",
+    "trans": [
+      "动. hacer 的虚拟式现在时，tú；做"
+    ]
+  },
+  {
+    "name": "hagáis",
+    "trans": [
+      "动. hacer 的虚拟式现在时，vosotros；做"
+    ]
+  },
+  {
+    "name": "diga",
+    "trans": [
+      "动. decir 的虚拟式现在时，yo 或 él；说"
+    ]
+  },
+  {
+    "name": "digan",
+    "trans": [
+      "动. decir 的虚拟式现在时，ellos；说"
+    ]
+  },
+  {
+    "name": "ponga",
+    "trans": [
+      "动. poner 的虚拟式现在时，yo 或 él；放"
+    ]
+  },
+  {
+    "name": "salga",
+    "trans": [
+      "动. salir 的虚拟式现在时，yo 或 él；离开，出去"
+    ]
+  },
+  {
+    "name": "salgas",
+    "trans": [
+      "动. salir 的虚拟式现在时，tú；离开，出去"
+    ]
+  },
+  {
+    "name": "traigas",
+    "trans": [
+      "动. traer 的虚拟式现在时，tú；带来"
+    ]
+  },
+  {
+    "name": "caiga",
+    "trans": [
+      "动. caerse 的虚拟式现在时，yo 或 él；摔倒，掉下（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "oigas",
+    "trans": [
+      "动. oír 的虚拟式现在时，tú；听，听见"
+    ]
+  },
+  {
+    "name": "conozcas",
+    "trans": [
+      "动. conocer 的虚拟式现在时，tú；认识"
+    ]
+  },
+  {
+    "name": "conduzca",
+    "trans": [
+      "动. conducir 的虚拟式现在时，yo 或 él；开车"
+    ]
+  },
+  {
+    "name": "quepa",
+    "trans": [
+      "动. caber 的虚拟式现在时，yo 或 él；装得下"
+    ]
+  },
+  {
+    "name": "quieras",
+    "trans": [
+      "动. querer 的虚拟式现在时，tú；想要，愿意"
+    ]
+  },
+  {
+    "name": "pueda",
+    "trans": [
+      "动. poder 的虚拟式现在时，yo 或 él；能，可以"
+    ]
+  },
+  {
+    "name": "puedas",
+    "trans": [
+      "动. poder 的虚拟式现在时，tú；能，可以"
+    ]
+  },
+  {
+    "name": "podáis",
+    "trans": [
+      "动. poder 的虚拟式现在时，vosotros；能，可以"
+    ]
+  },
+  {
+    "name": "empiece",
+    "trans": [
+      "动. empezar 的虚拟式现在时，yo 或 él；开始"
+    ]
+  },
+  {
+    "name": "entienda",
+    "trans": [
+      "动. entender 的虚拟式现在时，yo 或 él；明白"
+    ]
+  },
+  {
+    "name": "vuelva",
+    "trans": [
+      "动. volver 的虚拟式现在时，yo 或 él；回来"
+    ]
+  },
+  {
+    "name": "vuelvas",
+    "trans": [
+      "动. volver 的虚拟式现在时，tú；回来"
+    ]
+  },
+  {
+    "name": "encuentres",
+    "trans": [
+      "动. encontrar 的虚拟式现在时，tú；找到"
+    ]
+  },
+  {
+    "name": "sientas",
+    "trans": [
+      "动. sentirse 的虚拟式现在时，tú；感觉（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "duerma",
+    "trans": [
+      "动. dormirse 的虚拟式现在时，yo 或 él；睡着（只写动词，不写代词）"
+    ]
+  },
+  {
+    "name": "durmáis",
+    "trans": [
+      "动. dormir 的虚拟式现在时，vosotros；睡觉"
+    ]
+  },
+  {
+    "name": "pidamos",
+    "trans": [
+      "动. pedir 的虚拟式现在时，nosotros；请求，点（菜）"
+    ]
+  },
+  {
+    "name": "sigáis",
+    "trans": [
+      "动. seguir 的虚拟式现在时，vosotros；继续"
+    ]
+  },
+  {
+    "name": "coja",
+    "trans": [
+      "动. coger 的虚拟式现在时，yo 或 él；乘坐，拿"
+    ]
+  },
+  {
+    "name": "elija",
+    "trans": [
+      "动. elegir 的虚拟式现在时，yo 或 él；选择"
+    ]
+  },
+  {
+    "name": "busque",
+    "trans": [
+      "动. buscar 的虚拟式现在时，yo 或 él；找"
+    ]
+  },
+  {
+    "name": "llegue",
+    "trans": [
+      "动. llegar 的虚拟式现在时，yo 或 él；到达"
+    ]
+  },
+  {
+    "name": "lleguéis",
+    "trans": [
+      "动. llegar 的虚拟式现在时，vosotros；到达"
+    ]
+  },
+  {
+    "name": "pague",
+    "trans": [
+      "动. pagar 的虚拟式现在时，yo 或 él；付钱"
+    ]
+  },
+  {
+    "name": "explique",
+    "trans": [
+      "动. explicar 的虚拟式现在时，yo 或 él；解释"
+    ]
+  },
+  {
+    "name": "juguéis",
+    "trans": [
+      "动. jugar 的虚拟式现在时，vosotros；玩，打（球）"
+    ]
+  },
+  {
+    "name": "envíes",
+    "trans": [
+      "动. enviar 的虚拟式现在时，tú；寄，发送"
+    ]
+  },
+  {
+    "name": "continúe",
+    "trans": [
+      "动. continuar 的虚拟式现在时，yo 或 él；继续"
+    ]
+  },
+  {
+    "name": "no olvides",
+    "trans": [
+      "动. olvidar 的否定命令式，tú；忘记"
+    ]
+  },
+  {
+    "name": "no te preocupes",
+    "trans": [
+      "动. preocuparse 的否定命令式，tú；担心"
+    ]
+  },
+  {
+    "name": "no se preocupe",
+    "trans": [
+      "动. preocuparse 的否定命令式，usted；担心"
+    ]
+  },
+  {
+    "name": "no habléis",
+    "trans": [
+      "动. hablar 的否定命令式，vosotros；说话"
+    ]
+  },
+  {
+    "name": "no seas",
+    "trans": [
+      "动. ser 的否定命令式，tú；是"
+    ]
+  },
+  {
+    "name": "no vayas",
+    "trans": [
+      "动. ir 的否定命令式，tú；去"
+    ]
+  },
+  {
+    "name": "no os vayáis",
+    "trans": [
+      "动. irse 的否定命令式，vosotros；离开，走"
+    ]
+  },
+  {
+    "name": "no digas",
+    "trans": [
+      "动. decir 的否定命令式，tú；说"
+    ]
+  },
+  {
+    "name": "no digáis",
+    "trans": [
+      "动. decir 的否定命令式，vosotros；说"
+    ]
+  },
+  {
+    "name": "no hagas",
+    "trans": [
+      "动. hacer 的否定命令式，tú；做"
+    ]
+  },
+  {
+    "name": "no hagáis",
+    "trans": [
+      "动. hacer 的否定命令式，vosotros；做"
+    ]
+  },
+  {
+    "name": "no tengas",
+    "trans": [
+      "动. tener 的否定命令式，tú；有"
+    ]
+  },
+  {
+    "name": "no pongas",
+    "trans": [
+      "动. poner 的否定命令式，tú；放"
+    ]
+  },
+  {
+    "name": "no salgas",
+    "trans": [
+      "动. salir 的否定命令式，tú；离开，出去"
+    ]
+  },
+  {
+    "name": "no vengas",
+    "trans": [
+      "动. venir 的否定命令式，tú；来"
+    ]
+  },
+  {
+    "name": "no pierdas",
+    "trans": [
+      "动. perder 的否定命令式，tú；浪费，丢失"
+    ]
+  },
+  {
+    "name": "no toques",
+    "trans": [
+      "动. tocar 的否定命令式，tú；触摸"
+    ]
+  },
+  {
+    "name": "no toquéis",
+    "trans": [
+      "动. tocar 的否定命令式，vosotros；触摸"
+    ]
+  },
+  {
+    "name": "no llegues",
+    "trans": [
+      "动. llegar 的否定命令式，tú；到达"
+    ]
+  },
+  {
+    "name": "no cruces",
+    "trans": [
+      "动. cruzar 的否定命令式，tú；穿过"
+    ]
+  },
+  {
+    "name": "no cojas",
+    "trans": [
+      "动. coger 的否定命令式，tú；拿，乘坐"
+    ]
+  },
+  {
+    "name": "no conduzcas",
+    "trans": [
+      "动. conducir 的否定命令式，tú；开车"
+    ]
+  },
+  {
+    "name": "no juguéis",
+    "trans": [
+      "动. jugar 的否定命令式，vosotros；玩，打（球）"
+    ]
+  },
+  {
+    "name": "no aparque",
+    "trans": [
+      "动. aparcar 的否定命令式，usted；停车"
+    ]
+  },
+  {
+    "name": "hablara",
+    "trans": [
+      "动. hablar 的虚拟式未完成过去时，yo 或 él；说话（-ra 形式）"
+    ]
+  },
+  {
+    "name": "habláramos",
+    "trans": [
+      "动. hablar 的虚拟式未完成过去时，nosotros；说话（-ra 形式）"
+    ]
+  },
+  {
+    "name": "viviera",
+    "trans": [
+      "动. vivir 的虚拟式未完成过去时，yo 或 él；住，生活（-ra 形式）"
+    ]
+  },
+  {
+    "name": "lloviera",
+    "trans": [
+      "动. llover 的虚拟式未完成过去时，无人称；下雨（-ra 形式）"
+    ]
+  },
+  {
+    "name": "fuera",
+    "trans": [
+      "动. ser 的虚拟式未完成过去时，yo 或 él；是（和 ir 同形，-ra 形式）"
+    ]
+  },
+  {
+    "name": "fueran",
+    "trans": [
+      "动. ser 的虚拟式未完成过去时，ellos；是（和 ir 同形，-ra 形式）"
+    ]
+  },
+  {
+    "name": "fueras",
+    "trans": [
+      "动. ir 的虚拟式未完成过去时，tú；去（和 ser 同形，-ra 形式）"
+    ]
+  },
+  {
+    "name": "fuéramos",
+    "trans": [
+      "动. ir 的虚拟式未完成过去时，nosotros；去（和 ser 同形，-ra 形式）"
+    ]
+  },
+  {
+    "name": "hubiera",
+    "trans": [
+      "动. haber 的虚拟式未完成过去时，无人称；有，存在（-ra 形式）"
+    ]
+  },
+  {
+    "name": "estuviera",
+    "trans": [
+      "动. estar 的虚拟式未完成过去时，yo 或 él；在，处于（-ra 形式）"
+    ]
+  },
+  {
+    "name": "estuvieras",
+    "trans": [
+      "动. estar 的虚拟式未完成过去时，tú；在，处于（-ra 形式）"
+    ]
+  },
+  {
+    "name": "tuviera",
+    "trans": [
+      "动. tener 的虚拟式未完成过去时，yo 或 él；有（-ra 形式）"
+    ]
+  },
+  {
+    "name": "tuvieras",
+    "trans": [
+      "动. tener 的虚拟式未完成过去时，tú；有（-ra 形式）"
+    ]
+  },
+  {
+    "name": "tuviéramos",
+    "trans": [
+      "动. tener 的虚拟式未完成过去时，nosotros；有（-ra 形式）"
+    ]
+  },
+  {
+    "name": "tuvierais",
+    "trans": [
+      "动. tener 的虚拟式未完成过去时，vosotros；有（-ra 形式）"
+    ]
+  },
+  {
+    "name": "pudiera",
+    "trans": [
+      "动. poder 的虚拟式未完成过去时，yo 或 él；能，可以（-ra 形式）"
+    ]
+  },
+  {
+    "name": "pudieras",
+    "trans": [
+      "动. poder 的虚拟式未完成过去时，tú；能，可以（-ra 形式）"
+    ]
+  },
+  {
+    "name": "pudierais",
+    "trans": [
+      "动. poder 的虚拟式未完成过去时，vosotros；能，可以（-ra 形式）"
+    ]
+  },
+  {
+    "name": "quisiera",
+    "trans": [
+      "动. querer 的虚拟式未完成过去时，yo 或 él；想要，愿意（-ra 形式）"
+    ]
+  },
+  {
+    "name": "hiciera",
+    "trans": [
+      "动. hacer 的虚拟式未完成过去时，yo 或 él；做（-ra 形式）"
+    ]
+  },
+  {
+    "name": "hicieras",
+    "trans": [
+      "动. hacer 的虚拟式未完成过去时，tú；做（-ra 形式）"
+    ]
+  },
+  {
+    "name": "dijera",
+    "trans": [
+      "动. decir 的虚拟式未完成过去时，yo 或 él；说（-ra 形式）"
+    ]
+  },
+  {
+    "name": "dijeras",
+    "trans": [
+      "动. decir 的虚拟式未完成过去时，tú；说（-ra 形式）"
+    ]
+  },
+  {
+    "name": "viniera",
+    "trans": [
+      "动. venir 的虚拟式未完成过去时，yo 或 él；来（-ra 形式）"
+    ]
+  },
+  {
+    "name": "vinierais",
+    "trans": [
+      "动. venir 的虚拟式未完成过去时，vosotros；来（-ra 形式）"
+    ]
+  },
+  {
+    "name": "pusiera",
+    "trans": [
+      "动. poner 的虚拟式未完成过去时，yo 或 él；摆放（-ra 形式）"
+    ]
+  },
+  {
+    "name": "supiera",
+    "trans": [
+      "动. saber 的虚拟式未完成过去时，yo 或 él；知道，会（-ra 形式）"
+    ]
+  },
+  {
+    "name": "supieras",
+    "trans": [
+      "动. saber 的虚拟式未完成过去时，tú；知道，会（-ra 形式）"
+    ]
+  },
+  {
+    "name": "diera",
+    "trans": [
+      "动. dar 的虚拟式未完成过去时，yo 或 él；给（-ra 形式）"
+    ]
+  },
+  {
+    "name": "vieras",
+    "trans": [
+      "动. ver 的虚拟式未完成过去时，tú；看见，看（-ra 形式）"
+    ]
+  },
+  {
+    "name": "trajera",
+    "trans": [
+      "动. traer 的虚拟式未完成过去时，yo 或 él；带来（-ra 形式）"
+    ]
+  },
+  {
+    "name": "condujera",
+    "trans": [
+      "动. conducir 的虚拟式未完成过去时，yo 或 él；开车（-ra 形式）"
+    ]
+  },
+  {
+    "name": "pidiera",
+    "trans": [
+      "动. pedir 的虚拟式未完成过去时，yo 或 él；请求，点（菜）（-ra 形式）"
+    ]
+  },
+  {
+    "name": "durmieras",
+    "trans": [
+      "动. dormir 的虚拟式未完成过去时，tú；睡觉（-ra 形式）"
+    ]
+  },
+  {
+    "name": "leyeran",
+    "trans": [
+      "动. leer 的虚拟式未完成过去时，ellos；读（-ra 形式）"
+    ]
+  }
+]
