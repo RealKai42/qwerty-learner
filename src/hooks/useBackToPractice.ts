@@ -39,6 +39,16 @@ export function useNextPageState(): PageLocationState {
   }
 }
 
+/** The state for a link to the gallery. From the cards, or the list that belongs to them, a chosen dictionary leads back to the cards. */
+export function useGalleryState(): PageLocationState {
+  const { pathname, state } = useLocation()
+  const nextPageState = useNextPageState()
+  if (pathname === '/memorize') return { ...nextPageState, cardsDepth: 1 }
+  const { cardsDepth } = (state as PageLocationState | null) ?? {}
+  if (pathname === '/learned-words' && typeof cardsDepth === 'number') return { ...nextPageState, cardsDepth: cardsDepth + 1 }
+  return nextPageState
+}
+
 /**
  * Leads back to the practice that opened this page: the words or the sentences, or from the gallery to the cards. It goes back in the history, so that
  * the back button of the browser does not open the closed page again.

@@ -3,13 +3,14 @@ import DoneDot from '@/components/DoneDot'
 import ListButton from '@/components/ListButton'
 import Tooltip from '@/components/Tooltip'
 import { Select } from '@/components/ui/select'
-import { TOOL_BUTTON } from '@/components/ui/styles'
+import { TOOL_BUTTON, TOOL_ICON } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { getDictionaryNameParts } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
 import { useTranslation } from 'react-i18next'
 import { NavLink } from 'react-router-dom'
+import IconGallery from '~icons/tabler/books'
 import IconChevronDown from '~icons/tabler/chevron-down'
 
 const CHIP = `${TOOL_BUTTON} text-foreground`
@@ -33,6 +34,10 @@ export default function DictGroupButton({ dictionary, book, group, seen, onChang
     <div className="flex min-w-0 items-center">
       <Tooltip content={t('header.switchDictionary')} placement="bottom" className="min-w-0">
         <NavLink className={CHIP} to="/gallery" state={nextPageState}>
+          {/* The same as in the sidebar. A narrower window needs the space for the name. */}
+          <IconGallery
+            className={`${TOOL_ICON} hidden shrink-0 text-muted-foreground xl:block xl:[&:lang(en)]:hidden 2xl:[&:lang(en)]:block`}
+          />
           <span className="flex max-w-36 min-w-0 whitespace-pre lg:max-w-[16rem]">
             <span className="min-w-0 truncate">{set}</span>
             {volume && <span className="shrink-0">{volume}</span>}

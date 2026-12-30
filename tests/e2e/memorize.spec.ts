@@ -483,6 +483,18 @@ test('another dictionary is chosen from the start page, and leads back to it', a
     .click()
   await expect(page).toHaveURL(/\/memorize$/)
   await expect(page.getByText('新词来自「CET-6」')).toBeVisible()
+  // The gallery in the sidebar does the same.
+  await page.getByRole('link', { name: '词库', exact: true }).click()
+  await page
+    .getByRole('button', { name: /^CET-4/ })
+    .first()
+    .click()
+  await page
+    .getByRole('button', { name: /第 1 章/ })
+    .first()
+    .click()
+  await expect(page).toHaveURL(/\/memorize$/)
+  await expect(page.getByText('新词来自「CET-4」')).toBeVisible()
   // The way back is still the one to the practice.
   await page.keyboard.press('Escape')
   await expect(page).toHaveURL(/\/$/)
