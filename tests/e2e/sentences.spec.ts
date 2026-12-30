@@ -1391,10 +1391,10 @@ test.describe('beside the words', () => {
     expect(await readSentence(page)).toBe(SENTENCES[80])
   })
 
-  test('a dictionary without sentences says so', async ({ page }) => {
+  test('a dictionary of another language says that only English sentences can be typed', async ({ page }) => {
     await page.addInitScript(() => localStorage.setItem('currentDict', '"japanese001"'))
     await page.goto('/sentences')
-    await expect(page.getByText('这本词典还没有例句')).toBeVisible()
+    await expect(page.getByText('打句子暂时只支持英语词典')).toBeVisible()
     await page.getByRole('button', { name: '打 CET-4 的例句' }).click()
     await expect.poll(() => readSentence(page)).toBe(FIRST)
   })
