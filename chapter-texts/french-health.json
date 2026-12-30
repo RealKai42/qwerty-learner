@@ -1,0 +1,401 @@
+[
+  {
+    "id": "fr-sante-la-docteure-eternue",
+    "language": "fr",
+    "dict": "french-health",
+    "from": "le corps",
+    "to": "bon rétablissement",
+    "title": "La docteure éternue",
+    "titleZh": "医生打喷嚏了",
+    "words": {
+      "malade": "生病的；病人",
+      "tousser": "咳嗽",
+      "avoir froid": "觉得冷",
+      "avoir mal à": "……疼",
+      "la tête": "头",
+      "le thermomètre": "体温计；温度计",
+      "le cabinet médical": "诊所",
+      "prendre rendez-vous": "预约",
+      "la salle d'attente": "候诊室",
+      "le patient": "病人，患者（阴性 -e）",
+      "le masque": "口罩；面具",
+      "qu'est-ce qui vous arrive": "您怎么了（医生问诊）",
+      "éternuer": "打喷嚏",
+      "le symptôme": "症状",
+      "se moucher": "擤鼻涕（复合过去时用 être）",
+      "ausculter": "（用听诊器）听诊",
+      "le poumon": "肺",
+      "respirer": "呼吸",
+      "la grippe": "流感",
+      "attraper": "染上（病）；抓住",
+      "l'ordonnance": "处方，药方；法令（阴性）",
+      "le sirop": "糖浆",
+      "le paracétamol": "对乙酰氨基酚（退烧止痛药）",
+      "la pharmacie": "药店",
+      "bon rétablissement": "祝您早日康复"
+    },
+    "text": [
+      [
+        {
+          "en": "Ce matin, Hugo est malade.",
+          "zh": "今天早上，雨果生病了。"
+        },
+        {
+          "en": "Il tousse, il a froid et il a mal à la tête.",
+          "zh": "他咳嗽，觉得冷，头也疼。"
+        },
+        {
+          "en": "Son thermomètre indique trente-neuf degrés.",
+          "zh": "他的体温计显示三十九度。"
+        },
+        {
+          "en": "Il appelle le cabinet médical pour prendre rendez-vous.",
+          "zh": "他给诊所打电话预约。"
+        }
+      ],
+      [
+        {
+          "en": "Dans la salle d'attente, une vieille patiente lui donne un masque.",
+          "zh": "在候诊室里，一位年老的女病人给了他一个口罩。"
+        },
+        {
+          "en": "Enfin, la docteure Blanc ouvre la porte.",
+          "zh": "终于，布兰医生打开了门。"
+        },
+        {
+          "en": "\"Qu'est-ce qui vous arrive ?\" demande-t-elle, avant d'éternuer.",
+          "zh": "“您怎么了？”她问，接着打了个喷嚏。"
+        },
+        {
+          "en": "Hugo décrit ses symptômes pendant qu'elle se mouche.",
+          "zh": "雨果描述自己的症状，她在一旁擤鼻涕。"
+        },
+        {
+          "en": "Puis elle ausculte ses poumons : \"Respirez bien fort.\"",
+          "zh": "然后她给他听肺：“用力呼吸。”"
+        },
+        {
+          "en": "Hugo respire, mais c'est elle qui tousse.",
+          "zh": "雨果在呼吸，咳嗽的却是她。"
+        }
+      ],
+      [
+        {
+          "en": "\"C'est la grippe, et je crois que je l'ai attrapée aussi\", dit-elle.",
+          "zh": "“是流感，我想我也染上了。”她说。"
+        },
+        {
+          "en": "Sur l'ordonnance, elle écrit : \"Sirop, paracétamol et repos.\"",
+          "zh": "她在处方上写道：“糖浆、对乙酰氨基酚和休息。”"
+        }
+      ],
+      [
+        {
+          "en": "À la pharmacie, Hugo achète aussi une grosse boîte de mouchoirs.",
+          "zh": "在药店，雨果还买了一大盒纸巾。"
+        },
+        {
+          "en": "Il retourne au cabinet et la pose devant la docteure.",
+          "zh": "他回到诊所，把它放在医生面前。"
+        },
+        {
+          "en": "\"Bon rétablissement, docteure !\"",
+          "zh": "“祝您早日康复，医生！”"
+        }
+      ]
+    ],
+    "forms": {
+      "malade": "malade",
+      "tousse": "tousser",
+      "froid": "avoir froid",
+      "mal": "avoir mal à",
+      "tête": "la tête",
+      "thermomètre": "le thermomètre",
+      "médical": "le cabinet médical",
+      "prendre": "prendre rendez-vous",
+      "rendez-vous": "prendre rendez-vous",
+      "salle": "la salle d'attente",
+      "d'attente": "la salle d'attente",
+      "patiente": "le patient",
+      "masque": "le masque",
+      "qu'est-ce": "qu'est-ce qui vous arrive",
+      "vous": "qu'est-ce qui vous arrive",
+      "arrive": "qu'est-ce qui vous arrive",
+      "d'éternuer": "éternuer",
+      "symptômes": "le symptôme",
+      "mouche": "se moucher",
+      "ausculte": "ausculter",
+      "poumons": "le poumon",
+      "respirez": "respirer",
+      "grippe": "la grippe",
+      "attrapée": "attraper",
+      "l'ordonnance": "l'ordonnance",
+      "sirop": "le sirop",
+      "paracétamol": "le paracétamol",
+      "pharmacie": "la pharmacie",
+      "bon": "bon rétablissement",
+      "rétablissement": "bon rétablissement"
+    }
+  },
+  {
+    "id": "fr-sante-la-lecon-de-velo",
+    "language": "fr",
+    "dict": "french-health",
+    "from": "la maladie",
+    "to": "la rééducation",
+    "title": "La leçon de vélo",
+    "titleZh": "自行车课",
+    "words": {
+      "le bras": "手臂，胳膊（复数同形）",
+      "la bosse": "（撞出来的）包，肿块",
+      "le front": "额头；前线",
+      "le bleu": "淤青；蓝色",
+      "la jambe": "腿",
+      "le poignet": "手腕；袖口",
+      "gonflé": "肿的，肿胀的",
+      "le genou": "膝盖（复数 -x）",
+      "saigner": "流血",
+      "la main": "手",
+      "faire mal": "弄疼，（使）疼",
+      "le pansement": "创可贴，敷料",
+      "la plaie": "伤口，创口",
+      "l'hôpital": "医院（阳性，复数词尾 -aux）",
+      "les urgences": "急诊室，急诊（阴性复数）",
+      "l'infirmier": "护士（阳性；阴性词尾 -ère）",
+      "l'antidouleur": "止痛药（阳性）",
+      "la radio": "X 光片，拍片；收音机",
+      "la fracture": "骨折",
+      "se détendre": "放松（复合过去时用 être）",
+      "grave": "严重的；严肃的",
+      "le médecin": "医生",
+      "le plâtre": "石膏；灰泥",
+      "la rééducation": "康复训练"
+    },
+    "text": [
+      [
+        {
+          "en": "Samedi dernier, Nadia a voulu apprendre le vélo à sa fille Zoé.",
+          "zh": "上星期六，纳迪娅想教女儿佐伊骑自行车。"
+        },
+        {
+          "en": "\"Regarde-moi bien, c'est facile !\" a-t-elle dit en partant.",
+          "zh": "“好好看着我，很简单！”她出发时说。"
+        },
+        {
+          "en": "Dix mètres plus loin, elle est tombée sur le bras gauche.",
+          "zh": "骑出十米，她就摔在了左胳膊上。"
+        }
+      ],
+      [
+        {
+          "en": "Elle avait une bosse au front et un bleu à la jambe.",
+          "zh": "她额头上起了个包，腿上有一块淤青。"
+        },
+        {
+          "en": "Son poignet était gonflé, et son genou saignait.",
+          "zh": "她的手腕肿了，膝盖在流血。"
+        },
+        {
+          "en": "Zoé lui a pris la main : \"Ça te fait mal ?\"",
+          "zh": "佐伊握住她的手：“你疼吗？”"
+        },
+        {
+          "en": "Une voisine a mis un pansement sur la plaie.",
+          "zh": "一位女邻居在伤口上贴了创可贴。"
+        },
+        {
+          "en": "Puis elle les a conduites à l'hôpital.",
+          "zh": "然后她开车送她们去了医院。"
+        }
+      ],
+      [
+        {
+          "en": "Aux urgences, un infirmier a donné un antidouleur à Nadia.",
+          "zh": "在急诊室，一名护士给了纳迪娅止痛药。"
+        },
+        {
+          "en": "La radio a montré une petite fracture.",
+          "zh": "X 光片显示有一处小骨折。"
+        },
+        {
+          "en": "\"Détendez-vous, madame, ce n'est pas grave\", a dit le médecin.",
+          "zh": "“放松，女士，不严重。”医生说。"
+        },
+        {
+          "en": "\"Gardez ce plâtre cinq semaines, puis vous ferez de la rééducation.\"",
+          "zh": "“这个石膏要戴五个星期，然后您要做康复训练。”"
+        }
+      ],
+      [
+        {
+          "en": "Le lendemain, Zoé a dessiné un vélo sur le plâtre.",
+          "zh": "第二天，佐伊在石膏上画了一辆自行车。"
+        },
+        {
+          "en": "Puis elle est montée sur le vrai vélo et a traversé tout le parc.",
+          "zh": "然后她骑上真正的自行车，穿过了整个公园。"
+        },
+        {
+          "en": "\"Regarde-moi bien, maman, c'est facile !\"",
+          "zh": "“好好看着我，妈妈，很简单！”"
+        }
+      ]
+    ],
+    "forms": {
+      "bras": "le bras",
+      "bosse": "la bosse",
+      "front": "le front",
+      "bleu": "le bleu",
+      "jambe": "la jambe",
+      "poignet": "le poignet",
+      "gonflé": "gonflé",
+      "genou": "le genou",
+      "saignait": "saigner",
+      "main": "la main",
+      "fait": "faire mal",
+      "mal": "faire mal",
+      "pansement": "le pansement",
+      "plaie": "la plaie",
+      "l'hôpital": "l'hôpital",
+      "urgences": "les urgences",
+      "infirmier": "l'infirmier",
+      "antidouleur": "l'antidouleur",
+      "radio": "la radio",
+      "fracture": "la fracture",
+      "détendez-vous": "se détendre",
+      "grave": "grave",
+      "médecin": "le médecin",
+      "plâtre": "le plâtre",
+      "rééducation": "la rééducation"
+    }
+  },
+  {
+    "id": "fr-sante-les-lunettes-roses",
+    "language": "fr",
+    "dict": "french-health",
+    "from": "la notice",
+    "to": "le dépassement d'honoraires",
+    "title": "Les lunettes roses",
+    "titleZh": "粉色眼镜",
+    "words": {
+      "flou": "模糊的",
+      "le vertige": "头晕，眩晕",
+      "la migraine": "偏头痛",
+      "avoir du mal à": "做……有困难",
+      "la fatigue": "疲劳，疲倦",
+      "la maladie": "病，疾病",
+      "le cerveau": "大脑（复数 -x）",
+      "le moral": "情绪，精神状态",
+      "la prise de sang": "抽血，验血",
+      "le résultat": "结果；成绩",
+      "la tension": "血压；紧张",
+      "le cœur": "心脏；心",
+      "l'ophtalmologue": "眼科医生（阳性，阴性同形）",
+      "examiner": "检查；仔细研究",
+      "l'œil": "眼睛（阳性；复数写法不同，y- 开头）",
+      "le diagnostic": "诊断",
+      "l'angoisse": "焦虑，恐慌（阴性）",
+      "la vue": "视力；风景；视野",
+      "le traitement": "治疗，疗程；处理",
+      "les lunettes": "眼镜（阴性复数）",
+      "la monture": "镜架",
+      "guérir": "治好；痊愈",
+      "le médicament": "药",
+      "le nez": "鼻子（复数同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "Depuis un mois, Monsieur Morel voit tout flou.",
+          "zh": "一个月来，莫雷尔先生看什么都是模糊的。"
+        },
+        {
+          "en": "Il a des vertiges le matin et une migraine le soir.",
+          "zh": "他早上头晕，晚上偏头痛。"
+        },
+        {
+          "en": "\"Moi aussi, j'ai du mal à lire mon journal\", dit sa femme.",
+          "zh": "“我也是，看报纸很费劲。”他的妻子说。"
+        },
+        {
+          "en": "\"C'est sûrement la fatigue.\"",
+          "zh": "“肯定是累了。”"
+        }
+      ],
+      [
+        {
+          "en": "Mais Monsieur Morel imagine déjà une maladie du cerveau et perd le moral.",
+          "zh": "可是莫雷尔先生已经在想象自己得了脑部疾病，情绪低落。"
+        },
+        {
+          "en": "Il fait une prise de sang, et les résultats sont parfaits.",
+          "zh": "他去抽了血，结果非常好。"
+        },
+        {
+          "en": "Sa tension est bonne, et son cœur aussi.",
+          "zh": "他的血压很好，心脏也很好。"
+        },
+        {
+          "en": "Enfin, une ophtalmologue examine ses yeux.",
+          "zh": "最后，一位女眼科医生检查了他的眼睛。"
+        },
+        {
+          "en": "\"Quel est votre diagnostic, docteure ?\" demande-t-il avec angoisse.",
+          "zh": "“您的诊断是什么，医生？”他焦虑地问。"
+        },
+        {
+          "en": "\"Votre vue n'a pas changé, vous n'avez besoin d'aucun traitement.\"",
+          "zh": "“您的视力没有变化，您不需要任何治疗。”"
+        }
+      ],
+      [
+        {
+          "en": "Puis elle regarde ses lunettes de plus près.",
+          "zh": "然后她凑近看了看他的眼镜。"
+        },
+        {
+          "en": "\"Dites-moi, cette monture rose est vraiment à vous ?\"",
+          "zh": "“请告诉我，这副粉色镜架真的是您的吗？”"
+        }
+      ],
+      [
+        {
+          "en": "À la maison, les Morel échangent leurs lunettes, et les voilà guéris.",
+          "zh": "回到家，莫雷尔夫妇交换了眼镜，这下两人都好了。"
+        },
+        {
+          "en": "\"Mon médicament était sur le nez de ma femme !\" dit Monsieur Morel.",
+          "zh": "“我的药就在我妻子的鼻子上！”莫雷尔先生说。"
+        }
+      ]
+    ],
+    "forms": {
+      "flou": "flou",
+      "vertiges": "le vertige",
+      "migraine": "la migraine",
+      "j'ai": "avoir du mal à",
+      "mal": "avoir du mal à",
+      "fatigue": "la fatigue",
+      "maladie": "la maladie",
+      "cerveau": "le cerveau",
+      "moral": "le moral",
+      "prise": "la prise de sang",
+      "sang": "la prise de sang",
+      "résultats": "le résultat",
+      "tension": "la tension",
+      "cœur": "le cœur",
+      "ophtalmologue": "l'ophtalmologue",
+      "examine": "examiner",
+      "yeux": "l'œil",
+      "diagnostic": "le diagnostic",
+      "angoisse": "l'angoisse",
+      "vue": "la vue",
+      "traitement": "le traitement",
+      "lunettes": "les lunettes",
+      "monture": "la monture",
+      "guéris": "guérir",
+      "médicament": "le médicament",
+      "nez": "le nez"
+    }
+  }
+]

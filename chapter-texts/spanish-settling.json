@@ -1,0 +1,542 @@
+[
+  {
+    "id": "es-instalarse-falta-un-papel",
+    "language": "es",
+    "dict": "spanish-settling",
+    "from": "la matrícula",
+    "to": "estar en regla",
+    "title": "Falta un papel",
+    "titleZh": "缺一份材料",
+    "words": {
+      "la cita previa": "预约（办事前的）",
+      "la oficina de extranjería": "外国人事务办公室，移民局",
+      "el pasaporte": "护照",
+      "la foto de carnet": "证件照",
+      "el original": "原件；原作",
+      "la fotocopia": "复印件",
+      "hacer cola": "排队",
+      "coger número": "取号",
+      "la ventanilla": "（办事的）窗口；车窗",
+      "el funcionario": "公务员（阴性 -a）",
+      "faltar un papel": "缺一份材料",
+      "el justificante de pago": "付款凭证",
+      "la tasa": "（政府收的）办事费；比率",
+      "rellenar un formulario": "填表",
+      "en mayúsculas": "用大写字母",
+      "el nombre completo": "全名",
+      "la nacionalidad": "国籍",
+      "la fecha de nacimiento": "出生日期",
+      "entregar": "交，递交（变位时拼写有变化）",
+      "por duplicado": "一式两份",
+      "sellar": "盖章",
+      "la huella": "指纹；脚印",
+      "estar en regla": "（证件、手续）合规，齐全",
+      "el resguardo": "回执，收据",
+      "la tarjeta de residencia": "居留卡"
+    },
+    "text": [
+      [
+        {
+          "en": "Hoy tengo cita previa en la oficina de extranjería.",
+          "zh": "今天我在外国人事务办公室有预约。"
+        },
+        {
+          "en": "Llevo el pasaporte, tres fotos de carnet y una carpeta enorme.",
+          "zh": "我带了护照、三张证件照和一个巨大的文件夹。"
+        },
+        {
+          "en": "Dentro hay original y fotocopia de todo.",
+          "zh": "里面每样东西都有原件和复印件。"
+        },
+        {
+          "en": "Hago cola en la calle, cojo número y espero una hora.",
+          "zh": "我在街上排队，取了号，又等了一个小时。"
+        }
+      ],
+      [
+        {
+          "en": "En la ventanilla, el funcionario mira mis papeles muy despacio.",
+          "zh": "窗口里，工作人员慢慢地看我的材料。"
+        },
+        {
+          "en": "\"Falta un papel: el justificante de pago de la tasa\", dice.",
+          "zh": "“缺一份材料：办事费的付款凭证。”他说。"
+        },
+        {
+          "en": "Corro al banco, pago y vuelvo sin aire.",
+          "zh": "我跑去银行，付了钱，又气喘吁吁地跑回来。"
+        },
+        {
+          "en": "\"Ahora tiene que rellenar un formulario en mayúsculas\".",
+          "zh": "“现在您得用大写字母填一张表。”"
+        },
+        {
+          "en": "Escribo mi nombre completo, mi nacionalidad y mi fecha de nacimiento.",
+          "zh": "我写下全名、国籍和出生日期。"
+        },
+        {
+          "en": "Lo entrego por duplicado, él lo sella y me toma las huellas.",
+          "zh": "我交上一式两份，他盖了章，又采了我的指纹。"
+        }
+      ],
+      [
+        {
+          "en": "\"Todo está en regla\", dice por fin, y me da un resguardo.",
+          "zh": "“全都合规了。”他终于说，然后给了我一张回执。"
+        },
+        {
+          "en": "¡En un mes tendré mi tarjeta de residencia!",
+          "zh": "再过一个月我就有居留卡了！"
+        },
+        {
+          "en": "En la puerta, una chica nerviosa me pregunta: \"¿Es muy difícil?\"",
+          "zh": "门口有个紧张的女孩问我：“很难吗？”"
+        },
+        {
+          "en": "\"No\", le contesto, \"pero trae un bocadillo\".",
+          "zh": "“不难，”我回答她，“不过带个三明治来。”"
+        }
+      ]
+    ],
+    "forms": {
+      "cita": "la cita previa",
+      "previa": "la cita previa",
+      "oficina": "la oficina de extranjería",
+      "extranjería": "la oficina de extranjería",
+      "pasaporte": "el pasaporte",
+      "fotos": "la foto de carnet",
+      "carnet": "la foto de carnet",
+      "original": "el original",
+      "fotocopia": "la fotocopia",
+      "hago": "hacer cola",
+      "cola": "hacer cola",
+      "cojo": "coger número",
+      "número": "coger número",
+      "ventanilla": "la ventanilla",
+      "funcionario": "el funcionario",
+      "falta": "faltar un papel",
+      "papel": "faltar un papel",
+      "justificante": "el justificante de pago",
+      "tasa": "la tasa",
+      "rellenar": "rellenar un formulario",
+      "formulario": "rellenar un formulario",
+      "mayúsculas": "en mayúsculas",
+      "nombre": "el nombre completo",
+      "completo": "el nombre completo",
+      "nacionalidad": "la nacionalidad",
+      "fecha": "la fecha de nacimiento",
+      "nacimiento": "la fecha de nacimiento",
+      "entrego": "entregar",
+      "duplicado": "por duplicado",
+      "sella": "sellar",
+      "huellas": "la huella",
+      "está": "estar en regla",
+      "regla": "estar en regla",
+      "resguardo": "el resguardo",
+      "tarjeta": "la tarjeta de residencia",
+      "residencia": "la tarjeta de residencia"
+    }
+  },
+  {
+    "id": "es-instalarse-muy-luminoso",
+    "language": "es",
+    "dict": "spanish-settling",
+    "from": "la reagrupación familiar",
+    "to": "compartir piso",
+    "title": "Muy luminoso",
+    "titleZh": "采光极好",
+    "words": {
+      "el máster": "硕士学位，硕士课程（复数 -es）",
+      "alquilar": "租；出租",
+      "el estudio": "单间公寓；学习",
+      "el anuncio": "广告；通知",
+      "céntrico": "位于市中心的",
+      "luminoso": "采光好的，明亮的",
+      "amueblado": "带家具的",
+      "gastos incluidos": "包水电等杂费",
+      "el casero": "房东（阴性 -a）",
+      "el portal": "（楼的）大门，门厅",
+      "el ascensor": "电梯",
+      "el metro cuadrado": "平方米",
+      "interior": "朝天井的；里面的",
+      "la bombilla": "灯泡",
+      "la calefacción": "暖气（复数 -es，不带重音符号）",
+      "la lavadora": "洗衣机",
+      "el armario empotrado": "嵌入式衣柜，壁橱",
+      "la fianza": "（租房的）押金",
+      "en efectivo": "用现金",
+      "el contrato de alquiler": "租房合同",
+      "la estafa": "诈骗，骗局",
+      "el portero": "门卫，看门人（阴性 -a）；守门员",
+      "compartir piso": "合租",
+      "la habitación individual": "单人间（复数第一个词 -es，不带重音符号）",
+      "firmar": "签字",
+      "la llave": "钥匙",
+      "el piso": "公寓，套房；楼层",
+      "el balcón": "阳台（复数 -es，不带重音符号）"
+    },
+    "text": [
+      [
+        {
+          "en": "Paula empieza un máster en Valencia y quiere alquilar un estudio.",
+          "zh": "葆拉要在瓦伦西亚开始读硕士，想租一个单间公寓。"
+        },
+        {
+          "en": "Encuentra un anuncio perfecto: \"Céntrico, luminoso y amueblado, gastos incluidos\".",
+          "zh": "她找到一条完美的广告：“市中心，采光好，带家具，包水电杂费。”"
+        },
+        {
+          "en": "El sábado queda con el casero en el portal.",
+          "zh": "星期六，她和房东约在楼门口见面。"
+        },
+        {
+          "en": "El ascensor no funciona y suben cinco plantas a pie.",
+          "zh": "电梯坏了，他们走着爬了五层楼。"
+        }
+      ],
+      [
+        {
+          "en": "El estudio tiene veinte metros cuadrados y es interior.",
+          "zh": "单间有二十平方米，朝天井。"
+        },
+        {
+          "en": "\"¿No era luminoso?\", pregunta Paula.",
+          "zh": "“不是说采光好吗？”葆拉问。"
+        },
+        {
+          "en": "\"Con esta bombilla nueva, muchísimo\", responde él.",
+          "zh": "“有这个新灯泡，亮得很。”他回答。"
+        },
+        {
+          "en": "No hay calefacción, ni lavadora, ni armario empotrado.",
+          "zh": "没有暖气，没有洗衣机，也没有壁橱。"
+        },
+        {
+          "en": "Además, él quiere la fianza hoy, en efectivo y sin contrato de alquiler.",
+          "zh": "而且他今天就要押金，要现金，还不签租房合同。"
+        },
+        {
+          "en": "Paula piensa en una estafa y se va.",
+          "zh": "葆拉怀疑是骗局，就走了。"
+        }
+      ],
+      [
+        {
+          "en": "Abajo, el portero la ve triste y le cuenta algo.",
+          "zh": "楼下，门卫见她不高兴，就告诉她一件事。"
+        },
+        {
+          "en": "Su hija comparte piso enfrente y hay una habitación individual libre.",
+          "zh": "他女儿在对面和人合租，有一个单人间空着。"
+        },
+        {
+          "en": "Dos días después, Paula firma el contrato y recibe las llaves.",
+          "zh": "两天后，葆拉签了合同，拿到了钥匙。"
+        },
+        {
+          "en": "El piso tiene balcón y mucho sol, pero es un sexto sin ascensor.",
+          "zh": "房子有阳台，阳光充足，不过在七楼，没有电梯。"
+        }
+      ]
+    ],
+    "forms": {
+      "máster": "el máster",
+      "alquilar": "alquilar",
+      "estudio": "el estudio",
+      "anuncio": "el anuncio",
+      "céntrico": "céntrico",
+      "luminoso": "luminoso",
+      "amueblado": "amueblado",
+      "gastos": "gastos incluidos",
+      "incluidos": "gastos incluidos",
+      "casero": "el casero",
+      "portal": "el portal",
+      "ascensor": "el ascensor",
+      "metros": "el metro cuadrado",
+      "cuadrados": "el metro cuadrado",
+      "interior": "interior",
+      "bombilla": "la bombilla",
+      "calefacción": "la calefacción",
+      "lavadora": "la lavadora",
+      "armario": "el armario empotrado",
+      "empotrado": "el armario empotrado",
+      "fianza": "la fianza",
+      "efectivo": "en efectivo",
+      "alquiler": "el contrato de alquiler",
+      "estafa": "la estafa",
+      "portero": "el portero",
+      "comparte": "compartir piso",
+      "habitación": "la habitación individual",
+      "individual": "la habitación individual",
+      "firma": "firmar",
+      "llaves": "la llave",
+      "balcón": "el balcón"
+    }
+  },
+  {
+    "id": "es-instalarse-un-arte-muy-raro",
+    "language": "es",
+    "dict": "spanish-settling",
+    "from": "el electricista",
+    "to": "el examen de recuperación",
+    "title": "Un arte muy raro",
+    "titleZh": "奇怪的艺术",
+    "words": {
+      "el grado": "本科，学士学位；度",
+      "la beca": "奖学金",
+      "el horario": "时间表，作息时间",
+      "el aula": "教室（阴性）",
+      "el campus": "大学校园（复数同形）",
+      "la facultad": "学院（大学）；能力",
+      "los apuntes": "课堂笔记（阳性复数）",
+      "la asistencia": "出席；帮助，救护",
+      "la tutoría": "（老师的）答疑时间，辅导",
+      "el aula virtual": "网上教学平台（阴性）",
+      "la guía docente": "课程大纲",
+      "la asignatura obligatoria": "必修课",
+      "matricularse": "注册（入学、选课）（+ en）",
+      "fuera de plazo": "逾期，过了期限",
+      "la secretaría": "（学校的）教务处，办公室",
+      "la lista de espera": "候补名单",
+      "la plaza": "名额；广场",
+      "el cuatrimestre": "（大学的）学期；四个月",
+      "la sala de estudio": "自习室",
+      "el comedor universitario": "大学食堂",
+      "aprobar": "考试通过；批准（现在时 o 变 ue）",
+      "suspender": "不及格；中止，取消",
+      "la asignatura optativa": "选修课",
+      "el examen de recuperación": "补考"
+    },
+    "text": [
+      [
+        {
+          "en": "Kenji empieza el grado de Historia del Arte con una beca.",
+          "zh": "健司拿着奖学金，开始读艺术史本科。"
+        },
+        {
+          "en": "Según su horario, tiene clase en el aula doce.",
+          "zh": "按课程表，他在十二号教室上课。"
+        },
+        {
+          "en": "El campus es enorme y Kenji entra en la primera facultad que ve.",
+          "zh": "校园特别大，健司走进了看到的第一个学院。"
+        },
+        {
+          "en": "El profesor dibuja huesos en la pizarra.",
+          "zh": "老师在黑板上画骨头。"
+        },
+        {
+          "en": "\"Qué arte tan raro\", piensa Kenji, pero toma apuntes.",
+          "zh": "“好奇怪的艺术啊。”健司心想，不过还是记了笔记。"
+        },
+        {
+          "en": "Va toda la semana, porque la asistencia es obligatoria.",
+          "zh": "他去了整整一周，因为必须出勤。"
+        }
+      ],
+      [
+        {
+          "en": "El viernes habla con el profesor en la tutoría.",
+          "zh": "星期五，他在答疑时间和老师谈话。"
+        },
+        {
+          "en": "\"No estás en el aula virtual\", dice el profesor, y miran la guía docente.",
+          "zh": "“网上教学平台里没有你。”老师说，然后他们一起看课程大纲。"
+        },
+        {
+          "en": "Es Anatomía, una asignatura obligatoria de Medicina.",
+          "zh": "这是解剖学，医学专业的一门必修课。"
+        },
+        {
+          "en": "Pero a Kenji le encanta y quiere matricularse, aunque está fuera de plazo.",
+          "zh": "可是健司很喜欢，想注册这门课，尽管已经过了期限。"
+        },
+        {
+          "en": "En la secretaría entra en la lista de espera y consigue la última plaza.",
+          "zh": "他在教务处进了候补名单，拿到了最后一个名额。"
+        }
+      ],
+      [
+        {
+          "en": "Todo el cuatrimestre vive entre la sala de estudio y el comedor universitario.",
+          "zh": "整个学期，他不是在自习室就是在大学食堂。"
+        },
+        {
+          "en": "En enero aprueba Anatomía, pero suspende Pintura, asignatura optativa.",
+          "zh": "一月份，他解剖学考过了，选修课绘画却不及格。"
+        },
+        {
+          "en": "En el examen de recuperación dibuja una mano perfecta, con todos sus huesos.",
+          "zh": "补考时，他画了一只完美的手，每根骨头都在。"
+        }
+      ]
+    ],
+    "forms": {
+      "grado": "el grado",
+      "beca": "la beca",
+      "horario": "el horario",
+      "campus": "el campus",
+      "facultad": "la facultad",
+      "apuntes": "los apuntes",
+      "asistencia": "la asistencia",
+      "tutoría": "la tutoría",
+      "virtual": "el aula virtual",
+      "guía": "la guía docente",
+      "docente": "la guía docente",
+      "matricularse": "matricularse",
+      "fuera": "fuera de plazo",
+      "plazo": "fuera de plazo",
+      "secretaría": "la secretaría",
+      "lista": "la lista de espera",
+      "espera": "la lista de espera",
+      "plaza": "la plaza",
+      "cuatrimestre": "el cuatrimestre",
+      "sala": "la sala de estudio",
+      "estudio": "la sala de estudio",
+      "comedor": "el comedor universitario",
+      "universitario": "el comedor universitario",
+      "aprueba": "aprobar",
+      "suspende": "suspender",
+      "optativa": "la asignatura optativa",
+      "examen": "el examen de recuperación",
+      "recuperación": "el examen de recuperación"
+    }
+  },
+  {
+    "id": "es-instalarse-la-vecina-de-abajo",
+    "language": "es",
+    "dict": "spanish-settling",
+    "from": "la convocatoria",
+    "to": "poner una denuncia",
+    "title": "La vecina de abajo",
+    "titleZh": "楼下的邻居",
+    "words": {
+      "el compañero de piso": "室友，合租伙伴（女性第一个词用阴性）",
+      "llevarse bien": "相处融洽（+ con）",
+      "turnarse": "轮流",
+      "fregar los platos": "洗碗（现在时 e 变 ie）",
+      "tirar la basura": "扔垃圾",
+      "poner la lavadora": "开洗衣机洗衣服",
+      "hacer la compra": "买菜，采购日用品",
+      "el rellano": "楼梯平台，楼层过道",
+      "el grifo": "水龙头",
+      "la fregona": "拖把",
+      "el timbre": "门铃",
+      "el vecino": "邻居（阴性 -a）；邻近的",
+      "la gotera": "（天花板、屋顶）漏水，漏水处",
+      "el propietario": "业主，所有人（阴性 -a）",
+      "el seguro de hogar": "家庭财产保险，房屋险",
+      "cubrir": "（保险）承保，负担；覆盖（过去分词不规则）",
+      "la avería": "故障",
+      "el fontanero": "水管工（阴性 -a）",
+      "tender la ropa": "晾衣服（现在时 e 变 ie）",
+      "quejarse": "抱怨（+ de）",
+      "la obra": "施工，装修；作品",
+      "el router": "路由器",
+      "la contraseña": "（账号的）密码；口令",
+      "el wifi": "无线网（阳性、阴性都可以）"
+    },
+    "text": [
+      [
+        {
+          "en": "Vivo con dos compañeros de piso y nos llevamos bien.",
+          "zh": "我和两个室友一起住，我们相处得很好。"
+        },
+        {
+          "en": "Nos turnamos para fregar los platos y tirar la basura.",
+          "zh": "我们轮流洗碗、扔垃圾。"
+        },
+        {
+          "en": "Un sábado pongo la lavadora y salgo a hacer la compra.",
+          "zh": "一个星期六，我开了洗衣机，就出去买菜了。"
+        },
+        {
+          "en": "Cuando vuelvo, sale agua hasta el rellano.",
+          "zh": "等我回来，水都流到楼梯平台上了。"
+        },
+        {
+          "en": "Cierro el grifo y cojo la fregona.",
+          "zh": "我关上水龙头，拿起拖把。"
+        }
+      ],
+      [
+        {
+          "en": "Entonces suena el timbre: es doña Pilar, la vecina de abajo.",
+          "zh": "这时门铃响了：是楼下的邻居皮拉尔太太。"
+        },
+        {
+          "en": "\"Tengo una gotera encima de la tele\", dice muy seria.",
+          "zh": "“我家电视机上方在漏水。”她很严肃地说。"
+        },
+        {
+          "en": "Le pido perdón y llamo al propietario.",
+          "zh": "我向她道歉，然后给业主打电话。"
+        },
+        {
+          "en": "Por suerte, el seguro de hogar cubre la avería.",
+          "zh": "幸好房屋险承保这次故障。"
+        },
+        {
+          "en": "Pero el fontanero no puede venir hasta el jueves.",
+          "zh": "可是水管工要到星期四才能来。"
+        }
+      ],
+      [
+        {
+          "en": "Esos días lavamos y tendemos la ropa en casa de doña Pilar.",
+          "zh": "那几天，我们在皮拉尔太太家洗衣服、晾衣服。"
+        },
+        {
+          "en": "Ella nos hace café y se queja de las obras de la calle.",
+          "zh": "她给我们煮咖啡，抱怨街上的施工。"
+        },
+        {
+          "en": "Nosotros le instalamos el router y le apuntamos la contraseña del wifi.",
+          "zh": "我们帮她装好路由器，把无线网密码给她写下来。"
+        }
+      ],
+      [
+        {
+          "en": "El viernes nuestra lavadora ya funciona, pero suena otra vez el timbre.",
+          "zh": "星期五，我们的洗衣机已经好了，门铃却又响了。"
+        },
+        {
+          "en": "\"¿Hoy no tenéis ropa sucia?\", pregunta doña Pilar.",
+          "zh": "“你们今天没有脏衣服吗？”皮拉尔太太问。"
+        }
+      ]
+    ],
+    "forms": {
+      "compañeros": "el compañero de piso",
+      "piso": "el compañero de piso",
+      "llevamos": "llevarse bien",
+      "bien": "llevarse bien",
+      "turnamos": "turnarse",
+      "fregar": "fregar los platos",
+      "platos": "fregar los platos",
+      "tirar": "tirar la basura",
+      "basura": "tirar la basura",
+      "pongo": "poner la lavadora",
+      "hacer": "hacer la compra",
+      "compra": "hacer la compra",
+      "rellano": "el rellano",
+      "grifo": "el grifo",
+      "fregona": "la fregona",
+      "timbre": "el timbre",
+      "vecina": "el vecino",
+      "gotera": "la gotera",
+      "propietario": "el propietario",
+      "seguro": "el seguro de hogar",
+      "hogar": "el seguro de hogar",
+      "cubre": "cubrir",
+      "avería": "la avería",
+      "fontanero": "el fontanero",
+      "tendemos": "tender la ropa",
+      "queja": "quejarse",
+      "obras": "la obra",
+      "router": "el router",
+      "contraseña": "la contraseña",
+      "wifi": "el wifi"
+    }
+  }
+]

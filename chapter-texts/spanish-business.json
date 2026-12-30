@@ -1,0 +1,547 @@
+[
+  {
+    "id": "es-negocios-solo-una-sarten",
+    "language": "es",
+    "dict": "spanish-business",
+    "from": "la feria",
+    "to": "hacer un pedido",
+    "title": "Solo una sartén",
+    "titleZh": "只要一口平底锅",
+    "words": {
+      "el acero inoxidable": "不锈钢",
+      "el fabricante": "制造商，厂家（阳性，阴性同形）",
+      "la feria": "展销会，交易会；集市",
+      "el stand": "展位，展台（复数 -s）",
+      "el catálogo": "产品目录，样本册",
+      "el folleto": "宣传册，小册子",
+      "la tarjeta de visita": "名片",
+      "el modelo": "样式，型号；榜样；模特（指人时阳性，阴性同形）",
+      "la ficha técnica": "技术参数表，规格表",
+      "la garantía": "保修，保证",
+      "el producto": "产品",
+      "resistente": "结实的，耐……的（+ a）",
+      "duradero": "耐用的，持久的",
+      "el precio unitario": "单价",
+      "al por mayor": "批发",
+      "el descuento por volumen": "批量折扣",
+      "regatear": "讨价还价",
+      "rebajar": "降价，减价",
+      "el cliente potencial": "潜在客户",
+      "el presupuesto": "报价单；预算",
+      "el pedido mínimo": "起订量，最低订购量",
+      "la muestra": "样品；表现",
+      "el correo electrónico": "电子邮件",
+      "hacer un pedido": "下单，订货"
+    },
+    "text": [
+      [
+        {
+          "en": "Clara vende sartenes de acero inoxidable para un fabricante de Bilbao.",
+          "zh": "克拉拉替毕尔巴鄂的一家厂商卖不锈钢平底锅。"
+        },
+        {
+          "en": "Es el último día de la feria y nadie visita su stand.",
+          "zh": "今天是展销会的最后一天，没有人来她的展位。"
+        },
+        {
+          "en": "Todavía tiene cien catálogos, folletos y muchas tarjetas de visita.",
+          "zh": "她手里还有一百本产品目录、一些宣传册和很多名片。"
+        }
+      ],
+      [
+        {
+          "en": "A las cinco llega un señor mayor con sombrero.",
+          "zh": "五点钟，来了一位戴帽子的老先生。"
+        },
+        {
+          "en": "Mira cada modelo, lee la ficha técnica y pregunta por la garantía.",
+          "zh": "他把每个型号都看了一遍，读了技术参数表，还问了保修。"
+        },
+        {
+          "en": "\"Es un producto resistente y duradero\", explica Clara.",
+          "zh": "“这个产品结实又耐用。”克拉拉解释说。"
+        },
+        {
+          "en": "\"¿Y el precio unitario?\", dice él.",
+          "zh": "“那单价呢？”他说。"
+        },
+        {
+          "en": "\"Vendemos al por mayor, con descuento por volumen\".",
+          "zh": "“我们做批发，有批量折扣。”"
+        },
+        {
+          "en": "El señor regatea media hora y Clara rebaja un poco el precio.",
+          "zh": "老先生讨价还价了半个小时，克拉拉把价格降了一点。"
+        }
+      ],
+      [
+        {
+          "en": "Por fin tiene un cliente potencial, y prepara el presupuesto.",
+          "zh": "她总算有了一位潜在客户，于是准备起报价单来。"
+        },
+        {
+          "en": "\"El pedido mínimo son doscientas; ¿cuántas quiere?\"",
+          "zh": "“起订量是两百口，您要多少？”"
+        },
+        {
+          "en": "\"Una\", responde él, \"es para mi mujer\".",
+          "zh": "“一口，”他回答，“是给我妻子的。”"
+        },
+        {
+          "en": "Clara se ríe y le regala la muestra.",
+          "zh": "克拉拉笑了，把样品送给了他。"
+        }
+      ],
+      [
+        {
+          "en": "El lunes la mujer le manda un correo electrónico: dirige una cadena de hoteles.",
+          "zh": "星期一，那位妻子给她发来一封电子邮件：原来她管着一家连锁酒店。"
+        },
+        {
+          "en": "Le encanta la sartén y quiere hacer un pedido de mil.",
+          "zh": "她很喜欢那口锅，想订一千口。"
+        }
+      ]
+    ],
+    "forms": {
+      "acero": "el acero inoxidable",
+      "inoxidable": "el acero inoxidable",
+      "fabricante": "el fabricante",
+      "feria": "la feria",
+      "stand": "el stand",
+      "catálogos": "el catálogo",
+      "folletos": "el folleto",
+      "tarjetas": "la tarjeta de visita",
+      "modelo": "el modelo",
+      "ficha": "la ficha técnica",
+      "técnica": "la ficha técnica",
+      "garantía": "la garantía",
+      "producto": "el producto",
+      "resistente": "resistente",
+      "duradero": "duradero",
+      "unitario": "el precio unitario",
+      "descuento": "el descuento por volumen",
+      "volumen": "el descuento por volumen",
+      "regatea": "regatear",
+      "rebaja": "rebajar",
+      "cliente": "el cliente potencial",
+      "potencial": "el cliente potencial",
+      "presupuesto": "el presupuesto",
+      "mínimo": "el pedido mínimo",
+      "muestra": "la muestra",
+      "correo": "el correo electrónico",
+      "electrónico": "el correo electrónico",
+      "hacer": "hacer un pedido"
+    }
+  },
+  {
+    "id": "es-negocios-cafe-lana",
+    "language": "es",
+    "dict": "spanish-business",
+    "from": "el precio",
+    "to": "un cordial saludo",
+    "title": "Café Lana",
+    "titleZh": "羊毛咖啡馆",
+    "words": {
+      "estimado": "（信函开头）尊敬的",
+      "me dirijo a usted": "（信函）谨致函您",
+      "el lote": "一批（货），批次",
+      "personalizado": "定制的，个性化的",
+      "la entrega": "交付，送货；颁发",
+      "el embalaje": "包装（运输用）",
+      "dañado": "损坏的，受损的",
+      "la calidad": "质量",
+      "el diseño": "设计",
+      "el defecto": "缺陷，毛病",
+      "aprobar la muestra": "确认样品，样品通过",
+      "adjunto le envío": "（信函）随信附上",
+      "el socio": "合伙人，合作伙伴；会员（阴性 -a）",
+      "reclamar": "投诉；索要，要求",
+      "el reembolso": "退款",
+      "el saldo pendiente": "尾款，未付余额",
+      "el cliente": "顾客，客户（阳性，阴性同形）",
+      "la propuesta": "提议，建议",
+      "le agradecería": "（信函）如蒙……不胜感激（+ que + 虚拟式）",
+      "lo antes posible": "尽快",
+      "el descuento": "折扣",
+      "quedo a la espera": "（信函结尾）静候，等待（+ de）",
+      "un cordial saludo": "（信函结尾）此致敬礼，顺颂商祺",
+      "el gerente": "经理（阳性，阴性同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "Estimado señor Ferrer: me dirijo a usted por nuestro último pedido.",
+          "zh": "尊敬的费雷尔先生：我就我们最近的一笔订单致函您。"
+        },
+        {
+          "en": "El martes recibimos un lote de doscientas tazas personalizadas.",
+          "zh": "星期二，我们收到了一批定制的杯子，共两百个。"
+        },
+        {
+          "en": "La entrega fue puntual, el embalaje era bueno y no había nada dañado.",
+          "zh": "交货准时，包装很好，没有任何损坏。"
+        },
+        {
+          "en": "La calidad es excelente, pero el diseño tiene un defecto.",
+          "zh": "质量非常好，但是设计有一个毛病。"
+        },
+        {
+          "en": "Nosotros aprobamos la muestra con el nombre \"Café Luna\".",
+          "zh": "我们确认的样品上，名字是“月亮咖啡馆”。"
+        },
+        {
+          "en": "En las tazas pone \"Café Lana\", y debajo hay una oveja.",
+          "zh": "杯子上写的却是“羊毛咖啡馆”，下面还有一只绵羊。"
+        }
+      ],
+      [
+        {
+          "en": "Adjunto le envío una foto de la oveja.",
+          "zh": "随信附上绵羊的照片一张。"
+        },
+        {
+          "en": "Al principio, mi socia quería reclamar y pedir el reembolso.",
+          "zh": "起初，我的合伙人想投诉，要求退款。"
+        },
+        {
+          "en": "Yo no quería pagar el saldo pendiente.",
+          "zh": "我则不想付尾款。"
+        }
+      ],
+      [
+        {
+          "en": "Pero el jueves un cliente publicó la foto de su taza.",
+          "zh": "可是星期四，一位顾客发布了自己杯子的照片。"
+        },
+        {
+          "en": "Hoy hay cola en la puerta y todos quieren la oveja.",
+          "zh": "今天门口排起了队，人人都想要那只绵羊。"
+        },
+        {
+          "en": "Por eso tenemos una propuesta: quinientas tazas más, exactamente iguales.",
+          "zh": "因此我们有一个提议：再要五百个杯子，一模一样的。"
+        },
+        {
+          "en": "Le agradecería que las enviara lo antes posible y con un buen descuento.",
+          "zh": "如蒙尽快发货，并给一个不错的折扣，不胜感激。"
+        }
+      ],
+      [
+        {
+          "en": "Quedo a la espera de su respuesta.",
+          "zh": "静候您的回复。"
+        },
+        {
+          "en": "Un cordial saludo, Elena Soto, gerente del nuevo Café Lana.",
+          "zh": "顺颂商祺，新“羊毛咖啡馆”经理埃莱娜·索托。"
+        }
+      ]
+    ],
+    "forms": {
+      "estimado": "estimado",
+      "dirijo": "me dirijo a usted",
+      "usted": "me dirijo a usted",
+      "lote": "el lote",
+      "personalizadas": "personalizado",
+      "entrega": "la entrega",
+      "embalaje": "el embalaje",
+      "dañado": "dañado",
+      "calidad": "la calidad",
+      "diseño": "el diseño",
+      "defecto": "el defecto",
+      "aprobamos": "aprobar la muestra",
+      "muestra": "aprobar la muestra",
+      "adjunto": "adjunto le envío",
+      "envío": "adjunto le envío",
+      "socia": "el socio",
+      "reclamar": "reclamar",
+      "reembolso": "el reembolso",
+      "saldo": "el saldo pendiente",
+      "pendiente": "el saldo pendiente",
+      "cliente": "el cliente",
+      "propuesta": "la propuesta",
+      "agradecería": "le agradecería",
+      "antes": "lo antes posible",
+      "posible": "lo antes posible",
+      "descuento": "el descuento",
+      "quedo": "quedo a la espera",
+      "espera": "quedo a la espera",
+      "cordial": "un cordial saludo",
+      "saludo": "un cordial saludo",
+      "gerente": "el gerente"
+    }
+  },
+  {
+    "id": "es-negocios-cinco-mil-paraguas",
+    "language": "es",
+    "dict": "spanish-business",
+    "from": "el flete marítimo",
+    "to": "el contador",
+    "title": "Cinco mil paraguas",
+    "titleZh": "五千把雨伞",
+    "words": {
+      "el importador": "进口商（阴性 -a）",
+      "la mercadería": "（拉美常用）货物，商品",
+      "el puerto": "港口",
+      "la aduana": "海关",
+      "retener": "扣留；留住（不规则）",
+      "la demora": "（拉美常用）延误，耽搁",
+      "el agente de carga": "（拉美）货运代理",
+      "la lista de empaque": "装箱单",
+      "la factura": "发票，账单",
+      "el trámite": "手续",
+      "la inspección": "检查，查验（复数 -es，不带重音符号）",
+      "el contenedor": "集装箱；大垃圾箱",
+      "el almacenamiento": "仓储，存放",
+      "el cliente": "顾客，客户（阳性，阴性同形）",
+      "anular": "取消，作废",
+      "el pedido": "订单，订货",
+      "el transportista": "承运人，运输公司；货运司机（阳性，阴性同形）",
+      "la carga": "货物；负担；充电",
+      "la bodega": "（拉美）仓库；酒窖，酒庄",
+      "descargar": "卸货；下载（变位时拼写有变化）",
+      "el montacargas": "（拉美）叉车；货梯（复数同形）",
+      "el flete": "运费；货运",
+      "las pérdidas": "亏损；损失（复数）",
+      "en stock": "有现货的",
+      "el contador": "（拉美）会计（阴性 -a）；（水电）表",
+      "la logística": "物流"
+    },
+    "text": [
+      [
+        {
+          "en": "Marcela es importadora en Bogotá y espera cinco mil paraguas.",
+          "zh": "马塞拉是波哥大的进口商，正在等五千把雨伞。"
+        },
+        {
+          "en": "La mercadería llega al puerto en febrero, pero la aduana la retiene.",
+          "zh": "货物二月到港，却被海关扣下了。"
+        },
+        {
+          "en": "\"¿Por qué hay otra demora?\", le pregunta a su agente de carga.",
+          "zh": "“怎么又耽搁了？”她问她的货运代理。"
+        },
+        {
+          "en": "\"La lista de empaque dice 'paraguas', y la factura, 'bastones'\", contesta él.",
+          "zh": "“装箱单上写的是‘雨伞’，发票上写的是‘拐杖’。”他回答。"
+        }
+      ],
+      [
+        {
+          "en": "Empiezan los trámites y la inspección del contenedor.",
+          "zh": "于是开始办手续，查验集装箱。"
+        },
+        {
+          "en": "Cada día Marcela paga el almacenamiento y mira el cielo azul.",
+          "zh": "马塞拉每天付着仓储费，望着蓝天。"
+        },
+        {
+          "en": "Dos clientes anulan su pedido, porque no llueve.",
+          "zh": "两个客户取消了订单，因为不下雨。"
+        },
+        {
+          "en": "Por fin, en abril, el transportista lleva la carga hasta su bodega.",
+          "zh": "终于，到了四月，货运司机把货送到了她的仓库。"
+        },
+        {
+          "en": "La descargan de noche, con un montacargas prestado.",
+          "zh": "他们连夜用借来的叉车卸货。"
+        },
+        {
+          "en": "Marcela paga el flete y hace cuentas: solo ve pérdidas.",
+          "zh": "马塞拉付了运费，算了算账：只看到亏损。"
+        }
+      ],
+      [
+        {
+          "en": "A la mañana siguiente la despierta un ruido en el techo.",
+          "zh": "第二天早上，屋顶上的响声把她吵醒了。"
+        },
+        {
+          "en": "¡Llueve, y no para en tres semanas!",
+          "zh": "下雨了，而且三个星期都没停！"
+        },
+        {
+          "en": "En mayo ya no queda un solo paraguas en stock.",
+          "zh": "到了五月，库存里一把雨伞也不剩了。"
+        },
+        {
+          "en": "\"¿Cómo supo la fecha exacta?\", le pregunta su contador.",
+          "zh": "“您怎么知道准确日期的？”她的会计问她。"
+        },
+        {
+          "en": "\"Pura logística\", responde Marcela.",
+          "zh": "“全靠物流。”马塞拉回答。"
+        }
+      ]
+    ],
+    "forms": {
+      "importadora": "el importador",
+      "mercadería": "la mercadería",
+      "puerto": "el puerto",
+      "aduana": "la aduana",
+      "retiene": "retener",
+      "demora": "la demora",
+      "agente": "el agente de carga",
+      "lista": "la lista de empaque",
+      "empaque": "la lista de empaque",
+      "factura": "la factura",
+      "trámites": "el trámite",
+      "inspección": "la inspección",
+      "contenedor": "el contenedor",
+      "almacenamiento": "el almacenamiento",
+      "clientes": "el cliente",
+      "anulan": "anular",
+      "pedido": "el pedido",
+      "transportista": "el transportista",
+      "bodega": "la bodega",
+      "descargan": "descargar",
+      "montacargas": "el montacargas",
+      "flete": "el flete",
+      "pérdidas": "las pérdidas",
+      "stock": "en stock",
+      "contador": "el contador",
+      "logística": "la logística"
+    }
+  },
+  {
+    "id": "es-negocios-la-reunion-equivocada",
+    "language": "es",
+    "dict": "spanish-business",
+    "from": "aplazar",
+    "to": "el finiquito",
+    "title": "La reunión equivocada",
+    "titleZh": "走错的会议",
+    "words": {
+      "la entrevista de trabajo": "求职面试",
+      "la pyme": "中小企业（缩写词）",
+      "el puesto": "职位；摊位；名次",
+      "el contable": "会计（阳性，阴性同形）",
+      "la media jornada": "半职，半天工作",
+      "la reunión": "会议；聚会",
+      "la sala de juntas": "会议室",
+      "el director general": "总经理（阴性在第一个词尾加 -a）",
+      "el orden del día": "会议议程",
+      "los ingresos": "收入（复数）",
+      "los gastos": "开支，费用（复数）",
+      "las ventas": "销售额，销量（复数）",
+      "el trimestre": "季度；（学校）学期",
+      "la plantilla": "全体员工；模板",
+      "las horas extras": "加班（复数）",
+      "contratar": "雇用",
+      "el retraso": "晚点，延误",
+      "la auditoría": "审计",
+      "el currículum": "简历（复数 -s）",
+      "el candidato": "应聘者；候选人（阴性 -a）",
+      "los recursos humanos": "人力资源（复数）",
+      "el contrato indefinido": "无固定期限合同",
+      "el período de prueba": "试用期",
+      "el sueldo": "工资"
+    },
+    "text": [
+      [
+        {
+          "en": "Javier tiene una entrevista de trabajo en una pyme de Sevilla.",
+          "zh": "哈维尔要去塞维利亚的一家中小企业参加求职面试。"
+        },
+        {
+          "en": "El puesto es de contable, a media jornada.",
+          "zh": "职位是会计，半职。"
+        },
+        {
+          "en": "En recepción le dicen: \"Pase, la reunión ya ha empezado\".",
+          "zh": "前台对他说：“请进，会议已经开始了。”"
+        },
+        {
+          "en": "En la sala de juntas hay ocho personas muy serias.",
+          "zh": "会议室里有八个很严肃的人。"
+        },
+        {
+          "en": "La directora general le da el orden del día y una silla.",
+          "zh": "总经理给了他一份议程和一把椅子。"
+        }
+      ],
+      [
+        {
+          "en": "Hablan de los ingresos, los gastos y las ventas del trimestre.",
+          "zh": "他们在谈这个季度的收入、开支和销售额。"
+        },
+        {
+          "en": "\"¿Y usted qué opina?\", le pregunta ella de pronto.",
+          "zh": "“那您怎么看？”她突然问他。"
+        },
+        {
+          "en": "Javier no entiende nada, pero es sincero.",
+          "zh": "哈维尔一头雾水，但他很坦诚。"
+        },
+        {
+          "en": "\"La plantilla hace demasiadas horas extras; hay que contratar a alguien\".",
+          "zh": "“员工加班太多了，得招个人。”"
+        }
+      ],
+      [
+        {
+          "en": "Entonces entra un señor y pide perdón por el retraso.",
+          "zh": "这时进来一位先生，为迟到道歉。"
+        },
+        {
+          "en": "¡Él es el experto en auditoría, y no Javier!",
+          "zh": "他才是审计专家，不是哈维尔！"
+        },
+        {
+          "en": "Javier se pone rojo y enseña su currículum: solo es un candidato.",
+          "zh": "哈维尔脸红了，拿出自己的简历：他只是个应聘者。"
+        }
+      ],
+      [
+        {
+          "en": "La directora se ríe y llama a recursos humanos.",
+          "zh": "总经理笑了，给人力资源部打电话。"
+        },
+        {
+          "en": "\"Quiero para él un contrato indefinido, sin período de prueba, y un buen sueldo\".",
+          "zh": "“我要给他一份无固定期限合同，不设试用期，还有不错的工资。”"
+        },
+        {
+          "en": "\"Y pocas reuniones, por favor\", añade Javier.",
+          "zh": "“还有，请少开点会。”哈维尔补充说。"
+        }
+      ]
+    ],
+    "forms": {
+      "entrevista": "la entrevista de trabajo",
+      "trabajo": "la entrevista de trabajo",
+      "pyme": "la pyme",
+      "puesto": "el puesto",
+      "contable": "el contable",
+      "media": "la media jornada",
+      "jornada": "la media jornada",
+      "reunión": "la reunión",
+      "sala": "la sala de juntas",
+      "juntas": "la sala de juntas",
+      "general": "el director general",
+      "orden": "el orden del día",
+      "día": "el orden del día",
+      "ingresos": "los ingresos",
+      "gastos": "los gastos",
+      "ventas": "las ventas",
+      "trimestre": "el trimestre",
+      "plantilla": "la plantilla",
+      "horas": "las horas extras",
+      "extras": "las horas extras",
+      "contratar": "contratar",
+      "retraso": "el retraso",
+      "auditoría": "la auditoría",
+      "currículum": "el currículum",
+      "candidato": "el candidato",
+      "recursos": "los recursos humanos",
+      "humanos": "los recursos humanos",
+      "contrato": "el contrato indefinido",
+      "indefinido": "el contrato indefinido",
+      "período": "el período de prueba",
+      "prueba": "el período de prueba",
+      "sueldo": "el sueldo"
+    }
+  }
+]
