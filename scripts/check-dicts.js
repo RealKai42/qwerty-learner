@@ -735,8 +735,22 @@ readTexts().forEach(({ id, title, titleZh, words, text, ...rest }) => {
     // It comes after the chapter with its last word, so that has to be in the dictionary as it is written here.
     const dictionary = entries.find((entry) => entry.id === rest.dict)
     if (dictionary?.language !== rest.language) report(`is for ${rest.dict}, which is no dictionary in its language`)
-    else if (!readWords(dictionary.url).some(({ name }) => name === rest.to))
-      report(`ends with ${rest.to}, which its dictionary does not have`)
+    else {
+      const names = new Set(readWords(dictionary.url).map(({ name }) => name))
+      if (!names.has(rest.to)) report(`ends with ${rest.to}, which its dictionary does not have`)
+      Object.keys(words)
+        .filter((word) => !names.has(word))
+        .forEach((word) => report(`has ${word} in its words, which its dictionary does not have`))
+    }
+    const written = text
+      .flat()
+      .map(({ en }) => en)
+      .join(' ')
+      .toLowerCase()
+    Object.entries(rest.forms ?? {}).forEach(([form, name]) => {
+      if (!written.includes(form)) report(`does not have ${form}, which is in its forms`)
+      if (!Object.hasOwn(words, name)) report(`has ${form} as a form of ${name}, which is not in its words`)
+    })
     return
   }
   if (!title || !titleZh || !words || Object.keys(rest).length > 0) return report('is malformed')

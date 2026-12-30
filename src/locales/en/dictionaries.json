@@ -2502,6 +2502,18 @@
       "name": "Goethe A2",
       "description": "Words that the German A2 exam adds to A1, by topic, with Chinese translations"
     },
+    "german-gaozhong": {
+      "name": "German for High School",
+      "description": "Words that the German curriculum of Chinese high schools requires, by topic, with Chinese translations"
+    },
+    "french-gaozhong": {
+      "name": "French for High School",
+      "description": "Words that the French curriculum of Chinese high schools requires, by topic, with Chinese translations"
+    },
+    "spanish-gaozhong": {
+      "name": "Spanish for High School",
+      "description": "Words that the Spanish curriculum of Chinese high schools requires, by topic, with Chinese translations"
+    },
     "topik-1": {
       "name": "TOPIK Beginner (levels 1–2)",
       "description": "Words for the beginner level of the Korean proficiency test by topic, with Chinese translations"
@@ -3020,6 +3032,8 @@
     "英文释义": "English meanings",
     "其他语言": "Other languages",
     "德语": "German",
+    "法语": "French",
+    "西班牙语": "Spanish",
     "哈萨克语": "Kazakh",
     "韩语": "Korean",
     "延世韩国语": "Yonsei Korean",

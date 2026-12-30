@@ -23,6 +23,11 @@ test('the words of a German text are found in the forms that they have there', (
   })
 })
 
+test('a text can say itself which word each form belongs to', () => {
+  const text = [[{ en: 'Er isst sein Brot.', zh: '' }]]
+  expect(findForms({ ...GERMAN, words: { essen: '吃', sein: '是' }, text, forms: { isst: 'essen' } })).toEqual({ isst: ['essen', '吃'] })
+})
+
 test('Korean words have their endings behind them', () => {
   const text = {
     language: 'ko',

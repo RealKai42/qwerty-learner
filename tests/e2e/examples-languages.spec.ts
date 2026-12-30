@@ -52,3 +52,17 @@ test('the same German word has an easier sentence in the easier dictionary', asy
   await expect(example(page)).toContainText('Mach bitte die Tür zu!')
   await expect(example(page).locator('strong')).toHaveText('Tür')
 })
+
+test('French and Spanish sentences show their word without its article, and dictation takes it out', async ({ page }) => {
+  await open(page, 'french-gaozhong', 'French_Gaozhong', "l'oignon")
+  await expect(example(page)).toContainText('Je pleure quand je coupe des oignons.')
+  await expect(example(page).locator('strong')).toHaveText('oignons')
+
+  await open(page, 'spanish-gaozhong', 'Spanish_Gaozhong', 'el asiento')
+  await expect(example(page).locator('strong')).toHaveText('asiento')
+  await expect(example(page).getByText('AI 生成', { exact: true })).toBeVisible()
+
+  await open(page, 'french-gaozhong', 'French_Gaozhong', 'la vitesse', true)
+  await expect(example(page)).toContainText('est limitée à cinquante')
+  await expect(example(page)).not.toContainText('vitesse')
+})
