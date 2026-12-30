@@ -449,6 +449,7 @@ const renderPage = ({ title, name, description, url, up, data, main, script = ''
 ${main}
 <footer><div class="wrap">
 <a href="${up}">Qwerty Learner</a>
+<a href="${up}changelog/">更新日志</a>
 <a href="https://github.com/RealKai42/qwerty-learner">GitHub</a>
 <a href="https://beian.miit.gov.cn">鲁ICP备2022030649号</a>
 </div></footer>
@@ -631,4 +632,4 @@ ${GROUPS.map(([name, addresses]) => `<section>\n<h2>${name}</h2>\n<div class="ca
   })
 }
 
-module.exports = { SITE, WORD_LISTS, createWordListIndex, createWordListPage }
+module.exports = { DARK_MODE, SITE, WORD_LISTS, createBreadcrumbs, createWordListIndex, createWordListPage, escapeHtml }

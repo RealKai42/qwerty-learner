@@ -27,6 +27,7 @@ export default function LoopWordSwitcher() {
       button={
         <>
           <IconRepeat className={TOOL_ICON} />
+          <span className="hidden xl:inline xl:[&:lang(en)]:hidden 2xl:[&:lang(en)]:inline">{t('header.loopName')}</span>
           {isLooping && <span className="text-xs font-medium tabular-nums">{loopTimes === Number.MAX_SAFE_INTEGER ? '∞' : loopTimes}</span>}
         </>
       }

@@ -22,6 +22,7 @@
     "comma": "，"
   },
   "donate": {
+    "changelog": "看看这些年做了什么",
     "reasons": {
       "lead": "Qwerty 开源、非盈利。",
       "receipt": {
@@ -169,6 +170,7 @@
     "redBookTitle": "小红书社群",
     "links": {
       "about": "关于 Qwerty Learner",
+      "changelog": "更新日志",
       "redBook": "小红书",
       "community": "微信群",
       "vsc": "VS Code 插件",
@@ -605,6 +607,7 @@
     },
     "tabs": "在学什么",
     "shelves": "分类",
+    "newDictionaries": "最近新增 {{count}} 本词典",
     "disclaimerTitle": "词典来源与版权说明",
     "wordSeparator": "、",
     "nameWithNote": "{{name}}（{{note}}）",
@@ -628,8 +631,8 @@
     "code": "Code"
   },
   "header": {
-    "switchDictionary": "词典切换",
-    "switchChapter": "章节切换",
+    "switchDictionary": "换词典",
+    "switchChapter": "换章节",
     "reviewMode": "错题复习",
     "openErrorBook": "查看错题本",
     "statistics": "查看数据统计",
@@ -651,7 +654,8 @@
     "closeWordList": "关闭单词列表",
     "finger": {
       "picture": "键盘上每个键该用哪根手指"
-    }
+    },
+    "loopName": "循环"
   },
   "pronunciation": {
     "closed": "发音关闭",
@@ -689,7 +693,7 @@
     "others": "练习其他章节",
     "reviewMore": "再复习 {{total}} 词",
     "label": "练习结果",
-    "otherDictionary": "选择其他词典",
+    "otherDictionary": "换词典",
     "space": "空格",
     "closeHint": "关闭，回到本章开头",
     "exitReview": "退出错题复习",
@@ -1146,7 +1150,8 @@
     "errorBook": "错题本",
     "wordBook": "生词本",
     "statistics": "统计",
-    "wordList": "词表",
+    "wordList": "单词列表",
+    "gallery": "词库",
     "yearReview": "年度回顾",
     "dailyWords": "每日五词",
     "memorize": "记单词"
@@ -1159,11 +1164,11 @@
       "articles": "文章"
     },
     "group": "第 {{number}} 组",
-    "switchGroup": "切换组",
+    "switchGroup": "换组",
     "typed": "打过了",
     "empty": "这本词典还没有例句",
     "emptyDetail": "请换一本词典，或练习 CET-4 的例句。大多数英语词典都有例句。",
-    "chooseDictionary": "换一本词典",
+    "chooseDictionary": "换词典",
     "openDefault": "打 CET-4 的例句",
     "loadFailed": "句子加载失败",
     "parts": {
@@ -1246,7 +1251,7 @@
       "tomorrow": "明天将先复习 {{total}} 句，只显示中文。",
       "more": "再来一组",
       "restart": "从第 1 组再打",
-      "others": "换一本词典",
+      "others": "换词典",
       "retry": "再打出错的 {{total}} 句",
       "finishedDictionary": "这本词典的例句已全部练习。",
       "earlier": "这是最后一组。接下来练习前面未打过的例句。"
@@ -1569,6 +1574,7 @@
     "toGallery": "去词库页",
     "savedAtOnce": "改动会自动保存",
     "saveFailed": "没能保存，请再试一次。",
+    "wordNotSaved": "「{{word}}」没能保存，请再加一次。",
     "lastWord": "这是最后一个词。不想要这本词库的话，请用「删除词库」。",
     "removed": "已删除 {{word}}",
     "remove": "删除 {{word}}",
@@ -1609,7 +1615,9 @@
     "turnOn": "打开",
     "turnedOn": "「自动复习」已打开，从下一章开始。在顶上随时可以关掉。",
     "turnedOnPhone": "「自动复习」已打开，从下一章开始。菜单里随时可以关掉。",
-    "noThanks": "不用了"
+    "noThanks": "不用了",
+    "switchedOn": "自动复习已打开，每章后面接着复习几个词",
+    "switchedOff": "自动复习已关"
   },
   "missedPractice": {
     "title": "再练一遍",
@@ -1677,9 +1685,9 @@
       "again": "再练",
       "review": "复习"
     },
-    "otherDictionary": "换一本词典",
+    "otherDictionary": "换词典",
     "review": "今日复习",
-    "dictionaries": "词典",
+    "dictionaries": "词库",
     "allSettings": "全部设置",
     "muteTip": "听不到声音时，先看看手机的静音开关",
     "turn": "把手机竖过来接着打",
@@ -1817,7 +1825,8 @@
       "source": "新词来自「{{name}}」",
       "behind": "到期的词比较多，先把它们复习好，今天不加新词。",
       "go": "开始",
-      "change": "换词典"
+      "change": "换词典",
+      "met": "练过的词 {{total}} 个"
     },
     "kind": {
       "fresh": "新词",
@@ -1848,7 +1857,7 @@
       "title": "今天的 {{total}} 个词记完了",
       "titleNone": "今天没有要记的词",
       "detail": "{{recalled}} 个一次就想起来",
-      "detailNew": "新词 {{total}} 个",
+      "detailNew": "第一次记的 {{total}} 个",
       "streak": "连续 {{total}} 天",
       "tomorrow": "明天有 {{total}} 个词要复习。",
       "tomorrowNone": "明天没有到期的词。",
@@ -1886,15 +1895,16 @@
       "soundDetail": "先读单词，翻开答案后再读例句。和练习页是同一个设置。"
     },
     "pace": {
-      "learned": "「{{name}}」已学 {{learned}} / {{total}} 个词",
+      "learned": "「{{name}}」共 {{total}} 个词，用卡片或默写记过 {{learned}}\u00a0个",
       "measured": "照现在的速度，大约还要 {{time}}",
-      "planned": "每天 {{count}} 个新词，大约要 {{time}}",
-      "finished": "全部学过了",
+      "planned": "每天 {{count}} 个，大约要 {{time}}",
+      "finished": "全部记过了",
       "days_one": "{{count}} 天",
       "days_other": "{{count}} 天",
       "months_one": "{{count}} 个月",
       "months_other": "{{count}} 个月",
-      "learnedOnly": "已学 {{learned}} / {{total}} 个词"
+      "learnedOnly": "共 {{total}} 个词，用卡片或默写记过 {{learned}}\u00a0个",
+      "known": "熟词 {{total}} 个"
     },
     "list": {
       "title": "背过的词",

@@ -44,7 +44,9 @@ test('a new user sees no recent practice, and starts a dictionary with one butto
   await page.goto('/gallery')
   await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toBeVisible()
   await expect(recent(page)).toHaveCount(0)
-  await expect(page.getByText('正在练习')).toHaveCount(0)
+  // Nothing was practiced yet, and still it is the one on the practice page.
+  await expect(page.getByText('正在练习')).toHaveCount(1)
+  await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toContainText('正在练习')
 
   await page.getByRole('radio', { name: '中小学' }).click()
   await page.getByRole('button', { name: /^人教版 旧版 三上，/ }).click()
@@ -186,4 +188,14 @@ test('a dictionary with a better twin is only listed for those who have practice
   await expect(twin.last()).toBeVisible()
   await page.getByRole('searchbox').fill('gre3000')
   await expect(twin).toHaveCount(1)
+})
+
+test('the descriptions of the exams can be read to their ends', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
+  await page.goto('/gallery')
+  await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toBeVisible()
+  const cut = await page
+    .locator('main button[aria-current] > span:nth-child(2)')
+    .evaluateAll((all) => all.filter((it) => it.scrollHeight > it.clientHeight + 1).map((it) => it.textContent))
+  expect(cut).toEqual([])
 })

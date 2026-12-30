@@ -1062,7 +1062,7 @@ test('the words of the chapter are in the menu, and stay a secret from memory', 
   await typePhoneWord(page, 'cancel')
   await page.getByRole('button', { name: '默写', exact: true }).click()
   await openMenu(page)
-  await page.getByRole('button', { name: '词表', exact: true }).click()
+  await page.getByRole('button', { name: '单词列表', exact: true }).click()
   const list = page.getByRole('dialog')
   await expect(list.getByRole('listitem')).toHaveCount(3)
   await expect(list.getByText('cancel', { exact: true })).toBeVisible()

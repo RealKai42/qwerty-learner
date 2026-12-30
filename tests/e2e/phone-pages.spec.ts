@@ -21,7 +21,7 @@ test('from CET-4 to the first word of a primary school book', async ({ page }) =
   await expect.poll(() => readPhoneWord(page)).toBe('cancel')
   // Four taps and the name.
   await page.getByRole('button', { name: /CET-6/ }).tap()
-  await page.getByRole('button', { name: '换一本词典' }).tap()
+  await page.getByRole('button', { name: '换词典' }).tap()
   await page.getByRole('searchbox').tap()
   await page.getByRole('searchbox').fill('人教版三年级上册')
   await expectToFitPhone(page)

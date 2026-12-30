@@ -18,7 +18,7 @@ test.beforeEach(async ({ page }) => {
 
 test('opens on the default dictionary', async ({ page }) => {
   await page.getByText('CET-4').hover()
-  await expect(page.getByText('词典切换')).toBeVisible()
+  await expect(page.getByText('换词典')).toBeVisible()
 })
 
 test('switches the category', async ({ page }) => {
