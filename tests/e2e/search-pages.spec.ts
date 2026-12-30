@@ -13,6 +13,16 @@ const HEADS = [
     title: /^大学英语四级单词表（CET-4）.*· Qwerty Learner$/,
     canonical: 'https://qwerty.kaiyi.cool/wordlist/cet4/',
   },
+  {
+    path: '/changelog/',
+    title: /^更新日志：2021 年以来的 \d+ 项更新 · Qwerty Learner$/,
+    canonical: 'https://qwerty.kaiyi.cool/changelog/',
+  },
+  {
+    path: '/changelog/en/',
+    title: /^Changelog: \d+ updates since 2021 · Qwerty Learner$/,
+    canonical: 'https://qwerty.kaiyi.cool/changelog/en/',
+  },
 ]
 
 test.describe('without scripts', () => {
@@ -67,7 +77,7 @@ test('the sitemap has pages that exist', async ({ request }) => {
   expect(await (await request.get('/robots.txt')).text()).toContain('Sitemap: https://qwerty.kaiyi.cool/sitemap.xml')
   const sitemap = await (await request.get('/sitemap.xml')).text()
   const addresses = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, address]) => address)
-  expect(addresses).toHaveLength(26)
+  expect(addresses).toHaveLength(28)
   for (const address of addresses) {
     const html = await (await request.get(new URL(address).pathname)).text()
     expect(html).toContain(`<link rel="canonical" href="${address}"`)

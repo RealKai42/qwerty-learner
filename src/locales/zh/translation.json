@@ -22,6 +22,7 @@
     "comma": "，"
   },
   "donate": {
+    "changelog": "看看这些年做了什么",
     "reasons": {
       "lead": "Qwerty 开源、非盈利。",
       "receipt": {
@@ -169,6 +170,7 @@
     "redBookTitle": "小红书社群",
     "links": {
       "about": "关于 Qwerty Learner",
+      "changelog": "更新日志",
       "redBook": "小红书",
       "community": "微信群",
       "vsc": "VS Code 插件",
@@ -605,6 +607,7 @@
     },
     "tabs": "在学什么",
     "shelves": "分类",
+    "newDictionaries": "最近新增 {{count}} 本词典",
     "disclaimerTitle": "词典来源与版权说明",
     "wordSeparator": "、",
     "nameWithNote": "{{name}}（{{note}}）",

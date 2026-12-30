@@ -239,6 +239,10 @@ yarn build         # 生产环境构建（输出至 build/）
 
 > 备注：此脚本依赖于 `homebrew`，请确保自己电脑上可以执行 `brew` 命令。
 
+## 📜 更新日志
+
+从 2021 年 1 月的第一个提交到今天，每一年更新了什么、是谁做的，都在[更新日志](https://qwerty.kaiyi.cool/changelog/)里。
+
 ## 🏆 荣誉
 
 - GitHub 打字练习类开源项目 Star 数第一（24,000+ Stars）

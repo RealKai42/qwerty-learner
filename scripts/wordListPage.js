@@ -631,4 +631,4 @@ ${GROUPS.map(([name, addresses]) => `<section>\n<h2>${name}</h2>\n<div class="ca
   })
 }
 
-module.exports = { SITE, WORD_LISTS, createWordListIndex, createWordListPage }
+module.exports = { DARK_MODE, SITE, WORD_LISTS, createBreadcrumbs, createWordListIndex, createWordListPage, escapeHtml }

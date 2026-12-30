@@ -1,3 +1,4 @@
+import ChangelogLink from '../ChangelogLink'
 import { ReasonWords, StoryTitle } from '../Story'
 import Thanks from '../Thanks'
 import Yuan from '../Yuan'
@@ -14,6 +15,7 @@ import { copyText } from '@/components/CopyLink'
 import { SheetHeader } from '@/components/phone/Sheet'
 import SheetFrame from '@/components/phone/SheetFrame'
 import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
+import { useIsShort } from '@/components/phone/useIsLow'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { isInWeChat } from '@/utils/savePicture'
 import { RadioGroup } from 'radix-ui'
@@ -40,6 +42,7 @@ export default function PhoneDonation(props: PhoneDonationProps) {
   const { source, scene, amount: chosenAmount, payment: returning, stats, isOpen, onLeft, donation } = props
   const { t } = useTranslation()
   const { amount, isThanks, record, onClose } = donation
+  const isShortScreen = useIsShort()
   const [step, setStep] = useState<Step>(returning ? 'ask' : 'amount')
   const [way, setWay] = useState<Payment['way']>(returning?.way ?? 'alipay')
   const panelRef = useRef<HTMLDivElement>(null)
@@ -203,6 +206,8 @@ export default function PhoneDonation(props: PhoneDonationProps) {
             </div>
           </RadioGroup.Root>
           <p className="pt-2.5 pb-1 text-[15px] leading-6 text-secondary-foreground">{donation.amountText}</p>
+          {/* A short screen has room for the ways to pay only. */}
+          {!isShortScreen && <ChangelogLink className="-my-1.5 flex h-11 w-fit items-center" />}
         </div>
         <div className={`${FOOTER} ${LOW_FOOTER}`}>
           <div className="flex min-w-0 flex-1 gap-2.5">

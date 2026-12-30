@@ -21,6 +21,7 @@ import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { currentDictInfoAtom } from '@/store'
 import { currentPlaceAtom } from '@/store/dictPlaceAtom'
 import { sentenceDictIdAtom } from '@/store/sentenceAtom'
+import { getChangelogUrl } from '@/utils/changelog'
 import { goBack } from '@/utils/goBack'
 import { isControlFocused, isDialogOpen } from '@/utils/hotkeys'
 import { isIntroductionBehind } from '@/utils/introduction'
@@ -170,7 +171,7 @@ export default function GalleryPage() {
       />
       <div
         ref={scrollRef}
-        className="customized-scrollbar scroll-fade -mx-3 mt-4 flex-1 overflow-y-auto px-3 pt-1 pb-6 phone:-mx-column phone:mt-3 phone:overscroll-contain phone:px-column"
+        className="customized-scrollbar -mx-3 mt-4 flex-1 overflow-y-auto scroll-fade px-3 pt-1 pb-6 phone:-mx-column phone:mt-3 phone:overscroll-contain phone:px-column"
       >
         {isSearching && (
           <DictSearchResults
@@ -201,10 +202,13 @@ export default function GalleryPage() {
                 <DictRequest />
               </div>
             )}
-            <Disclosure
-              className="mt-14 mb-6 text-xs leading-relaxed text-muted-foreground phone:mt-2"
-              title={t('gallery.disclaimerTitle')}
+            <a
+              href={getChangelogUrl(NEW_DICTIONARIES.place)}
+              className="mt-14 inline-block rounded-sm text-xs leading-relaxed text-muted-foreground underline decoration-border underline-offset-4 transition-colors hover:text-foreground phone:mt-2 phone:py-2.5"
             >
+              {t('gallery.newDictionaries', { count: NEW_DICTIONARIES.count })}
+            </a>
+            <Disclosure className="mt-2 mb-6 text-xs leading-relaxed text-muted-foreground phone:mt-0" title={t('gallery.disclaimerTitle')}>
               <p className="pt-2">{t('gallery.disclaimer')}</p>
             </Disclosure>
           </>

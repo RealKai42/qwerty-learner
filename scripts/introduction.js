@@ -1,5 +1,7 @@
 // The introduction in public/about is built in another repository. Its search finds the dictionaries of this site in the way of
 // this site, so a build writes them beside it, as about/dictionaries.js: a new dictionary is there without a new introduction.
+// The latest updates are in about/updates.js for the same reason.
+const { readLatestUpdates } = require('./changelogPage')
 const { build } = require('esbuild')
 const fs = require('fs')
 const path = require('path')
@@ -70,7 +72,9 @@ const buildDictionaries = async () => {
   return outputFiles[0].text
 }
 
-/** Vite plugin that serves the introduction, with the dictionaries of this site. */
+const createUpdates = () => `export const updates = ${JSON.stringify(readLatestUpdates())}\n`
+
+/** Vite plugin that serves the introduction, with the dictionaries and the latest updates of this site. */
 const introductionPlugin = () => {
   let outDir
   return {
@@ -85,6 +89,10 @@ const introductionPlugin = () => {
           response.end(script)
         }, next)
       })
+      middlewares.use('/about/updates.js', (_request, response) => {
+        response.setHeader('Content-Type', 'text/javascript')
+        response.end(createUpdates())
+      })
       // While developing, a folder in public has no index page.
       middlewares.use((request, _response, next) => {
         request.url = request.url.replace(/^\/about\/(?=$|\?)/, '/about/index.html')
@@ -95,6 +103,7 @@ const introductionPlugin = () => {
       const directory = path.join(outDir, 'about')
       fs.mkdirSync(directory, { recursive: true })
       fs.writeFileSync(path.join(directory, 'dictionaries.js'), await buildDictionaries())
+      fs.writeFileSync(path.join(directory, 'updates.js'), createUpdates())
     },
   }
 }

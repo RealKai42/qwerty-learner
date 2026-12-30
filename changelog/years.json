@@ -1,0 +1,290 @@
+{
+  "screens": [
+    {
+      "file": "2021-01",
+      "date": "2021-01-31",
+      "dictionaries": 10,
+      "zh": "最初的样子。选词典、选章节、打字，没有别的。",
+      "en": "How it began. Pick a dictionary, pick a chapter, type."
+    },
+    {
+      "file": "2021",
+      "date": "2021-12-16",
+      "dictionaries": 87,
+      "zh": "有了键帽图标、发音、默写、深色模式，还有日语。",
+      "en": "The keycap logo, pronunciation, dictation, dark mode and Japanese."
+    },
+    {
+      "file": "2022",
+      "date": "2022-12-14",
+      "dictionaries": 108,
+      "zh": "多了乱序、循环朗读和章节进度条，大多来自社区。",
+      "en": "Shuffle, repeated audio and a progress bar, mostly from the community."
+    },
+    {
+      "file": "2023",
+      "date": "2023-12-25",
+      "dictionaries": 253,
+      "zh": "练习记录、数据统计、错题本，都在这一年。",
+      "en": "Practice records, statistics and the error book all arrived this year."
+    },
+    {
+      "file": "2024",
+      "date": "2024-12-24",
+      "dictionaries": 332,
+      "zh": "界面没怎么变，词典多了 79 本，包括哈萨克语和印尼语。",
+      "en": "Little changed on screen. 79 more dictionaries, with Kazakh and Indonesian."
+    },
+    {
+      "file": "2025",
+      "date": "2025-12-12",
+      "dictionaries": 373,
+      "zh": "错题可以导出，日语可以从五十音练起。",
+      "en": "Export your mistakes, and learn Japanese from the kana up."
+    },
+    {
+      "file": "2026",
+      "date": "2026-12-30",
+      "dictionaries": 704,
+      "zh": "重新设计。例句、句子、文章、记单词，都在一个页面里。",
+      "en": "Redesigned, with examples, sentences, articles and flashcards."
+    }
+  ],
+  "years": {
+    "2026": {
+      "zh": "界面整体重做，有了生词本、今日复习、句子、文章、手机版和记单词，大多在十二月上线。词典从 373 本增加到 704 本。",
+      "en": "A new interface, saved words, daily review, sentences, articles, a phone version and flashcards, most of them in December. Dictionaries grew from 373 to 704.",
+      "picture": {
+        "file": "2026",
+        "date": "2026-12-30",
+        "zh": "练习页",
+        "en": "The practice page"
+      },
+      "people": [
+        "AvalonskyAfar",
+        "UPCzpc",
+        "wannabeyourfriend",
+        "lnuxe",
+        "LovelyRua",
+        "cita-777",
+        "bituion",
+        "Dean-999",
+        "moorebettyjyqlr9027-design",
+        "Geckoyoco",
+        "boatchanting",
+        "slc14211421",
+        "ChangeNaming",
+        "touma4275-hub",
+        "menlieyijin",
+        "DaHaiHuha",
+        "czunique",
+        "Kevin-blog",
+        "llao26022-mm",
+        "q74vhxtmvk-sys",
+        "Fujiihiroki99",
+        "zhy-kszt"
+      ]
+    },
+    "2025": {
+      "zh": "日语可以从平假名、片假名练起，错题本可以导出，编程词典里多了 Rust。",
+      "en": "Japanese practice can start from hiragana and katakana, the error book can be exported, and Rust joined the programming dictionaries.",
+      "picture": {
+        "file": "p2025",
+        "date": "2025-12-12",
+        "zh": "平假名",
+        "en": "Hiragana practice"
+      },
+      "people": [
+        "479dypeiyao",
+        "tendguo",
+        "ElvisClaros",
+        "ruirui-wang-study",
+        "Clownlys",
+        "IvanTan15",
+        "jp311",
+        "YuboSound",
+        "shicdev",
+        "OrezzerO",
+        "lesssweet121",
+        "JayMeDotDot",
+        "IVY-fyh",
+        "liuhangbin",
+        "SpiffyEight77"
+      ]
+    },
+    "2024": {
+      "zh": "社区带来了哈萨克语和印尼语，日语词典有了中文释义。词典从 253 本增加到 332 本。",
+      "en": "Contributors brought Kazakh and Indonesian, and Japanese dictionaries gained Chinese definitions. Dictionaries grew from 253 to 332.",
+      "picture": {
+        "file": "p2024",
+        "date": "2024-12-24",
+        "zh": "哈萨克语「你好」",
+        "en": "“Hello” in Kazakh"
+      },
+      "people": [
+        "aalexlin",
+        "rubickecho",
+        "EnochGao",
+        "Oshibuki",
+        "ihuadz",
+        "tplog",
+        "grey6966",
+        "rainnoon",
+        "sinjinshi",
+        "JayChou404",
+        "lofiski",
+        "luojiyin1987",
+        "HerbertHe",
+        "Pupa-at-large",
+        "sankeyangshu",
+        "YingbingGit",
+        "winglechen",
+        "baekilda",
+        "wlbksy",
+        "fmeng",
+        "hippieZhou",
+        "Onion-L",
+        "zhuaiyi",
+        "104496727",
+        "chenting1",
+        "eeseao",
+        "usemain",
+        "hubingkang",
+        "angrykg",
+        "shiquda",
+        "ljt990218",
+        "patient-fyd",
+        "0xAlbertChen",
+        "zhenghaoyang24",
+        "Wenrh2004",
+        "xiaobinqt"
+      ]
+    },
+    "2023": {
+      "zh": "练习记录开始保存在浏览器里，接着有了数据统计、错题本和错题复习。词典从 108 本增加到 253 本。",
+      "en": "Practice records began to be saved, and statistics, the error book and review followed. Dictionaries grew from 108 to 253.",
+      "picture": {
+        "file": "p2023",
+        "date": "2023-12-25",
+        "zh": "词库页",
+        "en": "The dictionary gallery"
+      },
+      "people": [
+        "kigawas",
+        "Caffeine19",
+        "baldpsyduck",
+        "anran758",
+        "Lxin-gh",
+        "json13245",
+        "Lv777F",
+        "Hemomoo",
+        "NicoleRobin",
+        "libregd",
+        "Caratacus",
+        "mancuoj",
+        "nanoite",
+        "soxft",
+        "ktKongTong",
+        "DesnLee",
+        "mizuo4",
+        "NoManPlay",
+        "skadandy",
+        "Deuscx",
+        "TaksonyL",
+        "gp0119",
+        "lete114",
+        "Tubring25",
+        "AlphaBoom",
+        "hidaviddong",
+        "MarushiruDonato",
+        "Jasonw372",
+        "lsdsjy",
+        "JunJD",
+        "faintout",
+        "zhang-yunqi",
+        "accxiong",
+        "unimu-cic",
+        "Saltdust29",
+        "zqqcee",
+        "zhaoygcq",
+        "anthonyhuanggr",
+        "EriksYang",
+        "Rotten-LKZ",
+        "reeswell",
+        "eltociear",
+        "KevinYouu",
+        "Kusou1",
+        "Dalufishe",
+        "a67793581",
+        "HashCookie",
+        "niltor",
+        "CodeLancerA",
+        "supermanklk",
+        "Silence-dream",
+        "nazhenhuiyi",
+        "yeshuchen",
+        "iewnfod",
+        "qiqi0606",
+        "Xinyuan-HAO",
+        "pisces34",
+        "Soya-xy",
+        "zilan920",
+        "litongjava",
+        "ImSingee",
+        "yanquanfahei"
+      ]
+    },
+    "2022": {
+      "zh": "乱序、单词循环、循环朗读和章节进度条，都是社区贡献者写的。雅思听力和 PTE 词典也来自他们。",
+      "en": "Shuffle, word loop, repeated audio and the chapter progress bar were all written by contributors, who also brought IELTS listening and PTE dictionaries.",
+      "picture": {
+        "file": "2022",
+        "date": "2022-12-14",
+        "zh": "练习页",
+        "en": "The practice page"
+      },
+      "people": [
+        "kamuiiiii",
+        "mahoo12138",
+        "sevenyoungairye",
+        "wind8866",
+        "systemctls",
+        "flynn-eye",
+        "ggehuliang",
+        "suiuko",
+        "N1nomiya",
+        "Yangthemob"
+      ]
+    },
+    "2021": {
+      "zh": "声音、默写、发音、深色模式、词库页和 VS Code 插件，都来自二月，那个月有 208 次提交。十一月有了日语，这是英语以外的第一种语言。",
+      "en": "Sounds, dictation, pronunciation, dark mode, the gallery and the VS Code extension all came in February, a month of 208 commits. Japanese followed in November.",
+      "picture": {
+        "file": "2021",
+        "date": "2021-12-16",
+        "zh": "练习页",
+        "en": "The practice page"
+      },
+      "people": [
+        "chengluyu",
+        "sdu-gyf",
+        "chrysalis1215",
+        "dingxiaopi",
+        "whexy",
+        "CLDXiang",
+        "darkSheep404",
+        "sleepyfive",
+        "district10",
+        "HollowMan6",
+        "vhxubo",
+        "nidbCN",
+        "AEPKILL",
+        "Oct1a",
+        "yikayiyo",
+        "gkdgkdgkdgkd",
+        "ratchips",
+        "wetery"
+      ]
+    }
+  }
+}
