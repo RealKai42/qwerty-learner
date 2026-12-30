@@ -168,6 +168,16 @@ test('the e of ue is no letter of the next word, and who types on after it does 
   expect(await mistakes(page)).toBe(0)
 })
 
+test('a Space after the e of ue is no mistake, whenever it comes', async ({ page }) => {
+  const words = ['Menü', 'Mann', 'Menü', 'ab', 'hören'].map((name) => ({ name, trans: [`释义 ${name}`] }))
+  await open(page, true, words)
+  await page.keyboard.type('Menue Mann  Menu', { delay: 40 })
+  await page.waitForTimeout(1500)
+  await page.keyboard.type(' ab ', { delay: 40 })
+  await word(page, '_____')
+  expect(await mistakes(page)).toBe(0)
+})
+
 test('when mistakes stay, Backspace takes back a wrong space in the middle of ß', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('errorHandleConfig', JSON.stringify({ type: 'continue' })))
   await open(page)
