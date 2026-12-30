@@ -43,5 +43,5 @@
   { "name": "removesuffix()", "trans": ["末尾是指定内容时去掉它，否则不变（3.9）"] },
   { "name": "casefold()", "trans": ["转换成适合忽略大小写比较的形式，比变成小写更彻底"] },
   { "name": "maketrans()", "trans": ["生成逐个替换字符用的对照表"] },
-  { "name": "isidentifier()", "trans": ["判断能不能当作变量名"] }
+  { "name": "isidentifier()", "trans": ["判断写法是否符合标识符的规则，关键字也算符合"] }
 ]

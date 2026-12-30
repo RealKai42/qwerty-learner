@@ -86447,7 +86447,7 @@
   },
   "python-string\tisidentifier()": {
     "text": "if not field.isidentifier(): raise ValueError(field)",
-    "zh": "字段名不能当变量名时报错",
+    "zh": "字段名的写法不合标识符规则时报错",
     "c": [
       [
         "\"a1\".isidentifier()",
@@ -86459,7 +86459,7 @@
       ]
     ],
     "k": "use",
-    "m": "关键字也返回 True，要另外检查"
+    "m": "排除关键字要再用 keyword.iskeyword()"
   },
   "python-string\tislower()": {
     "text": "print('hello 123'.islower())  # True",
