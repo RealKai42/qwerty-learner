@@ -37,6 +37,9 @@ export const hasLatinAccents = (language: LanguageType) => ['de', 'fr', 'es'].in
 /** Languages with letters that take more than their own key. */
 export const hasLetterKeys = (language: LanguageType) => hasLatinAccents(language) || language === 'ko'
 
+/** Whether the letter is a plain one with a sign on it, as ü or é. Not ß, which has keys of its own. */
+export const hasAccent = (letter: string) => /^[a-z]\p{M}/iu.test(letter.normalize('NFD'))
+
 /** What stands for a letter that is only typed in part, when the word is hidden. */
 export const drawTyped = (typed: string[]) => (keyOfHangul(typed[0] ?? '') ? joinHangul(typed) : typed.join(''))
 

@@ -6,7 +6,7 @@ import type { KeyboardLayout } from './keyLayout'
 import { ROWS } from './keyLayout'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { keyOfHangul, readHangulKey } from '@/utils/hangul'
-import { toPlainKeys } from '@/utils/letterKeys'
+import { hasAccent, toPlainKeys } from '@/utils/letterKeys'
 import { forwardRef, memo, useEffect, useImperativeHandle, useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -171,7 +171,14 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(
         if (!letter) return
         handlersRef.current.onTouch(event.timeStamp)
         handlersRef.current.onPress(
-          { letter, key: letter.toLowerCase(), isFacing: false, isRescued: false, isHardware: true },
+          {
+            letter,
+            key: letter.toLowerCase(),
+            isFacing: false,
+            isRescued: false,
+            isHardware: true,
+            isAccented: !hangul && hasAccent(event.key),
+          },
           event.timeStamp,
         )
         handlersRef.current.onRelease()

@@ -57,8 +57,9 @@ import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { NO_OPEN_KEYS, drawTyped, hasLatinAccents, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
 import { useAtomValue } from 'jotai'
+import type { MutableRefObject } from 'react'
 import { useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { createPortal } from 'react-dom'
+import { createPortal, flushSync } from 'react-dom'
 import { useTranslation } from 'react-i18next'
 import { useImmer } from 'use-immer'
 
@@ -111,16 +112,26 @@ type WordComponentProps = {
   /** Whether the word comes once more after this time. */
   willRepeat: boolean
   onFinish: () => void
+  /** Types a letter in the word on show, which can be another component after the end of a word. */
+  typeLetterRef: MutableRefObject<((action: WordUpdateAction) => void) | undefined>
   onMarkedKnown: (word: Word) => void
   /** While the user listens: the meaning may be on show now. Stays the same function. */
   onMeaningDue: (word: Word) => void
   keyboardPlace: HTMLElement | null
 }
 
-export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnown, onMeaningDue, keyboardPlace }: WordComponentProps) {
+export default function WordComponent({
+  word,
+  willRepeat,
+  onFinish,
+  typeLetterRef,
+  onMarkedKnown,
+  onMeaningDue,
+  keyboardPlace,
+}: WordComponentProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { practiceId, index: wordIndex, isTyping, isFinished: isChapterFinished, startKey } = useContext(CurrentWordContext)!
+  const { practiceId, words, index: wordIndex, isTyping, isFinished: isChapterFinished, startKey } = useContext(CurrentWordContext)!
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
@@ -551,6 +562,11 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
     startLetterRef.current = undefined
   }, [word])
 
+  /** Whether a letter ends the time that the finished word is on show. A user who listens has to hear the next word first. */
+  const canTypeOn = notedLetters.length > 0 && !isListening && !ownPauseConfig.isOpen && (willRepeat || wordIndex < words.length - 1)
+  const isFirstOfNext = (letter: string) =>
+    withoutAccent((willRepeat ? word : words[wordIndex + 1])?.name[0] ?? '').toLowerCase() === letter.toLowerCase()
+
   const typeLetter = useStableCallback((action: WordUpdateAction) => {
     if (action.type === 'add') {
       const now = Date.now()
@@ -569,7 +585,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
       action.type === 'add' &&
       action.value.toLowerCase() === spareAtEndRef.current.key &&
       Date.now() - spareAtEndRef.current.time < SPARE_KEY_TIME &&
-      (wordState.isFinished || (wordState.inputWord.length === 0 && !isNextLetter(action.value)))
+      (wordState.isFinished ? !(canTypeOn && isFirstOfNext(action.value)) : wordState.inputWord.length === 0 && !isNextLetter(action.value))
     ) {
       spareAtEndRef.current = { key: '', time: 0 }
       if (wordState.isFinished) {
@@ -577,6 +593,12 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
           state.plainLetters.pop()
         })
       }
+      return
+    }
+    // Who types on does not wait. The letter is the first one of the next word.
+    if (action.type === 'add' && action.value !== ' ' && wordState.isFinished && canTypeOn && finishPauseRef.current) {
+      flushSync(finishPauseRef.current)
+      typeLetterRef.current?.(action)
       return
     }
     const startLetter = startLetterRef.current
@@ -591,6 +613,9 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
       startLetterRef.current = action.value
     handleUpdateInput(action)
   })
+  useLayoutEffect(() => {
+    typeLetterRef.current = typeLetter
+  }, [typeLetterRef, typeLetter])
 
   // "Press any key" is often answered with the word itself. Losing its first letter would make the second one a mistake.
   const wasTypingRef = useRef(isTyping)

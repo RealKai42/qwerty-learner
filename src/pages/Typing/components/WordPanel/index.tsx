@@ -5,6 +5,7 @@ import PrevAndNextWord from '../PrevAndNextWord'
 import Progress from '../Progress'
 import SkippedNote from '../SkippedNote'
 import Example, { StudyNotesPeek } from './components/Example'
+import type { WordUpdateAction } from './components/InputHandler'
 import KeyboardNotice from './components/KeyboardNotice'
 import Translation from './components/Translation'
 import WordComponent from './components/Word'
@@ -66,6 +67,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
 
   usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, currentLanguage), nextWord?.notation, isTyping)
 
+  const typeLetterRef = useRef<(action: WordUpdateAction) => void>()
   const reloadCurrentWordComponent = useCallback(() => {
     setWordComponentKey((old) => old + 1)
   }, [])
@@ -189,6 +191,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
                 word={currentWord}
                 willRepeat={currentWordExerciseCount < loopWordTimes - 1}
                 onFinish={onFinish}
+                typeLetterRef={typeLetterRef}
                 onMarkedKnown={onMarkedKnown}
                 onMeaningDue={setExplainedWord}
                 keyboardPlace={keyboardPlace}

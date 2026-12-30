@@ -254,7 +254,9 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [settle, attempts, dispatch])
 
+  const lastWordRef = useRef<WordAttempt>()
   const finishWord = (attempt: WordAttempt) => {
+    lastWordRef.current = attempt
     noteWordEnd(attempt.word)
     const isLoop = loopCountRef.current < loopTimes - 1
     const place = placeRef.current
@@ -467,6 +469,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const isWaitingToHear =
     isListening && !isTyping && typing.times.length === 0 && !typing.isShown && !typing.isPeeked && !hasNoSound && !hasHeard
   const isRevealed = isDictation && typing.isShown
+  const noted = lastWordRef.current?.typing.noted.length ? lastWordRef.current.typing.noted : undefined
   const dueHangul = typing.isLetterShown(typing.at) ? typing.dueHangul : null
   const letterTip = getLetterTip(typing.text, (at) => typing.isLetterShown(at), typing.isDone)
   const movedOn = useMovedOn()
@@ -508,7 +511,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     >
       <PhoneHeader beforeChange={settle} />
       <div className="relative flex min-h-0 flex-1 flex-col text-center">
-        {!isLow && <Neighbours onStep={step} />}
+        {!isLow && <Neighbours onStep={step} notedWord={noted && lastWordRef.current?.word} noted={noted} />}
         <div ref={wordAreaRef} className="flex min-h-0 flex-1 flex-col">
           <div className="relative shrink-0" style={{ height: wordTop }}>
             {!isTyping && !isLow && <TodaysReview room={wordTop} />}

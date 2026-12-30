@@ -1,7 +1,7 @@
 import type { KeyboardLayout, Reach } from './keyLayout'
 import { isNeighbour, isWithin, keyAt } from './keyLayout'
 import { HANGUL_KEYS, hasHangul, splitHangul } from '@/utils/hangul'
-import { drawTyped, toPlainKeys } from '@/utils/letterKeys'
+import { drawTyped, hasAccent, toPlainKeys } from '@/utils/letterKeys'
 
 /**
  * After a mistake the hand types on until it is seen. A break this much longer than the usual time between two keys says
@@ -24,6 +24,7 @@ const SPARE_KEY_TIME = 600
 
 /** The key of a letter, or the first one of them. */
 export const toPlain = (char: string) => toPlainKeys(char)[0] ?? char
+const NONE: readonly number[] = []
 const isLatin = (char: string) => /^[a-z]$/i.test(char)
 const isUmlaut = (char: string | undefined) => char !== undefined && /^[äöü]$/i.test(char)
 /** Whether the keyboard of the phone has a key for it. */
@@ -35,7 +36,7 @@ export type Rhythm = {
   /** The usual time between two keys, in milliseconds. */
   pace: number
   /** The end of the last word. */
-  lastEnd: { letter: string; time: number; isUmlaut: boolean; canRepeat?: boolean } | null
+  lastEnd: { letter: string; time: number; isUmlaut: boolean; canRepeat?: boolean; word: WordTyping } | null
 }
 
 export const createRhythm = (): Rhythm => ({ lastKeyAt: null, pace: FIRST_PACE, lastEnd: null })
@@ -54,6 +55,7 @@ export type TypeResult =
 type TypeOptions = {
   /** The finger was on the half of its key that faces the right one. */
   isFacing?: boolean
+  isAccented?: boolean
 }
 
 /**
@@ -75,6 +77,8 @@ export class WordTyping {
   wrongCount = 0
   /** The right keys, also the ones that were typed again. */
   rightCount = 0
+  /** The hidden letters that were typed without their accent. The word is right, and they are pointed out after it. */
+  noted = NONE
   /** When each letter of the text was typed. A sign that comes by itself has the time of the letter beside it. */
   times: number[] = []
   /** The wrong keys that count, for each place in the text. */
@@ -205,7 +209,7 @@ export class WordTyping {
     return !this.isDone && letter !== null && letter === this.due
   }
 
-  type(letter: string | null, now: number, { isFacing = false }: TypeOptions = {}): TypeResult {
+  type(letter: string | null, now: number, { isFacing = false, isAccented = false }: TypeOptions = {}): TypeResult {
     if (this.isDone || !letter) return { kind: 'none' }
     const { due, at, rhythm } = this
     // A word without any letter that has a key. One tap goes on.
@@ -236,7 +240,12 @@ export class WordTyping {
 
     if (this.unseen && isBreak) this.unseen = { right: 0, isSeen: true }
 
-    if (letter === due) return this.accept(now)
+    if (letter === due) {
+      const isNoted = !isAccented && !this.isHangul && !this.isLetterShown(at) && hasAccent(this.text[at])
+      const result = this.accept(now)
+      if (isNoted) this.noted = [...this.noted, at]
+      return result
+    }
     // A German keyboard has a key for both s of ß, and a French one can give œ.
     if (this.isPair(letter)) {
       if (this.places[this.typedAt.length + 1] === at) this.goTo([...this.typedAt, now])
@@ -287,6 +296,7 @@ export class WordTyping {
     const { lastEnd } = this.rhythm
     if (this.typedAt.length === 0) {
       if (!lastEnd?.isUmlaut || now - lastEnd.time >= SPARE_KEY_TIME) return false
+      lastEnd.word.takeSpare(lastEnd.word.text.length - 1)
       this.rhythm.lastEnd = null
       return true
     }
@@ -294,7 +304,13 @@ export class WordTyping {
     const last = this.places[this.typedAt.length - 1]
     if (this.isSpareUsed || !(isUmlaut(this.text[last]) || (this.text[last] === 'e' && isUmlaut(this.text[last - 1])))) return false
     this.isSpareUsed = true
+    this.takeSpare(isUmlaut(this.text[last]) ? last : last - 1)
     return true
+  }
+
+  /** Whoever writes the e as well knows the umlaut. */
+  private takeSpare(index: number) {
+    this.noted = this.noted.filter((at) => at !== index)
   }
 
   /** Whether the letter belongs to another spelling of the word, such as the u of `tuki` for `tsuki`. The rest of the word follows it. */
@@ -332,6 +348,7 @@ export class WordTyping {
         letter: this.letters[this.letters.length - 1],
         time: now,
         isUmlaut: isUmlaut(this.text[this.text.length - 1]),
+        word: this,
         canRepeat: this.respell !== undefined && /[n-]$/.test(this.text),
       }
     return { kind: 'right', from, isDone: this.isDone }
@@ -342,6 +359,7 @@ export class WordTyping {
     this.typedAt = typedAt
     this.isSpareUsed = false
     this.at = this.places[typedAt.length] ?? this.text.length
+    if (this.noted.some((index) => index >= this.at)) this.noted = this.noted.filter((index) => index < this.at)
     this.times = []
     typedAt.forEach((time, i) => {
       const end = this.places[i + 1] ?? this.text.length

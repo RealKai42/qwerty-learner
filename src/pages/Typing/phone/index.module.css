@@ -142,6 +142,12 @@
 :global(html.dark) .half {
   color: color-mix(in srgb, #4ade80 50%, transparent);
 }
+.noted {
+  color: var(--warning);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
 .wrong {
   color: #dc2626;
 }
