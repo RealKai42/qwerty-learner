@@ -3500,73 +3500,78 @@
     ]
   },
   {
-    "id": "yuki-can-read-anything",
-    "title": "Yuki Can Read Anything",
-    "titleZh": "什么字都认得的由纪",
+    "id": "the-dance-by-the-dam",
+    "title": "The Dance by the Dam",
+    "titleZh": "水坝边的舞步",
     "words": {
-      "daughter": "女儿",
-      "dad": "爸爸",
-      "danger": "危险",
       "day": "天",
       "dawn": "黎明",
-      "daylight": "日光",
-      "damage": "损害",
-      "damp": "潮湿",
-      "database": "数据库",
-      "dark": "深色的",
+      "dad": "爸爸",
       "dam": "水坝",
+      "daughter": "女儿",
+      "damp": "潮湿",
+      "dash": "快跑",
+      "darkness": "黑暗",
+      "dance": "跳舞",
       "dare": "敢",
-      "date": "日期"
+      "danger": "危险",
+      "daylight": "日光"
     },
     "text": [
       [
         {
-          "en": "Yuki was the daughter of a dentist whose handwriting was a danger to the public.",
-          "zh": "由纪的爸爸是个牙医，他的字简直危害公众。"
+          "en": "Every day before dawn, Yuki's dad went for a walk by the old dam.",
+          "zh": "每天天还没亮，由纪的爸爸就去老水坝边散步。"
         },
         {
-          "en": "Her dad left notes every day, and by the age of six she could read them all.",
-          "zh": "爸爸天天留字条，她六岁就全能看懂了。"
+          "en": "His daughter did not like it, because the path was damp and there was no light.",
+          "zh": "女儿不放心，因为那条小路又潮又没有灯。"
         },
         {
-          "en": "So it was natural that she went to work at the post office.",
-          "zh": "所以她后来去邮局上班，再自然不过。"
+          "en": "One morning she woke early and saw that he had taken the kitchen broom with him.",
+          "zh": "有天早上她醒得早，发现爸爸把厨房的扫帚也带走了。"
         }
       ],
       [
         {
-          "en": "She started before dawn, when there was not yet any daylight.",
-          "zh": "她天不亮就开工，那时一点日光都还没有。"
+          "en": "She put on her coat and made a dash for the dam.",
+          "zh": "她穿上外套，朝水坝飞跑过去。"
         },
         {
-          "en": "Rain could damage an address, but a damp letter never stopped her.",
-          "zh": "雨水会把地址弄坏，可信再潮也难不倒她。"
+          "en": "In the darkness she heard a voice: \"One, two, three. One, two, three.\"",
+          "zh": "黑暗中，她听见有人在数：“一、二、三，一、二、三。”"
         },
         {
-          "en": "Once the office bought a computer with a huge database of addresses.",
-          "zh": "有一回，邮局买了一台电脑，里面有个庞大的地址数据库。"
-        },
-        {
-          "en": "It met a letter covered with dark spots and gave up.",
-          "zh": "它碰上一封满是深色斑点的信，就认输了。"
-        },
-        {
-          "en": "\"The man with the yellow door, behind the dam,\" said Yuki, and she was right.",
-          "zh": "“水坝后面、黄色大门那家。”由纪说，她说对了。"
+          "en": "Her dad was moving in slow circles, with the broom in his arms.",
+          "zh": "原来是爸爸，他抱着扫帚，正慢慢地转圈。"
         }
       ],
       [
         {
-          "en": "On her last day, her friends did not dare to give her an ordinary card.",
-          "zh": "她上班的最后一天，朋友们可不敢送她一张普通的贺卡。"
+          "en": "\"I have to dance at your cousin's wedding,\" he said, \"and I did not dare to practise at home.\"",
+          "zh": "“你表姐的婚礼上我得跳舞，”他说，“我没敢在家里练。”"
         },
         {
-          "en": "They wrote one as badly as they could, with their left hands.",
-          "zh": "他们用左手写了一张，能写多难看就写多难看。"
+          "en": "\"The only one in danger here is the broom,\" said Yuki, and she took his hands.",
+          "zh": "“这儿有危险的只有那把扫帚。”由纪说着，拉起了他的手。"
         },
         {
-          "en": "She read it at once, and then she corrected the date.",
-          "zh": "她一眼就读完了，接着把日期改对了。"
+          "en": "After that they practised together every morning until daylight came.",
+          "zh": "从那以后，父女俩每天早上一起练到天亮。"
+        }
+      ],
+      [
+        {
+          "en": "At the wedding he danced so well that the whole family stared.",
+          "zh": "婚礼上他跳得真好，全家人都看呆了。"
+        },
+        {
+          "en": "Only one guest, an old fisherman who lived near the dam, was not surprised.",
+          "zh": "只有一位客人不吃惊，那是住在水坝附近的老渔夫。"
+        },
+        {
+          "en": "\"Not bad,\" he told Yuki, \"but he was better with the broom.\"",
+          "zh": "“还不错，”他对由纪说，“不过还是他跟扫帚跳得更好。”"
         }
       ]
     ]
