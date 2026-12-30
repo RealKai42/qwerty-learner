@@ -11360,7 +11360,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-restaurant',
     name: '意大利语餐馆和咖啡馆',
-    description: '在意大利的餐馆、咖啡馆工作或点菜用的五百个词：接待、备菜、菜名、过敏原、结账',
+    description: '在意大利餐馆工作或点菜用的五百个词：接待、备菜、菜名、过敏原、结账',
     category: '意大利语学习',
     tags: ['职场实战'],
     url: '/dicts/Italian_Restaurant.json',
@@ -11459,7 +11459,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-trade',
     name: '意大利语外贸和机械',
-    description: '和意大利公司做进出口、买机器用的三百多个词：询价、合同、报关、机床、零件和安装',
+    description: '和意大利公司做进出口、买机器用的词：询价、合同、报关、机床、零件和安装',
     category: '意大利语学习',
     tags: ['职场实战'],
     url: '/dicts/Italian_Trade.json',
@@ -11801,7 +11801,7 @@ const indonesianDicts: DictionaryResource[] = [
   {
     id: 'indonesian-b2',
     name: '印尼语进阶词汇 B2',
-    description: '发表意见、写文章、读小说和影评，按印尼官方课程标准第四级的话题选词，不是官方词表',
+    description: '发表意见、写文章、读小说和影评，按印尼官方课程第四级的话题选词，非官方词表',
     category: '印尼语',
     tags: ['日常用词'],
     url: '/dicts/Indonesian_B2.json',
@@ -11856,7 +11856,7 @@ const indonesianDicts: DictionaryResource[] = [
   {
     id: 'indonesian-travel',
     name: '旅行印尼语',
-    description: '机场、包车、渡轮、住宿、火山、浮潜、寺庙礼仪、讲价和报警，去巴厘岛和爪哇用得上',
+    description: '去巴厘岛和爪哇用：机场、包车、渡轮、住宿、火山、浮潜、寺庙、讲价和报警',
     category: '印尼语',
     tags: ['生活'],
     url: '/dicts/Indonesian_Travel.json',
