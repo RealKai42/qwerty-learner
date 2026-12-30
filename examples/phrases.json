@@ -5385,7 +5385,18 @@
   },
   "break even": {
     "en": "The new cafe should break even within a year.",
-    "zh": "这家新咖啡馆应该能在一年内实现收支平衡。"
+    "zh": "这家新咖啡馆应该能在一年内实现收支平衡。",
+    "other": [
+      {
+        "for": [
+          "不赚不赔，收支平衡"
+        ],
+        "en": "The shop will break even next year.",
+        "zh": "这家店明年能做到收支平衡。",
+        "k": "use",
+        "m": "名词“盈亏平衡点”是 break-even point"
+      }
+    ]
   },
   "break in": {
     "en": "Someone tried to break in while we were away.",
@@ -5910,7 +5921,17 @@
   },
   "budget deficit": {
     "en": "The government plans to reduce the budget deficit by cutting spending.",
-    "zh": "政府计划通过削减开支来减少预算赤字。"
+    "zh": "政府计划通过削减开支来减少预算赤字。",
+    "other": [
+      {
+        "for": [
+          "财政赤字"
+        ],
+        "en": "The budget deficit is 4% of GDP.",
+        "zh": "财政赤字占 GDP 的 4%。",
+        "none": "直观短语"
+      }
+    ]
   },
   "budget for": {
     "en": "We must budget for repairs when buying an old house.",
@@ -6121,7 +6142,17 @@
   },
   "business cycle": {
     "en": "Unemployment usually rises during the downturn of a business cycle.",
-    "zh": "在经济周期的下行阶段，失业率通常会上升。"
+    "zh": "在经济周期的下行阶段，失业率通常会上升。",
+    "other": [
+      {
+        "for": [
+          "经济周期（英式也说 trade cycle）"
+        ],
+        "en": "A boom is one stage of the business cycle.",
+        "zh": "繁荣是经济周期的一个阶段。",
+        "none": "直观短语"
+      }
+    ]
   },
   "business judgment rule": {
     "en": "The business judgment rule protects directors who act in good faith.",
@@ -10275,6 +10306,14 @@
         "zh": "她在现金账户里留了一些钱用于日常开销。",
         "k": "use",
         "m": "英式“活期户”，美式 checking account"
+      },
+      {
+        "for": [
+          "（国际收支的）经常账户；活期账户"
+        ],
+        "en": "The current account is in deficit.",
+        "zh": "经常账户出现逆差。",
+        "none": "直观短语"
       }
     ]
   },
@@ -11541,7 +11580,17 @@
   },
   "diminishing returns": {
     "en": "Adding more staff eventually leads to diminishing returns.",
-    "zh": "不断增加员工最终会导致收益递减。"
+    "zh": "不断增加员工最终会导致收益递减。",
+    "other": [
+      {
+        "for": [
+          "（边际）收益递减"
+        ],
+        "en": "More workers soon bring diminishing returns.",
+        "zh": "工人越加越多，很快就会收益递减。",
+        "none": "直观短语"
+      }
+    ]
   },
   "dining hall": {
     "en": "Students line up at the dining hall every day at noon.",
@@ -25427,7 +25476,17 @@
   },
   "national debt": {
     "en": "The national debt has grown rapidly over the past decade.",
-    "zh": "过去十年间，国债增长迅速。"
+    "zh": "过去十年间，国债增长迅速。",
+    "other": [
+      {
+        "for": [
+          "国债（总额），国家债务"
+        ],
+        "en": "The national debt keeps growing.",
+        "zh": "国家债务不断增加。",
+        "none": "直观短语"
+      }
+    ]
   },
   "native ad": {
     "en": "The native ad blended so well that readers mistook it for an article.",
@@ -32157,7 +32216,17 @@
   },
   "reserve requirement": {
     "en": "The central bank lowered the reserve requirement to boost lending.",
-    "zh": "央行下调了存款准备金要求，以促进放贷。"
+    "zh": "央行下调了存款准备金要求，以促进放贷。",
+    "other": [
+      {
+        "for": [
+          "法定准备金要求"
+        ],
+        "en": "A lower reserve requirement lets banks lend more.",
+        "zh": "降低准备金要求，银行就能多放贷。",
+        "none": "直观短语"
+      }
+    ]
   },
   "reserved instance": {
     "en": "Buying a reserved instance lowers costs for steady, predictable database workloads.",
@@ -42767,7 +42836,17 @@
   },
   "resource allocation": {
     "en": "Better resource allocation let us staff critical work without hiring.",
-    "zh": "更合理的人力物力调配，使我们无需招人即可保障关键工作。"
+    "zh": "更合理的人力物力调配，使我们无需招人即可保障关键工作。",
+    "other": [
+      {
+        "for": [
+          "资源配置"
+        ],
+        "en": "Prices guide resource allocation in a market.",
+        "zh": "在市场中，价格引导资源配置。",
+        "none": "直观短语"
+      }
+    ]
   },
   "capacity planning": {
     "en": "Quarterly capacity planning helped us avoid overloading the engineering team.",
@@ -56469,7 +56548,17 @@
   },
   "consumer price index": {
     "en": "The consumer price index rose by two percent last year.",
-    "zh": "去年消费者价格指数上涨了百分之二。"
+    "zh": "去年消费者价格指数上涨了百分之二。",
+    "other": [
+      {
+        "for": [
+          "消费者价格指数，居民消费价格指数（缩写 CPI）"
+        ],
+        "en": "The consumer price index rose by 2%.",
+        "zh": "消费者价格指数上涨了 2%。",
+        "none": "直观短语"
+      }
+    ]
   },
   "contact details": {
     "en": "Please leave your contact details at the front desk.",
@@ -100969,7 +101058,17 @@
   },
   "per capita": {
     "en": "The city's water use per capita has fallen this year.",
-    "zh": "今年该市的人均用水量下降了。"
+    "zh": "今年该市的人均用水量下降了。",
+    "other": [
+      {
+        "for": [
+          "人均的"
+        ],
+        "en": "Income per capita has doubled.",
+        "zh": "人均收入翻了一番。",
+        "none": "直观短语"
+      }
+    ]
   },
   "roll around": {
     "en": "When winter starts to roll around, we take out warm blankets.",
@@ -106068,7 +106167,17 @@
   },
   "trade union": {
     "en": "The trade union asked for safer working conditions.",
-    "zh": "工会要求提供更安全的工作条件。"
+    "zh": "工会要求提供更安全的工作条件。",
+    "other": [
+      {
+        "for": [
+          "工会（美式 labor union）"
+        ],
+        "en": "The trade union asked for higher pay.",
+        "zh": "工会要求加薪。",
+        "none": "直观短语"
+      }
+    ]
   },
   "give me a chance": {
     "en": "Please give me a chance to explain what happened.",
@@ -112108,7 +112217,17 @@
   },
   "labour force": {
     "en": "Women make up nearly half of the labour force in this region.",
-    "zh": "女性占该地区劳动人口的近一半。"
+    "zh": "女性占该地区劳动人口的近一半。",
+    "other": [
+      {
+        "for": [
+          "劳动力（人口）（美式 labor force）"
+        ],
+        "en": "Students are not part of the labour force.",
+        "zh": "学生不属于劳动力人口。",
+        "none": "直观短语"
+      }
+    ]
   },
   "public servant": {
     "en": "As a public servant, she works hard to help local residents.",
@@ -125389,5 +125508,514 @@
   "restriction enzyme": {
     "en": "A restriction enzyme cuts DNA at a fixed place.",
     "zh": "限制酶在特定位置切割 DNA。"
+  },
+  "factors of production": {
+    "en": "Land and labour are factors of production.",
+    "zh": "土地和劳动是生产要素。"
+  },
+  "human capital": {
+    "en": "Education builds human capital.",
+    "zh": "教育能积累人力资本。"
+  },
+  "division of labour": {
+    "en": "The division of labour raises output.",
+    "zh": "分工能提高产量。"
+  },
+  "production possibility curve": {
+    "en": "A point inside the production possibility curve is not efficient.",
+    "zh": "生产可能性曲线以内的点没有达到效率。"
+  },
+  "ceteris paribus": {
+    "en": "Ceteris paribus, a higher price means lower demand.",
+    "zh": "其他条件不变时，价格越高，需求量越低。"
+  },
+  "positive statement": {
+    "en": "A positive statement can be tested with facts.",
+    "zh": "实证陈述可以用事实来检验。"
+  },
+  "normative statement": {
+    "en": "A normative statement gives an opinion.",
+    "zh": "规范陈述表达的是看法。"
+  },
+  "value judgement": {
+    "en": "The word \"should\" shows a value judgement.",
+    "zh": "“应该”这个词说明这是价值判断。"
+  },
+  "planned economy": {
+    "en": "The state decides what to make in a planned economy.",
+    "zh": "在计划经济中，由国家决定生产什么。"
+  },
+  "mixed economy": {
+    "en": "Most countries have a mixed economy.",
+    "zh": "大多数国家实行混合经济。"
+  },
+  "private sector": {
+    "en": "Most jobs are in the private sector.",
+    "zh": "大多数工作岗位在私营部门。"
+  },
+  "public good": {
+    "en": "A street light is a public good.",
+    "zh": "路灯是公共物品。"
+  },
+  "private good": {
+    "en": "A sandwich is a private good.",
+    "zh": "三明治是私人物品。"
+  },
+  "merit good": {
+    "en": "Education is a merit good.",
+    "zh": "教育是有益品。"
+  },
+  "demerit good": {
+    "en": "Tobacco is a demerit good.",
+    "zh": "烟草是有害品。"
+  },
+  "free good": {
+    "en": "Air is a free good.",
+    "zh": "空气是自由物品。"
+  },
+  "quantity demanded": {
+    "en": "The quantity demanded falls when the price rises.",
+    "zh": "价格上升时，需求量下降。"
+  },
+  "quantity supplied": {
+    "en": "The quantity supplied rises with the price.",
+    "zh": "供给量随价格上升。"
+  },
+  "demand curve": {
+    "en": "The demand curve slopes down.",
+    "zh": "需求曲线向下倾斜。"
+  },
+  "supply curve": {
+    "en": "The supply curve slopes up.",
+    "zh": "供给曲线向上倾斜。"
+  },
+  "law of demand": {
+    "en": "The law of demand links price and quantity.",
+    "zh": "需求定律说明价格和数量的关系。"
+  },
+  "market equilibrium": {
+    "en": "At market equilibrium, there is no shortage.",
+    "zh": "市场均衡时，不存在短缺。"
+  },
+  "equilibrium price": {
+    "en": "The equilibrium price is 5 dollars.",
+    "zh": "均衡价格是 5 美元。"
+  },
+  "price mechanism": {
+    "en": "The price mechanism sends signals to firms.",
+    "zh": "价格机制向企业传递信号。"
+  },
+  "consumer surplus": {
+    "en": "A lower price raises consumer surplus.",
+    "zh": "价格降低会增加消费者剩余。"
+  },
+  "producer surplus": {
+    "en": "A higher price raises producer surplus.",
+    "zh": "价格升高会增加生产者剩余。"
+  },
+  "joint demand": {
+    "en": "Cars and petrol are in joint demand.",
+    "zh": "汽车和汽油是联合需求。"
+  },
+  "derived demand": {
+    "en": "The demand for builders is a derived demand.",
+    "zh": "对建筑工人的需求是派生需求。"
+  },
+  "normal good": {
+    "en": "Meat is a normal good.",
+    "zh": "肉类是正常品。"
+  },
+  "inferior good": {
+    "en": "Instant noodles may be an inferior good.",
+    "zh": "方便面可能是低档品。"
+  },
+  "price elasticity of demand": {
+    "en": "The price elasticity of demand for salt is low.",
+    "zh": "盐的需求价格弹性很小。"
+  },
+  "price elasticity of supply": {
+    "en": "The price elasticity of supply rises over time.",
+    "zh": "供给价格弹性随时间增大。"
+  },
+  "income elasticity of demand": {
+    "en": "The income elasticity of demand for travel is high.",
+    "zh": "旅游的需求收入弹性很大。"
+  },
+  "cross elasticity of demand": {
+    "en": "The cross elasticity of demand is positive for substitutes.",
+    "zh": "替代品的需求交叉弹性为正。"
+  },
+  "unitary elasticity": {
+    "en": "With unitary elasticity, total revenue does not change.",
+    "zh": "单位弹性时，总收益不变。"
+  },
+  "total revenue": {
+    "en": "Total revenue is price times quantity.",
+    "zh": "总收益等于价格乘以数量。"
+  },
+  "market failure": {
+    "en": "Pollution is an example of market failure.",
+    "zh": "污染是市场失灵的一个例子。"
+  },
+  "social cost": {
+    "en": "The social cost includes the harm to others.",
+    "zh": "社会成本包括对他人的损害。"
+  },
+  "external cost": {
+    "en": "Smoke is an external cost of the factory.",
+    "zh": "烟尘是这家工厂的外部成本。"
+  },
+  "social benefit": {
+    "en": "The social benefit of vaccines is huge.",
+    "zh": "疫苗的社会收益巨大。"
+  },
+  "deadweight loss": {
+    "en": "The tax causes a deadweight loss.",
+    "zh": "这项税造成无谓损失。"
+  },
+  "indirect tax": {
+    "en": "Sales tax is an indirect tax.",
+    "zh": "销售税是间接税。"
+  },
+  "direct tax": {
+    "en": "Income tax is a direct tax.",
+    "zh": "所得税是直接税。"
+  },
+  "tax incidence": {
+    "en": "Tax incidence depends on elasticity.",
+    "zh": "税负由谁承担取决于弹性。"
+  },
+  "price ceiling": {
+    "en": "A price ceiling on rent can cause a housing shortage.",
+    "zh": "房租限价可能造成住房短缺。"
+  },
+  "price floor": {
+    "en": "A minimum wage is a price floor.",
+    "zh": "最低工资是一种价格下限。"
+  },
+  "buffer stock": {
+    "en": "The state sells grain from its buffer stock.",
+    "zh": "国家出售缓冲库存中的粮食。"
+  },
+  "transfer payment": {
+    "en": "A state pension is a transfer payment.",
+    "zh": "国家养老金是转移支付。"
+  },
+  "property right": {
+    "en": "Clear property rights can reduce pollution.",
+    "zh": "明确的产权可以减少污染。",
+    "form": "property rights"
+  },
+  "government failure": {
+    "en": "A bad policy can lead to government failure.",
+    "zh": "糟糕的政策可能导致政府失灵。"
+  },
+  "nudge theory": {
+    "en": "Nudge theory changes small things to guide choices.",
+    "zh": "助推理论通过改变小细节来引导选择。"
+  },
+  "marginal utility": {
+    "en": "The marginal utility of each extra slice falls.",
+    "zh": "每多吃一块，边际效用就下降。"
+  },
+  "diminishing marginal utility": {
+    "en": "Diminishing marginal utility explains why we stop eating.",
+    "zh": "边际效用递减可以解释我们为什么会停下不吃。"
+  },
+  "indifference curve": {
+    "en": "All points on an indifference curve give the same utility.",
+    "zh": "同一条无差异曲线上各点的效用相同。"
+  },
+  "budget line": {
+    "en": "A rise in income moves the budget line out.",
+    "zh": "收入增加使预算线外移。"
+  },
+  "income effect": {
+    "en": "A price cut has an income effect.",
+    "zh": "降价会产生收入效应。"
+  },
+  "substitution effect": {
+    "en": "The substitution effect makes us buy the cheaper good.",
+    "zh": "替代效应让我们去买更便宜的商品。"
+  },
+  "Giffen good": {
+    "en": "Demand for a Giffen good rises with its price.",
+    "zh": "吉芬商品的需求随价格上升。"
+  },
+  "fixed cost": {
+    "en": "Rent is a fixed cost.",
+    "zh": "租金是固定成本。"
+  },
+  "variable cost": {
+    "en": "Flour is a variable cost for a baker.",
+    "zh": "面粉是面包店的可变成本。"
+  },
+  "total cost": {
+    "en": "Total cost rises with output.",
+    "zh": "总成本随产量增加。"
+  },
+  "average cost": {
+    "en": "The average cost falls as output grows.",
+    "zh": "产量增加时，平均成本下降。"
+  },
+  "marginal cost": {
+    "en": "The marginal cost is the cost of one more unit.",
+    "zh": "边际成本就是多生产一单位的成本。"
+  },
+  "marginal revenue": {
+    "en": "The firm stops where marginal revenue equals marginal cost.",
+    "zh": "企业生产到边际收益等于边际成本为止。"
+  },
+  "diseconomies of scale": {
+    "en": "A firm that grows too big has diseconomies of scale.",
+    "zh": "企业过大就会出现规模不经济。"
+  },
+  "returns to scale": {
+    "en": "Doubling all inputs shows the returns to scale.",
+    "zh": "把所有投入加倍，就能看出规模报酬。"
+  },
+  "short run": {
+    "en": "In the short run, the factory size is fixed.",
+    "zh": "短期内，工厂规模是固定的。"
+  },
+  "long run": {
+    "en": "In the long run, a firm can build a new factory.",
+    "zh": "长期内，企业可以新建工厂。"
+  },
+  "normal profit": {
+    "en": "A firm with normal profit stays in the market.",
+    "zh": "获得正常利润的企业会留在市场中。"
+  },
+  "supernormal profit": {
+    "en": "Supernormal profit attracts new firms.",
+    "zh": "超额利润会吸引新企业。"
+  },
+  "profit maximisation": {
+    "en": "Profit maximisation is not the only goal of a firm.",
+    "zh": "利润最大化不是企业唯一的目标。"
+  },
+  "market structure": {
+    "en": "The number of firms shapes the market structure.",
+    "zh": "企业的数量决定市场结构。"
+  },
+  "perfect competition": {
+    "en": "No single firm sets the price in perfect competition.",
+    "zh": "在完全竞争中，没有哪家企业能决定价格。"
+  },
+  "monopolistic competition": {
+    "en": "Restaurants are in monopolistic competition.",
+    "zh": "餐馆处于垄断竞争中。"
+  },
+  "price taker": {
+    "en": "A small farmer is a price taker.",
+    "zh": "小农户是价格接受者。"
+  },
+  "price maker": {
+    "en": "A monopoly is a price maker.",
+    "zh": "垄断企业是价格制定者。"
+  },
+  "barrier to entry": {
+    "en": "High set-up cost is a barrier to entry.",
+    "zh": "高昂的开办成本是一种进入壁垒。"
+  },
+  "product differentiation": {
+    "en": "Good design is one kind of product differentiation.",
+    "zh": "好的设计是一种产品差异化。"
+  },
+  "price discrimination": {
+    "en": "Student tickets are a form of price discrimination.",
+    "zh": "学生票是一种差别定价。"
+  },
+  "dominant strategy": {
+    "en": "Cutting the price is the dominant strategy here.",
+    "zh": "在这里，降价是占优策略。"
+  },
+  "concentration ratio": {
+    "en": "A high concentration ratio means a few firms lead the market.",
+    "zh": "市场集中度高，说明少数企业主导市场。"
+  },
+  "contestable market": {
+    "en": "New firms can enter a contestable market easily.",
+    "zh": "新企业很容易进入可竞争市场。"
+  },
+  "allocative efficiency": {
+    "en": "Allocative efficiency means price equals marginal cost.",
+    "zh": "配置效率意味着价格等于边际成本。"
+  },
+  "productive efficiency": {
+    "en": "Productive efficiency is at the lowest average cost.",
+    "zh": "平均成本最低时达到生产效率。"
+  },
+  "wage differential": {
+    "en": "The wage differential between the two jobs is large.",
+    "zh": "这两种工作的工资差异很大。"
+  },
+  "marginal revenue product": {
+    "en": "A firm hires until the wage equals the marginal revenue product.",
+    "zh": "企业一直雇人，直到工资等于边际收益产品。"
+  },
+  "economic rent": {
+    "en": "A star player earns a lot of economic rent.",
+    "zh": "球星能获得大量经济租金。"
+  },
+  "Gini coefficient": {
+    "en": "A Gini coefficient of zero means perfect equality.",
+    "zh": "基尼系数为零表示完全平等。"
+  },
+  "Lorenz curve": {
+    "en": "The Lorenz curve bends away from the line of equality.",
+    "zh": "洛伦兹曲线偏离绝对平等线。"
+  },
+  "absolute poverty": {
+    "en": "People in absolute poverty cannot buy enough food.",
+    "zh": "处于绝对贫困的人买不起足够的食物。"
+  },
+  "relative poverty": {
+    "en": "Relative poverty compares people in the same country.",
+    "zh": "相对贫困是和同一国家的人相比。"
+  },
+  "poverty trap": {
+    "en": "Losing benefits can create a poverty trap.",
+    "zh": "失去补助可能形成贫困陷阱。"
+  },
+  "universal basic income": {
+    "en": "Everyone gets the same money under a universal basic income.",
+    "zh": "实行全民基本收入，每个人都拿到同样多的钱。"
+  },
+  "gross national income": {
+    "en": "Gross national income includes money earned abroad.",
+    "zh": "国民总收入包括在国外挣的钱。"
+  },
+  "national income": {
+    "en": "National income fell during the crisis.",
+    "zh": "危机期间国民收入下降。"
+  },
+  "real GDP": {
+    "en": "Real GDP takes away the effect of inflation.",
+    "zh": "实际国内生产总值去除了通货膨胀的影响。"
+  },
+  "circular flow of income": {
+    "en": "Taxes are a leakage from the circular flow of income.",
+    "zh": "税收是收入循环流动中的漏出。"
+  },
+  "government spending": {
+    "en": "Government spending on schools went up.",
+    "zh": "政府在学校上的支出增加了。"
+  },
+  "net exports": {
+    "en": "Net exports are exports minus imports.",
+    "zh": "净出口等于出口减去进口。"
+  },
+  "marginal propensity to consume": {
+    "en": "Poor families have a high marginal propensity to consume.",
+    "zh": "贫困家庭的边际消费倾向高。"
+  },
+  "output gap": {
+    "en": "A negative output gap means some workers have no jobs.",
+    "zh": "产出缺口为负，说明有些工人没有工作。"
+  },
+  "frictional unemployment": {
+    "en": "Frictional unemployment happens when people change jobs.",
+    "zh": "人们换工作时会出现摩擦性失业。"
+  },
+  "structural unemployment": {
+    "en": "The end of coal mining caused structural unemployment.",
+    "zh": "煤矿关停造成了结构性失业。"
+  },
+  "cyclical unemployment": {
+    "en": "Cyclical unemployment rises in a recession.",
+    "zh": "经济衰退时周期性失业增加。"
+  },
+  "seasonal unemployment": {
+    "en": "Seasonal unemployment is high here in winter.",
+    "zh": "这里冬天季节性失业率高。"
+  },
+  "full employment": {
+    "en": "Full employment does not mean zero unemployment.",
+    "zh": "充分就业不等于没有失业。"
+  },
+  "demand-pull inflation": {
+    "en": "Too much spending causes demand-pull inflation.",
+    "zh": "支出过多会引起需求拉动型通货膨胀。"
+  },
+  "cost-push inflation": {
+    "en": "Higher oil prices can cause cost-push inflation.",
+    "zh": "油价上涨可能引起成本推动型通货膨胀。"
+  },
+  "Phillips curve": {
+    "en": "The Phillips curve links inflation and unemployment.",
+    "zh": "菲利普斯曲线把通胀和失业联系起来。"
+  },
+  "supply-side policy": {
+    "en": "Better training is a supply-side policy.",
+    "zh": "加强培训是一项供给侧政策。"
+  },
+  "budget surplus": {
+    "en": "The country has a small budget surplus.",
+    "zh": "这个国家有少量财政盈余。"
+  },
+  "progressive tax": {
+    "en": "A progressive tax takes more from the rich.",
+    "zh": "累进税向富人征得更多。"
+  },
+  "regressive tax": {
+    "en": "A regressive tax hits the poor harder.",
+    "zh": "累退税对穷人影响更大。"
+  },
+  "automatic stabiliser": {
+    "en": "Unemployment benefit is an automatic stabiliser.",
+    "zh": "失业救济金是一种自动稳定器。"
+  },
+  "crowding out": {
+    "en": "Heavy government borrowing causes crowding out.",
+    "zh": "政府大量借款会造成挤出效应。"
+  },
+  "open market operation": {
+    "en": "The bank buys bonds in an open market operation.",
+    "zh": "央行通过公开市场操作买入债券。"
+  },
+  "absolute advantage": {
+    "en": "The country has an absolute advantage in farming.",
+    "zh": "这个国家在农业上有绝对优势。"
+  },
+  "infant industry": {
+    "en": "A tariff can protect an infant industry.",
+    "zh": "关税可以保护幼稚产业。"
+  },
+  "floating exchange rate": {
+    "en": "With a floating exchange rate, the market sets the value.",
+    "zh": "实行浮动汇率时，由市场决定币值。"
+  },
+  "fixed exchange rate": {
+    "en": "The central bank defends the fixed exchange rate.",
+    "zh": "中央银行维持固定汇率。"
+  },
+  "Marshall-Lerner condition": {
+    "en": "The Marshall-Lerner condition is about elasticity.",
+    "zh": "马歇尔-勒纳条件讲的是弹性。"
+  },
+  "customs union": {
+    "en": "Members of a customs union share the same tariff.",
+    "zh": "关税同盟成员国实行相同的关税。"
+  },
+  "monetary union": {
+    "en": "Countries in the monetary union share one currency.",
+    "zh": "货币联盟的成员国使用同一种货币。"
+  },
+  "multinational company": {
+    "en": "The multinational company has offices in 40 countries.",
+    "zh": "这家跨国公司在 40 个国家设有办事处。"
+  },
+  "foreign direct investment": {
+    "en": "The new law attracts foreign direct investment.",
+    "zh": "新法律吸引外国直接投资。"
+  },
+  "Human Development Index": {
+    "en": "The Human Development Index covers health and education.",
+    "zh": "人类发展指数包括健康和教育。"
+  },
+  "purchasing power parity": {
+    "en": "Economists use purchasing power parity to compare incomes.",
+    "zh": "经济学家用购买力平价来比较收入。"
   }
 }

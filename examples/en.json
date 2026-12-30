@@ -187620,5 +187620,41 @@
   "quadrat": {
     "en": "Count the plants inside the quadrat.",
     "zh": "数一数样方里的植物。"
+  },
+  "non-excludable": {
+    "en": "A lighthouse is non-excludable.",
+    "zh": "灯塔具有非排他性。"
+  },
+  "non-rival": {
+    "en": "Radio is non-rival, as one more listener takes nothing away.",
+    "zh": "广播是非竞争性的，多一个听众不影响别人。"
+  },
+  "means-tested": {
+    "en": "This benefit is means-tested.",
+    "zh": "这项补助要审查收入后才发放。"
+  },
+  "privatisation": {
+    "en": "Privatisation of the railways took ten years.",
+    "zh": "铁路私有化用了十年。"
+  },
+  "nationalisation": {
+    "en": "The party wants the nationalisation of water firms.",
+    "zh": "这个政党主张把供水公司国有化。"
+  },
+  "monopsony": {
+    "en": "The only mine in town is a monopsony for miners.",
+    "zh": "镇上唯一的矿场对矿工来说是买方垄断。"
+  },
+  "duopoly": {
+    "en": "Two airlines form a duopoly on this route.",
+    "zh": "两家航空公司在这条航线上形成双头垄断。"
+  },
+  "expansionary": {
+    "en": "The government chose an expansionary policy.",
+    "zh": "政府选择了扩张性政策。"
+  },
+  "contractionary": {
+    "en": "A contractionary policy can slow down inflation.",
+    "zh": "紧缩性政策可以抑制通货膨胀。"
   }
 }

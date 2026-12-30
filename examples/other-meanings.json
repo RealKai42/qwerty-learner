@@ -1294,6 +1294,14 @@
           "粒子加速器"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 加速数，加速原理；油门"
+      ],
+      "en": "The accelerator links investment to growth.",
+      "zh": "加速原理把投资和增长联系起来。",
+      "none": "沿用默认的不合适"
     }
   ],
   "accept": [
@@ -5623,6 +5631,15 @@
       ],
       "k": "diff",
       "m": "反义词是 depreciation（贬值）"
+    },
+    {
+      "for": [
+        "n. （货币）升值；欣赏"
+      ],
+      "en": "The appreciation of the currency hurts exports.",
+      "zh": "货币升值不利于出口。",
+      "k": "diff",
+      "m": "市场自然涨跌用 appreciation、depreciation"
     }
   ],
   "apprehend": [
@@ -12842,6 +12859,14 @@
       ],
       "k": "diff",
       "m": "boom 指繁荣激增，反义常用 slump。"
+    },
+    {
+      "for": [
+        "n. （经济）繁荣 v. 激增"
+      ],
+      "en": "House prices rose during the boom.",
+      "zh": "经济繁荣时期房价上涨。",
+      "none": "沿用默认的不合适"
     }
   ],
   "boomer": [
@@ -17135,6 +17160,21 @@
       ],
       "k": "diff",
       "m": "capital 是首都或资本；Capitol 是国会大厦"
+    },
+    {
+      "for": [
+        "n. 资本（机器、厂房等）"
+      ],
+      "en": "Machines are part of a firm's capital.",
+      "zh": "机器是企业资本的一部分。",
+      "c": [
+        [
+          "physical capital",
+          "物质资本"
+        ]
+      ],
+      "k": "use",
+      "m": "在经济学里常指机器、厂房，不只是钱"
     }
   ],
   "capitalize": [
@@ -34238,6 +34278,23 @@
       ],
       "k": "use",
       "m": "“对…的需求”用 demand for"
+    },
+    {
+      "for": [
+        "n. 需求 v. 要求"
+      ],
+      "en": "Demand for ice cream rises in summer.",
+      "zh": "夏天对冰淇淋的需求上升。",
+      "c": [
+        [
+          "a fall in demand",
+          "需求下降"
+        ],
+        [
+          "effective demand",
+          "有效需求"
+        ]
+      ]
     }
   ],
   "democratize": [
@@ -42451,6 +42508,14 @@
       ],
       "k": "diff",
       "m": "表“进取心”时不可数，表“企业”时可数"
+    },
+    {
+      "for": [
+        "n. 企业家才能；企业"
+      ],
+      "en": "Enterprise brings the other factors together.",
+      "zh": "企业家才能把其他生产要素组合起来。",
+      "none": "沿用默认的不合适"
     }
   ],
   "entertain": [
@@ -67868,6 +67933,14 @@
       ],
       "k": "use",
       "m": "口语land指成功弄到工作、合同等。"
+    },
+    {
+      "for": [
+        "n. 土地（包括自然资源）"
+      ],
+      "en": "Land includes forests and minerals.",
+      "zh": "土地包括森林和矿产。",
+      "none": "沿用默认的不合适"
     }
   ],
   "landlord": [
@@ -74970,6 +75043,23 @@
       ],
       "k": "split",
       "m": "margin（页边、边缘）+al。"
+    },
+    {
+      "for": [
+        "adj. 边际的，每多一单位的；微小的"
+      ],
+      "en": "Compare the marginal cost and the marginal benefit.",
+      "zh": "比较边际成本和边际收益。",
+      "c": [
+        [
+          "marginal cost",
+          "边际成本"
+        ],
+        [
+          "marginal benefit",
+          "边际收益"
+        ]
+      ]
     }
   ],
   "marginally": [
@@ -81416,6 +81506,21 @@
       ],
       "k": "use",
       "m": "修饰费用指象征性的，也指名义上的"
+    },
+    {
+      "for": [
+        "adj. 名义的（未扣除通胀的）"
+      ],
+      "en": "Nominal wages rose, but prices rose faster.",
+      "zh": "名义工资涨了，但物价涨得更快。",
+      "c": [
+        [
+          "nominal GDP",
+          "名义 GDP"
+        ]
+      ],
+      "k": "diff",
+      "m": "nominal 名义的，real 扣除物价因素后的"
     }
   ],
   "nominate": [
@@ -126205,6 +126310,21 @@
           "代入"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 替代品 v. 代替"
+      ],
+      "en": "Tea is a substitute for coffee.",
+      "zh": "茶是咖啡的替代品。",
+      "c": [
+        [
+          "a close substitute",
+          "相近的替代品"
+        ]
+      ],
+      "k": "diff",
+      "m": "substitute 替代品，complement 互补品"
     }
   ],
   "substitution": [
@@ -126959,6 +127079,19 @@
       ],
       "k": "use",
       "m": "supply sb with sth：向某人提供某物"
+    },
+    {
+      "for": [
+        "n. 供给（卖方愿意卖的数量）"
+      ],
+      "en": "Bad weather cut the supply of wheat.",
+      "zh": "坏天气减少了小麦的供给。",
+      "c": [
+        [
+          "supply and demand",
+          "供求"
+        ]
+      ]
     }
   ],
   "support": [
@@ -137564,6 +137697,19 @@
           "水电燃气账单"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 效用；公用事业"
+      ],
+      "en": "The first slice of pizza gives the most utility.",
+      "zh": "第一块披萨带来的效用最大。",
+      "c": [
+        [
+          "total utility",
+          "总效用"
+        ]
+      ]
     }
   ],
   "utter": [
@@ -144441,6 +144587,14 @@
       ],
       "k": "diff",
       "m": "elasticity随负载伸缩；scalability可扩展"
+    },
+    {
+      "for": [
+        "n. 弹性（数量对价格等变化的反应）"
+      ],
+      "en": "Elasticity shows how much demand reacts to price.",
+      "zh": "弹性表示需求对价格的反应有多大。",
+      "none": "沿用默认的不合适"
     }
   ],
   "bottleneck": [
@@ -144506,6 +144660,19 @@
       ],
       "k": "spell",
       "m": "quo 读 /kwoʊ/，勿与 quote 混拼。"
+    },
+    {
+      "for": [
+        "n. 配额"
+      ],
+      "en": "The quota limits the number of imported cars.",
+      "zh": "配额限制了汽车的进口数量。",
+      "c": [
+        [
+          "an import quota",
+          "进口配额"
+        ]
+      ]
     }
   ],
   "mock": [
@@ -148718,6 +148885,14 @@
       ],
       "k": "spell",
       "m": "scar 读 /skeə/，不读“伤疤”的 /skɑː/"
+    },
+    {
+      "for": [
+        "n. 稀缺性"
+      ],
+      "en": "Scarcity means we cannot have everything we want.",
+      "zh": "稀缺意味着我们不可能什么都拥有。",
+      "none": "沿用默认的不合适"
     }
   ],
   "prototype": [
@@ -170239,6 +170414,328 @@
       ],
       "en": "Each plant is a clone of its parent.",
       "zh": "每株植物都是亲本的克隆体。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "trade-off": [
+    {
+      "for": [
+        "n. 取舍，权衡"
+      ],
+      "en": "There is a trade-off between work and free time.",
+      "zh": "工作和闲暇之间需要取舍。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "specialisation": [
+    {
+      "for": [
+        "n. 专业化（美式 specialization）"
+      ],
+      "en": "Specialisation makes workers faster.",
+      "zh": "专业化使工人干得更快。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "disequilibrium": [
+    {
+      "for": [
+        "n. 失衡，非均衡"
+      ],
+      "en": "A sudden change puts the market in disequilibrium.",
+      "zh": "突然的变化使市场失衡。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "shortage": [
+    {
+      "for": [
+        "n. 短缺"
+      ],
+      "en": "A low price can cause a shortage.",
+      "zh": "价格太低会造成短缺。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "surplus": [
+    {
+      "for": [
+        "n. 过剩（供给多于需求）"
+      ],
+      "en": "The farmers have a surplus of milk.",
+      "zh": "农民的牛奶过剩。",
+      "c": [
+        [
+          "a budget surplus",
+          "财政盈余"
+        ]
+      ]
+    }
+  ],
+  "complement": [
+    {
+      "for": [
+        "n. 互补品；补充"
+      ],
+      "en": "Printers and ink are complements.",
+      "zh": "打印机和墨水是互补品。",
+      "form": "complements",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "elastic": [
+    {
+      "for": [
+        "adj. 富有弹性的"
+      ],
+      "en": "Demand for this brand is very elastic.",
+      "zh": "这个品牌的需求非常有弹性。",
+      "c": [
+        [
+          "elastic demand",
+          "有弹性的需求"
+        ]
+      ]
+    }
+  ],
+  "inelastic": [
+    {
+      "for": [
+        "adj. 缺乏弹性的"
+      ],
+      "en": "Demand for petrol is inelastic.",
+      "zh": "汽油的需求缺乏弹性。",
+      "c": [
+        [
+          "inelastic demand",
+          "缺乏弹性的需求"
+        ]
+      ]
+    }
+  ],
+  "externality": [
+    {
+      "for": [
+        "n. 外部性"
+      ],
+      "en": "Noise from the airport is an externality.",
+      "zh": "机场的噪音是一种外部性。",
+      "c": [
+        [
+          "a negative externality",
+          "负外部性"
+        ],
+        [
+          "a positive externality",
+          "正外部性"
+        ]
+      ]
+    }
+  ],
+  "subsidy": [
+    {
+      "for": [
+        "n. 补贴"
+      ],
+      "en": "The government gives farmers a subsidy.",
+      "zh": "政府给农民发放补贴。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "regulation": [
+    {
+      "for": [
+        "n. 管制，监管；规章"
+      ],
+      "en": "New regulation limits smoke from factories.",
+      "zh": "新的管制限制工厂排烟。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "deregulation": [
+    {
+      "for": [
+        "n. 放松管制"
+      ],
+      "en": "Deregulation let more airlines enter the market.",
+      "zh": "放松管制让更多航空公司进入市场。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "rational": [
+    {
+      "for": [
+        "adj. 理性的（追求自身最大利益）"
+      ],
+      "en": "A rational buyer compares prices.",
+      "zh": "理性的买家会比较价格。",
+      "c": [
+        [
+          "rational behaviour",
+          "理性行为"
+        ]
+      ]
+    }
+  ],
+  "monopoly": [
+    {
+      "for": [
+        "n. 垄断（市场上只有一个卖家）"
+      ],
+      "en": "The firm has a monopoly on water supply.",
+      "zh": "这家公司垄断了供水。",
+      "c": [
+        [
+          "a natural monopoly",
+          "自然垄断"
+        ]
+      ]
+    }
+  ],
+  "oligopoly": [
+    {
+      "for": [
+        "n. 寡头垄断"
+      ],
+      "en": "A few big firms control an oligopoly.",
+      "zh": "寡头垄断由少数几家大企业控制。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "collusion": [
+    {
+      "for": [
+        "n. 串谋，合谋"
+      ],
+      "en": "Collusion keeps prices high.",
+      "zh": "企业串谋使价格居高不下。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "cartel": [
+    {
+      "for": [
+        "n. 卡特尔，同业联盟"
+      ],
+      "en": "The oil producers formed a cartel.",
+      "zh": "这些产油国组成了卡特尔。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "takeover": [
+    {
+      "for": [
+        "n. 收购，接管"
+      ],
+      "en": "The workers are worried about the takeover.",
+      "zh": "员工对这次收购感到担心。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "injection": [
+    {
+      "for": [
+        "n. （收入循环的）注入；注射"
+      ],
+      "en": "Investment is an injection into the economy.",
+      "zh": "投资是对经济的注入。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "leakage": [
+    {
+      "for": [
+        "n. （收入循环的）漏出；泄漏"
+      ],
+      "en": "Saving is a leakage from the economy.",
+      "zh": "储蓄是经济中的漏出。",
+      "k": "use",
+      "m": "也叫 withdrawal"
+    }
+  ],
+  "consumption": [
+    {
+      "for": [
+        "n. 消费（家庭的总支出）"
+      ],
+      "en": "Consumption is the largest part of aggregate demand.",
+      "zh": "消费是总需求中最大的一部分。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "investment": [
+    {
+      "for": [
+        "n. 投资（企业买新机器、厂房）"
+      ],
+      "en": "Low interest rates encourage investment.",
+      "zh": "低利率鼓励投资。",
+      "k": "use",
+      "m": "在国民收入里指购买机器、厂房等"
+    }
+  ],
+  "multiplier": [
+    {
+      "for": [
+        "n. 乘数（支出带动收入增加的倍数）"
+      ],
+      "en": "If the multiplier is 2, spending has double the effect.",
+      "zh": "乘数为 2 时，支出的效果翻倍。",
+      "c": [
+        [
+          "the multiplier effect",
+          "乘数效应"
+        ]
+      ]
+    }
+  ],
+  "disinflation": [
+    {
+      "for": [
+        "n. 通胀放缓（物价仍涨但涨得慢）"
+      ],
+      "en": "Disinflation means prices still rise, but more slowly.",
+      "zh": "通胀放缓是指物价仍在上涨，只是涨得更慢。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "liquidity": [
+    {
+      "for": [
+        "n. 流动性"
+      ],
+      "en": "Cash has the highest liquidity.",
+      "zh": "现金的流动性最强。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "depreciation": [
+    {
+      "for": [
+        "n. （货币）贬值；折旧"
+      ],
+      "en": "The depreciation of the currency helps exports.",
+      "zh": "货币贬值有利于出口。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "devaluation": [
+    {
+      "for": [
+        "n. （官方宣布的）货币贬值"
+      ],
+      "en": "The government announced a devaluation of 10%.",
+      "zh": "政府宣布货币贬值 10%。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "globalisation": [
+    {
+      "for": [
+        "n. 全球化（美式 globalization）"
+      ],
+      "en": "Globalisation has linked markets around the world.",
+      "zh": "全球化把世界各地的市场连在一起。",
       "none": "沿用默认的不合适"
     }
   ]
