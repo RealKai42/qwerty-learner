@@ -15,7 +15,7 @@
   { "name": "length()", "trans": ["返回现在有多少个字符"] },
   { "name": "setCharAt()", "trans": ["把指定下标的字符换成另一个字符，没有返回值"] },
   { "name": "setLength()", "trans": ["设定字符个数，变短时截断，设为 0 就是清空"] },
-  { "name": "subSequence()", "trans": ["截取一段，返回只读的字符序列，不是字符串类型"] },
+  { "name": "subSequence()", "trans": ["截取一段，声明的返回类型是字符序列接口，结果不能改"] },
   { "name": "substring()", "trans": ["截取一段，返回新的字符串，自身不变"] },
   { "name": "trimToSize()", "trans": ["把容量缩小到正好放下现有的字符"] },
   { "name": "toString()", "trans": ["把现有的内容转换成字符串"] },
