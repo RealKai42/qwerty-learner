@@ -1482,6 +1482,13 @@ export const dictionaryTabs: DictionaryTab[] = [
             ],
           },
           {
+            name: '大家的日语',
+            volumes: [
+              ['minna-no-nihongo-1', '初级 1'],
+              ['minna-no-nihongo-2', '初级 2'],
+            ],
+          },
+          {
             name: '高考日语',
             volumes: [
               ['gaokao-japanese-1', '基础词'],

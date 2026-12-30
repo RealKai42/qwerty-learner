@@ -8,6 +8,7 @@
     "专业英语": "Professional English",
     "基础": "Basic",
     "标准日本语": "Standard Japanese (Biaori)",
+    "大家的日语": "Minna no Nihongo",
     "高考日语": "Gaokao Japanese",
     "五十音": "Kana",
     "平假名": "Hiragana",
@@ -3014,6 +3015,14 @@
       "name": "Biaori Intermediate 2",
       "description": "Words of Standard Japanese (2nd ed.) Intermediate, lessons 17–32, with Chinese translations"
     },
+    "minna-no-nihongo-1": {
+      "name": "Minna no Nihongo Elementary 1",
+      "description": "Words of Minna no Nihongo Elementary 1 (2nd ed.), lessons 1–25, with verbs in the masu form and Chinese translations"
+    },
+    "minna-no-nihongo-2": {
+      "name": "Minna no Nihongo Elementary 2",
+      "description": "Words of Minna no Nihongo Elementary 2 (2nd ed.), lessons 26–50, with verbs in the masu form and Chinese translations"
+    },
     "gaokao-japanese-1": {
       "name": "Gaokao Japanese: basic words",
       "description": "Words of the junior high Japanese curriculum (2022), with Chinese translations"
@@ -3172,11 +3181,13 @@
     "九上": "9A",
     "九下": "9B",
     "标准日本语": "Standard Japanese (Biaori)",
+    "大家的日语": "Minna no Nihongo",
     "高考日语": "Gaokao Japanese",
     "初级上": "Elementary 1",
     "初级下": "Elementary 2",
     "中级上": "Intermediate 1",
     "中级下": "Intermediate 2",
+    "初级 {n}": "Elementary {n}",
     "基础词": "Basic words",
     "高中词": "Senior high words",
     "日语单词": "Japanese words",

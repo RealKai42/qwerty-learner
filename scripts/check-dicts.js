@@ -356,6 +356,8 @@ const jaHasWord = (sentence, notation) => {
 
   return candidates.some((part) => {
     if (sentence.includes(part)) return true
+    // A pattern with a gap, e.g. ちょっと～まで
+    if (/[～〜~]/.test(part) && part.split(/[～〜~]/).every((piece) => sentence.includes(piece))) return true
     if (part.endsWith('する') && part.length >= 3 && sentence.includes(part.slice(0, -2))) return true
     if (Object.hasOwn(KANA_2CHAR_VERBS, part) && KANA_2CHAR_VERBS[part].some((form) => sentence.includes(form))) return true
     const hasKanji = /[\u4e00-\u9fff々]/.test(part)
