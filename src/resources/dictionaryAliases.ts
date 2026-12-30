@@ -79,7 +79,10 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['学位英语', '成人英语', '成人学位', '成考英语'], ids: ['adult-bachelor-english', 'zhuan-sheng-ben-xue-shi'] },
   { words: ['英语专业', '英专'], ids: ['level4', 'tem4-outline', 'level8', 'tem8-words'], text: /英语专业/ },
   { words: ['高考', 'gaokao'], ids: ['gaokao3500', 'gaokaozhentihexin', 'gaokao-yuedu-gaopin'] },
-  { words: ['中考', 'zhongkao'], ids: ['zhongkaohexin'] },
+  { words: ['中考', 'zhongkao'], ids: ['zhongkaohexin', 'kebiao-2022-junior'] },
+  { words: ['中考1600', '中考词汇', '初中1600', '1600词'], ids: ['kebiao-2022-junior', 'zhongkaohexin'] },
+  { words: ['小升初', '小学505', '505词', '小学毕业'], ids: ['kebiao-2022-primary'] },
+  { words: ['课标', '课程标准', '大纲词汇', '义务教育'], ids: ['kebiao-2022-junior', 'kebiao-2022-primary'] },
   { words: ['中职', '中专', '职高', '技校', '职业高中', '对口升学', '春季高考', '职教高考'], ids: ['zhongzhi-2020'] },
   { words: ['作文', '写作', '高考作文', '话题词汇', '主题词汇'], ids: ['writing-topic-words'] },
 

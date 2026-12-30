@@ -667091,5 +667091,37 @@
     ],
     "k": "spell",
     "m": "结尾是 c，加 -ing 前先加 k"
+  },
+  "WTO": {
+    "c": [
+      [
+        "join the WTO",
+        "加入世贸组织"
+      ],
+      [
+        "a WTO member",
+        "世贸组织成员"
+      ],
+      [
+        "WTO rules",
+        "世贸组织规则"
+      ]
+    ]
+  },
+  "qipao": {
+    "c": [
+      [
+        "a silk qipao",
+        "丝绸旗袍"
+      ],
+      [
+        "wear a qipao",
+        "穿旗袍"
+      ],
+      [
+        "a red qipao",
+        "红色旗袍"
+      ]
+    ]
   }
 }

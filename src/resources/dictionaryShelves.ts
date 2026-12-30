@@ -58,6 +58,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         accepts: textbook(/[一二三四五六]年级(?!起点)|小学/),
         hint: TEXTBOOK_HINT,
         items: [
+          'kebiao-2022-primary',
           {
             name: '人教版 新教材',
             note: '三年级起点',
@@ -305,6 +306,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         accepts: textbook(/[七八九]年级|初中|中考/),
         hint: TEXTBOOK_HINT,
         items: [
+          'kebiao-2022-junior',
           {
             name: '人教版 新教材',
             next: 'volume',
