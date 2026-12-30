@@ -191,10 +191,39 @@ for (const [kind, dictId] of [
     await giveWords(page, dictId)
     await page.goto('/')
     await start(page)
+    // A slow computer needs a moment to get the results ready. For the page, the key comes as soon as they are there.
+    await page.evaluate(() => {
+      const { createElement } = document
+      document.createElement = (...args: Parameters<typeof createElement>) => {
+        const element = createElement.apply(document, args)
+        if (args[0] !== 'section') return element
+        document.createElement = createElement
+        const start = performance.now()
+        while (performance.now() - start < 700);
+        return element
+      }
+      const press = () => {
+        document.body.dispatchEvent(new KeyboardEvent('keydown', { key: 'r', code: 'KeyR', bubbles: true, cancelable: true }))
+        document.body.dispatchEvent(new KeyboardEvent('keyup', { key: 'r', code: 'KeyR', bubbles: true }))
+        document.body.dataset.hasPressed = 'true'
+      }
+      const observer = new MutationObserver(() => {
+        if (!document.querySelector('section[aria-label="练习结果"]')) return
+        observer.disconnect()
+        const { now } = performance
+        const time = performance.now()
+        performance.now = () => time
+        window.setTimeout(() => {
+          press()
+          performance.now = now
+        }, 50)
+      })
+      observer.observe(document.body, { childList: true, subtree: true })
+    })
     await typeChapter(page, ['kettle'])
-    await page.keyboard.press('r')
-    await expect(result(page)).toBeVisible()
+    await expect(page.locator('body')).toHaveAttribute('data-has-pressed', 'true')
     await page.waitForTimeout(700)
+    await expect(result(page)).toBeVisible()
     await page.keyboard.down('r')
     await expect(result(page)).toBeHidden()
     expect(await readHiddenWord(page)).toBe('kettle')
