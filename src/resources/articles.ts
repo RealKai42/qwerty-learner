@@ -34,7 +34,7 @@ export type LibraryArticle = {
   licenseUrl?: string
   changes?: ArticleChange[]
   /** Only for a text that goes with a chapter of a dictionary, which is not in the library. */
-  chapterText?: { dict: string; chapter: number; targets: string[] }
+  chapterText?: { dict: string; chapter: number; words: string[] }
 }
 
 /** The author as the user calls them, with the year. */

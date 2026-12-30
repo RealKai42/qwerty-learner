@@ -237,7 +237,7 @@ const ResultScreen = () => {
                   <p className="flex min-w-0 flex-1 items-center gap-2">
                     <IconText className="h-5 w-5 shrink-0 text-brand" />
                     <span className="truncate">
-                      {t('chapterText.offer', { name: chapterText.titleZh, total: chapterText.chapterText.targets.length })}
+                      {t('chapterText.offer', { name: chapterText.titleZh, total: chapterText.words.length })}
                     </span>
                   </p>
                   <Button variant="outline" className="gap-2" type="button" onClick={typeChapterText}>

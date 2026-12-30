@@ -79,7 +79,7 @@ export default function PhoneResults() {
                 <Phrases
                   text={t('chapterText.offer', {
                     name: results.chapterText.titleZh,
-                    total: results.chapterText.chapterText.targets.length,
+                    total: results.chapterText.words.length,
                   })}
                 />
               </p>

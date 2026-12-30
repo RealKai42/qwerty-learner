@@ -1294,13 +1294,13 @@
   },
   "chapterText": {
     "name": "Chapter story",
+    "nameInStats": "{{dict}}, story of {{chapter}}",
     "offer": "“{{name}}”, a story with {{total}} words of this chapter",
     "start": "Type it",
     "byAI": "written by AI",
     "source": "The story and its translation were written by AI",
     "leave": "Next chapter",
     "finished": "Story finished",
-    "place": "Chapter {{number}} story, ",
     "againCloze": "Again, with the chapter words blank"
   },
   "article": {

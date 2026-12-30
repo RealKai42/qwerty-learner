@@ -38,6 +38,7 @@ import { restoreCountAtom } from '@/store/backupStateAtom'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { leaveFinishedAtom } from '@/store/leaveFinishedAtom'
 import { isLegal } from '@/utils'
+import { preloadChapterTexts } from '@/utils/chapterTexts'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { isKeyForControl, isKeyTaken, leaveControl } from '@/utils/hotkeys'
@@ -258,10 +259,11 @@ const App: React.FC = () => {
     // The practice comes first: its words are there, and the first pronunciation has had time to start.
     const timer = window.setTimeout(() => {
       preloadPages()
+      preloadChapterTexts(currentDictId)
       moveMisfiledRecords().catch((error) => console.error('整理练习记录时出错：', error))
     }, 1000)
     return () => window.clearTimeout(timer)
-  }, [isLoadingDict])
+  }, [isLoadingDict, currentDictId])
 
   useConfetti(shownState.isFinished && state.chapterData.correctCount > 0)
   useChapterInvite(shownState)

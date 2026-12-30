@@ -27,6 +27,8 @@ const {
   pickNote,
 } = require('./examples')
 
+const { FOLDER, listChapters, matchTexts, readTexts } = require('./chapterTexts')
+
 const root = path.join(__dirname, '..')
 const entries = listDictionaries()
 
@@ -673,6 +675,33 @@ Object.keys(articleNames.articleAuthorNames).forEach((author) => {
 Object.keys(articleNames.articleWords).forEach((id) => {
   if (!libraryArticles.some((article) => article.id === id)) errors.push(`article words: no article has the id ${id}`)
 })
+
+// The texts for the chapters. The practice records tell a sentence by its number, so a text with other lines needs a new id.
+const chapterTextIds = new Set()
+readTexts().forEach(({ id, title, titleZh, words, text, ...rest }) => {
+  const report = (problem) => errors.push(`chapter text ${id}: ${problem}`)
+  if (!/^[a-z0-9-]+$/.test(id ?? '')) report('has an id that cannot be in an address')
+  if (chapterTextIds.has(id)) report('has the id of another one')
+  chapterTextIds.add(id)
+  if (!title || !titleZh || !words || Object.keys(rest).length > 0) return report('is malformed')
+  const lines = text.flat()
+  const written = new Set(lines.flatMap(({ en }) => en.split(' ')).map((word) => word.replace(/^[^a-z]+|[^a-z]+$/gi, '').toLowerCase()))
+  Object.entries(words).forEach(([word, meaning]) => {
+    if (!written.has(word.toLowerCase())) report(`does not have ${word} as it is written in the dictionaries`)
+    if (!/[\u4e00-\u9fff]/.test(meaning)) report(`has no meaning for ${word}`)
+  })
+  lines.forEach(({ en, zh }) => {
+    if (!en || /[^\x20-\x7e]| {2}|^ | $/.test(en)) report(`cannot be typed: ${en}`)
+    if (!en.split(' ').every((word) => /[a-z0-9]/i.test(word))) report(`has a word without letters: ${en}`)
+    if (!/[\u4e00-\u9fff]/.test(zh ?? '')) report(`has no translation: ${en}`)
+  })
+})
+// A chapter whose words have moved can lose its text. It then needs another one, or the text can go.
+const cet4 = entries.find(({ id }) => id === 'cet4')
+const cet4Chapters = listChapters(cet4, readWords(cet4.url))
+const withText = Object.keys(matchTexts(readTexts(), cet4Chapters)).length
+const textCount = readJson(`${FOLDER}/cet4.json`).length
+if (withText < textCount) errors.push(`chapter texts: cet4 has ${textCount} texts, but only ${withText} chapters find one`)
 
 // The irregular forms of the words, as strings that the card shows. Alternatives have a slash between them.
 Object.entries(readJson('examples/forms.json')).forEach(([name, { v, n, a, m, ...rest }]) => {

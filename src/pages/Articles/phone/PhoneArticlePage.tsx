@@ -199,7 +199,7 @@ function Practice({ later, action, notice, onListen, ...props }: PracticeProps) 
           zh: isTranslationShown || mode === 'translation' ? zh : undefined,
           part: number > 0 ? t('article.part', { number }) : undefined,
           isParagraph: isWhole && index > 0 && lines[index - 1].paragraph !== paragraph,
-          targets: library?.chapterText?.targets,
+          targets: library?.chapterText?.words,
           isPast: results.has(id),
           note: end && (
             <>

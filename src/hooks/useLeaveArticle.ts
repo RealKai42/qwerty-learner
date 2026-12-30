@@ -1,4 +1,4 @@
-import { findChapterTextById } from '@/resources/chapterTexts'
+import { isChapterTextId } from '@/utils/chapterTexts'
 import { goBack } from '@/utils/goBack'
 import type { SyntheticEvent } from 'react'
 import { useCallback } from 'react'
@@ -9,7 +9,7 @@ export function useLeaveArticle() {
   const navigate = useNavigate()
   const { state, search } = useLocation()
   // A text of a chapter belongs to the words, which go on with the next chapter.
-  const isChapterText = !!findChapterTextById(new URLSearchParams(search).get('id') ?? '')
+  const isChapterText = isChapterTextId(new URLSearchParams(search).get('id'))
   const isFromList = !!(state as { isFromList?: boolean } | null)?.isFromList
   return useCallback(
     (event?: SyntheticEvent) => {

@@ -121,7 +121,7 @@ export default function ArticleFlow(props: ArticleFlowProps) {
               <TypedSentence
                 typer={typer}
                 words={wordsByLine[line]}
-                targets={article.library?.chapterText?.targets}
+                targets={article.library?.chapterText?.words}
                 isCurrent={isCurrent}
                 isPaused={isPaused}
               />

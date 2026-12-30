@@ -5,6 +5,7 @@ import { findUntyped, preloadArticle, toRecord } from './article'
 import { readKind } from './articleState'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles, needsCredit } from '@/resources/articles'
+import { getChapterTextName } from '@/utils/chapterTexts'
 import { readAllProgress } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
 import { useEffect, useMemo, useState } from 'react'
@@ -132,7 +133,7 @@ export function useArticleResults(props: ArticleResultsProps) {
 
   return {
     title,
-    place: `${library?.chapterText ? t('chapterText.place', { number: library.chapterText.chapter + 1 }) : ''}${(library ? getName(library) : text?.name) ?? ''}${
+    place: `${library?.chapterText ? `${getChapterTextName(library.id)}${t('common.comma')}` : ''}${(library ? getName(library) : text?.name) ?? ''}${
       hasSkipped ? t('article.result.skippedSome', { total: untyped.length }) : ''
     }`,
     facts: count > 0 ? facts : [],

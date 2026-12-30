@@ -13,8 +13,8 @@ import {
   WordBookPage,
   YearReviewPage,
 } from '@/pages'
-import { findChapterTextById } from '@/resources/chapterTexts'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
+import { isChapterTextId } from '@/utils/chapterTexts'
 import { REVIEW_PATH, REVIEW_YEAR } from '@/utils/yearReview'
 import type { ComponentType, MouseEvent, ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -79,7 +79,7 @@ const PRACTICE_SUBPAGES = ['/gallery', '/import-dict', '/own-dict', '/known-word
 export default function PracticeSidebar({ children }: { children?: ReactNode }) {
   const { t } = useTranslation()
   const { pathname, search, state } = useLocation()
-  const isInChapterText = pathname === '/articles' && !!findChapterTextById(new URLSearchParams(search).get('id') ?? '')
+  const isInChapterText = pathname === '/articles' && isChapterTextId(new URLSearchParams(search).get('id'))
   const isInArticle = pathname === '/articles' && search !== '' && !isInChapterText
   const leaveArticle = useLeaveArticle()
   const practicePath = usePracticePath()
