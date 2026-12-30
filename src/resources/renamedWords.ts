@@ -2704,6 +2704,9 @@ export const renamedWords: Record<string, Record<string, string>> = {
     '인스턴트 식품': '인스턴트식품',
     '자기 소개서': '자기소개서',
   },
+  'yonsei-korean-4': {
+    마주보다: '마주 보다',
+  },
   'yonsei-korean-5': {
     '독거 노인': '독거노인',
   },
