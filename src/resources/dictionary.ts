@@ -9850,7 +9850,7 @@ const japaneseExam: DictionaryResource[] = [
     category: '日语学习',
     tags: ['大家的日语'],
     url: '/dicts/Minna_no_Nihongo_2.json',
-    length: 1010,
+    length: 1009,
     language: 'romaji',
     languageCategory: 'ja',
     chapters: [
@@ -9872,7 +9872,7 @@ const japaneseExam: DictionaryResource[] = [
       { title: '第 41 课', length: 52 },
       { title: '第 42 课', length: 43 },
       { title: '第 43 课', length: 23 },
-      { title: '第 44 课', length: 39 },
+      { title: '第 44 课', length: 38 },
       { title: '第 45 课', length: 26 },
       { title: '第 46 课', length: 28 },
       { title: '第 47 课', length: 25 },
