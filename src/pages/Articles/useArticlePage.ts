@@ -275,7 +275,7 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
     if (!article) return []
     const { id, text } = article.lines[at]
     const missed = exercise?.kind === 'missed' ? shown?.results.get(id)?.mistakes.map(({ word }) => word.toLowerCase()) : missedWords
-    return pickBlanks(text, missed ?? [], article.library?.chapterText?.words)
+    return pickBlanks(text, missed ?? [], article.library?.chapterText?.words, language !== 'en')
   }
   const allIndexes = useMemo(() => article?.lines.map((_, index) => index) ?? [], [article])
 

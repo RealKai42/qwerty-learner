@@ -132,7 +132,7 @@ export function useArticleResults(props: ArticleResultsProps) {
           {
             text: t(
               mode === 'copy'
-                ? library?.chapterText?.words.length
+                ? library?.chapterText?.words.length && !library.chapterText.language
                   ? 'chapterText.againCloze'
                   : 'article.result.againCloze'
                 : 'article.result.again',

@@ -1313,6 +1313,7 @@
     "name": "本章短文",
     "nameInStats": "{{dict}} {{chapter}}的短文",
     "offer": "短文《{{name}}》，用到这章的 {{total}} 个词",
+    "offerForSeveral": "短文《{{name}}》，用到最近学的 {{total}} 个词",
     "start": "打短文",
     "byAI": "AI 写的短文",
     "source": "短文和中文翻译由 AI 生成",

@@ -140,3 +140,9 @@ for (const [text, first, rest] of [
     await context.close()
   })
 }
+
+test('with some words hidden, a short sentence has one', async ({ page }) => {
+  await open(page, GERMAN, 'cloze')
+  await expect(sentence(page)).toContainText('街道是绿色的')
+  await expect(sentence(page).locator('[data-word]:has([data-state="blank"])')).toHaveCount(1)
+})

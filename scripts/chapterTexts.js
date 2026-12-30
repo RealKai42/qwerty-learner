@@ -99,6 +99,9 @@ const findForms = ({ language, words, text }) => {
 }
 const isSame = (form, name, language) => form === name.toLowerCase().replace(ARTICLE[language] ?? /^$/, '')
 
+/** In a language where everything was learned here, "und" is a word of the dictionary too. Only longer words are worth hiding. */
+const isContentWord = (form, language) => form.length >= (language === 'ko' ? 3 : 5)
+
 /**
  * A text in another language than English is written for some chapters of one dictionary, from one word to another, and
  * comes after the last of them. Its words are there in other forms, so they are not counted.
@@ -107,7 +110,15 @@ const placeTexts = (texts, chapters) => {
   const found = {}
   texts.forEach((text) => {
     const index = chapters.findIndex((words) => words.some(({ name }) => name === text.to))
-    if (index >= 0) found[index] = { id: text.id, title: text.title, titleZh: text.titleZh, words: Object.keys(findForms(text)) }
+    if (index < 0) return
+    const forms = Object.entries(findForms(text))
+    found[index] = {
+      id: text.id,
+      title: text.title,
+      titleZh: text.titleZh,
+      words: forms.filter(([form]) => isContentWord(form, text.language)).map(([form]) => form),
+      total: new Set(forms.map(([, [name]]) => name)).size,
+    }
   })
   return found
 }

@@ -34,6 +34,8 @@ test('Korean words have their endings behind them', () => {
 
 test('a text comes after the last chapter that it is for', () => {
   const chapter = (...names: string[]) => names.map((name) => ({ name, trans: [''] }))
-  expect(Object.keys(placeTexts([GERMAN], [chapter('ich', 'gut'), chapter('der Nachbar', 'groß'), chapter('ja')]))).toEqual(['1'])
+  expect(placeTexts([GERMAN], [chapter('ich', 'gut'), chapter('der Nachbar', 'groß'), chapter('ja')])).toEqual({
+    1: { id: 'de', title: 'Der Nachbar', titleZh: '邻居', words: ['guten', 'wohne', 'nachbar', 'nachbarn'], total: 4 },
+  })
   expect(placeTexts([GERMAN], [chapter('ich')])).toEqual({})
 })

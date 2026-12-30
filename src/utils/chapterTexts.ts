@@ -13,6 +13,8 @@ export type ChapterText = {
   titleZh: string
   /** The words of the chapter that it has, in small letters. */
   words: string[]
+  /** Only for one that was written for several chapters: how many words of theirs it has. */
+  total?: number
 }
 type ChapterTextFile = { text: { en: string; zh: string }[][] } & Pick<NonNullable<LibraryArticle['chapterText']>, 'language' | 'forms'>
 /** The chapters of a dictionary that have a text, by their index. */
