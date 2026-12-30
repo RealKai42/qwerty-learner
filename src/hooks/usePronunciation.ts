@@ -3,6 +3,7 @@ import { pronunciationConfigAtom, pronunciationIsOpenAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
 import { toEnglishAccent } from '@/utils/englishAccent'
 import { kanaReading } from '@/utils/kana'
+import { toGermanSoundFile, toSpoken } from '@/utils/spokenWord'
 import { hasVoice, speakText, stopSpeaking, unlockVoice } from '@/utils/systemVoice'
 import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
@@ -13,58 +14,11 @@ const pronunciationApi = 'https://dict.youdao.com/dictvoice?audio='
 /** Youdao has only some of the words of these languages. A voice of the system reads the others. */
 const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> = { de: 'de-DE', ko: 'ko-KR' }
 
-/** When a voice could not read a word, for each language. */
-const voiceFailedAt = new Map<string, number>()
-/** A voice that has just failed is not asked again for this long, in milliseconds. Every word would wait for it in silence. */
-const VOICE_REST = 60_000
-
 /** The voice that can read words of this type when Youdao has no sound. */
 const getVoiceLocale = (type: PronunciationType) => {
   const locale = type && VOICE_LOCALES[type]
-  if (!locale || hasVoice(locale) === false) return undefined
-  return Date.now() - (voiceFailedAt.get(locale) ?? -Infinity) > VOICE_REST ? locale : undefined
+  return locale && hasVoice(locale) !== false ? locale : undefined
 }
-
-/** In German dictionaries, "der/die Bekannte" and "mit etw. vertraut sein". */
-const GERMAN_SHORT_FORMS: Record<string, string> = {
-  'etw.': 'etwas',
-  'jm.': 'jemandem',
-  'jmdm.': 'jemandem',
-  'jn.': 'jemanden',
-  'jmdn.': 'jemanden',
-}
-const readGerman = (word: string) =>
-  word.replace(/^(der|die|das)\/(?:der|die|das) /, '$1 ').replace(/(?:etw|jm|jmdm|jn|jmdn)\./g, (short) => GERMAN_SHORT_FORMS[short])
-
-/** What is read of a word. */
-function toSpoken(word: string, type: PronunciationType): string {
-  // Youdao rejects a slash, as in television/TV. Read the first spelling. The headword on screen is unchanged.
-  return spokenWord((type === 'de' ? readGerman(word) : word).split('/')[0])
-}
-
-// Youdao returns HTTP 500 for parentheses, quotation marks, and an encoded "&".
-// Apostrophes inside a word, as in "don't", still pronounce.
-function spokenWord(word: string): string {
-  // Youdao has "b and b" but rejects "B and B".
-  const withoutAmpersand = word.includes('&') ? word.replace(/&/g, ' and ').toLowerCase() : word
-  const withoutMarks = withoutAmpersand.replace(/[()（）「」"“”]/g, '')
-  const withoutLooseQuotes = withoutMarks.replace(/['‘’]+/g, (marks, offset, text) => {
-    const before = text[offset - 1] ?? ''
-    const after = text[offset + marks.length] ?? ''
-    if (/[A-Za-z]/.test(before) && /[A-Za-z]/.test(after)) return marks
-    return ''
-  })
-  // Youdao rejects a space before ! or ?. "goodbye !" and "Auf Wiedersehen !"
-  // return 500. "goodbye!" and "Auf Wiedersehen!" return 200.
-  return withoutLooseQuotes
-    .replace(/\s+/g, ' ')
-    .replace(/ ([!?])/g, '$1')
-    .trim()
-}
-
-/** A German noun without its article. Youdao has "Tisch" more often than "der Tisch". */
-const withoutArticle = (word: string, type: PronunciationType) =>
-  type === 'de' ? readGerman(word).replace(/^(?:der|die|das) (?=\p{Lu})/u, '') : word
 
 type VoiceOptions = Omit<Parameters<typeof speakText>[1], 'locale'>
 
@@ -133,15 +87,16 @@ const isAboutToPlay = (howl: Howl) => (howl as unknown as { _playLock: boolean }
 /** Words that Youdao does not have, and that a voice reads. Asking for them again would only take time. */
 const missingSounds = new Set<string>()
 
-/** The sound to begin with, and the one to try when Youdao does not have it. `whole` is the one with the article, once it is known to be missing. */
-function chooseSounds(word: string, type: PronunciationType, notation?: string): { src: string; fallback: string; whole?: string } {
+/** The sound to begin with, and the one to try when Youdao does not have it. `missing` is the one of Youdao, once that is known. */
+function chooseSounds(word: string, type: PronunciationType, notation?: string): { src: string; fallback: string; missing?: string } {
   const src = generateWordSoundSrc(word, type, notation)
+  if (type === 'de' && src) {
+    const own = `${import.meta.env.BASE_URL}sounds/de/${toGermanSoundFile(toSpoken(word, type))}`
+    return missingSounds.has(src) ? { src: own, fallback: '', missing: src } : { src, fallback: own }
+  }
   // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
-  const other = generateWordSoundSrc(withoutArticle(word, type), type)
-  const fallback = other === src ? '' : other
-  // A voice reads all of it.
-  if (fallback && missingSounds.has(src) && !getVoiceLocale(type)) return { src: fallback, fallback: '', whole: src }
-  return { src, fallback }
+  const romaji = generateWordSoundSrc(word, type)
+  return { src, fallback: romaji === src ? '' : romaji }
 }
 
 function createSound(src: string, isMissing = false): Howl {
@@ -170,7 +125,7 @@ function preloadSound({ src, fallback }: { src: string; fallback: string }, isFo
     if (isForVoice || fallback) missingSounds.add(src)
     if (preloaded?.howl !== howl) return
     discardPreloadedSound()
-    if (fallback && !isForVoice) preloadSound({ src: fallback, fallback: '' }, false)
+    if (fallback) preloadSound({ src: fallback, fallback: '' }, isForVoice)
   })
 }
 
@@ -240,15 +195,6 @@ export default function usePronunciationSound(
       readingRef.current = null
       setIsPlaying(false)
     }
-    const onFailure = () => {
-      onStopped()
-      missingSoundRef.current = null
-      const locale = type && VOICE_LOCALES[type]
-      if (locale) voiceFailedAt.set(locale, Date.now())
-      if (fallback) return setRejectedSrc(src)
-      missingSounds.delete(src)
-      setFailedSrc(src)
-    }
     const hasFound = speakWord(word, type, {
       volume,
       rate,
@@ -260,10 +206,15 @@ export default function usePronunciationSound(
         onStopped()
         if (loopRef.current) speak()
       },
-      onFailure,
+      onFailure: () => {
+        onStopped()
+        missingSoundRef.current = null
+        missingSounds.delete(src)
+        setFailedSrc(src)
+      },
       onStop: onStopped,
     })
-    if (!hasFound) onFailure()
+    if (!hasFound) onStopped()
   })
 
   // Every word gets its sound at once. Waiting for the first one to load would leave
@@ -314,7 +265,7 @@ export default function usePronunciationSound(
     howl.on('loaderror', () => {
       // Howler also reports errors of the audio device here, after the file has loaded.
       if (howl.state() === 'loaded') return
-      if (getVoiceLocale(type)) {
+      if (!fallback && getVoiceLocale(type)) {
         missingSounds.add(src)
         missingSoundRef.current = howl
         if (!isWantedRef.current) return
@@ -324,9 +275,9 @@ export default function usePronunciationSound(
       }
       setFailedSrc(src)
       if (fallback) setRejectedSrc(src)
-      // The next time, a German noun begins without its article. When nothing can be loaded, that says nothing about the noun.
+      // When nothing can be loaded, that says nothing about the word.
       if (fallback && type === 'de') missingSounds.add(src)
-      else if (!fallback) missingSounds.delete(sounds.whole ?? sounds.src)
+      else if (sounds.missing) missingSounds.delete(sounds.missing)
     })
     // A preloaded sound does not report that again.
     if (howl.state() === 'loaded') setFailedSrc('')

@@ -7,9 +7,10 @@ import { LOOP_TIMES, getLoopName } from '@/pages/Typing/components/LoopWordSwitc
 import DataSetting from '@/pages/Typing/components/Setting/DataSetting'
 import SoundSetting from '@/pages/Typing/components/Setting/SoundSetting'
 import ViewSetting from '@/pages/Typing/components/Setting/ViewSetting'
-import { DICTATION_TYPES } from '@/pages/Typing/hiddenLetters'
+import { getDictationTypes } from '@/pages/Typing/hiddenLetters'
 import {
   activeDictationConfigAtom,
+  currentDictInfoAtom,
   isShowExampleAtom,
   isShowPrevAndNextWordAtom,
   loopWordConfigAtom,
@@ -21,7 +22,7 @@ import { articleConfigAtom } from '@/store/articleAtom'
 import { isAutoReviewAtom } from '@/store/autoReviewAtom'
 import type { LoopWordTimesOption } from '@/typings'
 import { recordAutoReviewSwitch } from '@/utils/mixpanel'
-import { useAtom } from 'jotai'
+import { useAtom, useAtomValue } from 'jotai'
 import { useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useLocation } from 'react-router-dom'
@@ -35,6 +36,8 @@ export default function PhoneSettingsPage() {
   const [{ type: hiddenType }, setDictationConfig] = useAtom(wordDictationConfigAtom)
   const [isShowExample, setIsShowExample] = useAtom(isShowExampleAtom)
   const [isShowPrevAndNextWord, setIsShowPrevAndNextWord] = useAtom(isShowPrevAndNextWordAtom)
+  const { language } = useAtomValue(currentDictInfoAtom)
+  const dictationTypes = getDictationTypes(language, hiddenType)
   const [phonetic, setPhonetic] = useAtom(phoneticConfigAtom)
   const [random, setRandom] = useAtom(randomConfigAtom)
   const [loop, setLoop] = useAtom(loopWordConfigAtom)
@@ -67,8 +70,8 @@ export default function PhoneSettingsPage() {
           <SettingRow label={t('dictation.mode')}>
             <SelectBox
               label={t('dictation.mode')}
-              value={hiddenType}
-              options={DICTATION_TYPES.map((type) => ({ value: type, name: t(`dictation.${type}`) }))}
+              value={dictationTypes.type}
+              options={dictationTypes.types.map((type) => ({ value: type, name: t(`dictation.${type}`) }))}
               onChange={(type) => setDictationConfig((old) => ({ ...old, type }))}
             />
           </SettingRow>

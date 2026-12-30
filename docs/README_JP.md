@@ -295,6 +295,8 @@ CEFR C1・C2 辞書は Octanove Learning Inc. の [Octanove Vocabulary Profile C
 
 「延世韓国語」6 冊の辞書の単語と品詞は、Open Yonsei Korean Vocabulary contributors の [Open Yonsei Korean Vocabulary dataset 0.1.0](https://github.com/Amulopapa67/open-yonsei-korean-vocabulary)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）に基づき、記号の削除、同じ冊の重複語の統合、まとめて書かれた語の分割、誤字と品詞の修正を加えたものです。元データの品詞は韓国国立国語院『韓国語基礎辞典』を参考にしています。中国語訳は独自に書いたもので、元データの訳を写したものではありません。書き終えた後、誤りを見つけるためにだけ元データと照合しました。辞書は同一ライセンスで提供され、延世大学とは関係ありません。
 
+一部のドイツ語の単語の音声（`public/sounds/de`）は合成音声です。[Piper](https://github.com/OHF-Voice/piper1-gpl) と [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) の音声モデルで作成しました。元の録音は Thorsten Müller 氏が [CC0](https://creativecommons.org/publicdomain/zero/1.0/) で公開しています。
+
 記事ライブラリはパブリックドメイン作品および MIT / CC BY / CC0 ライセンスのオープン記事を収録しています。出典・ライセンス・改変箇所は [docs/articles.md](./articles.md) および [public/article-licenses.txt](../public/article-licenses.txt) をご参照ください。
 
 ### オープンソースプロジェクト

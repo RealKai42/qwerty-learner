@@ -50,17 +50,6 @@ export function hasVoice(locale: string): boolean | undefined {
   return voices.length === 0 ? undefined : sortVoices(voices, locale).length > 0
 }
 
-/** Calls back when the list of voices changes, and once when it should be there. */
-export function onVoicesChanged(callback: () => void): () => void {
-  const synth = getSynth()
-  synth?.addEventListener?.('voiceschanged', callback)
-  const timer = window.setTimeout(callback, VOICES_TIMEOUT)
-  return () => {
-    window.clearTimeout(timer)
-    synth?.removeEventListener?.('voiceschanged', callback)
-  }
-}
-
 /** Voices from the internet that did not work the last time. The voices of the system come before them. */
 const brokenVoices = new Set<string>()
 let reading = 0

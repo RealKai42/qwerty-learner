@@ -1,11 +1,11 @@
-import { DICTATION_TYPES } from '../../hiddenLetters'
+import { getDictationTypes } from '../../hiddenLetters'
 import DictationSoundSwitch from '../DictationSoundSwitch'
 import ToolPopover from '../ToolPopover'
 import Tooltip from '@/components/Tooltip'
 import { RadioList } from '@/components/ui/radio-list'
 import { TOOL_BUTTON, TOOL_ICON, TOOL_LABEL, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
-import { activeDictationConfigAtom, hotkeyConfigAtom, pronunciationIsOpenAtom, wordDictationConfigAtom } from '@/store'
+import { activeDictationConfigAtom, currentDictInfoAtom, hotkeyConfigAtom, pronunciationIsOpenAtom, wordDictationConfigAtom } from '@/store'
 import { blurUnlessTabbed, withHotkey } from '@/utils/hotkeys'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useTranslation } from 'react-i18next'
@@ -22,6 +22,7 @@ export default function WordDictationSwitcher() {
   const isPronunciationOpen = useAtomValue(pronunciationIsOpenAtom)
   // Listening hides the words too, and has a button of its own.
   const isOpen = wordDictationConfig.isOpen && !wordDictationConfig.isListening
+  const { types, type } = getDictationTypes(useAtomValue(currentDictInfoAtom).language, wordDictationConfig.type)
   const label = withHotkey(t('dictation.toggle'), hotkey)
 
   const onToggleWordDictation = () => setIsOpen(!isOpen)
@@ -55,8 +56,8 @@ export default function WordDictationSwitcher() {
       >
         <RadioList
           title={t('dictation.mode')}
-          options={DICTATION_TYPES.map((value) => ({ value, name: t(`dictation.${value}`) }))}
-          value={wordDictationConfig.type}
+          options={types.map((value) => ({ value, name: t(`dictation.${value}`) }))}
+          value={type}
           onChange={(type) => setWordDictationConfig((old) => ({ ...old, type }))}
         />
         {isPronunciationOpen && (

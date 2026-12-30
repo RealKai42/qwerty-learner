@@ -269,3 +269,15 @@ test('on a phone, the key of a double letter shows it, and that it has been pres
   await expect(next).not.toHaveAttribute('data-twice', /./)
   await context.close()
 })
+
+test('the menus leave out what does nothing for Korean', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('phoneticConfig', JSON.stringify({ isOpen: true, type: 'us' })))
+  await open(page)
+  await page.getByRole('button', { name: '发音及音标切换' }).click()
+  await expect(page.getByRole('switch', { name: '朗读单词' })).toBeVisible()
+  await expect(page.getByRole('switch', { name: '显示音标' })).toHaveCount(0)
+  await expect(page.getByText('口音')).toHaveCount(0)
+  await page.keyboard.press('Escape')
+  await page.getByRole('button', { name: '隐藏方式' }).click()
+  await expect(page.getByRole('radio')).toHaveCount(2)
+})

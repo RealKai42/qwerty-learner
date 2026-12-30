@@ -31,6 +31,8 @@ const splitAtSpaces = (text: string) => text.match(/[^ ]* ?/g)?.filter(Boolean) 
 
 type PhoneWordProps = {
   typing: WordTyping
+  /** The language of the word, for the browser. */
+  lang?: string
   /** Another number after every key that changed something. */
   version: number
   width: number
@@ -44,7 +46,7 @@ type PhoneWordProps = {
   onPeek: (isPeeking: boolean) => void
 }
 
-function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek }: PhoneWordProps) {
+function PhoneWord({ typing, lang = 'en', width, scale, isPeeking, wrong, shakeCount, onPeek }: PhoneWordProps) {
   const { text, at } = typing
   const ref = useRef<HTMLDivElement>(null)
 
@@ -60,7 +62,7 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
   return (
     <div
       ref={ref}
-      lang={typing.isHangul ? 'ko' : 'en'}
+      lang={lang}
       translate="no"
       data-testid="phone-word"
       data-keep-clear

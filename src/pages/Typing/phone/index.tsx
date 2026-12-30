@@ -477,6 +477,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
           </div>
           <PhoneWord
             typing={typing}
+            lang={typing.isHangul ? 'ko' : language === 'de' ? 'de' : 'en'}
             version={version}
             width={width}
             scale={wordScale}
