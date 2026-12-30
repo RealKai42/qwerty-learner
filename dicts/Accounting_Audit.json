@@ -1,0 +1,3650 @@
+[
+  {
+    "name": "accounting equation",
+    "trans": [
+      "会计恒等式（资产＝负债＋权益）"
+    ],
+    "usphone": "əˈkaʊntɪŋ ɪˈkweɪʒn",
+    "ukphone": "əˈkaʊntɪŋ ɪˈkweɪʒn"
+  },
+  {
+    "name": "book of prime entry",
+    "trans": [
+      "原始账簿（交易最先登记的账簿）"
+    ],
+    "usphone": "ˈbʊk əv ˈpraɪm ˈentri",
+    "ukphone": "ˈbʊk əv ˈpraɪm ˈentri"
+  },
+  {
+    "name": "day book",
+    "trans": [
+      "日记账（按天登记交易）"
+    ],
+    "usphone": "ˈdeɪ ˈbʊk",
+    "ukphone": "ˈdeɪ ˈbʊk"
+  },
+  {
+    "name": "cash book",
+    "trans": [
+      "现金日记账"
+    ],
+    "usphone": "ˈkæʃ ˈbʊk",
+    "ukphone": "ˈkæʃ ˈbʊk"
+  },
+  {
+    "name": "petty cash",
+    "trans": [
+      "备用金，小额现金"
+    ],
+    "usphone": "ˈpeti ˈkæʃ",
+    "ukphone": "ˈpeti ˈkæʃ"
+  },
+  {
+    "name": "imprest system",
+    "trans": [
+      "定额备用金制度"
+    ],
+    "usphone": "ˈɪmprest ˈsɪstəm",
+    "ukphone": "ˈɪmprest ˈsɪstəm"
+  },
+  {
+    "name": "ledger account",
+    "trans": [
+      "分类账户"
+    ],
+    "usphone": "ˈledʒər əˈkaʊnt",
+    "ukphone": "ˈledʒə əˈkaʊnt"
+  },
+  {
+    "name": "nominal ledger",
+    "trans": [
+      "总账"
+    ],
+    "usphone": "ˈnɑːmɪnl ˈledʒər",
+    "ukphone": "ˈnɒmɪnl ˈledʒə"
+  },
+  {
+    "name": "T-account",
+    "trans": [
+      "n. 丁字账户"
+    ],
+    "usphone": "ˈtiːəˌkaʊnt",
+    "ukphone": "ˈtiːəˌkaʊnt"
+  },
+  {
+    "name": "debit entry",
+    "trans": [
+      "借方分录"
+    ],
+    "usphone": "ˈdebɪt ˈentri",
+    "ukphone": "ˈdebɪt ˈentri"
+  },
+  {
+    "name": "credit entry",
+    "trans": [
+      "贷方分录"
+    ],
+    "usphone": "ˈkredɪt ˈentri",
+    "ukphone": "ˈkredɪt ˈentri"
+  },
+  {
+    "name": "contra entry",
+    "trans": [
+      "对销分录"
+    ],
+    "usphone": "ˈkɑːntrə ˈentri",
+    "ukphone": "ˈkɒntrə ˈentri"
+  },
+  {
+    "name": "narrative",
+    "trans": [
+      "n. （分录的）摘要说明"
+    ],
+    "usphone": "ˈnærətɪv",
+    "ukphone": "ˈnærətɪv"
+  },
+  {
+    "name": "carry down",
+    "trans": [
+      "把（余额）结转下期（转到下页或下月）"
+    ],
+    "usphone": "ˈkæri ˈdaʊn",
+    "ukphone": "ˈkæri ˈdaʊn"
+  },
+  {
+    "name": "brought down",
+    "trans": [
+      "（余额）上期转来的"
+    ],
+    "usphone": "ˈbrɔːt ˈdaʊn",
+    "ukphone": "ˈbrɔːt ˈdaʊn"
+  },
+  {
+    "name": "balance off",
+    "trans": [
+      "结平（账户）"
+    ],
+    "usphone": "ˈbæləns ˈɔːf",
+    "ukphone": "ˈbæləns ˈɒf"
+  },
+  {
+    "name": "capitalise",
+    "trans": [
+      "v. 资本化（计入资产成本）"
+    ],
+    "usphone": "ˈkæpɪtəlaɪz",
+    "ukphone": "ˈkæpɪtəlaɪz"
+  },
+  {
+    "name": "source document",
+    "trans": [
+      "原始凭证"
+    ],
+    "usphone": "ˈsɔːrs ˈdɑːkjəmənt",
+    "ukphone": "ˈsɔːs ˈdɒkjumənt"
+  },
+  {
+    "name": "accounting policy",
+    "trans": [
+      "会计政策"
+    ],
+    "usphone": "əˈkaʊntɪŋ ˈpɑːləsi",
+    "ukphone": "əˈkaʊntɪŋ ˈpɒləsi"
+  },
+  {
+    "name": "accounting period",
+    "trans": [
+      "会计期间"
+    ],
+    "usphone": "əˈkaʊntɪŋ ˈpɪriəd",
+    "ukphone": "əˈkaʊntɪŋ ˈpɪəriəd"
+  },
+  {
+    "name": "financial year",
+    "trans": [
+      "财政年度，会计年度"
+    ],
+    "usphone": "faɪˈnænʃl ˈjɪr",
+    "ukphone": "faɪˈnænʃl ˈjɪə"
+  },
+  {
+    "name": "year end",
+    "trans": [
+      "年末，会计年度结束日"
+    ],
+    "usphone": "ˈjɪr ˈend",
+    "ukphone": "ˈjɪə ˈend"
+  },
+  {
+    "name": "month-end close",
+    "trans": [
+      "月结"
+    ],
+    "usphone": "ˌmʌnθˈend ˈkloʊz",
+    "ukphone": "ˌmʌnθˈend ˈkləʊz"
+  },
+  {
+    "name": "accruals concept",
+    "trans": [
+      "权责发生制原则"
+    ],
+    "usphone": "əˈkruːəlz ˈkɑːnsept",
+    "ukphone": "əˈkruːəlz ˈkɒnsept"
+  },
+  {
+    "name": "prudence",
+    "trans": [
+      "n. 谨慎性原则"
+    ],
+    "usphone": "ˈpruːdns",
+    "ukphone": "ˈpruːdns"
+  },
+  {
+    "name": "substance over form",
+    "trans": [
+      "实质重于形式"
+    ],
+    "usphone": "ˈsʌbstəns ˈoʊvər ˈfɔːrm",
+    "ukphone": "ˈsʌbstəns ˈəʊvə ˈfɔːm"
+  },
+  {
+    "name": "faithful representation",
+    "trans": [
+      "如实反映"
+    ],
+    "usphone": "ˈfeɪθfl ˌreprɪzenˈteɪʃn",
+    "ukphone": "ˈfeɪθfl ˌreprɪzenˈteɪʃn"
+  },
+  {
+    "name": "comparability",
+    "trans": [
+      "n. 可比性"
+    ],
+    "usphone": "ˌkɑːmpərəˈbɪləti",
+    "ukphone": "ˌkɒmpərəˈbɪləti"
+  },
+  {
+    "name": "quotation",
+    "trans": [
+      "n. 报价单"
+    ],
+    "usphone": "kwoʊˈteɪʃn",
+    "ukphone": "kwəʊˈteɪʃn"
+  },
+  {
+    "name": "purchase order",
+    "trans": [
+      "采购订单"
+    ],
+    "usphone": "ˈpɜːrtʃəs ˈɔːrdər",
+    "ukphone": "ˈpɜːtʃəs ˈɔːdə"
+  },
+  {
+    "name": "purchase requisition",
+    "trans": [
+      "请购单（内部申请采购）"
+    ],
+    "usphone": "ˈpɜːrtʃəs ˌrekwɪˈzɪʃn",
+    "ukphone": "ˈpɜːtʃəs ˌrekwɪˈzɪʃn"
+  },
+  {
+    "name": "goods received note",
+    "trans": [
+      "收货单，入库单"
+    ],
+    "usphone": "ˈɡʊdz rɪˈsiːvd ˈnoʊt",
+    "ukphone": "ˈɡʊdz rɪˈsiːvd ˈnəʊt"
+  },
+  {
+    "name": "goods despatched note",
+    "trans": [
+      "发货单，出库单"
+    ],
+    "usphone": "ˈɡʊdz dɪˈspætʃt ˈnoʊt",
+    "ukphone": "ˈɡʊdz dɪˈspætʃt ˈnəʊt"
+  },
+  {
+    "name": "delivery note",
+    "trans": [
+      "送货单"
+    ],
+    "usphone": "dɪˈlɪvəri ˈnoʊt",
+    "ukphone": "dɪˈlɪvəri ˈnəʊt"
+  },
+  {
+    "name": "purchase invoice",
+    "trans": [
+      "采购发票"
+    ],
+    "usphone": "ˈpɜːrtʃəs ˈɪnvɔɪs",
+    "ukphone": "ˈpɜːtʃəs ˈɪnvɔɪs"
+  },
+  {
+    "name": "credit note",
+    "trans": [
+      "贷项通知单（退货、减价时开出）"
+    ],
+    "usphone": "ˈkredɪt ˈnoʊt",
+    "ukphone": "ˈkredɪt ˈnəʊt"
+  },
+  {
+    "name": "debit note",
+    "trans": [
+      "借项通知单（要求对方减账）"
+    ],
+    "usphone": "ˈdebɪt ˈnoʊt",
+    "ukphone": "ˈdebɪt ˈnəʊt"
+  },
+  {
+    "name": "remittance advice",
+    "trans": [
+      "汇款通知单"
+    ],
+    "usphone": "rɪˈmɪtns ədˈvaɪs",
+    "ukphone": "rɪˈmɪtns ədˈvaɪs"
+  },
+  {
+    "name": "supplier statement",
+    "trans": [
+      "供应商对账单"
+    ],
+    "usphone": "səˈplaɪər ˈsteɪtmənt",
+    "ukphone": "səˈplaɪə ˈsteɪtmənt"
+  },
+  {
+    "name": "bank statement",
+    "trans": [
+      "银行对账单"
+    ],
+    "usphone": "ˈbæŋk ˈsteɪtmənt",
+    "ukphone": "ˈbæŋk ˈsteɪtmənt"
+  },
+  {
+    "name": "paying-in slip",
+    "trans": [
+      "存款单"
+    ],
+    "usphone": "ˌpeɪɪŋˈɪn ˈslɪp",
+    "ukphone": "ˌpeɪɪŋˈɪn ˈslɪp"
+  },
+  {
+    "name": "expense claim",
+    "trans": [
+      "费用报销申请"
+    ],
+    "usphone": "ɪkˈspens ˈkleɪm",
+    "ukphone": "ɪkˈspens ˈkleɪm"
+  },
+  {
+    "name": "payslip",
+    "trans": [
+      "n. 工资条"
+    ],
+    "usphone": "ˈpeɪslɪp",
+    "ukphone": "ˈpeɪslɪp"
+  },
+  {
+    "name": "direct debit",
+    "trans": [
+      "直接借记，自动扣款"
+    ],
+    "usphone": "dəˈrekt ˈdebɪt",
+    "ukphone": "dəˈrekt ˈdebɪt"
+  },
+  {
+    "name": "standing order",
+    "trans": [
+      "定期定额转账指示"
+    ],
+    "usphone": "ˈstændɪŋ ˈɔːrdər",
+    "ukphone": "ˈstændɪŋ ˈɔːdə"
+  },
+  {
+    "name": "trade discount",
+    "trans": [
+      "商业折扣（批量或同行折扣）"
+    ],
+    "usphone": "ˈtreɪd ˈdɪskaʊnt",
+    "ukphone": "ˈtreɪd ˈdɪskaʊnt"
+  },
+  {
+    "name": "settlement discount",
+    "trans": [
+      "现金折扣（提前付款的折扣）"
+    ],
+    "usphone": "ˈsetlmənt ˈdɪskaʊnt",
+    "ukphone": "ˈsetlmənt ˈdɪskaʊnt"
+  },
+  {
+    "name": "credit terms",
+    "trans": [
+      "赊账条件，付款期限"
+    ],
+    "usphone": "ˈkredɪt ˈtɜːrmz",
+    "ukphone": "ˈkredɪt ˈtɜːmz"
+  },
+  {
+    "name": "carriage inwards",
+    "trans": [
+      "进货运费"
+    ],
+    "usphone": "ˈkærɪdʒ ˈɪnwərdz",
+    "ukphone": "ˈkærɪdʒ ˈɪnwədz"
+  },
+  {
+    "name": "carriage outwards",
+    "trans": [
+      "销货运费"
+    ],
+    "usphone": "ˈkærɪdʒ ˈaʊtwərdz",
+    "ukphone": "ˈkærɪdʒ ˈaʊtwədz"
+  },
+  {
+    "name": "on account",
+    "trans": [
+      "赊账；作为部分付款"
+    ],
+    "usphone": "ɑːn əˈkaʊnt",
+    "ukphone": "ɒn əˈkaʊnt"
+  },
+  {
+    "name": "payment run",
+    "trans": [
+      "（集中）批量付款"
+    ],
+    "usphone": "ˈpeɪmənt ˈrʌn",
+    "ukphone": "ˈpeɪmənt ˈrʌn"
+  },
+  {
+    "name": "accrual",
+    "trans": [
+      "n. 应计费用；预提"
+    ],
+    "usphone": "əˈkruːəl",
+    "ukphone": "əˈkruːəl"
+  },
+  {
+    "name": "prepayment",
+    "trans": [
+      "n. 预付款项"
+    ],
+    "usphone": "ˌpriːˈpeɪmənt",
+    "ukphone": "ˌpriːˈpeɪmənt"
+  },
+  {
+    "name": "accrued income",
+    "trans": [
+      "应计收入（已赚未收）"
+    ],
+    "usphone": "əˈkruːd ˈɪnkʌm",
+    "ukphone": "əˈkruːd ˈɪnkʌm"
+  },
+  {
+    "name": "deferred income",
+    "trans": [
+      "递延收入（已收未赚）"
+    ],
+    "usphone": "dɪˈfɜːrd ˈɪnkʌm",
+    "ukphone": "dɪˈfɜːd ˈɪnkʌm"
+  },
+  {
+    "name": "suspense account",
+    "trans": [
+      "暂记账户（暂放未查清的差额）"
+    ],
+    "usphone": "səˈspens əˈkaʊnt",
+    "ukphone": "səˈspens əˈkaʊnt"
+  },
+  {
+    "name": "error of omission",
+    "trans": [
+      "漏记错误"
+    ],
+    "usphone": "ˈerər əv əˈmɪʃn",
+    "ukphone": "ˈerə əv əˈmɪʃən"
+  },
+  {
+    "name": "error of commission",
+    "trans": [
+      "串户错误（记错同类账户）"
+    ],
+    "usphone": "ˈerər əv kəˈmɪʃn",
+    "ukphone": "ˈerə əv kəˈmɪʃn"
+  },
+  {
+    "name": "error of principle",
+    "trans": [
+      "原则性错误（账户类别用错）"
+    ],
+    "usphone": "ˈerər əv ˈprɪnsəpl",
+    "ukphone": "ˈerə əv ˈprɪnsəpl"
+  },
+  {
+    "name": "transposition error",
+    "trans": [
+      "数字颠倒错误"
+    ],
+    "usphone": "ˌtrænspəˈzɪʃn ˈerər",
+    "ukphone": "ˌtrænspəˈzɪʃən ˈerə"
+  },
+  {
+    "name": "compensating errors",
+    "trans": [
+      "相互抵消的错误"
+    ],
+    "usphone": "ˈkɑːmpənseɪtɪŋ ˈerərz",
+    "ukphone": "ˈkɒmpənseɪtɪŋ ˈerəz"
+  },
+  {
+    "name": "correcting entry",
+    "trans": [
+      "更正分录"
+    ],
+    "usphone": "kəˈrektɪŋ ˈentri",
+    "ukphone": "kəˈrektɪŋ ˈentri"
+  },
+  {
+    "name": "reversal",
+    "trans": [
+      "n. 冲销，转回"
+    ],
+    "usphone": "rɪˈvɜːrsl",
+    "ukphone": "rɪˈvɜːsl"
+  },
+  {
+    "name": "cut-off",
+    "trans": [
+      "n. 截止（收支归入正确期间）"
+    ],
+    "usphone": "ˈkʌtɔːf",
+    "ukphone": "ˈkʌtɒf"
+  },
+  {
+    "name": "bank reconciliation",
+    "trans": [
+      "银行存款余额调节表；银行对账"
+    ],
+    "usphone": "ˈbæŋk ˌrekənsɪliˈeɪʃn",
+    "ukphone": "ˈbæŋk ˌrekənsɪliˈeɪʃn"
+  },
+  {
+    "name": "unpresented cheque",
+    "trans": [
+      "未兑付支票（对方还没去兑现）"
+    ],
+    "usphone": "ˌʌnprɪˈzentɪd ˈtʃek",
+    "ukphone": "ˌʌnprɪˈzentɪd ˈtʃek"
+  },
+  {
+    "name": "outstanding lodgement",
+    "trans": [
+      "在途存款（银行还没入账）"
+    ],
+    "usphone": "aʊtˈstændɪŋ ˈlɑːdʒmənt",
+    "ukphone": "aʊtˈstændɪŋ ˈlɒdʒmənt"
+  },
+  {
+    "name": "dishonoured cheque",
+    "trans": [
+      "被退票的支票"
+    ],
+    "usphone": "dɪsˈɑːnərd ˈtʃek",
+    "ukphone": "dɪsˈɒnəd ˈtʃek"
+  },
+  {
+    "name": "control account",
+    "trans": [
+      "统驭账户，控制账户"
+    ],
+    "usphone": "kənˈtroʊl əˈkaʊnt",
+    "ukphone": "kənˈtrəʊl əˈkaʊnt"
+  },
+  {
+    "name": "receivables ledger",
+    "trans": [
+      "应收账款明细账"
+    ],
+    "usphone": "rɪˈsiːvəblz ˈledʒər",
+    "ukphone": "rɪˈsiːvəblz ˈledʒə"
+  },
+  {
+    "name": "payables ledger",
+    "trans": [
+      "应付账款明细账"
+    ],
+    "usphone": "ˈpeɪəblz ˈledʒər",
+    "ukphone": "ˈpeɪəblz ˈledʒə"
+  },
+  {
+    "name": "incomplete records",
+    "trans": [
+      "不完整的账簿记录"
+    ],
+    "usphone": "ˌɪnkəmˈpliːt ˈrekərdz",
+    "ukphone": "ˌɪnkəmˈpliːt ˈrekɔːdz"
+  },
+  {
+    "name": "property, plant and equipment",
+    "trans": [
+      "不动产、厂房和设备"
+    ],
+    "usphone": "ˈprɑːpərti ˈplænt ən ɪˈkwɪpmənt",
+    "ukphone": "ˈprɒpəti ˈplɑːnt ən ɪˈkwɪpmənt"
+  },
+  {
+    "name": "tangible asset",
+    "trans": [
+      "有形资产"
+    ],
+    "usphone": "ˈtændʒəbl ˈæset",
+    "ukphone": "ˈtændʒəbl ˈæset"
+  },
+  {
+    "name": "asset register",
+    "trans": [
+      "资产登记簿"
+    ],
+    "usphone": "ˈæset ˈredʒɪstər",
+    "ukphone": "ˈæset ˈredʒɪstə"
+  },
+  {
+    "name": "useful life",
+    "trans": [
+      "使用寿命，可使用年限"
+    ],
+    "usphone": "ˈjuːsfl ˈlaɪf",
+    "ukphone": "ˈjuːsfl ˈlaɪf"
+  },
+  {
+    "name": "residual value",
+    "trans": [
+      "残值"
+    ],
+    "usphone": "rɪˈzɪdʒuəl ˈvæljuː",
+    "ukphone": "rɪˈzɪdjuəl ˈvæljuː"
+  },
+  {
+    "name": "carrying amount",
+    "trans": [
+      "账面价值，账面金额"
+    ],
+    "usphone": "ˈkærɪɪŋ əˈmaʊnt",
+    "ukphone": "ˈkærɪɪŋ əˈmaʊnt"
+  },
+  {
+    "name": "accumulated depreciation",
+    "trans": [
+      "累计折旧"
+    ],
+    "usphone": "əkˈjuːmjʊleɪtɪd dɪˌpriːʃiˈeɪʃn",
+    "ukphone": "əkˈjuːmjʊleɪtɪd dɪˌpriːʃiˈeɪʃn"
+  },
+  {
+    "name": "reducing balance method",
+    "trans": [
+      "余额递减法"
+    ],
+    "usphone": "rɪˈduːsɪŋ ˈbæləns ˈmeθəd",
+    "ukphone": "rɪˈdjuːsɪŋ ˈbæləns ˈmeθəd"
+  },
+  {
+    "name": "depreciable amount",
+    "trans": [
+      "应折旧金额（成本减残值）"
+    ],
+    "usphone": "dɪˈpriːʃəbl əˈmaʊnt",
+    "ukphone": "dɪˈpriːʃəbl əˈmaʊnt"
+  },
+  {
+    "name": "units of production method",
+    "trans": [
+      "工作量法（按产量折旧）"
+    ],
+    "usphone": "ˈjuːnɪts əv prəˈdʌkʃn ˈmeθəd",
+    "ukphone": "ˈjuːnɪts əv prəˈdʌkʃn ˈmeθəd"
+  },
+  {
+    "name": "capital expenditure",
+    "trans": [
+      "资本性支出"
+    ],
+    "usphone": "ˈkæpɪtl ɪkˈspendɪtʃər",
+    "ukphone": "ˈkæpɪtl ɪkˈspendɪtʃə"
+  },
+  {
+    "name": "revenue expenditure",
+    "trans": [
+      "收益性支出（计入当期费用）"
+    ],
+    "usphone": "ˈrevənuː ɪkˈspendɪtʃər",
+    "ukphone": "ˈrevənjuː ɪkˈspendɪtʃə"
+  },
+  {
+    "name": "revaluation surplus",
+    "trans": [
+      "重估增值，重估盈余"
+    ],
+    "usphone": "ˌriːvæljuˈeɪʃən ˈsɜːrplʌs",
+    "ukphone": "ˌriːvæljuˈeɪʃən ˈsɜːpləs"
+  },
+  {
+    "name": "disposal",
+    "trans": [
+      "n. （资产的）处置"
+    ],
+    "usphone": "dɪˈspoʊzl",
+    "ukphone": "dɪˈspəʊzl"
+  },
+  {
+    "name": "gain on disposal",
+    "trans": [
+      "处置利得"
+    ],
+    "usphone": "ˈɡeɪn ɑːn dɪˈspoʊzl",
+    "ukphone": "ˈɡeɪn ɒn dɪˈspəʊzl"
+  },
+  {
+    "name": "part exchange",
+    "trans": [
+      "以旧换新，部分抵价"
+    ],
+    "usphone": "ˈpɑːrt ɪksˈtʃeɪndʒ",
+    "ukphone": "ˈpɑːt ɪksˈtʃeɪndʒ"
+  },
+  {
+    "name": "borrowing costs",
+    "trans": [
+      "借款费用"
+    ],
+    "usphone": "ˈbɑːroʊɪŋ ˈkɔːsts",
+    "ukphone": "ˈbɒrəʊɪŋ ˈkɒsts"
+  },
+  {
+    "name": "recoverable amount",
+    "trans": [
+      "可收回金额"
+    ],
+    "usphone": "rɪˈkʌvərəbl əˈmaʊnt",
+    "ukphone": "rɪˈkʌvərəbl əˈmaʊnt"
+  },
+  {
+    "name": "value in use",
+    "trans": [
+      "使用价值（未来现金流的现值）"
+    ],
+    "usphone": "ˈvæljuː ɪn ˈjuːs",
+    "ukphone": "ˈvæljuː ɪn ˈjuːs"
+  },
+  {
+    "name": "impairment review",
+    "trans": [
+      "减值测试"
+    ],
+    "usphone": "ɪmˈpermənt rɪˈvjuː",
+    "ukphone": "ɪmˈpeəmənt rɪˈvjuː"
+  },
+  {
+    "name": "investment property",
+    "trans": [
+      "投资性房地产"
+    ],
+    "usphone": "ɪnˈvestmənt ˈprɑːpərti",
+    "ukphone": "ɪnˈvestmənt ˈprɒpəti"
+  },
+  {
+    "name": "development costs",
+    "trans": [
+      "开发支出"
+    ],
+    "usphone": "dɪˈveləpmənt ˈkɔːsts",
+    "ukphone": "dɪˈveləpmənt ˈkɒsts"
+  },
+  {
+    "name": "amortise",
+    "trans": [
+      "v. 摊销"
+    ],
+    "usphone": "ˈæmərtaɪz",
+    "ukphone": "əˈmɔːtaɪz"
+  },
+  {
+    "name": "right-of-use asset",
+    "trans": [
+      "使用权资产（租入资产）"
+    ],
+    "usphone": "ˌraɪtəvˈjuːs ˈæset",
+    "ukphone": "ˌraɪtəvˈjuːs ˈæset"
+  },
+  {
+    "name": "leasehold improvements",
+    "trans": [
+      "租入资产改良支出"
+    ],
+    "usphone": "ˈliːshoʊld ɪmˈpruːvmənts",
+    "ukphone": "ˈliːshəʊld ɪmˈpruːvmənts"
+  },
+  {
+    "name": "raw materials",
+    "trans": [
+      "原材料"
+    ],
+    "usphone": "ˈrɔː məˈtɪriəlz",
+    "ukphone": "ˈrɔː məˈtɪəriəlz"
+  },
+  {
+    "name": "work in progress",
+    "trans": [
+      "在产品"
+    ],
+    "usphone": "ˈwɜːrk ɪn ˈprɑːɡres",
+    "ukphone": "ˈwɜːk ɪn ˈprəʊɡres"
+  },
+  {
+    "name": "finished goods",
+    "trans": [
+      "产成品，成品"
+    ],
+    "usphone": "ˈfɪnɪʃt ˈɡʊdz",
+    "ukphone": "ˈfɪnɪʃt ˈɡʊdz"
+  },
+  {
+    "name": "first in, first out",
+    "trans": [
+      "先进先出法"
+    ],
+    "usphone": "ˈfɜːrst ɪn ˈfɜːrst ˈaʊt",
+    "ukphone": "ˈfɜːst ɪn ˈfɜːst ˈaʊt"
+  },
+  {
+    "name": "last in, first out",
+    "trans": [
+      "后进先出法"
+    ],
+    "usphone": "ˈlæst ɪn ˈfɜːrst ˈaʊt",
+    "ukphone": "ˈlɑːst ɪn ˈfɜːst ˈaʊt"
+  },
+  {
+    "name": "weighted average cost",
+    "trans": [
+      "加权平均成本"
+    ],
+    "usphone": "ˈweɪtɪd ˈævərɪdʒ ˈkɔːst",
+    "ukphone": "ˈweɪtɪd ˈævərɪdʒ ˈkɒst"
+  },
+  {
+    "name": "net realisable value",
+    "trans": [
+      "可变现净值"
+    ],
+    "usphone": "ˈnet ˈriːəlaɪzəbl ˈvæljuː",
+    "ukphone": "ˈnet ˈriːəlaɪzəbl ˈvæljuː"
+  },
+  {
+    "name": "stocktake",
+    "trans": [
+      "n. 存货盘点"
+    ],
+    "usphone": "ˈstɑːkteɪk",
+    "ukphone": "ˈstɒkteɪk"
+  },
+  {
+    "name": "slow-moving",
+    "trans": [
+      "adj. 滞销的，周转慢的"
+    ],
+    "usphone": "ˌsloʊˈmuːvɪŋ",
+    "ukphone": "ˌsləʊˈmuːvɪŋ"
+  },
+  {
+    "name": "obsolete inventory",
+    "trans": [
+      "过时存货"
+    ],
+    "usphone": "ˌɑːbsəˈliːt ˈɪnvəntɔːri",
+    "ukphone": "ˈɒbsəliːt ˈɪnvəntri"
+  },
+  {
+    "name": "write down",
+    "trans": [
+      "减记，调低账面价"
+    ],
+    "usphone": "ˈraɪt ˈdaʊn",
+    "ukphone": "ˈraɪt ˈdaʊn"
+  },
+  {
+    "name": "perpetual inventory",
+    "trans": [
+      "永续盘存"
+    ],
+    "usphone": "pərˈpetʃuəl ˈɪnvəntɔːri",
+    "ukphone": "pəˈpetʃuəl ˈɪnvəntri"
+  },
+  {
+    "name": "trade receivables",
+    "trans": [
+      "应收账款"
+    ],
+    "usphone": "ˈtreɪd rɪˈsiːvəblz",
+    "ukphone": "ˈtreɪd rɪˈsiːvəblz"
+  },
+  {
+    "name": "irrecoverable debt",
+    "trans": [
+      "坏账，收不回的欠款"
+    ],
+    "usphone": "ˌɪrɪˈkʌvərəbl ˈdet",
+    "ukphone": "ˌɪrɪˈkʌvərəbl ˈdet"
+  },
+  {
+    "name": "doubtful debt",
+    "trans": [
+      "可疑债款，可能收不回的欠款"
+    ],
+    "usphone": "ˈdaʊtfl ˈdet",
+    "ukphone": "ˈdaʊtfl ˈdet"
+  },
+  {
+    "name": "allowance for receivables",
+    "trans": [
+      "应收账款坏账准备"
+    ],
+    "usphone": "əˈlaʊəns fər rɪˈsiːvəblz",
+    "ukphone": "əˈlaʊəns fə rɪˈsiːvəblz"
+  },
+  {
+    "name": "expected credit loss",
+    "trans": [
+      "预期信用损失"
+    ],
+    "usphone": "ɪkˈspektɪd ˈkredɪt ˈlɔːs",
+    "ukphone": "ɪkˈspektɪd ˈkredɪt ˈlɒs"
+  },
+  {
+    "name": "aged receivables analysis",
+    "trans": [
+      "应收账款账龄分析"
+    ],
+    "usphone": "ˈeɪdʒd rɪˈsiːvəblz əˈnæləsɪs",
+    "ukphone": "ˈeɪdʒd rɪˈsiːvəblz əˈnæləsɪs"
+  },
+  {
+    "name": "credit check",
+    "trans": [
+      "信用调查"
+    ],
+    "usphone": "ˈkredɪt ˈtʃek",
+    "ukphone": "ˈkredɪt ˈtʃek"
+  },
+  {
+    "name": "chase payment",
+    "trans": [
+      "催款"
+    ],
+    "usphone": "ˈtʃeɪs ˈpeɪmənt",
+    "ukphone": "ˈtʃeɪs ˈpeɪmənt"
+  },
+  {
+    "name": "factoring",
+    "trans": [
+      "n. 应收账款保理（卖掉应收款）"
+    ],
+    "usphone": "ˈfæktərɪŋ",
+    "ukphone": "ˈfæktərɪŋ"
+  },
+  {
+    "name": "trade payables",
+    "trans": [
+      "应付账款"
+    ],
+    "usphone": "ˈtreɪd ˈpeɪəblz",
+    "ukphone": "ˈtreɪd ˈpeɪəblz"
+  },
+  {
+    "name": "provision",
+    "trans": [
+      "n. 预计负债；准备"
+    ],
+    "usphone": "prəˈvɪʒn",
+    "ukphone": "prəˈvɪʒn"
+  },
+  {
+    "name": "contingent liability",
+    "trans": [
+      "或有负债"
+    ],
+    "usphone": "kənˈtɪndʒənt ˌlaɪəˈbɪləti",
+    "ukphone": "kənˈtɪndʒənt ˌlaɪəˈbɪləti"
+  },
+  {
+    "name": "contingent asset",
+    "trans": [
+      "或有资产"
+    ],
+    "usphone": "kənˈtɪndʒənt ˈæset",
+    "ukphone": "kənˈtɪndʒənt ˈæset"
+  },
+  {
+    "name": "present obligation",
+    "trans": [
+      "现时义务"
+    ],
+    "usphone": "ˈpreznt ˌɑːblɪˈɡeɪʃn",
+    "ukphone": "ˈpreznt ˌɒblɪˈɡeɪʃn"
+  },
+  {
+    "name": "constructive obligation",
+    "trans": [
+      "推定义务（由惯例或承诺产生）"
+    ],
+    "usphone": "kənˈstrʌktɪv ˌɑːblɪˈɡeɪʃn",
+    "ukphone": "kənˈstrʌktɪv ˌɒblɪˈɡeɪʃn"
+  },
+  {
+    "name": "lease liability",
+    "trans": [
+      "租赁负债"
+    ],
+    "usphone": "ˈliːs ˌlaɪəˈbɪləti",
+    "ukphone": "ˈliːs ˌlaɪəˈbɪləti"
+  },
+  {
+    "name": "ordinary share",
+    "trans": [
+      "普通股"
+    ],
+    "usphone": "ˈɔːrdneri ˈʃer",
+    "ukphone": "ˈɔːdnri ˈʃeə"
+  },
+  {
+    "name": "preference share",
+    "trans": [
+      "优先股"
+    ],
+    "usphone": "ˈprefrəns ˈʃer",
+    "ukphone": "ˈprefrəns ˈʃeə"
+  },
+  {
+    "name": "nominal value",
+    "trans": [
+      "（股票的）面值"
+    ],
+    "usphone": "ˈnɑːmɪnl ˈvæljuː",
+    "ukphone": "ˈnɒmɪnl ˈvæljuː"
+  },
+  {
+    "name": "share premium",
+    "trans": [
+      "股本溢价"
+    ],
+    "usphone": "ˈʃer ˈpriːmiəm",
+    "ukphone": "ˈʃeə ˈpriːmiəm"
+  },
+  {
+    "name": "bonus issue",
+    "trans": [
+      "送红股"
+    ],
+    "usphone": "ˈboʊnəs ˈɪʃuː",
+    "ukphone": "ˈbəʊnəs ˈɪʃuː"
+  },
+  {
+    "name": "interim dividend",
+    "trans": [
+      "中期股利"
+    ],
+    "usphone": "ˈɪntərɪm ˈdɪvɪdend",
+    "ukphone": "ˈɪntərɪm ˈdɪvɪdend"
+  },
+  {
+    "name": "final dividend",
+    "trans": [
+      "末期股利"
+    ],
+    "usphone": "ˈfaɪnl ˈdɪvɪdend",
+    "ukphone": "ˈfaɪnl ˈdɪvɪdend"
+  },
+  {
+    "name": "retained earnings",
+    "trans": [
+      "留存收益"
+    ],
+    "usphone": "rɪˈteɪnd ˈɜːrnɪŋz",
+    "ukphone": "rɪˈteɪnd ˈɜːnɪŋz"
+  },
+  {
+    "name": "reserves",
+    "trans": [
+      "n. 公积，储备（股东权益的一部分）"
+    ],
+    "usphone": "rɪˈzɜːrvz",
+    "ukphone": "rɪˈzɜːvz"
+  },
+  {
+    "name": "drawings",
+    "trans": [
+      "n. （业主）提款"
+    ],
+    "usphone": "ˈdrɔːɪŋz",
+    "ukphone": "ˈdrɔːɪŋz"
+  },
+  {
+    "name": "capital introduced",
+    "trans": [
+      "业主投入资本"
+    ],
+    "usphone": "ˈkæpɪtl ˌɪntrəˈduːst",
+    "ukphone": "ˈkæpɪtl ˌɪntrəˈdjuːst"
+  },
+  {
+    "name": "partners' current account",
+    "trans": [
+      "合伙人往来账户"
+    ],
+    "usphone": "ˈpɑːrtnərz ˈkɜːrənt əˈkaʊnt",
+    "ukphone": "ˈpɑːtnəz ˈkʌrənt əˈkaʊnt"
+  },
+  {
+    "name": "unwind the discount",
+    "trans": [
+      "转回折现，逐期确认折现利息"
+    ],
+    "usphone": "ˌʌnˈwaɪnd ðə ˈdɪskaʊnt",
+    "ukphone": "ˌʌnˈwaɪnd ðə ˈdɪskaʊnt"
+  },
+  {
+    "name": "financial instrument",
+    "trans": [
+      "金融工具"
+    ],
+    "usphone": "faɪˈnænʃl ˈɪnstrəmənt",
+    "ukphone": "faɪˈnænʃl ˈɪnstrəmənt"
+  },
+  {
+    "name": "performance obligation",
+    "trans": [
+      "履约义务"
+    ],
+    "usphone": "pərˈfɔːrməns ˌɑːblɪˈɡeɪʃn",
+    "ukphone": "pəˈfɔːməns ˌɒblɪˈɡeɪʃn"
+  },
+  {
+    "name": "transaction price",
+    "trans": [
+      "交易价格"
+    ],
+    "usphone": "trænˈzækʃn ˈpraɪs",
+    "ukphone": "trænˈzækʃn ˈpraɪs"
+  },
+  {
+    "name": "recognise revenue",
+    "trans": [
+      "确认收入"
+    ],
+    "usphone": "ˈrekəɡnaɪz ˈrevənuː",
+    "ukphone": "ˈrekəɡnaɪz ˈrevənjuː"
+  },
+  {
+    "name": "point in time",
+    "trans": [
+      "某一时点"
+    ],
+    "usphone": "ˈpɔɪnt ɪn ˈtaɪm",
+    "ukphone": "ˈpɔɪnt ɪn ˈtaɪm"
+  },
+  {
+    "name": "over time",
+    "trans": [
+      "在一段时间内（分期确认）"
+    ],
+    "usphone": "ˈoʊvər ˈtaɪm",
+    "ukphone": "ˈəʊvə ˈtaɪm"
+  },
+  {
+    "name": "stage of completion",
+    "trans": [
+      "完工进度"
+    ],
+    "usphone": "ˈsteɪdʒ əv kəmˈpliːʃn",
+    "ukphone": "ˈsteɪdʒ əv kəmˈpliːʃn"
+  },
+  {
+    "name": "other income",
+    "trans": [
+      "其他收益"
+    ],
+    "usphone": "ˈʌðər ˈɪnkʌm",
+    "ukphone": "ˈʌðə ˈɪnkʌm"
+  },
+  {
+    "name": "finance income",
+    "trans": [
+      "财务收益（如利息收入）"
+    ],
+    "usphone": "ˈfaɪnæns ˈɪnkʌm",
+    "ukphone": "ˈfaɪnæns ˈɪnkʌm"
+  },
+  {
+    "name": "finance cost",
+    "trans": [
+      "财务费用"
+    ],
+    "usphone": "ˈfaɪnæns ˈkɔːst",
+    "ukphone": "ˈfaɪnæns ˈkɒst"
+  },
+  {
+    "name": "distribution costs",
+    "trans": [
+      "分销费用，销售费用"
+    ],
+    "usphone": "ˌdɪstrɪˈbjuːʃn ˈkɔːsts",
+    "ukphone": "ˌdɪstrɪˈbjuːʃn ˈkɒsts"
+  },
+  {
+    "name": "administrative expenses",
+    "trans": [
+      "管理费用"
+    ],
+    "usphone": "ədˈmɪnɪstreɪtɪv ɪkˈspensɪz",
+    "ukphone": "ədˈmɪnɪstrətɪv ɪkˈspensɪz"
+  },
+  {
+    "name": "payroll",
+    "trans": [
+      "n. 工资核算；工资单总额"
+    ],
+    "usphone": "ˈpeɪroʊl",
+    "ukphone": "ˈpeɪrəʊl"
+  },
+  {
+    "name": "employer's contribution",
+    "trans": [
+      "雇主缴款（如社保、养老金）"
+    ],
+    "usphone": "ɪmˈplɔɪərz ˌkɑːntrɪˈbjuːʃn",
+    "ukphone": "ɪmˈplɔɪəz ˌkɒntrɪˈbjuːʃn"
+  },
+  {
+    "name": "depreciation charge",
+    "trans": [
+      "（当期）折旧费用"
+    ],
+    "usphone": "dɪˌpriːʃiˈeɪʃn ˈtʃɑːrdʒ",
+    "ukphone": "dɪˌpriːʃiˈeɪʃn ˈtʃɑːdʒ"
+  },
+  {
+    "name": "charge to profit or loss",
+    "trans": [
+      "计入损益"
+    ],
+    "usphone": "ˈtʃɑːrdʒ tə ˈprɑːfɪt ˈɔːr ˈlɔːs",
+    "ukphone": "ˈtʃɑːdʒ tə ˈprɒfɪt ˈɔː ˈlɒs"
+  },
+  {
+    "name": "write off",
+    "trans": [
+      "核销，注销"
+    ],
+    "usphone": "ˈraɪt ˈɔːf",
+    "ukphone": "ˈraɪt ˈɒf"
+  },
+  {
+    "name": "government grant",
+    "trans": [
+      "政府补助"
+    ],
+    "usphone": "ˈɡʌvərnmənt ˈɡrænt",
+    "ukphone": "ˈɡʌvənmənt ˈɡrɑːnt"
+  },
+  {
+    "name": "exchange difference",
+    "trans": [
+      "汇兑差额"
+    ],
+    "usphone": "ɪksˈtʃeɪndʒ ˈdɪfrəns",
+    "ukphone": "ɪksˈtʃeɪndʒ ˈdɪfrəns"
+  },
+  {
+    "name": "under-provision",
+    "trans": [
+      "n. （上年税款等）计提不足"
+    ],
+    "usphone": "ˌʌndərprəˈvɪʒən",
+    "ukphone": "ˌʌndəprəˈvɪʒən"
+  },
+  {
+    "name": "financial statements",
+    "trans": [
+      "财务报表"
+    ],
+    "usphone": "faɪˈnænʃl ˈsteɪtmənts",
+    "ukphone": "faɪˈnænʃl ˈsteɪtmənts"
+  },
+  {
+    "name": "statement of financial position",
+    "trans": [
+      "资产负债表，财务状况表"
+    ],
+    "usphone": "ˈsteɪtmənt əv faɪˈnænʃl pəˈzɪʃn",
+    "ukphone": "ˈsteɪtmənt əv faɪˈnænʃl pəˈzɪʃn"
+  },
+  {
+    "name": "statement of profit or loss",
+    "trans": [
+      "利润表，损益表"
+    ],
+    "usphone": "ˈsteɪtmənt əv ˈprɑːfɪt ˈɔːr ˈlɔːs",
+    "ukphone": "ˈsteɪtmənt əv ˈprɒfɪt ˈɔː ˈlɒs"
+  },
+  {
+    "name": "statement of cash flows",
+    "trans": [
+      "现金流量表"
+    ],
+    "usphone": "ˈsteɪtmənt əv ˈkæʃ ˈfloʊz",
+    "ukphone": "ˈsteɪtmənt əv ˈkæʃ ˈfləʊz"
+  },
+  {
+    "name": "statement of changes in equity",
+    "trans": [
+      "权益变动表"
+    ],
+    "usphone": "ˈsteɪtmənt əv ˈtʃeɪndʒɪz ɪn ˈekwəti",
+    "ukphone": "ˈsteɪtmənt əv ˈtʃeɪndʒɪz ɪn ˈekwəti"
+  },
+  {
+    "name": "other comprehensive income",
+    "trans": [
+      "其他综合收益"
+    ],
+    "usphone": "ˈʌðər ˌkɑːmprɪˈhensɪv ˈɪnkʌm",
+    "ukphone": "ˈʌðə ˌkɒmprɪˈhensɪv ˈɪnkʌm"
+  },
+  {
+    "name": "operating profit",
+    "trans": [
+      "营业利润"
+    ],
+    "usphone": "ˈɑːpəreɪtɪŋ ˈprɑːfɪt",
+    "ukphone": "ˈɒpəreɪtɪŋ ˈprɒfɪt"
+  },
+  {
+    "name": "profit before tax",
+    "trans": [
+      "税前利润"
+    ],
+    "usphone": "ˈprɑːfɪt bɪˈfɔːr ˈtæks",
+    "ukphone": "ˈprɒfɪt bɪˈfɔː ˈtæks"
+  },
+  {
+    "name": "profit for the year",
+    "trans": [
+      "本年利润，年度净利润"
+    ],
+    "usphone": "ˈprɑːfɪt fər ðə ˈjɪr",
+    "ukphone": "ˈprɒfɪt fə ðə ˈjɪə"
+  },
+  {
+    "name": "direct method",
+    "trans": [
+      "直接法（现金流量表）"
+    ],
+    "usphone": "dəˈrekt ˈmeθəd",
+    "ukphone": "dəˈrekt ˈmeθəd"
+  },
+  {
+    "name": "indirect method",
+    "trans": [
+      "间接法（现金流量表）"
+    ],
+    "usphone": "ˌɪndəˈrekt ˈmeθəd",
+    "ukphone": "ˌɪndəˈrekt ˈmeθəd"
+  },
+  {
+    "name": "add back",
+    "trans": [
+      "加回（非现金费用等）"
+    ],
+    "usphone": "ˈæd ˈbæk",
+    "ukphone": "ˈæd ˈbæk"
+  },
+  {
+    "name": "non-cash item",
+    "trans": [
+      "非现金项目"
+    ],
+    "usphone": "ˌnɑːnˈkæʃ ˈaɪtəm",
+    "ukphone": "ˌnɒnˈkæʃ ˈaɪtəm"
+  },
+  {
+    "name": "notes to the accounts",
+    "trans": [
+      "报表附注"
+    ],
+    "usphone": "ˈnoʊts tə ðə əˈkaʊnts",
+    "ukphone": "ˈnəʊts tə ðə əˈkaʊnts"
+  },
+  {
+    "name": "disclosure",
+    "trans": [
+      "n. 披露"
+    ],
+    "usphone": "dɪsˈkloʊʒər",
+    "ukphone": "dɪsˈkləʊʒə"
+  },
+  {
+    "name": "comparative figures",
+    "trans": [
+      "比较数据（上年数）"
+    ],
+    "usphone": "kəmˈpærətɪv ˈfɪɡjərz",
+    "ukphone": "kəmˈpærətɪv ˈfɪɡəz"
+  },
+  {
+    "name": "offsetting",
+    "trans": [
+      "n. （资产负债或收支的）相互抵销"
+    ],
+    "usphone": "ˈɔːfsetɪŋ",
+    "ukphone": "ˈɒfsetɪŋ"
+  },
+  {
+    "name": "events after the reporting period",
+    "trans": [
+      "报告期后事项"
+    ],
+    "usphone": "ɪˈvents ˈæftər ðə rɪˈpɔːrtɪŋ ˈpɪriəd",
+    "ukphone": "ɪˈvents ˈɑːftə ðə rɪˈpɔːtɪŋ ˈpɪəriəd"
+  },
+  {
+    "name": "adjusting event",
+    "trans": [
+      "调整事项（期后，需改报表）"
+    ],
+    "usphone": "əˈdʒʌstɪŋ ɪˈvent",
+    "ukphone": "əˈdʒʌstɪŋ ɪˈvent"
+  },
+  {
+    "name": "non-adjusting event",
+    "trans": [
+      "非调整事项（期后，只需披露）"
+    ],
+    "usphone": "ˌnɑːnəˈdʒʌstɪŋ ɪˈvent",
+    "ukphone": "ˌnɒnəˈdʒʌstɪŋ ɪˈvent"
+  },
+  {
+    "name": "prior period error",
+    "trans": [
+      "前期差错"
+    ],
+    "usphone": "ˈpraɪər ˈpɪriəd ˈerər",
+    "ukphone": "ˈpraɪə ˈpɪəriəd ˈerə"
+  },
+  {
+    "name": "retrospectively",
+    "trans": [
+      "adv. 追溯地"
+    ],
+    "usphone": "ˌretrəˈspektɪvli",
+    "ukphone": "ˌretrəˈspektɪvli"
+  },
+  {
+    "name": "prospectively",
+    "trans": [
+      "adv. 未来适用地（不追溯）"
+    ],
+    "usphone": "prəˈspektɪvli",
+    "ukphone": "prəˈspektɪvli"
+  },
+  {
+    "name": "accounting estimate",
+    "trans": [
+      "会计估计"
+    ],
+    "usphone": "əˈkaʊntɪŋ ˈestɪmət",
+    "ukphone": "əˈkaʊntɪŋ ˈestɪmət"
+  },
+  {
+    "name": "true and fair view",
+    "trans": [
+      "真实公允的反映"
+    ],
+    "usphone": "ˈtruː ən ˈfer ˈvjuː",
+    "ukphone": "ˈtruː ən ˈfeə ˈvjuː"
+  },
+  {
+    "name": "draft accounts",
+    "trans": [
+      "报表初稿"
+    ],
+    "usphone": "ˈdræft əˈkaʊnts",
+    "ukphone": "ˈdrɑːft əˈkaʊnts"
+  },
+  {
+    "name": "file the accounts",
+    "trans": [
+      "报送财务报表"
+    ],
+    "usphone": "ˈfaɪl ðə əˈkaʊnts",
+    "ukphone": "ˈfaɪl ðə əˈkaʊnts"
+  },
+  {
+    "name": "parent company",
+    "trans": [
+      "母公司"
+    ],
+    "usphone": "ˈperənt ˈkʌmpəni",
+    "ukphone": "ˈpeərənt ˈkʌmpəni"
+  },
+  {
+    "name": "subsidiary",
+    "trans": [
+      "n. 子公司"
+    ],
+    "usphone": "səbˈsɪdieri",
+    "ukphone": "səbˈsɪdiəri"
+  },
+  {
+    "name": "associate",
+    "trans": [
+      "n. 联营企业（有重大影响）"
+    ],
+    "usphone": "əˈsoʊsiət",
+    "ukphone": "əˈsəʊsiət"
+  },
+  {
+    "name": "significant influence",
+    "trans": [
+      "重大影响"
+    ],
+    "usphone": "sɪɡˈnɪfɪkənt ˈɪnfluəns",
+    "ukphone": "sɪɡˈnɪfɪkənt ˈɪnfluəns"
+  },
+  {
+    "name": "consolidated financial statements",
+    "trans": [
+      "合并财务报表"
+    ],
+    "usphone": "kənˈsɑːlɪdeɪtɪd faɪˈnænʃl ˈsteɪtmənts",
+    "ukphone": "kənˈsɒlɪdeɪtɪd faɪˈnænʃl ˈsteɪtmənts"
+  },
+  {
+    "name": "non-controlling interest",
+    "trans": [
+      "非控制性权益，少数股东权益"
+    ],
+    "usphone": "ˌnɑːnkənˈtroʊlɪŋ ˈɪntrəst",
+    "ukphone": "ˌnɒnkənˈtrəʊlɪŋ ˈɪntrəst"
+  },
+  {
+    "name": "equity method",
+    "trans": [
+      "权益法"
+    ],
+    "usphone": "ˈekwəti ˈmeθəd",
+    "ukphone": "ˈekwəti ˈmeθəd"
+  },
+  {
+    "name": "intra-group transaction",
+    "trans": [
+      "集团内部交易"
+    ],
+    "usphone": "ˌɪntrəˈɡruːp trænˈzækʃn",
+    "ukphone": "ˌɪntrəˈɡruːp trænˈzækʃn"
+  },
+  {
+    "name": "intercompany balance",
+    "trans": [
+      "公司间往来余额"
+    ],
+    "usphone": "ˌɪntərˈkʌmpəni ˈbæləns",
+    "ukphone": "ˌɪntəˈkʌmpəni ˈbæləns"
+  },
+  {
+    "name": "unrealised profit",
+    "trans": [
+      "未实现利润"
+    ],
+    "usphone": "ˌʌnˈriːəlaɪzd ˈprɑːfɪt",
+    "ukphone": "ˌʌnˈriːəlaɪzd ˈprɒfɪt"
+  },
+  {
+    "name": "eliminate on consolidation",
+    "trans": [
+      "合并时抵销"
+    ],
+    "usphone": "ɪˈlɪmɪneɪt ɑːn kənˌsɑːlɪˈdeɪʃn",
+    "ukphone": "ɪˈlɪmɪneɪt ɒn kənˌsɒlɪˈdeɪʃn"
+  },
+  {
+    "name": "purchase consideration",
+    "trans": [
+      "购买对价，收购价款"
+    ],
+    "usphone": "ˈpɜːrtʃəs kənˌsɪdəˈreɪʃn",
+    "ukphone": "ˈpɜːtʃəs kənˌsɪdəˈreɪʃn"
+  },
+  {
+    "name": "date of acquisition",
+    "trans": [
+      "购买日，收购日"
+    ],
+    "usphone": "ˈdeɪt əv ˌækwɪˈzɪʃn",
+    "ukphone": "ˈdeɪt əv ˌækwɪˈzɪʃn"
+  },
+  {
+    "name": "pre-acquisition profit",
+    "trans": [
+      "收购前利润"
+    ],
+    "usphone": "ˌpriːækwɪˈzɪʃən ˈprɑːfɪt",
+    "ukphone": "ˌpriːækwɪˈzɪʃən ˈprɒfɪt"
+  },
+  {
+    "name": "direct cost",
+    "trans": [
+      "直接成本"
+    ],
+    "usphone": "dəˈrekt ˈkɔːst",
+    "ukphone": "dəˈrekt ˈkɒst"
+  },
+  {
+    "name": "indirect cost",
+    "trans": [
+      "间接成本"
+    ],
+    "usphone": "ˌɪndəˈrekt ˈkɔːst",
+    "ukphone": "ˌɪndəˈrekt ˈkɒst"
+  },
+  {
+    "name": "direct materials",
+    "trans": [
+      "直接材料"
+    ],
+    "usphone": "dəˈrekt məˈtɪriəlz",
+    "ukphone": "dəˈrekt məˈtɪəriəlz"
+  },
+  {
+    "name": "direct labour",
+    "trans": [
+      "直接人工"
+    ],
+    "usphone": "dəˈrekt ˈleɪbər",
+    "ukphone": "dəˈrekt ˈleɪbə"
+  },
+  {
+    "name": "prime cost",
+    "trans": [
+      "主要成本（直接成本合计）"
+    ],
+    "usphone": "ˈpraɪm ˈkɔːst",
+    "ukphone": "ˈpraɪm ˈkɒst"
+  },
+  {
+    "name": "semi-variable cost",
+    "trans": [
+      "半变动成本"
+    ],
+    "usphone": "ˌsemiˈveriəbl ˈkɔːst",
+    "ukphone": "ˌsemiˈveəriəbl ˈkɒst"
+  },
+  {
+    "name": "stepped cost",
+    "trans": [
+      "阶梯成本"
+    ],
+    "usphone": "ˈstept ˈkɔːst",
+    "ukphone": "ˈstept ˈkɒst"
+  },
+  {
+    "name": "high-low method",
+    "trans": [
+      "高低点法"
+    ],
+    "usphone": "ˌhaɪˈloʊ ˈmeθəd",
+    "ukphone": "ˌhaɪˈləʊ ˈmeθəd"
+  },
+  {
+    "name": "cost centre",
+    "trans": [
+      "成本中心"
+    ],
+    "usphone": "ˈkɔːst ˈsentər",
+    "ukphone": "ˈkɒst ˈsentə"
+  },
+  {
+    "name": "profit centre",
+    "trans": [
+      "利润中心"
+    ],
+    "usphone": "ˈprɑːfɪt ˈsentər",
+    "ukphone": "ˈprɒfɪt ˈsentə"
+  },
+  {
+    "name": "cost unit",
+    "trans": [
+      "成本单位（计算成本的对象）"
+    ],
+    "usphone": "ˈkɔːst ˈjuːnɪt",
+    "ukphone": "ˈkɒst ˈjuːnɪt"
+  },
+  {
+    "name": "cost driver",
+    "trans": [
+      "成本动因"
+    ],
+    "usphone": "ˈkɔːst ˈdraɪvər",
+    "ukphone": "ˈkɒst ˈdraɪvə"
+  },
+  {
+    "name": "cost allocation",
+    "trans": [
+      "成本分配（直接归属）"
+    ],
+    "usphone": "ˈkɔːst ˌæləˈkeɪʃn",
+    "ukphone": "ˈkɒst ˌæləˈkeɪʃn"
+  },
+  {
+    "name": "apportionment",
+    "trans": [
+      "n. （成本的）分摊"
+    ],
+    "usphone": "əˈpɔːrʃnmənt",
+    "ukphone": "əˈpɔːʃnmənt"
+  },
+  {
+    "name": "overhead absorption rate",
+    "trans": [
+      "制造费用分配率"
+    ],
+    "usphone": "ˈoʊvərhed əbˈzɔːrpʃn ˈreɪt",
+    "ukphone": "ˈəʊvəhed əbˈzɔːpʃn ˈreɪt"
+  },
+  {
+    "name": "over-absorption",
+    "trans": [
+      "n. 多分配（制造费用）"
+    ],
+    "usphone": "ˌoʊvərəbˈzɔːrpʃən",
+    "ukphone": "ˌəʊvərəbˈzɔːpʃən"
+  },
+  {
+    "name": "under-absorption",
+    "trans": [
+      "n. 少分配（制造费用）"
+    ],
+    "usphone": "ˌʌndərəbˈzɔːrpʃən",
+    "ukphone": "ˌʌndərəbˈzɔːpʃən"
+  },
+  {
+    "name": "absorption costing",
+    "trans": [
+      "完全成本法，吸收成本法"
+    ],
+    "usphone": "əbˈzɔːrpʃn ˈkɔːstɪŋ",
+    "ukphone": "əbˈzɔːpʃn ˈkɒstɪŋ"
+  },
+  {
+    "name": "marginal costing",
+    "trans": [
+      "边际成本法，变动成本法"
+    ],
+    "usphone": "ˈmɑːrdʒɪnl ˈkɔːstɪŋ",
+    "ukphone": "ˈmɑːdʒɪnl ˈkɒstɪŋ"
+  },
+  {
+    "name": "activity-based costing",
+    "trans": [
+      "作业成本法"
+    ],
+    "usphone": "ækˈtɪvətiˌbeɪst ˈkɔːstɪŋ",
+    "ukphone": "ækˈtɪvətiˌbeɪst ˈkɒstɪŋ"
+  },
+  {
+    "name": "job costing",
+    "trans": [
+      "分批成本法，订单成本法"
+    ],
+    "usphone": "ˈdʒɑːb ˈkɔːstɪŋ",
+    "ukphone": "ˈdʒɒb ˈkɒstɪŋ"
+  },
+  {
+    "name": "process costing",
+    "trans": [
+      "分步成本法"
+    ],
+    "usphone": "ˈprɑːses ˈkɔːstɪŋ",
+    "ukphone": "ˈprəʊses ˈkɒstɪŋ"
+  },
+  {
+    "name": "equivalent units",
+    "trans": [
+      "约当产量"
+    ],
+    "usphone": "ɪˈkwɪvələnt ˈjuːnɪts",
+    "ukphone": "ɪˈkwɪvələnt ˈjuːnɪts"
+  },
+  {
+    "name": "normal loss",
+    "trans": [
+      "正常损耗"
+    ],
+    "usphone": "ˈnɔːrml ˈlɔːs",
+    "ukphone": "ˈnɔːml ˈlɒs"
+  },
+  {
+    "name": "abnormal loss",
+    "trans": [
+      "非正常损耗"
+    ],
+    "usphone": "æbˈnɔːrml ˈlɔːs",
+    "ukphone": "æbˈnɔːml ˈlɒs"
+  },
+  {
+    "name": "by-product",
+    "trans": [
+      "n. 副产品（价值很小）"
+    ],
+    "usphone": "ˈbaɪˌprɑːdʌkt",
+    "ukphone": "ˈbaɪˌprɒdʌkt"
+  },
+  {
+    "name": "joint products",
+    "trans": [
+      "联产品"
+    ],
+    "usphone": "ˈdʒɔɪnt ˈprɑːdʌkts",
+    "ukphone": "ˈdʒɔɪnt ˈprɒdʌkts"
+  },
+  {
+    "name": "split-off point",
+    "trans": [
+      "分离点"
+    ],
+    "usphone": "ˈsplɪtɔːf ˈpɔɪnt",
+    "ukphone": "ˈsplɪtɒf ˈpɔɪnt"
+  },
+  {
+    "name": "target costing",
+    "trans": [
+      "目标成本法"
+    ],
+    "usphone": "ˈtɑːrɡɪt ˈkɔːstɪŋ",
+    "ukphone": "ˈtɑːɡɪt ˈkɒstɪŋ"
+  },
+  {
+    "name": "life-cycle costing",
+    "trans": [
+      "生命周期成本法"
+    ],
+    "usphone": "ˈlaɪfˌsaɪkl ˈkɔːstɪŋ",
+    "ukphone": "ˈlaɪfˌsaɪkl ˈkɒstɪŋ"
+  },
+  {
+    "name": "economic order quantity",
+    "trans": [
+      "经济订货量"
+    ],
+    "usphone": "ˌiːkəˈnɑːmɪk ˈɔːrdər ˈkwɑːntəti",
+    "ukphone": "ˌiːkəˈnɒmɪk ˈɔːdə ˈkwɒntəti"
+  },
+  {
+    "name": "reorder level",
+    "trans": [
+      "再订货点"
+    ],
+    "usphone": "ˌriːˈɔːrdər ˈlevl",
+    "ukphone": "ˌriːˈɔːdə ˈlevl"
+  },
+  {
+    "name": "buffer inventory",
+    "trans": [
+      "安全库存"
+    ],
+    "usphone": "ˈbʌfər ˈɪnvəntɔːri",
+    "ukphone": "ˈbʌfə ˈɪnvəntri"
+  },
+  {
+    "name": "lead time",
+    "trans": [
+      "（订货到交货的）前置时间"
+    ],
+    "usphone": "ˈliːd ˈtaɪm",
+    "ukphone": "ˈliːd ˈtaɪm"
+  },
+  {
+    "name": "idle time",
+    "trans": [
+      "停工时间，闲置工时"
+    ],
+    "usphone": "ˈaɪdl ˈtaɪm",
+    "ukphone": "ˈaɪdl ˈtaɪm"
+  },
+  {
+    "name": "relevant cost",
+    "trans": [
+      "相关成本（影响决策的成本）"
+    ],
+    "usphone": "ˈreləvənt ˈkɔːst",
+    "ukphone": "ˈreləvənt ˈkɒst"
+  },
+  {
+    "name": "budget holder",
+    "trans": [
+      "预算负责人"
+    ],
+    "usphone": "ˈbʌdʒɪt ˈhoʊldər",
+    "ukphone": "ˈbʌdʒɪt ˈhəʊldə"
+  },
+  {
+    "name": "master budget",
+    "trans": [
+      "总预算"
+    ],
+    "usphone": "ˈmæstər ˈbʌdʒɪt",
+    "ukphone": "ˈmɑːstə ˈbʌdʒɪt"
+  },
+  {
+    "name": "cash budget",
+    "trans": [
+      "现金预算"
+    ],
+    "usphone": "ˈkæʃ ˈbʌdʒɪt",
+    "ukphone": "ˈkæʃ ˈbʌdʒɪt"
+  },
+  {
+    "name": "limiting factor",
+    "trans": [
+      "限制因素（限制产量的资源）"
+    ],
+    "usphone": "ˈlɪmɪtɪŋ ˈfæktər",
+    "ukphone": "ˈlɪmɪtɪŋ ˈfæktə"
+  },
+  {
+    "name": "fixed budget",
+    "trans": [
+      "固定预算"
+    ],
+    "usphone": "ˈfɪkst ˈbʌdʒɪt",
+    "ukphone": "ˈfɪkst ˈbʌdʒɪt"
+  },
+  {
+    "name": "flexible budget",
+    "trans": [
+      "弹性预算"
+    ],
+    "usphone": "ˈfleksəbl ˈbʌdʒɪt",
+    "ukphone": "ˈfleksəbl ˈbʌdʒɪt"
+  },
+  {
+    "name": "flex the budget",
+    "trans": [
+      "按实际产量调整预算"
+    ],
+    "usphone": "ˈfleks ðə ˈbʌdʒɪt",
+    "ukphone": "ˈfleks ðə ˈbʌdʒɪt"
+  },
+  {
+    "name": "rolling budget",
+    "trans": [
+      "滚动预算"
+    ],
+    "usphone": "ˈroʊlɪŋ ˈbʌdʒɪt",
+    "ukphone": "ˈrəʊlɪŋ ˈbʌdʒɪt"
+  },
+  {
+    "name": "zero-based budgeting",
+    "trans": [
+      "零基预算法"
+    ],
+    "usphone": "ˌzɪroʊˈbeɪst ˈbʌdʒɪtɪŋ",
+    "ukphone": "ˌzɪərəʊˈbeɪst ˈbʌdʒɪtɪŋ"
+  },
+  {
+    "name": "incremental budgeting",
+    "trans": [
+      "增量预算法"
+    ],
+    "usphone": "ˌɪŋkrəˈmentl ˈbʌdʒɪtɪŋ",
+    "ukphone": "ˌɪŋkrəˈmentl ˈbʌdʒɪtɪŋ"
+  },
+  {
+    "name": "top-down budgeting",
+    "trans": [
+      "自上而下编制预算"
+    ],
+    "usphone": "ˌtɑːpˈdaʊn ˈbʌdʒɪtɪŋ",
+    "ukphone": "ˌtɒpˈdaʊn ˈbʌdʒɪtɪŋ"
+  },
+  {
+    "name": "participative budgeting",
+    "trans": [
+      "参与式预算（下级参与编制）"
+    ],
+    "usphone": "pɑːrˈtɪsɪpətɪv ˈbʌdʒɪtɪŋ",
+    "ukphone": "pɑːˈtɪsɪpətɪv ˈbʌdʒɪtɪŋ"
+  },
+  {
+    "name": "budgetary slack",
+    "trans": [
+      "预算松弛（故意留的余地）"
+    ],
+    "usphone": "ˈbʌdʒɪteri ˈslæk",
+    "ukphone": "ˈbʌdʒɪtəri ˈslæk"
+  },
+  {
+    "name": "responsibility accounting",
+    "trans": [
+      "责任会计"
+    ],
+    "usphone": "rɪˌspɑːnsəˈbɪləti əˈkaʊntɪŋ",
+    "ukphone": "rɪˌspɒnsəˈbɪləti əˈkaʊntɪŋ"
+  },
+  {
+    "name": "controllable cost",
+    "trans": [
+      "可控成本"
+    ],
+    "usphone": "kənˈtroʊləbl ˈkɔːst",
+    "ukphone": "kənˈtrəʊləbl ˈkɒst"
+  },
+  {
+    "name": "management accounts",
+    "trans": [
+      "管理层报表（内部用）"
+    ],
+    "usphone": "ˈmænɪdʒmənt əˈkaʊnts",
+    "ukphone": "ˈmænɪdʒmənt əˈkaʊnts"
+  },
+  {
+    "name": "standard cost",
+    "trans": [
+      "标准成本"
+    ],
+    "usphone": "ˈstændərd ˈkɔːst",
+    "ukphone": "ˈstændəd ˈkɒst"
+  },
+  {
+    "name": "variance analysis",
+    "trans": [
+      "差异分析"
+    ],
+    "usphone": "ˈveriəns əˈnæləsɪs",
+    "ukphone": "ˈveəriəns əˈnæləsɪs"
+  },
+  {
+    "name": "favourable variance",
+    "trans": [
+      "有利差异"
+    ],
+    "usphone": "ˈfeɪvərəbl ˈveriəns",
+    "ukphone": "ˈfeɪvərəbl ˈveəriəns"
+  },
+  {
+    "name": "adverse variance",
+    "trans": [
+      "不利差异"
+    ],
+    "usphone": "ˈædvɜːrs ˈveriəns",
+    "ukphone": "ˈædvɜːs ˈveəriəns"
+  },
+  {
+    "name": "material price variance",
+    "trans": [
+      "材料价格差异"
+    ],
+    "usphone": "məˈtɪriəl ˈpraɪs ˈveriəns",
+    "ukphone": "məˈtɪəriəl ˈpraɪs ˈveəriəns"
+  },
+  {
+    "name": "material usage variance",
+    "trans": [
+      "材料用量差异"
+    ],
+    "usphone": "məˈtɪriəl ˈjuːsɪdʒ ˈveriəns",
+    "ukphone": "məˈtɪəriəl ˈjuːsɪdʒ ˈveəriəns"
+  },
+  {
+    "name": "labour rate variance",
+    "trans": [
+      "人工工资率差异"
+    ],
+    "usphone": "ˈleɪbər ˈreɪt ˈveriəns",
+    "ukphone": "ˈleɪbə ˈreɪt ˈveəriəns"
+  },
+  {
+    "name": "labour efficiency variance",
+    "trans": [
+      "人工效率差异"
+    ],
+    "usphone": "ˈleɪbər ɪˈfɪʃnsi ˈveriəns",
+    "ukphone": "ˈleɪbə ɪˈfɪʃnsi ˈveəriəns"
+  },
+  {
+    "name": "sales volume variance",
+    "trans": [
+      "销量差异"
+    ],
+    "usphone": "ˈseɪlz ˈvɑːljuːm ˈveriəns",
+    "ukphone": "ˈseɪlz ˈvɒljuːm ˈveəriəns"
+  },
+  {
+    "name": "overspend",
+    "trans": [
+      "v. 超支"
+    ],
+    "usphone": "ˌoʊvərˈspend",
+    "ukphone": "ˌəʊvəˈspend"
+  },
+  {
+    "name": "moving average",
+    "trans": [
+      "移动平均数"
+    ],
+    "usphone": "ˈmuːvɪŋ ˈævərɪdʒ",
+    "ukphone": "ˈmuːvɪŋ ˈævərɪdʒ"
+  },
+  {
+    "name": "seasonal variation",
+    "trans": [
+      "季节性波动"
+    ],
+    "usphone": "ˈsiːzənl ˌveriˈeɪʃn",
+    "ukphone": "ˈsiːzənl ˌveəriˈeɪʃn"
+  },
+  {
+    "name": "ratio analysis",
+    "trans": [
+      "比率分析"
+    ],
+    "usphone": "ˈreɪʃioʊ əˈnæləsɪs",
+    "ukphone": "ˈreɪʃiəʊ əˈnæləsɪs"
+  },
+  {
+    "name": "return on capital employed",
+    "trans": [
+      "资本回报率，已动用资本回报率"
+    ],
+    "usphone": "rɪˈtɜːrn ɑːn ˈkæpɪtl ɪmˈplɔɪd",
+    "ukphone": "rɪˈtɜːn ɒn ˈkæpɪtl ɪmˈplɔɪd"
+  },
+  {
+    "name": "asset turnover",
+    "trans": [
+      "资产周转率"
+    ],
+    "usphone": "ˈæset ˈtɜːrnoʊvər",
+    "ukphone": "ˈæset ˈtɜːnəʊvə"
+  },
+  {
+    "name": "inventory turnover",
+    "trans": [
+      "存货周转率"
+    ],
+    "usphone": "ˈɪnvəntɔːri ˈtɜːrnoʊvər",
+    "ukphone": "ˈɪnvəntri ˈtɜːnəʊvə"
+  },
+  {
+    "name": "inventory days",
+    "trans": [
+      "存货周转天数"
+    ],
+    "usphone": "ˈɪnvəntɔːri ˈdeɪz",
+    "ukphone": "ˈɪnvəntri ˈdeɪz"
+  },
+  {
+    "name": "receivables days",
+    "trans": [
+      "应收账款周转天数"
+    ],
+    "usphone": "rɪˈsiːvəblz ˈdeɪz",
+    "ukphone": "rɪˈsiːvəblz ˈdeɪz"
+  },
+  {
+    "name": "payables days",
+    "trans": [
+      "应付账款周转天数"
+    ],
+    "usphone": "ˈpeɪəblz ˈdeɪz",
+    "ukphone": "ˈpeɪəblz ˈdeɪz"
+  },
+  {
+    "name": "cash operating cycle",
+    "trans": [
+      "现金营运周期"
+    ],
+    "usphone": "ˈkæʃ ˈɑːpəreɪtɪŋ ˈsaɪkl",
+    "ukphone": "ˈkæʃ ˈɒpəreɪtɪŋ ˈsaɪkl"
+  },
+  {
+    "name": "gearing",
+    "trans": [
+      "n. 财务杠杆，负债比率"
+    ],
+    "usphone": "ˈɡɪrɪŋ",
+    "ukphone": "ˈɡɪərɪŋ"
+  },
+  {
+    "name": "interest cover",
+    "trans": [
+      "利息保障倍数"
+    ],
+    "usphone": "ˈɪntrəst ˈkʌvər",
+    "ukphone": "ˈɪntrəst ˈkʌvə"
+  },
+  {
+    "name": "mark-up",
+    "trans": [
+      "n. 成本加成（利润占成本的比率）"
+    ],
+    "usphone": "ˈmɑːrkʌp",
+    "ukphone": "ˈmɑːkʌp"
+  },
+  {
+    "name": "benchmarking",
+    "trans": [
+      "n. 标杆比较，对标"
+    ],
+    "usphone": "ˈbentʃmɑːrkɪŋ",
+    "ukphone": "ˈbentʃmɑːkɪŋ"
+  },
+  {
+    "name": "key performance indicator",
+    "trans": [
+      "关键绩效指标"
+    ],
+    "usphone": "ˈkiː pərˈfɔːrməns ˈɪndɪkeɪtər",
+    "ukphone": "ˈkiː pəˈfɔːməns ˈɪndɪkeɪtə"
+  },
+  {
+    "name": "balanced scorecard",
+    "trans": [
+      "平衡计分卡"
+    ],
+    "usphone": "ˈbælənst ˈskɔːrkɑːrd",
+    "ukphone": "ˈbælənst ˈskɔːkɑːd"
+  },
+  {
+    "name": "return on investment",
+    "trans": [
+      "投资回报率"
+    ],
+    "usphone": "rɪˈtɜːrn ɑːn ɪnˈvestmənt",
+    "ukphone": "rɪˈtɜːn ɒn ɪnˈvestmənt"
+  },
+  {
+    "name": "residual income",
+    "trans": [
+      "剩余收益"
+    ],
+    "usphone": "rɪˈzɪdʒuəl ˈɪnkʌm",
+    "ukphone": "rɪˈzɪdjuəl ˈɪnkʌm"
+  },
+  {
+    "name": "value for money",
+    "trans": [
+      "物有所值；资金效益"
+    ],
+    "usphone": "ˈvæljuː fər ˈmʌni",
+    "ukphone": "ˈvæljuː fə ˈmʌni"
+  },
+  {
+    "name": "window dressing",
+    "trans": [
+      "粉饰报表"
+    ],
+    "usphone": "ˈwɪndoʊ ˈdresɪŋ",
+    "ukphone": "ˈwɪndəʊ ˈdresɪŋ"
+  },
+  {
+    "name": "overtrading",
+    "trans": [
+      "n. 过度经营（扩张过快、资金不足）"
+    ],
+    "usphone": "ˌoʊvərˈtreɪdɪŋ",
+    "ukphone": "ˌəʊvəˈtreɪdɪŋ"
+  },
+  {
+    "name": "assurance engagement",
+    "trans": [
+      "鉴证业务"
+    ],
+    "usphone": "əˈʃʊrəns ɪnˈɡeɪdʒmənt",
+    "ukphone": "əˈʃʊərəns ɪnˈɡeɪdʒmənt"
+  },
+  {
+    "name": "reasonable assurance",
+    "trans": [
+      "合理保证"
+    ],
+    "usphone": "ˈriːznəbl əˈʃʊrəns",
+    "ukphone": "ˈriːznəbl əˈʃʊərəns"
+  },
+  {
+    "name": "limited assurance",
+    "trans": [
+      "有限保证"
+    ],
+    "usphone": "ˈlɪmɪtɪd əˈʃʊrəns",
+    "ukphone": "ˈlɪmɪtɪd əˈʃʊərəns"
+  },
+  {
+    "name": "audit firm",
+    "trans": [
+      "会计师事务所"
+    ],
+    "usphone": "ˈɔːdɪt ˈfɜːrm",
+    "ukphone": "ˈɔːdɪt ˈfɜːm"
+  },
+  {
+    "name": "engagement partner",
+    "trans": [
+      "项目合伙人"
+    ],
+    "usphone": "ɪnˈɡeɪdʒmənt ˈpɑːrtnər",
+    "ukphone": "ɪnˈɡeɪdʒmənt ˈpɑːtnə"
+  },
+  {
+    "name": "integrity",
+    "trans": [
+      "n. 诚信"
+    ],
+    "usphone": "ɪnˈteɡrəti",
+    "ukphone": "ɪnˈteɡrəti"
+  },
+  {
+    "name": "objectivity",
+    "trans": [
+      "n. 客观公正"
+    ],
+    "usphone": "ˌɑːbdʒekˈtɪvəti",
+    "ukphone": "ˌɒbdʒekˈtɪvəti"
+  },
+  {
+    "name": "due care",
+    "trans": [
+      "应有的关注，尽职"
+    ],
+    "usphone": "ˈduː ˈker",
+    "ukphone": "ˈdjuː ˈkeə"
+  },
+  {
+    "name": "confidentiality",
+    "trans": [
+      "n. 保密"
+    ],
+    "usphone": "ˌkɑːnfɪˌdenʃiˈæləti",
+    "ukphone": "ˌkɒnfɪˌdenʃiˈæləti"
+  },
+  {
+    "name": "professional behaviour",
+    "trans": [
+      "良好职业行为"
+    ],
+    "usphone": "prəˈfeʃənl bɪˈheɪvjər",
+    "ukphone": "prəˈfeʃənl bɪˈheɪvjə"
+  },
+  {
+    "name": "auditor independence",
+    "trans": [
+      "审计师独立性"
+    ],
+    "usphone": "ˈɔːdɪtər ˌɪndɪˈpendəns",
+    "ukphone": "ˈɔːdɪtə ˌɪndɪˈpendəns"
+  },
+  {
+    "name": "self-interest threat",
+    "trans": [
+      "自身利益威胁"
+    ],
+    "usphone": "ˌselfˈɪntrəst ˈθret",
+    "ukphone": "ˌselfˈɪntrəst ˈθret"
+  },
+  {
+    "name": "self-review threat",
+    "trans": [
+      "自我评价威胁"
+    ],
+    "usphone": "ˌselfrɪˈvjuː ˈθret",
+    "ukphone": "ˌselfrɪˈvjuː ˈθret"
+  },
+  {
+    "name": "advocacy threat",
+    "trans": [
+      "过度推介威胁"
+    ],
+    "usphone": "ˈædvəkəsi ˈθret",
+    "ukphone": "ˈædvəkəsi ˈθret"
+  },
+  {
+    "name": "familiarity threat",
+    "trans": [
+      "密切关系威胁"
+    ],
+    "usphone": "fəˌmɪliˈærəti ˈθret",
+    "ukphone": "fəˌmɪliˈærəti ˈθret"
+  },
+  {
+    "name": "intimidation threat",
+    "trans": [
+      "外在压力威胁"
+    ],
+    "usphone": "ɪnˌtɪmɪˈdeɪʃən ˈθret",
+    "ukphone": "ɪnˌtɪmɪˈdeɪʃən ˈθret"
+  },
+  {
+    "name": "safeguard",
+    "trans": [
+      "n. 防范措施"
+    ],
+    "usphone": "ˈseɪfɡɑːrd",
+    "ukphone": "ˈseɪfɡɑːd"
+  },
+  {
+    "name": "conflict of interest",
+    "trans": [
+      "利益冲突（影响独立性）"
+    ],
+    "usphone": "ˈkɑːnflɪkt əv ˈɪntrəst",
+    "ukphone": "ˈkɒnflɪkt əv ˈɪntrəst"
+  },
+  {
+    "name": "corporate governance",
+    "trans": [
+      "公司治理"
+    ],
+    "usphone": "ˈkɔːrpərət ˈɡʌvərnəns",
+    "ukphone": "ˈkɔːpərət ˈɡʌvənəns"
+  },
+  {
+    "name": "non-executive director",
+    "trans": [
+      "非执行董事"
+    ],
+    "usphone": "ˌnɑːnɪɡˈzekjətɪv dəˈrektər",
+    "ukphone": "ˌnɒnɪɡˈzekjətɪv dəˈrektə"
+  },
+  {
+    "name": "those charged with governance",
+    "trans": [
+      "治理层（如董事会）"
+    ],
+    "usphone": "ˈðoʊz ˈtʃɑːrdʒd wɪð ˈɡʌvərnəns",
+    "ukphone": "ˈðəʊz ˈtʃɑːdʒd wɪð ˈɡʌvənəns"
+  },
+  {
+    "name": "stewardship",
+    "trans": [
+      "n. 受托责任（代人管好资产）"
+    ],
+    "usphone": "ˈstuərdˌʃɪp",
+    "ukphone": "ˈstjuːədʃɪp"
+  },
+  {
+    "name": "expectation gap",
+    "trans": [
+      "（公众对审计的）期望差距"
+    ],
+    "usphone": "ˌekspekˈteɪʃn ˈɡæp",
+    "ukphone": "ˌekspekˈteɪʃn ˈɡæp"
+  },
+  {
+    "name": "professional clearance",
+    "trans": [
+      "（接任前向前任审计师取得的）无异议函"
+    ],
+    "usphone": "prəˈfeʃənl ˈklɪrəns",
+    "ukphone": "prəˈfeʃənl ˈklɪərəns"
+  },
+  {
+    "name": "audit plan",
+    "trans": [
+      "审计计划"
+    ],
+    "usphone": "ˈɔːdɪt ˈplæn",
+    "ukphone": "ˈɔːdɪt ˈplæn"
+  },
+  {
+    "name": "audit strategy",
+    "trans": [
+      "总体审计策略"
+    ],
+    "usphone": "ˈɔːdɪt ˈstrætədʒi",
+    "ukphone": "ˈɔːdɪt ˈstrætədʒi"
+  },
+  {
+    "name": "audit risk",
+    "trans": [
+      "审计风险"
+    ],
+    "usphone": "ˈɔːdɪt ˈrɪsk",
+    "ukphone": "ˈɔːdɪt ˈrɪsk"
+  },
+  {
+    "name": "inherent risk",
+    "trans": [
+      "固有风险"
+    ],
+    "usphone": "ɪnˈherənt ˈrɪsk",
+    "ukphone": "ɪnˈherənt ˈrɪsk"
+  },
+  {
+    "name": "control risk",
+    "trans": [
+      "控制风险"
+    ],
+    "usphone": "kənˈtroʊl ˈrɪsk",
+    "ukphone": "kənˈtrəʊl ˈrɪsk"
+  },
+  {
+    "name": "detection risk",
+    "trans": [
+      "检查风险"
+    ],
+    "usphone": "dɪˈtekʃn ˈrɪsk",
+    "ukphone": "dɪˈtekʃn ˈrɪsk"
+  },
+  {
+    "name": "risk assessment",
+    "trans": [
+      "风险评估（审计计划阶段）"
+    ],
+    "usphone": "ˈrɪsk əˈsesmənt",
+    "ukphone": "ˈrɪsk əˈsesmənt"
+  },
+  {
+    "name": "risk of material misstatement",
+    "trans": [
+      "重大错报风险"
+    ],
+    "usphone": "ˈrɪsk əv məˈtɪriəl ˌmɪsˈsteɪtmənt",
+    "ukphone": "ˈrɪsk əv məˈtɪəriəl ˌmɪsˈsteɪtmənt"
+  },
+  {
+    "name": "significant risk",
+    "trans": [
+      "特别风险，重大风险"
+    ],
+    "usphone": "sɪɡˈnɪfɪkənt ˈrɪsk",
+    "ukphone": "sɪɡˈnɪfɪkənt ˈrɪsk"
+  },
+  {
+    "name": "performance materiality",
+    "trans": [
+      "实际执行的重要性水平"
+    ],
+    "usphone": "pərˈfɔːrməns məˌtɪriˈæləti",
+    "ukphone": "pəˈfɔːməns məˌtɪərɪˈælɪti"
+  },
+  {
+    "name": "professional scepticism",
+    "trans": [
+      "职业怀疑态度"
+    ],
+    "usphone": "prəˈfeʃənl ˈskeptɪsɪzəm",
+    "ukphone": "prəˈfeʃənl ˈskeptɪsɪzəm"
+  },
+  {
+    "name": "professional judgement",
+    "trans": [
+      "职业判断"
+    ],
+    "usphone": "prəˈfeʃənl ˈdʒʌdʒmənt",
+    "ukphone": "prəˈfeʃənl ˈdʒʌdʒmənt"
+  },
+  {
+    "name": "preconditions for an audit",
+    "trans": [
+      "审计的前提条件"
+    ],
+    "usphone": "ˌpriːkənˈdɪʃənz fər æn ˈɔːdɪt",
+    "ukphone": "ˌpriːkənˈdɪʃənz fə æn ˈɔːdɪt"
+  },
+  {
+    "name": "understanding the entity",
+    "trans": [
+      "了解被审计单位"
+    ],
+    "usphone": "ˌʌndərˈstændɪŋ ðə ˈentəti",
+    "ukphone": "ˌʌndəˈstændɪŋ ðə ˈentəti"
+  },
+  {
+    "name": "misstatement",
+    "trans": [
+      "n. 错报"
+    ],
+    "usphone": "ˌmɪsˈsteɪtmənt",
+    "ukphone": "ˌmɪsˈsteɪtmənt"
+  },
+  {
+    "name": "tolerable misstatement",
+    "trans": [
+      "可容忍错报"
+    ],
+    "usphone": "ˈtɑːlərəbl ˌmɪsˈsteɪtmənt",
+    "ukphone": "ˈtɒlərəbl ˌmɪsˈsteɪtmənt"
+  },
+  {
+    "name": "fraudulent financial reporting",
+    "trans": [
+      "财务报告舞弊"
+    ],
+    "usphone": "ˈfrɔːdʒələnt faɪˈnænʃl rɪˈpɔːrtɪŋ",
+    "ukphone": "ˈfrɔːdʒələnt faɪˈnænʃl rɪˈpɔːtɪŋ"
+  },
+  {
+    "name": "misappropriation of assets",
+    "trans": [
+      "侵占资产"
+    ],
+    "usphone": "ˌmɪsəˌproʊpriˈeɪʃən əv ˈæsets",
+    "ukphone": "ˌmɪsəˌprəʊpriˈeɪʃən əv ˈæsets"
+  },
+  {
+    "name": "related party",
+    "trans": [
+      "关联方"
+    ],
+    "usphone": "rɪˈleɪtɪd ˈpɑːrti",
+    "ukphone": "rɪˈleɪtɪd ˈpɑːti"
+  },
+  {
+    "name": "opening balances",
+    "trans": [
+      "期初余额"
+    ],
+    "usphone": "ˈoʊpənɪŋ ˈbælənsɪz",
+    "ukphone": "ˈəʊpənɪŋ ˈbælənsɪz"
+  },
+  {
+    "name": "interim audit",
+    "trans": [
+      "期中审计"
+    ],
+    "usphone": "ˈɪntərɪm ˈɔːdɪt",
+    "ukphone": "ˈɪntərɪm ˈɔːdɪt"
+  },
+  {
+    "name": "final audit",
+    "trans": [
+      "期末审计"
+    ],
+    "usphone": "ˈfaɪnl ˈɔːdɪt",
+    "ukphone": "ˈfaɪnl ˈɔːdɪt"
+  },
+  {
+    "name": "audit evidence",
+    "trans": [
+      "审计证据"
+    ],
+    "usphone": "ˈɔːdɪt ˈevɪdəns",
+    "ukphone": "ˈɔːdɪt ˈevɪdəns"
+  },
+  {
+    "name": "sufficient appropriate evidence",
+    "trans": [
+      "充分、适当的证据"
+    ],
+    "usphone": "səˈfɪʃnt əˈproʊpriət ˈevɪdəns",
+    "ukphone": "səˈfɪʃnt əˈprəʊpriət ˈevɪdəns"
+  },
+  {
+    "name": "assertion",
+    "trans": [
+      "n. 认定（管理层对报表的声明）"
+    ],
+    "usphone": "əˈsɜːrʃn",
+    "ukphone": "əˈsɜːʃn"
+  },
+  {
+    "name": "occurrence",
+    "trans": [
+      "n. 发生（认定：交易真的有）"
+    ],
+    "usphone": "əˈkɜːrəns",
+    "ukphone": "əˈkʌrəns"
+  },
+  {
+    "name": "existence",
+    "trans": [
+      "n. 存在（认定：资产真的有）"
+    ],
+    "usphone": "ɪɡˈzɪstəns",
+    "ukphone": "ɪɡˈzɪstəns"
+  },
+  {
+    "name": "completeness",
+    "trans": [
+      "n. 完整性（认定：没有遗漏）"
+    ],
+    "usphone": "kəmˈpliːtnəs",
+    "ukphone": "kəmˈpliːtnəs"
+  },
+  {
+    "name": "accuracy",
+    "trans": [
+      "n. 准确性（认定：金额正确）"
+    ],
+    "usphone": "ˈækjərəsi",
+    "ukphone": "ˈækjərəsi"
+  },
+  {
+    "name": "rights and obligations",
+    "trans": [
+      "权利和义务（认定：归属正确）"
+    ],
+    "usphone": "ˈraɪts ən ˌɑːblɪˈɡeɪʃənz",
+    "ukphone": "ˈraɪts ən ˌɒblɪˈɡeɪʃənz"
+  },
+  {
+    "name": "classification",
+    "trans": [
+      "n. 分类（认定：科目正确）"
+    ],
+    "usphone": "ˌklæsɪfɪˈkeɪʃn",
+    "ukphone": "ˌklæsɪfɪˈkeɪʃn"
+  },
+  {
+    "name": "audit procedure",
+    "trans": [
+      "审计程序"
+    ],
+    "usphone": "ˈɔːdɪt prəˈsiːdʒər",
+    "ukphone": "ˈɔːdɪt prəˈsiːdʒə"
+  },
+  {
+    "name": "inspection",
+    "trans": [
+      "n. 检查（文件或实物）"
+    ],
+    "usphone": "ɪnˈspekʃn",
+    "ukphone": "ɪnˈspekʃn"
+  },
+  {
+    "name": "observation",
+    "trans": [
+      "n. 观察（看别人操作）"
+    ],
+    "usphone": "ˌɑːbzərˈveɪʃn",
+    "ukphone": "ˌɒbzəˈveɪʃn"
+  },
+  {
+    "name": "external confirmation",
+    "trans": [
+      "函证（向第三方书面核实）"
+    ],
+    "usphone": "ɪkˈstɜːrnl ˌkɑːnfərˈmeɪʃn",
+    "ukphone": "ɪkˈstɜːnl ˌkɒnfəˈmeɪʃn"
+  },
+  {
+    "name": "confirmation letter",
+    "trans": [
+      "询证函"
+    ],
+    "usphone": "ˌkɑːnfərˈmeɪʃn ˈletər",
+    "ukphone": "ˌkɒnfəˈmeɪʃn ˈletə"
+  },
+  {
+    "name": "recalculation",
+    "trans": [
+      "n. 重新计算"
+    ],
+    "usphone": "ˌriːkælkjəˈleɪʃən",
+    "ukphone": "ˌriːkælkjəˈleɪʃən"
+  },
+  {
+    "name": "reperformance",
+    "trans": [
+      "n. 重新执行（审计师自己再做一遍）"
+    ],
+    "usphone": "ˌriːpərˈfɔːrməns",
+    "ukphone": "ˌriːpəˈfɔːməns"
+  },
+  {
+    "name": "analytical procedures",
+    "trans": [
+      "分析程序"
+    ],
+    "usphone": "ˌænəˈlɪtɪkl prəˈsiːdʒərz",
+    "ukphone": "ˌænəˈlɪtɪkl prəˈsiːdʒəz"
+  },
+  {
+    "name": "enquiry",
+    "trans": [
+      "n. 询问（审计程序）"
+    ],
+    "usphone": "ˈɪnkwəri",
+    "ukphone": "ɪnˈkwaɪəri"
+  },
+  {
+    "name": "substantive procedure",
+    "trans": [
+      "实质性程序"
+    ],
+    "usphone": "ˈsʌbstəntɪv prəˈsiːdʒər",
+    "ukphone": "səbˈstæntɪv prəˈsiːdʒə"
+  },
+  {
+    "name": "test of detail",
+    "trans": [
+      "细节测试"
+    ],
+    "usphone": "ˈtest əv ˈdiːteɪl",
+    "ukphone": "ˈtest əv ˈdiːteɪl"
+  },
+  {
+    "name": "test of controls",
+    "trans": [
+      "控制测试"
+    ],
+    "usphone": "ˈtest əv kənˈtroʊlz",
+    "ukphone": "ˈtest əv kənˈtrəʊlz"
+  },
+  {
+    "name": "audit sampling",
+    "trans": [
+      "审计抽样"
+    ],
+    "usphone": "ˈɔːdɪt ˈsæmplɪŋ",
+    "ukphone": "ˈɔːdɪt ˈsɑːmplɪŋ"
+  },
+  {
+    "name": "sample size",
+    "trans": [
+      "样本量（审计抽样）"
+    ],
+    "usphone": "ˈsæmpl ˈsaɪz",
+    "ukphone": "ˈsɑːmpl ˈsaɪz"
+  },
+  {
+    "name": "statistical sampling",
+    "trans": [
+      "统计抽样"
+    ],
+    "usphone": "stəˈtɪstɪkl ˈsæmplɪŋ",
+    "ukphone": "stəˈtɪstɪkl ˈsɑːmplɪŋ"
+  },
+  {
+    "name": "haphazard selection",
+    "trans": [
+      "随意选样（不带偏向地挑）"
+    ],
+    "usphone": "hæpˈhæzərd sɪˈlekʃn",
+    "ukphone": "hæpˈhæzəd sɪˈlekʃn"
+  },
+  {
+    "name": "sampling error",
+    "trans": [
+      "抽样误差"
+    ],
+    "usphone": "ˈsæmplɪŋ ˈerər",
+    "ukphone": "ˈsɑːmplɪŋ ˈerə"
+  },
+  {
+    "name": "vouch",
+    "trans": [
+      "v. 核对凭证（从账查到单据）"
+    ],
+    "usphone": "vaʊtʃ",
+    "ukphone": "vaʊtʃ"
+  },
+  {
+    "name": "trace",
+    "trans": [
+      "v. 追查（从单据查到账）"
+    ],
+    "usphone": "treɪs",
+    "ukphone": "treɪs"
+  },
+  {
+    "name": "working papers",
+    "trans": [
+      "审计工作底稿"
+    ],
+    "usphone": "ˈwɜːrkɪŋ ˈpeɪpərz",
+    "ukphone": "ˈwɜːkɪŋ ˈpeɪpəz"
+  },
+  {
+    "name": "physical count",
+    "trans": [
+      "实物盘点"
+    ],
+    "usphone": "ˈfɪzɪkl ˈkaʊnt",
+    "ukphone": "ˈfɪzɪkl ˈkaʊnt"
+  },
+  {
+    "name": "expert's report",
+    "trans": [
+      "专家报告"
+    ],
+    "usphone": "ˈekspɜːrts rɪˈpɔːrt",
+    "ukphone": "ˈekspɜːts rɪˈpɔːt"
+  },
+  {
+    "name": "service organisation",
+    "trans": [
+      "服务机构（代做工资等）"
+    ],
+    "usphone": "ˈsɜːrvɪs ˌɔːrɡənəˈzeɪʃn",
+    "ukphone": "ˈsɜːvɪs ˌɔːɡənaɪˈzeɪʃən"
+  },
+  {
+    "name": "audit software",
+    "trans": [
+      "审计软件"
+    ],
+    "usphone": "ˈɔːdɪt ˈsɔːftwer",
+    "ukphone": "ˈɔːdɪt ˈsɒftweə"
+  },
+  {
+    "name": "test data",
+    "trans": [
+      "测试数据（测系统控制用）"
+    ],
+    "usphone": "ˈtest ˈdeɪtə",
+    "ukphone": "ˈtest ˈdeɪtə"
+  },
+  {
+    "name": "data analytics",
+    "trans": [
+      "数据分析"
+    ],
+    "usphone": "ˈdeɪtə ˌænəˈlɪtɪks",
+    "ukphone": "ˈdeɪtə ˌænəˈlɪtɪks"
+  },
+  {
+    "name": "control environment",
+    "trans": [
+      "控制环境"
+    ],
+    "usphone": "kənˈtroʊl ɪnˈvaɪrənmənt",
+    "ukphone": "kənˈtrəʊl ɪnˈvaɪrənmənt"
+  },
+  {
+    "name": "control objective",
+    "trans": [
+      "控制目标"
+    ],
+    "usphone": "kənˈtroʊl əbˈdʒektɪv",
+    "ukphone": "kənˈtrəʊl əbˈdʒektɪv"
+  },
+  {
+    "name": "control deficiency",
+    "trans": [
+      "控制缺陷"
+    ],
+    "usphone": "kənˈtroʊl dɪˈfɪʃnsi",
+    "ukphone": "kənˈtrəʊl dɪˈfɪʃnsi"
+  },
+  {
+    "name": "preventive control",
+    "trans": [
+      "预防性控制"
+    ],
+    "usphone": "prɪˈventɪv kənˈtroʊl",
+    "ukphone": "prɪˈventɪv kənˈtrəʊl"
+  },
+  {
+    "name": "detective control",
+    "trans": [
+      "检查性控制，发现性控制"
+    ],
+    "usphone": "dɪˈtektɪv kənˈtroʊl",
+    "ukphone": "dɪˈtektɪv kənˈtrəʊl"
+  },
+  {
+    "name": "authorisation",
+    "trans": [
+      "n. 授权，批准（付款等）"
+    ],
+    "usphone": "ˌɔːθərəˈzeɪʃən",
+    "ukphone": "ˌɔːθəraɪˈzeɪʃən"
+  },
+  {
+    "name": "authorised signatory",
+    "trans": [
+      "有权签字人"
+    ],
+    "usphone": "ˈɔːθəraɪzd ˈsɪɡnətɔːri",
+    "ukphone": "ˈɔːθəraɪzd ˈsɪɡnətri"
+  },
+  {
+    "name": "approval limit",
+    "trans": [
+      "审批限额"
+    ],
+    "usphone": "əˈpruːvl ˈlɪmɪt",
+    "ukphone": "əˈpruːvl ˈlɪmɪt"
+  },
+  {
+    "name": "three-way match",
+    "trans": [
+      "三单匹配（订单、收货单、发票）"
+    ],
+    "usphone": "ˈθriːˌweɪ ˈmætʃ",
+    "ukphone": "ˈθriːˌweɪ ˈmætʃ"
+  },
+  {
+    "name": "pre-numbered",
+    "trans": [
+      "adj. 预先编号的"
+    ],
+    "usphone": "ˌpriːˈnʌmbərd",
+    "ukphone": "ˌpriːˈnʌmbəd"
+  },
+  {
+    "name": "sequence check",
+    "trans": [
+      "连号检查"
+    ],
+    "usphone": "ˈsiːkwəns ˈtʃek",
+    "ukphone": "ˈsiːkwəns ˈtʃek"
+  },
+  {
+    "name": "access control",
+    "trans": [
+      "访问控制"
+    ],
+    "usphone": "ˈækses kənˈtroʊl",
+    "ukphone": "ˈækses kənˈtrəʊl"
+  },
+  {
+    "name": "batch total",
+    "trans": [
+      "批次总数"
+    ],
+    "usphone": "ˈbætʃ ˈtoʊtl",
+    "ukphone": "ˈbætʃ ˈtəʊtl"
+  },
+  {
+    "name": "input control",
+    "trans": [
+      "输入控制"
+    ],
+    "usphone": "ˈɪnpʊt kənˈtroʊl",
+    "ukphone": "ˈɪnpʊt kənˈtrəʊl"
+  },
+  {
+    "name": "general IT controls",
+    "trans": [
+      "信息技术一般控制"
+    ],
+    "usphone": "ˈdʒenrəl ˌaɪˈtiː kənˈtroʊlz",
+    "ukphone": "ˈdʒenərəl ˌaɪˈtiː kənˈtrəʊlz"
+  },
+  {
+    "name": "exception report",
+    "trans": [
+      "异常情况报告"
+    ],
+    "usphone": "ɪkˈsepʃn rɪˈpɔːrt",
+    "ukphone": "ɪkˈsepʃn rɪˈpɔːt"
+  },
+  {
+    "name": "audit log",
+    "trans": [
+      "审计日志，操作日志"
+    ],
+    "usphone": "ˈɔːdɪt ˈlɔːɡ",
+    "ukphone": "ˈɔːdɪt ˈlɒɡ"
+  },
+  {
+    "name": "walk-through test",
+    "trans": [
+      "穿行测试（跟一笔业务走全程）"
+    ],
+    "usphone": "ˈwɔːkθruː ˈtest",
+    "ukphone": "ˈwɔːkθruː ˈtest"
+  },
+  {
+    "name": "internal control questionnaire",
+    "trans": [
+      "内部控制调查问卷"
+    ],
+    "usphone": "ɪnˈtɜːrnl kənˈtroʊl ˌkwestʃəˈner",
+    "ukphone": "ɪnˈtɜːnl kənˈtrəʊl ˌkwestʃəˈneə"
+  },
+  {
+    "name": "flowchart",
+    "trans": [
+      "n. 流程图"
+    ],
+    "usphone": "ˈfloʊtʃɑːrt",
+    "ukphone": "ˈfləʊtʃɑːt"
+  },
+  {
+    "name": "narrative notes",
+    "trans": [
+      "（描述控制流程的）文字说明"
+    ],
+    "usphone": "ˈnærətɪv ˈnoʊts",
+    "ukphone": "ˈnærətɪv ˈnəʊts"
+  },
+  {
+    "name": "management override",
+    "trans": [
+      "管理层凌驾于控制之上"
+    ],
+    "usphone": "ˈmænɪdʒmənt ˈoʊvərraɪd",
+    "ukphone": "ˈmænɪdʒmənt ˈəʊvəraɪd"
+  },
+  {
+    "name": "collusion",
+    "trans": [
+      "n. 串通（舞弊）"
+    ],
+    "usphone": "kəˈluːʒn",
+    "ukphone": "kəˈluːʒn"
+  },
+  {
+    "name": "ghost employee",
+    "trans": [
+      "（吃空饷的）虚构员工"
+    ],
+    "usphone": "ˈɡoʊst ɪmˈplɔɪiː",
+    "ukphone": "ˈɡəʊst ɪmˈplɔɪiː"
+  },
+  {
+    "name": "teeming and lading",
+    "trans": [
+      "挪用后款补前款（掩盖挪用）"
+    ],
+    "usphone": "ˈtiːmɪŋ ən ˈleɪdɪŋ",
+    "ukphone": "ˈtiːmɪŋ ən ˈleɪdɪŋ"
+  },
+  {
+    "name": "job rotation",
+    "trans": [
+      "岗位轮换"
+    ],
+    "usphone": "ˈdʒɑːb roʊˈteɪʃn",
+    "ukphone": "ˈdʒɒb rəʊˈteɪʃn"
+  },
+  {
+    "name": "surprise count",
+    "trans": [
+      "突击盘点"
+    ],
+    "usphone": "sərˈpraɪz ˈkaʊnt",
+    "ukphone": "səˈpraɪz ˈkaʊnt"
+  },
+  {
+    "name": "monitoring of controls",
+    "trans": [
+      "对控制的监督"
+    ],
+    "usphone": "ˈmɑːnətərɪŋ əv kənˈtroʊlz",
+    "ukphone": "ˈmɒnɪtərɪŋ əv kənˈtrəʊlz"
+  },
+  {
+    "name": "management letter",
+    "trans": [
+      "管理建议书（审计师指出缺陷）"
+    ],
+    "usphone": "ˈmænɪdʒmənt ˈletər",
+    "ukphone": "ˈmænɪdʒmənt ˈletə"
+  },
+  {
+    "name": "subsequent events",
+    "trans": [
+      "期后事项"
+    ],
+    "usphone": "ˈsʌbsɪkwənt ɪˈvents",
+    "ukphone": "ˈsʌbsɪkwənt ɪˈvents"
+  },
+  {
+    "name": "written representation",
+    "trans": [
+      "书面声明"
+    ],
+    "usphone": "ˈrɪtn ˌreprɪzenˈteɪʃn",
+    "ukphone": "ˈrɪtən ˌreprɪzenˈteɪʃn"
+  },
+  {
+    "name": "uncorrected misstatement",
+    "trans": [
+      "未更正错报"
+    ],
+    "usphone": "ˌʌnkəˈrektɪd ˌmɪsˈsteɪtmənt",
+    "ukphone": "ˌʌnkəˈrektɪd ˌmɪsˈsteɪtmənt"
+  },
+  {
+    "name": "auditor's report",
+    "trans": [
+      "审计报告"
+    ],
+    "usphone": "ˈɔːdɪtərz rɪˈpɔːrt",
+    "ukphone": "ˈɔːdɪtəz rɪˈpɔːt"
+  },
+  {
+    "name": "unmodified opinion",
+    "trans": [
+      "无保留意见"
+    ],
+    "usphone": "ˌʌnˈmɑːdɪfaɪd əˈpɪnjən",
+    "ukphone": "ˌʌnˈmɒdɪfaɪd əˈpɪnjən"
+  },
+  {
+    "name": "modified opinion",
+    "trans": [
+      "非无保留意见（保留、否定、无法表示的总称）"
+    ],
+    "usphone": "ˈmɑːdɪfaɪd əˈpɪnjən",
+    "ukphone": "ˈmɒdɪfaɪd əˈpɪnjən"
+  },
+  {
+    "name": "qualified opinion",
+    "trans": [
+      "保留意见"
+    ],
+    "usphone": "ˈkwɑːlɪfaɪd əˈpɪnjən",
+    "ukphone": "ˈkwɒlɪfaɪd əˈpɪnjən"
+  },
+  {
+    "name": "adverse opinion",
+    "trans": [
+      "否定意见"
+    ],
+    "usphone": "ˈædvɜːrs əˈpɪnjən",
+    "ukphone": "ˈædvɜːs əˈpɪnjən"
+  },
+  {
+    "name": "disclaimer of opinion",
+    "trans": [
+      "无法表示意见"
+    ],
+    "usphone": "dɪsˈkleɪmər əv əˈpɪnjən",
+    "ukphone": "dɪsˈkleɪmə əv əˈpɪnjən"
+  },
+  {
+    "name": "pervasive",
+    "trans": [
+      "adj. 具有广泛影响的"
+    ],
+    "usphone": "pərˈveɪsɪv",
+    "ukphone": "pəˈveɪsɪv"
+  },
+  {
+    "name": "limitation on scope",
+    "trans": [
+      "审计范围受到限制"
+    ],
+    "usphone": "ˌlɪmɪˈteɪʃn ɑːn ˈskoʊp",
+    "ukphone": "ˌlɪmɪˈteɪʃn ɒn ˈskəʊp"
+  },
+  {
+    "name": "basis for opinion",
+    "trans": [
+      "形成意见的基础（报告段落）"
+    ],
+    "usphone": "ˈbeɪsɪs fər əˈpɪnjən",
+    "ukphone": "ˈbeɪsɪs fə əˈpɪnjən"
+  },
+  {
+    "name": "key audit matters",
+    "trans": [
+      "关键审计事项"
+    ],
+    "usphone": "ˈkiː ˈɔːdɪt ˈmætərz",
+    "ukphone": "ˈkiː ˈɔːdɪt ˈmætəz"
+  },
+  {
+    "name": "emphasis of matter",
+    "trans": [
+      "强调事项"
+    ],
+    "usphone": "ˈemfəsɪs əv ˈmætər",
+    "ukphone": "ˈemfəsɪs əv ˈmætə"
+  },
+  {
+    "name": "other matter paragraph",
+    "trans": [
+      "其他事项段"
+    ],
+    "usphone": "ˈʌðər ˈmætər ˈpærəɡræf",
+    "ukphone": "ˈʌðə ˈmætə ˈpærəɡrɑːf"
+  },
+  {
+    "name": "material uncertainty",
+    "trans": [
+      "重大不确定性"
+    ],
+    "usphone": "məˈtɪriəl ʌnˈsɜːrtnti",
+    "ukphone": "məˈtɪəriəl ʌnˈsɜːtnti"
+  },
+  {
+    "name": "cease trading",
+    "trans": [
+      "停止营业"
+    ],
+    "usphone": "ˈsiːs ˈtreɪdɪŋ",
+    "ukphone": "ˈsiːs ˈtreɪdɪŋ"
+  },
+  {
+    "name": "letter of support",
+    "trans": [
+      "（母公司出具的）支持函"
+    ],
+    "usphone": "ˈletər əv səˈpɔːrt",
+    "ukphone": "ˈletə əv səˈpɔːt"
+  },
+  {
+    "name": "sign off",
+    "trans": [
+      "签字认可，签字结束"
+    ],
+    "usphone": "ˈsaɪn ˈɔːf",
+    "ukphone": "ˈsaɪn ˈɒf"
+  },
+  {
+    "name": "annual general meeting",
+    "trans": [
+      "年度股东大会"
+    ],
+    "usphone": "ˈænjuəl ˈdʒenrəl ˈmiːtɪŋ",
+    "ukphone": "ˈænjuəl ˈdʒenərəl ˈmiːtɪŋ"
+  },
+  {
+    "name": "direct tax",
+    "trans": [
+      "直接税"
+    ],
+    "usphone": "dəˈrekt ˈtæks",
+    "ukphone": "dəˈrekt ˈtæks"
+  },
+  {
+    "name": "indirect tax",
+    "trans": [
+      "间接税"
+    ],
+    "usphone": "ˌɪndəˈrekt ˈtæks",
+    "ukphone": "ˌɪndəˈrekt ˈtæks"
+  },
+  {
+    "name": "income tax",
+    "trans": [
+      "个人所得税；所得税"
+    ],
+    "usphone": "ˈɪnkʌm ˈtæks",
+    "ukphone": "ˈɪnkʌm ˈtæks"
+  },
+  {
+    "name": "corporation tax",
+    "trans": [
+      "公司税，企业所得税（英国叫法）"
+    ],
+    "usphone": "ˌkɔːrpəˈreɪʃn ˈtæks",
+    "ukphone": "ˌkɔːpəˈreɪʃn ˈtæks"
+  },
+  {
+    "name": "capital gains tax",
+    "trans": [
+      "资本利得税"
+    ],
+    "usphone": "ˈkæpɪtl ˈɡeɪnz ˈtæks",
+    "ukphone": "ˈkæpɪtl ˈɡeɪnz ˈtæks"
+  },
+  {
+    "name": "inheritance tax",
+    "trans": [
+      "遗产税"
+    ],
+    "usphone": "ɪnˈherɪtəns ˈtæks",
+    "ukphone": "ɪnˈherɪtəns ˈtæks"
+  },
+  {
+    "name": "tax year",
+    "trans": [
+      "纳税年度，税务年度"
+    ],
+    "usphone": "ˈtæks ˈjɪr",
+    "ukphone": "ˈtæks ˈjɪə"
+  },
+  {
+    "name": "chargeable gain",
+    "trans": [
+      "应税资本利得"
+    ],
+    "usphone": "ˈtʃɑːrdʒəbl ˈɡeɪn",
+    "ukphone": "ˈtʃɑːdʒəbl ˈɡeɪn"
+  },
+  {
+    "name": "sales tax",
+    "trans": [
+      "销售税（买东西时加收）"
+    ],
+    "usphone": "ˈseɪlz ˈtæks",
+    "ukphone": "ˈseɪlz ˈtæks"
+  },
+  {
+    "name": "input tax",
+    "trans": [
+      "进项税额"
+    ],
+    "usphone": "ˈɪnpʊt ˈtæks",
+    "ukphone": "ˈɪnpʊt ˈtæks"
+  },
+  {
+    "name": "output tax",
+    "trans": [
+      "销项税额"
+    ],
+    "usphone": "ˈaʊtpʊt ˈtæks",
+    "ukphone": "ˈaʊtpʊt ˈtæks"
+  },
+  {
+    "name": "tax invoice",
+    "trans": [
+      "税务发票"
+    ],
+    "usphone": "ˈtæks ˈɪnvɔɪs",
+    "ukphone": "ˈtæks ˈɪnvɔɪs"
+  },
+  {
+    "name": "VAT registration",
+    "trans": [
+      "增值税登记"
+    ],
+    "usphone": "ˈvæt ˌredʒɪˈstreɪʃn",
+    "ukphone": "ˈvæt ˌredʒɪˈstreɪʃn"
+  },
+  {
+    "name": "tax point",
+    "trans": [
+      "纳税义务发生时间"
+    ],
+    "usphone": "ˈtæks ˈpɔɪnt",
+    "ukphone": "ˈtæks ˈpɔɪnt"
+  },
+  {
+    "name": "zero-rated",
+    "trans": [
+      "adj. 零税率的"
+    ],
+    "usphone": "ˌzɪroʊˈreɪtɪd",
+    "ukphone": "ˌzɪərəʊˈreɪtɪd"
+  },
+  {
+    "name": "tax-exempt",
+    "trans": [
+      "adj. 免税的"
+    ],
+    "usphone": "ˌtæksɪɡˈzempt",
+    "ukphone": "ˌtæksɪɡˈzempt"
+  },
+  {
+    "name": "tax rate",
+    "trans": [
+      "税率"
+    ],
+    "usphone": "ˈtæks ˈreɪt",
+    "ukphone": "ˈtæks ˈreɪt"
+  },
+  {
+    "name": "tax band",
+    "trans": [
+      "税级，税率档次"
+    ],
+    "usphone": "ˈtæks ˈbænd",
+    "ukphone": "ˈtæks ˈbænd"
+  },
+  {
+    "name": "personal allowance",
+    "trans": [
+      "个人免税额"
+    ],
+    "usphone": "ˈpɜːrsənl əˈlaʊəns",
+    "ukphone": "ˈpɜːsənl əˈlaʊəns"
+  },
+  {
+    "name": "tax relief",
+    "trans": [
+      "税收减免"
+    ],
+    "usphone": "ˈtæks rɪˈliːf",
+    "ukphone": "ˈtæks rɪˈliːf"
+  },
+  {
+    "name": "capital allowance",
+    "trans": [
+      "（税法允许的）资本减免，税务折旧"
+    ],
+    "usphone": "ˈkæpɪtl əˈlaʊəns",
+    "ukphone": "ˈkæpɪtl əˈlaʊəns"
+  },
+  {
+    "name": "writing-down allowance",
+    "trans": [
+      "（每年的）递减折旧减免"
+    ],
+    "usphone": "ˌraɪtɪŋˈdaʊn əˈlaʊəns",
+    "ukphone": "ˌraɪtɪŋˈdaʊn əˈlaʊəns"
+  },
+  {
+    "name": "allowable expense",
+    "trans": [
+      "可税前扣除的费用"
+    ],
+    "usphone": "əˈlaʊəbl ɪkˈspens",
+    "ukphone": "əˈlaʊəbl ɪkˈspens"
+  },
+  {
+    "name": "adjusted profit",
+    "trans": [
+      "调整后利润（计税用）"
+    ],
+    "usphone": "əˈdʒʌstɪd ˈprɑːfɪt",
+    "ukphone": "əˈdʒʌstɪd ˈprɒfɪt"
+  },
+  {
+    "name": "tax loss",
+    "trans": [
+      "税务亏损"
+    ],
+    "usphone": "ˈtæks ˈlɔːs",
+    "ukphone": "ˈtæks ˈlɒs"
+  },
+  {
+    "name": "carry forward",
+    "trans": [
+      "向以后年度结转"
+    ],
+    "usphone": "ˈkæri ˈfɔːrwərd",
+    "ukphone": "ˈkæri ˈfɔːwəd"
+  },
+  {
+    "name": "carry back",
+    "trans": [
+      "向以前年度结转"
+    ],
+    "usphone": "ˈkæri ˈbæk",
+    "ukphone": "ˈkæri ˈbæk"
+  },
+  {
+    "name": "rollover relief",
+    "trans": [
+      "（重置资产时的）利得递延减免"
+    ],
+    "usphone": "ˈroʊloʊvər rɪˈliːf",
+    "ukphone": "ˈrəʊləʊvə rɪˈliːf"
+  },
+  {
+    "name": "group relief",
+    "trans": [
+      "集团亏损抵免"
+    ],
+    "usphone": "ˈɡruːp rɪˈliːf",
+    "ukphone": "ˈɡruːp rɪˈliːf"
+  },
+  {
+    "name": "tax computation",
+    "trans": [
+      "应纳税额计算表"
+    ],
+    "usphone": "ˈtæks ˌkɑːmpjuˈteɪʃən",
+    "ukphone": "ˈtæks ˌkɒmpjuˈteɪʃən"
+  },
+  {
+    "name": "current tax",
+    "trans": [
+      "当期所得税"
+    ],
+    "usphone": "ˈkɜːrənt ˈtæks",
+    "ukphone": "ˈkʌrənt ˈtæks"
+  },
+  {
+    "name": "temporary difference",
+    "trans": [
+      "暂时性差异"
+    ],
+    "usphone": "ˈtempəreri ˈdɪfrəns",
+    "ukphone": "ˈtemprəri ˈdɪfrəns"
+  },
+  {
+    "name": "self-assessment",
+    "trans": [
+      "n. 自行申报纳税"
+    ],
+    "usphone": "ˌselfəˈsesmənt",
+    "ukphone": "ˌselfəˈsesmənt"
+  },
+  {
+    "name": "tax authority",
+    "trans": [
+      "税务机关"
+    ],
+    "usphone": "ˈtæks əˈθɔːrəti",
+    "ukphone": "ˈtæks ɔːˈθɒrəti"
+  },
+  {
+    "name": "filing deadline",
+    "trans": [
+      "申报截止日期"
+    ],
+    "usphone": "ˈfaɪlɪŋ ˈdedlaɪn",
+    "ukphone": "ˈfaɪlɪŋ ˈdedlaɪn"
+  },
+  {
+    "name": "payment on account",
+    "trans": [
+      "预缴税款"
+    ],
+    "usphone": "ˈpeɪmənt ɑːn əˈkaʊnt",
+    "ukphone": "ˈpeɪmənt ɒn əˈkaʊnt"
+  },
+  {
+    "name": "late payment penalty",
+    "trans": [
+      "滞纳金，逾期付款罚款"
+    ],
+    "usphone": "ˈleɪt ˈpeɪmənt ˈpenəlti",
+    "ukphone": "ˈleɪt ˈpeɪmənt ˈpenəlti"
+  },
+  {
+    "name": "tax refund",
+    "trans": [
+      "退税"
+    ],
+    "usphone": "ˈtæks ˈriːfʌnd",
+    "ukphone": "ˈtæks ˈriːfʌnd"
+  },
+  {
+    "name": "tax planning",
+    "trans": [
+      "税务筹划"
+    ],
+    "usphone": "ˈtæks ˈplænɪŋ",
+    "ukphone": "ˈtæks ˈplænɪŋ"
+  },
+  {
+    "name": "double taxation",
+    "trans": [
+      "双重征税"
+    ],
+    "usphone": "ˈdʌbl tækˈseɪʃn",
+    "ukphone": "ˈdʌbl tækˈseɪʃn"
+  },
+  {
+    "name": "tax treaty",
+    "trans": [
+      "税收协定"
+    ],
+    "usphone": "ˈtæks ˈtriːti",
+    "ukphone": "ˈtæks ˈtriːti"
+  },
+  {
+    "name": "taxable benefit",
+    "trans": [
+      "应税福利"
+    ],
+    "usphone": "ˈtæksəbl ˈbenɪfɪt",
+    "ukphone": "ˈtæksəbl ˈbenɪfɪt"
+  },
+  {
+    "name": "stamp duty",
+    "trans": [
+      "印花税"
+    ],
+    "usphone": "ˈstæmp ˈduːti",
+    "ukphone": "ˈstæmp ˈdjuːti"
+  }
+]
