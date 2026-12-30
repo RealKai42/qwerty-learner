@@ -6,6 +6,7 @@ const { listDictionaries, loadResource, readJson, readWords } = require('./dicti
 const {
   CODE_LIBRARY,
   DE_LIBRARY,
+  KO_LIBRARY,
   ID_LIBRARY,
   JA_LIBRARY,
   KK_LIBRARY,
@@ -19,6 +20,7 @@ const {
   listCodeDictionaries,
   listEnglishDictionaries,
   listGermanDictionaries,
+  listKoreanDictionaries,
   listIndonesianDictionaries,
   listJapaneseDictionaries,
   listKazakhDictionaries,
@@ -132,9 +134,9 @@ entries
 
 /** Whether the sentence has the word, found as src/utils/exampleWord.ts finds it. */
 const hasWord = (sentence, form) => {
-  if (/^[a-z]+(?:-[a-z]+)*$/.test(form)) return sentence.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).some((part) => part.toLowerCase() === form)
+  if (/^\p{L}+(?:-\p{L}+)*$/u.test(form)) return sentence.split(/(\p{L}+(?:-\p{L}+)*)/u).some((part) => part.toLowerCase() === form)
   const lower = sentence.toLowerCase()
-  const isLetter = (character) => character !== undefined && /[a-z]/.test(character)
+  const isLetter = (character) => character !== undefined && /\p{L}/u.test(character)
   for (let at = lower.indexOf(form); form && at >= 0; at = lower.indexOf(form, at + 1)) {
     if (!isLetter(lower[at - 1]) && !isLetter(lower[at + form.length])) return true
   }
@@ -218,7 +220,7 @@ Object.entries(readJson(OTHER_MEANINGS)).forEach(([name, others]) => {
 
 /** Whether a sentence contains all parts of a phrase form (string or ordered string[]) at word/hyphen boundaries. */
 const hasPhraseForm = (sentence, form) => {
-  const isWordChar = (character) => character !== undefined && /[a-z-]/.test(character)
+  const isWordChar = (character) => character !== undefined && /[\p{L}-]/u.test(character)
   const parts = Array.isArray(form) ? form : [form]
   if (parts.length === 0) return false
   const lower = sentence.toLowerCase()
@@ -301,7 +303,7 @@ listPhraseDictionaries().forEach(({ url }) =>
 
 Object.entries(readJson(PHRASES)).forEach(([name, entry]) => {
   const position = `the phrase example of ${name} in ${PHRASES}`
-  if (!/\s/.test(name)) errors.push(`${position} must be a multi-word phrase (single words belong in ${LIBRARY})`)
+  if (!/\s|\.{3}/.test(name)) errors.push(`${position} must be a multi-word phrase (single words belong in ${LIBRARY})`)
   if (!phraseMeanings.has(name)) errors.push(`${position} belongs to no verified phrase dictionary entry`)
   if (!entry || typeof entry !== 'object') {
     errors.push(`${position} is not an object`)
@@ -523,6 +525,7 @@ const checkTranslations = (relativePath, definitions) => {
 const trimmedName = ({ name }) => name.trim()
 checkTranslations(JA_LIBRARY, definitionsOf(listJapaneseDictionaries(), jaWordKey))
 checkTranslations(DE_LIBRARY, definitionsOf(listGermanDictionaries(), trimmedName))
+checkTranslations(KO_LIBRARY, definitionsOf(listKoreanDictionaries(), trimmedName))
 checkTranslations(ID_LIBRARY, definitionsOf(listIndonesianDictionaries(), trimmedName))
 checkTranslations(KK_LIBRARY, definitionsOf(listKazakhDictionaries(), trimmedName))
 
@@ -568,6 +571,29 @@ listGermanDictionaries().forEach(({ url }) =>
   }),
 )
 checkSimpleLibrary(DE_LIBRARY, deWordKeys, 'German', definitionsOf(listGermanDictionaries(), trimmedName))
+
+const koWordKeys = new Set()
+listKoreanDictionaries().forEach(({ url }) =>
+  readWords(url).forEach(({ name }) => {
+    if (typeof name === 'string' && name.trim()) koWordKeys.add(name.trim())
+  }),
+)
+checkSimpleLibrary(KO_LIBRARY, koWordKeys, 'Korean', definitionsOf(listKoreanDictionaries(), trimmedName))
+
+// All Korean sentences, and the German ones with a `form`, show their word apart, and leave it out in dictation.
+;[DE_LIBRARY, KO_LIBRARY].forEach((relativePath) =>
+  Object.entries(readJson(relativePath)).forEach(([key, entry]) =>
+    [entry, ...(entry.other ?? [])].forEach(({ text, form, krdict }) => {
+      const position = `the example of ${key} in ${relativePath}`
+      if (text && (form || relativePath === KO_LIBRARY)) {
+        const parts = form ?? key.toLowerCase()
+        if (!(Array.isArray(parts) || /\s/.test(parts) ? hasPhraseForm : hasWord)(text, parts))
+          errors.push(`${position} does not contain ${JSON.stringify(parts)}`)
+      }
+      if (krdict && !(Number.isInteger(krdict.id) && krdict.id > 0)) errors.push(`${position} has no complete source`)
+    }),
+  ),
+)
 
 const idWordKeys = new Set()
 listIndonesianDictionaries().forEach(({ url }) =>

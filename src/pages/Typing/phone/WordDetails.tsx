@@ -1,4 +1,4 @@
-import { ExampleText, StudyNotesCard, useDictExample, useDictNote } from '../components/WordPanel/components/Example'
+import { ExampleText, StudyNotesCard, canHideWord, useDictExample, useDictNote } from '../components/WordPanel/components/Example'
 import { useWordSource } from '@/components/WordBookButton'
 import WrittenWord from '@/components/WrittenWord'
 import { SheetBody, SheetHeader } from '@/components/phone/Sheet'
@@ -41,8 +41,7 @@ function WordDetails({ word, isDictation, isListening, isTransVisible, scale }: 
     setIsNotesOpen(false)
   }, [word.name, word.notation])
 
-  const plainExampleText = example && !example.en ? example.ja || example.text : undefined
-  const showExample = Boolean(isShowExample && !isListening && example && !(isDictation && plainExampleText))
+  const showExample = Boolean(isShowExample && !isListening && example && !(isDictation && !canHideWord(example, word.name)))
   const canOpenNotes = Boolean(notesUrl && !(notesLoaded && !note))
   const showStandaloneNotes = Boolean(
     !showExample && isShowExample && (!exampleUrl || examplesLoaded) && canOpenNotes && isTransVisible && !isDictation,
