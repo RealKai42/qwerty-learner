@@ -1657,7 +1657,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     shelves: [
       { name: '入门', accepts: (dict) => dict.languageCategory === 'it', items: ['italian-basic'] },
       { name: '考试', items: ['italian-a2', 'italian-b1', 'italian-driving'] },
-      { name: '常用词和用法', items: ['italian-verb-forms'] },
+      { name: '常用词和用法', items: ['italian-verb-forms', 'italian-news', 'italian-spoken'] },
       {
         name: '生活和工作',
         items: [
@@ -1671,6 +1671,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'italian-university',
           'italian-travel',
           'italian-art',
+          'italian-trade',
         ],
       },
     ],
