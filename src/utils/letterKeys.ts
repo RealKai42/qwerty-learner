@@ -8,6 +8,10 @@ const GERMAN_SPELLINGS: Record<string, string> = { ä: 'ae', ö: 'oe', ü: 'ue' 
 /** Letters that are typed as two others. */
 const LETTER_PAIRS: Record<string, string> = { ß: 'ss', œ: 'oe', æ: 'ae' }
 
+/** The letters that are typed for one of the text: ㅎ, ㅏ and ㄴ for 한, and two s for ß. Most are typed as they are. */
+export const splitLetter = (letter: string): string[] =>
+  isHangul(letter) ? splitHangul(letter) : (LETTER_PAIRS[letter.toLowerCase()]?.split('') ?? [letter])
+
 /** What the keys so far leave open. */
 export type OpenKeys = {
   /** The keys of a letter that needs more of them: the first `s` of the `ss` for ß, or the `o` of the `oe` for œ, or the ㅎ and ㅏ of 학. */
@@ -85,9 +89,8 @@ export function readLetterKey(expected: string | undefined, key: string, open: O
 
 /** The keys of a Latin keyboard for a letter, in small letters. On a phone, a key pressed twice is the one with Shift. */
 export function toPlainKeys(char: string): string[] {
-  const pair = LETTER_PAIRS[char.toLowerCase()]
-  if (pair) return pair.split('')
-  if (isHangul(char)) return splitHangul(char).flatMap(toPlainKeys)
+  const letters = splitLetter(char)
+  if (letters.length > 1) return letters.flatMap(toPlainKeys)
   const key = keyOfHangul(char)
   if (key) return key === key.toLowerCase() ? [key] : [key.toLowerCase(), key.toLowerCase()]
   const plain = (char.normalize('NFD')[0] ?? '').toLowerCase()
