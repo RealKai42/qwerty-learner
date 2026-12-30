@@ -10111,6 +10111,17 @@ const italianDicts: DictionaryResource[] = [
     language: 'it',
     languageCategory: 'it',
   },
+  {
+    id: 'italian-art',
+    name: '意大利语美术设计',
+    description: '在意大利学美术和设计用的三百多个词：素描、油画、雕塑、平面、室内和布展，每个词有例句',
+    category: '意大利语学习',
+    tags: ['日常用词'],
+    url: '/dicts/Italian_Art.json',
+    length: 331,
+    language: 'it',
+    languageCategory: 'it',
+  },
 ]
 
 // 韩语词典

@@ -1670,6 +1670,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'italian-fashion',
           'italian-university',
           'italian-travel',
+          'italian-art',
         ],
       },
     ],

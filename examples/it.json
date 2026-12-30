@@ -205,6 +205,10 @@
     "text": "Con pioggia abbondante si accosta.",
     "zh": "下大雨时靠边停车。"
   },
+  "abbozzare": {
+    "text": "Prima bisogna abbozzare la figura.",
+    "zh": "先要勾出人物轮廓。"
+  },
   "abbracciare": {
     "text": "La nonna mi abbraccia forte.",
     "zh": "奶奶紧紧抱住我。",
@@ -698,6 +702,10 @@
     "zh": "我女儿对牛奶过敏。",
     "form": "allergica"
   },
+  "allestire": {
+    "text": "Domani andiamo ad allestire la mostra.",
+    "zh": "明天我们去布展。"
+  },
   "allevare": {
     "text": "Ha allevato tre figli da sola.",
     "zh": "她独自养大了三个孩子。",
@@ -1032,7 +1040,16 @@
   "appendere": {
     "text": "Appendi la giacca, per favore.",
     "zh": "请把外套挂起来。",
-    "form": "appendi"
+    "form": "appendi",
+    "other": [
+      {
+        "for": [
+          "动. 挂"
+        ],
+        "text": "Dove vuoi appendere il quadro?",
+        "zh": "你想把画挂在哪儿？"
+      }
+    ]
   },
   "appeso": {
     "text": "Ho appeso il quadro in salotto.",
@@ -1115,7 +1132,16 @@
   "arredare": {
     "text": "Ha arredato la casa in stile moderno.",
     "zh": "他把家布置成现代风格。",
-    "form": "arredato"
+    "form": "arredato",
+    "other": [
+      {
+        "for": [
+          "动. 布置房间，配家具"
+        ],
+        "text": "Vogliamo arredare il negozio da soli.",
+        "zh": "我们想自己布置店铺。"
+      }
+    ]
   },
   "arredato": {
     "text": "Cerco un appartamento arredato.",
@@ -1267,6 +1293,10 @@
   "astenersi agenzie": {
     "text": "L'annuncio dice astenersi agenzie.",
     "zh": "广告写着中介勿扰。"
+  },
+  "astratto": {
+    "text": "Il quadro è astratto.",
+    "zh": "这幅画是抽象的。"
   },
   "ateo": {
     "text": "Mio padre è ateo.",
@@ -1670,6 +1700,13 @@
         "text": "Vorrei una camicia bianca.",
         "zh": "我想要一件白衬衫。",
         "form": "bianca"
+      },
+      {
+        "for": [
+          "形. 白色的，空白的"
+        ],
+        "text": "Lascia un bordo bianco.",
+        "zh": "留一圈白边。"
       }
     ]
   },
@@ -2101,6 +2138,13 @@
         ],
         "text": "Preferisco un grigio chiaro.",
         "zh": "我更喜欢浅灰色。"
+      },
+      {
+        "for": [
+          "形. 浅色的，亮的"
+        ],
+        "text": "Lo sfondo è più chiaro della figura.",
+        "zh": "背景比人物亮。"
       }
     ]
   },
@@ -2278,6 +2322,10 @@
     "text": "Colleziono monete antiche.",
     "zh": "我收集古币。",
     "form": "colleziono"
+  },
+  "colorare": {
+    "text": "Prima disegno, poi comincio a colorare.",
+    "zh": "我先画，再上色。"
   },
   "colpevole": {
     "text": "Il giudice lo ha dichiarato colpevole.",
@@ -2749,7 +2797,16 @@
   },
   "copiare": {
     "text": "Non copiare dal vicino!",
-    "zh": "别抄旁边同学的！"
+    "zh": "别抄旁边同学的！",
+    "other": [
+      {
+        "for": [
+          "动. 临摹；复制"
+        ],
+        "text": "Copiare i maestri aiuta molto.",
+        "zh": "临摹大师很有帮助。"
+      }
+    ]
   },
   "coprire": {
     "text": "Copri il bambino, fa freddo.",
@@ -2867,7 +2924,16 @@
   "creare": {
     "text": "Abbiamo creato un gruppo di studio.",
     "zh": "我们建了一个学习小组。",
-    "form": "creato"
+    "form": "creato",
+    "other": [
+      {
+        "for": [
+          "动. 创作"
+        ],
+        "text": "Vuole creare un'immagine forte.",
+        "zh": "这位设计师想创作有冲击力的画面。"
+      }
+    ]
   },
   "creativo": {
     "text": "Cerchiamo persone creative.",
@@ -3012,6 +3078,10 @@
     "text": "Riprendi dal segno, non dall'inizio.",
     "zh": "从记号处反复，不要从头。"
   },
+  "dal vero": {
+    "text": "Disegnare dal vero è un buon esercizio.",
+    "zh": "写生是很好的练习。"
+  },
   "dal vivo": {
     "text": "Mi piace la musica dal vivo.",
     "zh": "我喜欢现场音乐。"
@@ -3124,6 +3194,10 @@
     "text": "Il volo decolla in orario.",
     "zh": "航班准点起飞。",
     "form": "decolla"
+  },
+  "decorare": {
+    "text": "Vogliamo decorare la parete con un mosaico.",
+    "zh": "我们想用马赛克装饰墙面。"
   },
   "decrescendo": {
     "text": "La voce scende decrescendo.",
@@ -3298,6 +3372,10 @@
   "diabetico": {
     "text": "Sono diabetico, non mangio dolci.",
     "zh": "我有糖尿病，不吃甜食。"
+  },
+  "diagonale": {
+    "text": "La luce è diagonale.",
+    "zh": "光是斜射的。"
   },
   "diamo": {
     "text": "Diamo da bere alle piante.",
@@ -3555,6 +3633,13 @@
         ],
         "text": "Vuole disegnare una collezione tutta sua.",
         "zh": "她想设计自己的系列。"
+      },
+      {
+        "for": [
+          "动. 画，画图"
+        ],
+        "text": "Impara a disegnare le mani.",
+        "zh": "学学怎么画手。"
       }
     ]
   },
@@ -3799,7 +3884,17 @@
   },
   "dritto": {
     "text": "Vada sempre dritto.",
-    "zh": "请一直往前走。"
+    "zh": "请一直往前走。",
+    "other": [
+      {
+        "for": [
+          "形. 直的"
+        ],
+        "text": "La linea non è dritta.",
+        "zh": "线不直。",
+        "form": "dritta"
+      }
+    ]
   },
   "dubitare": {
     "text": "Dubito che arrivi in tempo.",
@@ -4087,7 +4182,16 @@
   "esporre": {
     "text": "Esponi il disco orario sul parabrezza.",
     "zh": "把停车计时盘摆在挡风玻璃下。",
-    "form": "esponi"
+    "form": "esponi",
+    "other": [
+      {
+        "for": [
+          "动. 展出，陈列"
+        ],
+        "text": "Vorrei esporre i miei quadri.",
+        "zh": "我想展出我的画。"
+      }
+    ]
   },
   "esporre in vetrina": {
     "text": "Voglio esporre in vetrina i vestiti nuovi.",
@@ -4556,6 +4660,10 @@
     "text": "Che figo il tuo telefono!",
     "zh": "你的手机真酷！"
   },
+  "figurativo": {
+    "text": "È un pittore figurativo.",
+    "zh": "这是一位具象画家。"
+  },
   "finalmente": {
     "text": "Finalmente sei qui!",
     "zh": "你终于来了！"
@@ -4699,7 +4807,16 @@
   },
   "fotografare": {
     "text": "Le piace fotografare i fiori.",
-    "zh": "她喜欢拍花。"
+    "zh": "她喜欢拍花。",
+    "other": [
+      {
+        "for": [
+          "动. 拍摄"
+        ],
+        "text": "Devo fotografare i lavori per il portfolio.",
+        "zh": "我得给作品拍照放进作品集。"
+      }
+    ]
   },
   "fragile": {
     "text": "Attenzione, pacco fragile.",
@@ -5019,6 +5136,10 @@
     "text": "Quali sono gli ingredienti?",
     "zh": "配料有哪些？"
   },
+  "gli interni": {
+    "text": "È un architetto d'interni.",
+    "zh": "这是一位室内建筑师。"
+  },
   "gli involtini primavera": {
     "text": "Gli involtini primavera sono croccanti.",
     "zh": "春卷很脆。"
@@ -5235,6 +5356,14 @@
     "text": "Mio zio ha i baffi.",
     "zh": "我叔叔留着小胡子。"
   },
+  "i beni culturali": {
+    "text": "Studia conservazione dei beni culturali.",
+    "zh": "这名学生学文化遗产保护。",
+    "form": [
+      "beni",
+      "culturali"
+    ]
+  },
   "i boxer": {
     "text": "I boxer sono in confezione da tre.",
     "zh": "平角裤三条一盒。"
@@ -5286,6 +5415,26 @@
   "i collant": {
     "text": "I collant neri vanno con tutto.",
     "zh": "黑色连裤袜什么都搭。"
+  },
+  "i colori caldi": {
+    "text": "Nei suoi quadri dominano i colori caldi.",
+    "zh": "画里以暖色为主。"
+  },
+  "i colori complementari": {
+    "text": "Rosso e verde sono colori complementari.",
+    "zh": "红和绿是互补色。",
+    "form": [
+      "colori",
+      "complementari"
+    ]
+  },
+  "i colori freddi": {
+    "text": "Per il mare usa i colori freddi.",
+    "zh": "画海用冷色。"
+  },
+  "i colori primari": {
+    "text": "Rosso, giallo e blu sono i colori primari.",
+    "zh": "红黄蓝是三原色。"
   },
   "i contanti": {
     "text": "Posso pagare in contanti?",
@@ -5562,6 +5711,10 @@
     "text": "Ieri ho visto Giulia.",
     "zh": "昨天我见到了朱莉娅。"
   },
+  "il Barocco": {
+    "text": "Bernini è un maestro del Barocco.",
+    "zh": "贝尼尼是巴洛克大师。"
+  },
   "il Barolo": {
     "text": "Il Barolo costa di più.",
     "zh": "巴罗洛更贵。"
@@ -5598,6 +5751,14 @@
     "text": "A Ferragosto è tutto chiuso.",
     "zh": "八月节什么都关门。"
   },
+  "il Futurismo": {
+    "text": "Il Futurismo ama la velocità.",
+    "zh": "未来主义崇尚速度。"
+  },
+  "il Manierismo": {
+    "text": "Il Manierismo viene dopo Raffaello.",
+    "zh": "样式主义出现在拉斐尔之后。"
+  },
   "il Medioevo": {
     "text": "La torre è del Medioevo.",
     "zh": "这座塔是中世纪的。"
@@ -5605,6 +5766,10 @@
   "il Natale": {
     "text": "Buon Natale a tutti!",
     "zh": "祝大家圣诞快乐！"
+  },
+  "il Neoclassicismo": {
+    "text": "Canova rappresenta il Neoclassicismo.",
+    "zh": "卡诺瓦代表新古典主义。"
   },
   "il POS": {
     "text": "Il POS non ha linea.",
@@ -5617,6 +5782,14 @@
   "il Rinascimento": {
     "text": "Firenze è la città del Rinascimento.",
     "zh": "佛罗伦萨是文艺复兴之城。"
+  },
+  "il Salone del Mobile": {
+    "text": "In aprile c'è il Salone del Mobile.",
+    "zh": "四月有米兰家具展。",
+    "form": [
+      "salone",
+      "mobile"
+    ]
   },
   "il Seicento": {
     "text": "La fontana è del Seicento.",
@@ -5739,6 +5912,10 @@
     "text": "Il basso canta la parte del re.",
     "zh": "男低音唱国王。"
   },
+  "il bassorilievo": {
+    "text": "Il bassorilievo racconta una battaglia.",
+    "zh": "浮雕讲述一场战役。"
+  },
   "il battere": {
     "text": "L'accordo arriva sul battere.",
     "zh": "和弦落在强拍上。"
@@ -5802,6 +5979,10 @@
   "il biglietto": {
     "text": "Un biglietto per Firenze, per favore.",
     "zh": "请给我一张去佛罗伦萨的票。"
+  },
+  "il biglietto da visita": {
+    "text": "Il biglietto da visita ha gli angoli tondi.",
+    "zh": "名片是圆角的。"
   },
   "il biglietto giornaliero": {
     "text": "Conviene il biglietto giornaliero.",
@@ -5929,6 +6110,10 @@
     "text": "Quando sono malato bevo il brodo.",
     "zh": "我生病时喝肉汤。"
   },
+  "il bronzo": {
+    "text": "La statua è di bronzo.",
+    "zh": "雕像是青铜的。"
+  },
   "il bruciore di stomaco": {
     "text": "Il caffè mi dà bruciore di stomaco.",
     "zh": "咖啡让我烧心。",
@@ -5978,6 +6163,10 @@
     "text": "Pane, burro e marmellata.",
     "zh": "面包、黄油和果酱。"
   },
+  "il busto": {
+    "text": "Il busto è senza naso.",
+    "zh": "半身像没有鼻子。"
+  },
   "il buyer": {
     "text": "Il buyer sceglie i capi per il negozio.",
     "zh": "买手为店里选款。"
@@ -6013,6 +6202,10 @@
   "il calcio": {
     "text": "Il calcio è lo sport più amato.",
     "zh": "足球是最受喜爱的运动。"
+  },
+  "il calco": {
+    "text": "Il calco è pronto domani.",
+    "zh": "模子明天做好。"
   },
   "il calendario": {
     "text": "Guardo il calendario.",
@@ -6201,7 +6394,16 @@
   },
   "il capolavoro": {
     "text": "Questo film è un capolavoro.",
-    "zh": "这部电影是杰作。"
+    "zh": "这部电影是杰作。",
+    "other": [
+      {
+        "for": [
+          "名. 杰作，代表作"
+        ],
+        "text": "La Gioconda è un capolavoro.",
+        "zh": "《蒙娜丽莎》是杰作。"
+      }
+    ]
   },
   "il capolinea": {
     "text": "Il capolinea è all'ospedale.",
@@ -6242,7 +6444,20 @@
   },
   "il carattere": {
     "text": "Ha un buon carattere.",
-    "zh": "他性格很好。"
+    "zh": "他性格很好。",
+    "other": [
+      {
+        "for": [
+          "名. 字体，字符"
+        ],
+        "text": "Il carattere è troppo piccolo.",
+        "zh": "字体太小了。"
+      }
+    ]
+  },
+  "il carboncino": {
+    "text": "Il carboncino sporca le mani.",
+    "zh": "炭笔会弄脏手。"
   },
   "il carbone": {
     "text": "Il treno andava a carbone.",
@@ -6305,6 +6520,14 @@
     "text": "Il cartello indica l'ospedale.",
     "zh": "牌子指向医院。"
   },
+  "il cartoncino": {
+    "text": "Il cartoncino è troppo sottile.",
+    "zh": "卡纸太薄了。"
+  },
+  "il cartone": {
+    "text": "Il cartone si taglia con il taglierino.",
+    "zh": "硬纸板用美工刀裁。"
+  },
   "il cartone animato": {
     "text": "I bambini guardano i cartoni animati.",
     "zh": "孩子们在看动画片。",
@@ -6353,6 +6576,10 @@
     "text": "Il catalizzatore riduce l'inquinamento.",
     "zh": "催化净化器减少污染。"
   },
+  "il catalogo": {
+    "text": "Il catalogo costa trenta euro.",
+    "zh": "图录三十欧元。"
+  },
   "il catarro": {
     "text": "Quando tossisce esce catarro?",
     "zh": "您咳嗽时有痰吗？"
@@ -6364,6 +6591,10 @@
   "il cavalcavia": {
     "text": "Il cavalcavia passa sopra l'autostrada.",
     "zh": "跨线桥从高速公路上方通过。"
+  },
+  "il cavalletto": {
+    "text": "Il cavalletto è vicino alla finestra.",
+    "zh": "画架在窗边。"
   },
   "il cavallo": {
     "text": "Sai andare a cavallo?",
@@ -6399,7 +6630,16 @@
   },
   "il centro": {
     "text": "Il museo è in centro.",
-    "zh": "博物馆在市中心。"
+    "zh": "博物馆在市中心。",
+    "other": [
+      {
+        "for": [
+          "名. 中心，中央"
+        ],
+        "text": "Il logo è al centro della pagina.",
+        "zh": "标志在页面中央。"
+      }
+    ]
   },
   "il centro abitato": {
     "text": "Nel centro abitato si va piano.",
@@ -6419,7 +6659,16 @@
   },
   "il cerchio": {
     "text": "Nel cerchio c'è il numero cinquanta.",
-    "zh": "圆圈里是数字五十。"
+    "zh": "圆圈里是数字五十。",
+    "other": [
+      {
+        "for": [
+          "名. 圆，圆形"
+        ],
+        "text": "Disegna un cerchio perfetto.",
+        "zh": "画一个标准的圆。"
+      }
+    ]
   },
   "il cerotto": {
     "text": "Hai un cerotto?",
@@ -6484,6 +6733,10 @@
   "il check-up": {
     "text": "Faccio un check-up all'anno.",
     "zh": "我每年做一次体检。"
+  },
+  "il chiaroscuro": {
+    "text": "Il chiaroscuro dà volume ai corpi.",
+    "zh": "明暗法让人体有立体感。"
   },
   "il chilo": {
     "text": "Un chilo di pomodori, per favore.",
@@ -6673,6 +6926,10 @@
     "text": "Passa il tè nel colino.",
     "zh": "用滤网过滤茶。"
   },
+  "il collage": {
+    "text": "Il collage è fatto con vecchi giornali.",
+    "zh": "拼贴画用旧报纸做成。"
+  },
   "il collaudo": {
     "text": "Dopo la modifica serve il collaudo.",
     "zh": "改装后需要验车。"
@@ -6714,6 +6971,13 @@
         ],
         "text": "Il colore è più scuro dal vivo.",
         "zh": "实物颜色更深。"
+      },
+      {
+        "for": [
+          "名. 色彩，颜色"
+        ],
+        "text": "Il colore copre tutta la tela.",
+        "zh": "颜色铺满整块画布。"
       }
     ]
   },
@@ -6763,6 +7027,10 @@
     "text": "Vada al commissariato più vicino.",
     "zh": "请去最近的警察分局。"
   },
+  "il committente": {
+    "text": "Il committente vuole un logo semplice.",
+    "zh": "甲方想要一个简单的标志。"
+  },
   "il comodino": {
     "text": "Il telefono è sul comodino.",
     "zh": "手机在床头柜上。"
@@ -6788,6 +7056,10 @@
       "di",
       "corso"
     ]
+  },
+  "il compasso": {
+    "text": "Il cerchio si fa con il compasso.",
+    "zh": "圆用圆规画。"
   },
   "il compito": {
     "text": "Il compito di oggi è lungo.",
@@ -6844,7 +7116,16 @@
   },
   "il concorso": {
     "text": "Ha vinto un concorso pubblico.",
-    "zh": "他考上了公职。"
+    "zh": "他考上了公职。",
+    "other": [
+      {
+        "for": [
+          "名. 设计比赛，竞赛"
+        ],
+        "text": "Il manifesto ha vinto il concorso.",
+        "zh": "这张海报赢了比赛。"
+      }
+    ]
   },
   "il condizionatore": {
     "text": "Il condizionatore perde acqua.",
@@ -6991,7 +7272,16 @@
   },
   "il contorno": {
     "text": "Vuole un contorno di verdure?",
-    "zh": "您要蔬菜配菜吗？"
+    "zh": "您要蔬菜配菜吗？",
+    "other": [
+      {
+        "for": [
+          "名. 轮廓，轮廓线"
+        ],
+        "text": "Il contorno è nero e sottile.",
+        "zh": "轮廓线又黑又细。"
+      }
+    ]
   },
   "il contrabbasso": {
     "text": "Il contrabbasso si suona in piedi.",
@@ -7004,6 +7294,10 @@
   "il contrassegno": {
     "text": "Il contrassegno per disabili si mette sul parabrezza.",
     "zh": "残疾人标牌放在挡风玻璃下。"
+  },
+  "il contrasto": {
+    "text": "Aumenta il contrasto tra testo e fondo.",
+    "zh": "加大文字和底色的对比。"
   },
   "il contrattempo": {
     "text": "I fiati entrano in contrattempo.",
@@ -7115,7 +7409,16 @@
   },
   "il corpo": {
     "text": "Il corpo ha bisogno di riposo.",
-    "zh": "身体需要休息。"
+    "zh": "身体需要休息。",
+    "other": [
+      {
+        "for": [
+          "名. 身体，人体"
+        ],
+        "text": "Leonardo studiava il corpo umano.",
+        "zh": "达芬奇研究人体。"
+      }
+    ]
   },
   "il corpo estraneo": {
     "text": "Non togliere il corpo estraneo dalla ferita.",
@@ -7140,6 +7443,10 @@
   "il corriere espresso": {
     "text": "Il corriere espresso ritira alle cinque.",
     "zh": "快递五点来取件。"
+  },
+  "il corsivo": {
+    "text": "Il titolo va in corsivo.",
+    "zh": "标题用斜体。"
   },
   "il corso": {
     "text": "Seguo un corso di cucina.",
@@ -7226,6 +7533,10 @@
     "text": "Con quale criterio scegli?",
     "zh": "你按什么标准选？"
   },
+  "il critico d'arte": {
+    "text": "Il critico d'arte ha scritto il catalogo.",
+    "zh": "艺术评论家写了图录。"
+  },
   "il crostino": {
     "text": "Un crostino con il fegato, alla toscana.",
     "zh": "托斯卡纳式鸡肝小面包。"
@@ -7233,6 +7544,10 @@
   "il cruscotto": {
     "text": "Sul cruscotto si è accesa una spia.",
     "zh": "仪表盘上亮了一个警示灯。"
+  },
+  "il cubo": {
+    "text": "Il cubo ha sei facce uguali.",
+    "zh": "立方体有六个相同的面。"
   },
   "il cucchiaino": {
     "text": "Manca un cucchiaino.",
@@ -7266,6 +7581,10 @@
         "zh": "我心跳得很快。"
       }
     ]
+  },
+  "il curatore": {
+    "text": "Il curatore ha scelto trenta opere.",
+    "zh": "策展人选了三十件作品。"
   },
   "il curriculum": {
     "text": "Ho mandato il curriculum a tre aziende.",
@@ -7400,6 +7719,10 @@
     "text": "Esprimi un desiderio!",
     "zh": "许个愿吧！"
   },
+  "il designer": {
+    "text": "Il designer presenta la lampada.",
+    "zh": "设计师介绍这盏灯。"
+  },
   "il destinatario": {
     "text": "Il nome del destinatario è sbagliato.",
     "zh": "收款人姓名写错了。"
@@ -7415,7 +7738,16 @@
   "il dettaglio": {
     "text": "Raccontami tutti i dettagli.",
     "zh": "把细节都讲给我听。",
-    "form": "dettagli"
+    "form": "dettagli",
+    "other": [
+      {
+        "for": [
+          "名. 细节，局部"
+        ],
+        "text": "Guarda il dettaglio della mano.",
+        "zh": "看手部的细节。"
+      }
+    ]
   },
   "il dettato": {
     "text": "Il dettato è a due voci.",
@@ -7557,6 +7889,10 @@
         "zh": "图样是设计师画的。"
       }
     ]
+  },
+  "il disegno industriale": {
+    "text": "Il disegno industriale nasce in fabbrica.",
+    "zh": "工业设计诞生于工厂。"
   },
   "il disimpegno": {
     "text": "Il disimpegno porta alle camere.",
@@ -7751,7 +8087,16 @@
   },
   "il falso": {
     "text": "Questa borsa è un falso.",
-    "zh": "这个包是假货。"
+    "zh": "这个包是假货。",
+    "other": [
+      {
+        "for": [
+          "名. 赝品（画）"
+        ],
+        "text": "L'esperto ha riconosciuto il falso.",
+        "zh": "专家认出了赝品。"
+      }
+    ]
   },
   "il fango": {
     "text": "Ho le scarpe piene di fango.",
@@ -7834,6 +8179,10 @@
     "text": "Il filato è di lana e seta.",
     "zh": "纱线是羊毛加丝的。"
   },
+  "il file": {
+    "text": "Il file è troppo pesante.",
+    "zh": "文件太大了。"
+  },
   "il filetto": {
     "text": "Il filetto è la parte più tenera.",
     "zh": "里脊是最嫩的部位。"
@@ -7911,6 +8260,10 @@
     "text": "Legga il foglietto illustrativo.",
     "zh": "请看说明书。"
   },
+  "il foglio": {
+    "text": "Usa un foglio più grande.",
+    "zh": "用张大点的纸。"
+  },
   "il foglio rosa": {
     "text": "Con il foglio rosa ci si può esercitare.",
     "zh": "拿到学车许可就可以练车。"
@@ -7930,6 +8283,10 @@
   "il formaggio": {
     "text": "Vuoi il formaggio sulla pasta?",
     "zh": "意面上要加奶酪吗？"
+  },
+  "il formato": {
+    "text": "Il formato del manifesto è settanta per cento.",
+    "zh": "海报规格是七十乘一百。"
   },
   "il formicolio": {
     "text": "Sento un formicolio alle dita.",
@@ -7954,6 +8311,10 @@
   "il foro": {
     "text": "Il foro era il centro della città.",
     "zh": "古罗马广场曾是城市中心。"
+  },
+  "il fotografo": {
+    "text": "Il fotografo aspetta la luce giusta.",
+    "zh": "摄影师在等合适的光线。"
   },
   "il foulard": {
     "text": "Il foulard è di seta.",
@@ -8136,7 +8497,16 @@
   },
   "il gesso": {
     "text": "Devo portare il gesso un mese.",
-    "zh": "我要打石膏一个月。"
+    "zh": "我要打石膏一个月。",
+    "other": [
+      {
+        "for": [
+          "名. 石膏（像）"
+        ],
+        "text": "Copiamo una testa di gesso.",
+        "zh": "我们画石膏头像。"
+      }
+    ]
   },
   "il gesto": {
     "text": "Con un gesto mi ha chiamato.",
@@ -8304,11 +8674,24 @@
   },
   "il grafico": {
     "text": "Il grafico è chiaro.",
-    "zh": "图表很清楚。"
+    "zh": "图表很清楚。",
+    "other": [
+      {
+        "for": [
+          "名. 平面设计师；图表"
+        ],
+        "text": "Il grafico prepara il manifesto.",
+        "zh": "平面设计师在做海报。"
+      }
+    ]
   },
   "il grano": {
     "text": "A giugno il grano è giallo.",
     "zh": "六月麦子黄了。"
+  },
+  "il grassetto": {
+    "text": "Metti il nome in grassetto.",
+    "zh": "把名字设成粗体。"
   },
   "il grembiule": {
     "text": "In cucina si porta il grembiule.",
@@ -8393,6 +8776,13 @@
         ],
         "text": "Il laboratorio è al piano terra.",
         "zh": "实验室在一楼。"
+      },
+      {
+        "for": [
+          "名. 工坊，实习车间"
+        ],
+        "text": "Il laboratorio di incisione è aperto.",
+        "zh": "版画工坊开着。"
       }
     ]
   },
@@ -8631,7 +9021,16 @@
   },
   "il livello": {
     "text": "Che livello d'italiano hai?",
-    "zh": "你的意大利语是什么水平？"
+    "zh": "你的意大利语是什么水平？",
+    "other": [
+      {
+        "for": [
+          "名. 图层"
+        ],
+        "text": "Metti il testo su un altro livello.",
+        "zh": "把文字放在另一个图层上。"
+      }
+    ]
   },
   "il livido": {
     "text": "Ho un livido sul ginocchio.",
@@ -8648,6 +9047,10 @@
       "locale",
       "commerciale"
     ]
+  },
+  "il logo": {
+    "text": "Il logo deve funzionare in piccolo.",
+    "zh": "标志缩小后也要看得清。"
   },
   "il lotto": {
     "text": "Il primo lotto parte lunedì.",
@@ -8763,6 +9166,10 @@
     "text": "Il manico della borsa è rotto.",
     "zh": "包的提手断了。"
   },
+  "il manifesto": {
+    "text": "Il manifesto è appeso in metropolitana.",
+    "zh": "海报贴在地铁里。"
+  },
   "il manuale": {
     "text": "Il manuale è troppo vecchio.",
     "zh": "教材太旧了。"
@@ -8789,7 +9196,16 @@
   },
   "il margine": {
     "text": "Il pedone cammina sul margine della strada.",
-    "zh": "行人走在路边。"
+    "zh": "行人走在路边。",
+    "other": [
+      {
+        "for": [
+          "名. 页边距"
+        ],
+        "text": "Lascia un margine di due centimetri.",
+        "zh": "留两厘米边距。"
+      }
+    ]
   },
   "il margine di guadagno": {
     "text": "Il margine di guadagno è basso.",
@@ -8840,6 +9256,10 @@
     "text": "Il materasso è troppo morbido.",
     "zh": "床垫太软了。"
   },
+  "il materiale": {
+    "text": "Il materiale è riciclato.",
+    "zh": "材料是回收的。"
+  },
   "il materiale sterile": {
     "text": "Serve materiale sterile per la ferita.",
     "zh": "处理伤口需要无菌敷料。",
@@ -8863,6 +9283,10 @@
   "il meccanico": {
     "text": "Ho portato la macchina dal meccanico.",
     "zh": "我把车送到修车行了。"
+  },
+  "il mecenate": {
+    "text": "Lorenzo de' Medici fu un grande mecenate.",
+    "zh": "洛伦佐·美第奇是伟大的艺术赞助人。"
   },
   "il mediatore culturale": {
     "text": "Il mediatore culturale parla cinese.",
@@ -8931,6 +9355,10 @@
   "il mestolo": {
     "text": "Prendi il mestolo per la zuppa.",
     "zh": "拿长柄勺舀汤。"
+  },
+  "il metallo": {
+    "text": "La base è di metallo.",
+    "zh": "底座是金属的。"
   },
   "il metodo": {
     "text": "Hai un buon metodo di studio.",
@@ -9039,6 +9467,13 @@
         ],
         "text": "Questo modello si vende bene.",
         "zh": "这个款式好卖。"
+      },
+      {
+        "for": [
+          "名. 模特；模型"
+        ],
+        "text": "Il modello deve stare fermo.",
+        "zh": "模特得保持不动。"
       }
     ]
   },
@@ -9089,6 +9524,10 @@
   "il monumento": {
     "text": "Il Colosseo è un monumento famoso.",
     "zh": "斗兽场是著名的古迹。"
+  },
+  "il moodboard": {
+    "text": "Il moodboard raccoglie colori e tessuti.",
+    "zh": "情绪板汇集颜色和布料。"
   },
   "il morbillo": {
     "text": "Contro il morbillo c'è il vaccino.",
@@ -9288,6 +9727,10 @@
     "text": "Il notturno è dolce.",
     "zh": "夜曲很柔和。"
   },
+  "il nudo": {
+    "text": "Il martedì c'è il corso di nudo.",
+    "zh": "星期二有人体写生课。"
+  },
   "il nulla osta": {
     "text": "La prefettura rilascia il nulla osta.",
     "zh": "省督府签发批准书。"
@@ -9354,7 +9797,16 @@
   },
   "il paesaggio": {
     "text": "Dal treno si vede un bel paesaggio.",
-    "zh": "从火车上能看到美丽的风景。"
+    "zh": "从火车上能看到美丽的风景。",
+    "other": [
+      {
+        "for": [
+          "名. 风景，风景画"
+        ],
+        "text": "Dietro la figura c'è un paesaggio.",
+        "zh": "人物后面是一片风景。"
+      }
+    ]
   },
   "il paese": {
     "text": "È un piccolo paese di montagna.",
@@ -9589,6 +10041,10 @@
     "text": "Davanti al passo carrabile non si parcheggia.",
     "zh": "车辆出入口前不得停车。"
   },
+  "il pastello": {
+    "text": "Il pastello è morbido.",
+    "zh": "色粉笔很软。"
+  },
   "il pasto": {
     "text": "Prenda la pillola dopo i pasti.",
     "zh": "饭后服药。",
@@ -9670,9 +10126,22 @@
     "zh": "通勤的人抗议晚点。",
     "form": "pendolari"
   },
+  "il pennarello": {
+    "text": "Il pennarello nero è finito.",
+    "zh": "黑色马克笔没水了。"
+  },
   "il pennello": {
     "text": "Il pennello è troppo grosso.",
-    "zh": "画笔太粗了。"
+    "zh": "画笔太粗了。",
+    "other": [
+      {
+        "for": [
+          "名. 毛笔，画笔"
+        ],
+        "text": "Lava il pennello con l'acqua.",
+        "zh": "用水洗画笔。"
+      }
+    ]
   },
   "il pensile": {
     "text": "I bicchieri sono nel pensile.",
@@ -9878,6 +10347,10 @@
     "text": "Mi sono fatto male al piede.",
     "zh": "我脚受伤了。"
   },
+  "il piedistallo": {
+    "text": "La statua è caduta dal piedistallo.",
+    "zh": "雕像从基座上掉了下来。"
+  },
   "il pieno": {
     "text": "Riporti la macchina con il pieno.",
     "zh": "还车要加满油。"
@@ -9889,6 +10362,10 @@
   "il pigiama": {
     "text": "È ancora in pigiama!",
     "zh": "他还穿着睡衣呢！"
+  },
+  "il pigmento": {
+    "text": "Il pigmento blu era molto caro.",
+    "zh": "蓝色颜料以前很贵。"
   },
   "il pilota": {
     "text": "Da piccolo volevo fare il pilota.",
@@ -9926,6 +10403,10 @@
   "il plagio": {
     "text": "Il plagio annulla la tesi.",
     "zh": "抄袭会让论文作废。"
+  },
+  "il plastico": {
+    "text": "Il plastico è di cartone.",
+    "zh": "建筑模型是纸板做的。"
   },
   "il plico": {
     "text": "Il plico si consegna alla posta.",
@@ -10166,7 +10647,16 @@
   },
   "il preventivo": {
     "text": "L'idraulico mi ha fatto il preventivo.",
-    "zh": "水管工给我报了价。"
+    "zh": "水管工给我报了价。",
+    "other": [
+      {
+        "for": [
+          "名. 报价"
+        ],
+        "text": "Il grafico manda il preventivo al cliente.",
+        "zh": "平面设计师把报价发给客户。"
+      }
+    ]
   },
   "il prezzemolo": {
     "text": "Manca il prezzemolo.",
@@ -10191,6 +10681,14 @@
   "il primo": {
     "text": "Come primo prendo il risotto.",
     "zh": "第一道我点烩饭。"
+  },
+  "il primo piano": {
+    "text": "Il ritratto è in primo piano.",
+    "zh": "肖像是特写。",
+    "form": [
+      "primo",
+      "piano"
+    ]
   },
   "il primo piatto": {
     "text": "Come primo piatto ho preso la zuppa.",
@@ -10249,9 +10747,22 @@
     "text": "Che buon profumo di caffè!",
     "zh": "咖啡好香啊！"
   },
+  "il progettista": {
+    "text": "Il progettista spiega la pianta.",
+    "zh": "设计者在讲解平面图。"
+  },
   "il progetto": {
     "text": "Il progetto finisce a giugno.",
-    "zh": "这个项目六月结束。"
+    "zh": "这个项目六月结束。",
+    "other": [
+      {
+        "for": [
+          "名. 设计方案，设计图"
+        ],
+        "text": "Il progetto è piaciuto al cliente.",
+        "zh": "客户喜欢这个方案。"
+      }
+    ]
   },
   "il programma": {
     "text": "Qual è il programma di stasera?",
@@ -10294,6 +10805,10 @@
     "text": "Il prosecco va servito freddo.",
     "zh": "普洛赛克要冰着上。"
   },
+  "il prospetto": {
+    "text": "Il prospetto è in scala uno a cento.",
+    "zh": "立面图比例是一比一百。"
+  },
   "il protagonista": {
     "text": "Il protagonista muore alla fine.",
     "zh": "主角最后死了。"
@@ -10304,7 +10819,16 @@
   },
   "il prototipo": {
     "text": "Il prototipo va corretto.",
-    "zh": "样衣要修改。"
+    "zh": "样衣要修改。",
+    "other": [
+      {
+        "for": [
+          "名. 样机，原型"
+        ],
+        "text": "Il prototipo è stampato in 3D.",
+        "zh": "原型是 3D 打印的。"
+      }
+    ]
   },
   "il proverbio": {
     "text": "Conosci questo proverbio?",
@@ -10336,6 +10860,13 @@
         ],
         "text": "Spiega meglio il secondo punto.",
         "zh": "把第二点讲清楚些。"
+      },
+      {
+        "for": [
+          "名. 点"
+        ],
+        "text": "Il punto è l'inizio di ogni segno.",
+        "zh": "点是一切线条的起点。"
       }
     ]
   },
@@ -10351,6 +10882,10 @@
       "della",
       "patente"
     ]
+  },
+  "il punto di fuga": {
+    "text": "Le linee vanno al punto di fuga.",
+    "zh": "线条汇向灭点。"
   },
   "il punto di ritiro": {
     "text": "Il pacco è al punto di ritiro.",
@@ -10389,6 +10924,10 @@
         "zh": "我把本子落在教室了。"
       }
     ]
+  },
+  "il quadrato": {
+    "text": "Dividi il quadrato in quattro.",
+    "zh": "把正方形分成四份。"
   },
   "il quadriciclo": {
     "text": "Il quadriciclo leggero si guida a quattordici anni.",
@@ -10562,6 +11101,10 @@
     "text": "Il relatore mi ha corretto il primo capitolo.",
     "zh": "导师改了我的第一章。"
   },
+  "il rendering": {
+    "text": "Il rendering sembra una fotografia.",
+    "zh": "效果图像照片一样。"
+  },
   "il reparto": {
     "text": "Il reparto scarpe è al primo piano.",
     "zh": "鞋区在二楼。"
@@ -10591,6 +11134,10 @@
     "text": "Il responsabile di sala assegna i tavoli.",
     "zh": "领班分配桌子。"
   },
+  "il restauratore": {
+    "text": "Il restauratore pulisce la tela.",
+    "zh": "修复师在清洁画布。"
+  },
   "il restauro": {
     "text": "Il restauro è durato dieci anni.",
     "zh": "修复用了十年。"
@@ -10606,6 +11153,10 @@
   "il restringimento": {
     "text": "Rallenta, c'è un restringimento.",
     "zh": "减速，前面路变窄了。"
+  },
+  "il rettangolo": {
+    "text": "Il rettangolo è diviso in tre fasce.",
+    "zh": "长方形分成三条。"
   },
   "il rettilineo": {
     "text": "Sul rettilineo si vede lontano.",
@@ -10666,6 +11217,10 @@
   "il rider": {
     "text": "Il rider arriva tra dieci minuti.",
     "zh": "骑手十分钟后到。"
+  },
+  "il riferimento": {
+    "text": "Porta qualche immagine di riferimento.",
+    "zh": "带几张参考图来。"
   },
   "il rifugiato": {
     "text": "Il centro ospita cento rifugiati.",
@@ -10788,6 +11343,10 @@
     "text": "Quando arriva il risultato?",
     "zh": "结果什么时候出来？"
   },
+  "il ritaglio": {
+    "text": "Il ritaglio della foto è sbagliato.",
+    "zh": "照片裁得不对。"
+  },
   "il ritardo": {
     "text": "Scusate il ritardo.",
     "zh": "抱歉我来晚了。"
@@ -10814,7 +11373,16 @@
   },
   "il ritratto": {
     "text": "È il ritratto di una nobildonna.",
-    "zh": "这是一位贵妇的肖像。"
+    "zh": "这是一位贵妇的肖像。",
+    "other": [
+      {
+        "for": [
+          "名. 肖像画，肖像"
+        ],
+        "text": "Il ritratto somiglia alla madre.",
+        "zh": "肖像很像母亲。"
+      }
+    ]
   },
   "il rogito": {
     "text": "Il rogito è fissato per giovedì.",
@@ -11190,7 +11758,16 @@
   },
   "il soggetto": {
     "text": "In italiano il soggetto spesso manca.",
-    "zh": "意大利语常省略主语。"
+    "zh": "意大利语常省略主语。",
+    "other": [
+      {
+        "for": [
+          "名. 题材，表现对象"
+        ],
+        "text": "Il soggetto del quadro è religioso.",
+        "zh": "画的题材是宗教的。"
+      }
+    ]
   },
   "il soggiorno": {
     "text": "Il divano è nel soggiorno.",
@@ -11364,6 +11941,10 @@
     "text": "Prendiamo un tagliere di salumi.",
     "zh": "我们要一份冷切肉拼盘。"
   },
+  "il taglierino": {
+    "text": "Attento al taglierino!",
+    "zh": "小心美工刀！"
+  },
   "il taglio": {
     "text": "Il taglio è profondo.",
     "zh": "伤口很深。"
@@ -11470,6 +12051,10 @@
     "text": "Il tecnico arriva alle dieci.",
     "zh": "技术员十点到。"
   },
+  "il telaio": {
+    "text": "La tela è tesa sul telaio.",
+    "zh": "画布绷在内框上。"
+  },
   "il telecomando": {
     "text": "Dov'è il telecomando?",
     "zh": "遥控器在哪儿？"
@@ -11501,6 +12086,10 @@
         "zh": "论文题目通过了。"
       }
     ]
+  },
+  "il temperino": {
+    "text": "Mi presti il temperino?",
+    "zh": "借我卷笔刀用一下好吗？"
   },
   "il tempio": {
     "text": "Il tempio greco è ben conservato.",
@@ -11613,7 +12202,16 @@
   },
   "il tessuto": {
     "text": "Il tessuto è morbido.",
-    "zh": "面料柔软。"
+    "zh": "面料柔软。",
+    "other": [
+      {
+        "for": [
+          "名. 织物，布料"
+        ],
+        "text": "Il tessuto della poltrona è grigio.",
+        "zh": "扶手椅的面料是灰色的。"
+      }
+    ]
   },
   "il test d'ingresso": {
     "text": "Il test d'ingresso è a settembre.",
@@ -11642,7 +12240,16 @@
   },
   "il testo": {
     "text": "Leggiamo il testo insieme.",
-    "zh": "我们一起读课文。"
+    "zh": "我们一起读课文。",
+    "other": [
+      {
+        "for": [
+          "名. 文字，正文"
+        ],
+        "text": "Il testo è allineato a sinistra.",
+        "zh": "文字左对齐。"
+      }
+    ]
   },
   "il tetano": {
     "text": "Ha fatto il richiamo contro il tetano?",
@@ -11717,7 +12324,16 @@
   },
   "il titolo": {
     "text": "Non ricordo il titolo del libro.",
-    "zh": "我不记得书名了。"
+    "zh": "我不记得书名了。",
+    "other": [
+      {
+        "for": [
+          "名. 作品名，标题"
+        ],
+        "text": "Il titolo del quadro è sul retro.",
+        "zh": "画名写在背面。"
+      }
+    ]
   },
   "il titolo di dottore": {
     "text": "Con la laurea si ha il titolo di dottore.",
@@ -11760,6 +12376,10 @@
     "text": "In montagna ci sono molti tornanti.",
     "zh": "山路有很多发卡弯。",
     "form": "tornanti"
+  },
+  "il tornio": {
+    "text": "Il vaso si fa al tornio.",
+    "zh": "罐子在陶轮上做。"
   },
   "il toro": {
     "text": "Il toro è un animale forte.",
@@ -11836,7 +12456,16 @@
   },
   "il tratto": {
     "text": "Questo tratto di strada è pericoloso.",
-    "zh": "这段路很危险。"
+    "zh": "这段路很危险。",
+    "other": [
+      {
+        "for": [
+          "名. 笔触，线条"
+        ],
+        "text": "Si riconosce il tratto del maestro.",
+        "zh": "能认出大师的笔触。"
+      }
+    ]
   },
   "il trattore": {
     "text": "Supera il trattore con attenzione.",
@@ -11876,6 +12505,13 @@
         ],
         "text": "Il triangolo ha un suono chiaro.",
         "zh": "三角铁声音清脆。"
+      },
+      {
+        "for": [
+          "名. 三角形"
+        ],
+        "text": "Le tre figure formano un triangolo.",
+        "zh": "三个人物构成三角形。"
       }
     ]
   },
@@ -12092,6 +12728,10 @@
     "text": "Il vicolo porta alla chiesa.",
     "zh": "小巷通向教堂。"
   },
+  "il videogioco": {
+    "text": "Disegno i personaggi di un videogioco.",
+    "zh": "我给一个电子游戏画角色。"
+  },
   "il vigile": {
     "text": "Il vigile regola il traffico.",
     "zh": "交警指挥交通。"
@@ -12160,6 +12800,10 @@
     "text": "Tieni le mani sul volante.",
     "zh": "手别离开方向盘。"
   },
+  "il volantino": {
+    "text": "Il volantino è a due colori.",
+    "zh": "传单是双色的。"
+  },
   "il volo": {
     "text": "Il volo dura undici ore.",
     "zh": "飞行要十一个小时。"
@@ -12179,6 +12823,14 @@
   "il volontario": {
     "text": "Faccio il volontario in ospedale.",
     "zh": "我在医院当志愿者。"
+  },
+  "il volto": {
+    "text": "Il volto è in ombra.",
+    "zh": "脸在阴影里。"
+  },
+  "il volume": {
+    "text": "Il volume nasce dalla luce.",
+    "zh": "体积感来自光线。"
   },
   "il vomito": {
     "text": "Ha vomito e febbre.",
@@ -12253,6 +12905,10 @@
   "immettersi": {
     "text": "Prima di immettersi si guarda lo specchietto.",
     "zh": "汇入前先看后视镜。"
+  },
+  "impaginare": {
+    "text": "Devo impaginare un libro.",
+    "zh": "我得给一本书排版。"
   },
   "impanare": {
     "text": "Devi impanare la fettina due volte.",
@@ -12522,6 +13178,10 @@
     "text": "Ho il permesso in scadenza.",
     "zh": "我的居留快到期了。"
   },
+  "in scala": {
+    "text": "Il modello è in scala uno a dieci.",
+    "zh": "模型按一比十制作。"
+  },
   "in su": {
     "text": "Il levare si suona in su.",
     "zh": "弱起用上弓。"
@@ -12560,6 +13220,10 @@
         "zh": "他们把早餐算进了价格。"
       }
     ]
+  },
+  "incollare": {
+    "text": "Puoi incollare la foto sul cartoncino.",
+    "zh": "你可以把照片贴在卡纸上。"
   },
   "incolonnarsi": {
     "text": "Le auto si incolonnano al semaforo.",
@@ -13021,6 +13685,10 @@
     "text": "Il prezzo è senza IVA.",
     "zh": "这是不含增值税的价格。"
   },
+  "l'Impressionismo": {
+    "text": "L'Impressionismo nasce in Francia.",
+    "zh": "印象派诞生于法国。"
+  },
   "l'Italia": {
     "text": "L'Italia ha molte isole.",
     "zh": "意大利有很多岛屿。"
@@ -13183,9 +13851,17 @@
     "text": "L'acqua ossigenata fa schiuma.",
     "zh": "双氧水会起泡。"
   },
+  "l'acquaforte": {
+    "text": "Morandi amava l'acquaforte.",
+    "zh": "莫兰迪喜爱蚀刻版画。"
+  },
   "l'acquaplaning": {
     "text": "Con l'acquaplaning l'auto non risponde al volante.",
     "zh": "发生水滑时方向盘失灵。"
+  },
+  "l'acquerello": {
+    "text": "L'acquerello vuole molta acqua.",
+    "zh": "画水彩要用很多水。"
   },
   "l'acquirente": {
     "text": "L'acquirente ha lasciato un commento.",
@@ -13194,6 +13870,10 @@
   "l'acquisto": {
     "text": "È stato un ottimo acquisto.",
     "zh": "买得太值了。"
+  },
+  "l'acrilico": {
+    "text": "L'acrilico va bene su molte superfici.",
+    "zh": "丙烯适用于很多表面。"
   },
   "l'acustica": {
     "text": "L'acustica della sala è ottima.",
@@ -13429,7 +14109,20 @@
   },
   "l'allestimento": {
     "text": "L'allestimento cambia ogni mese.",
-    "zh": "布置每月更换。"
+    "zh": "布置每月更换。",
+    "other": [
+      {
+        "for": [
+          "名. 布展，展陈"
+        ],
+        "text": "L'allestimento richiede una settimana.",
+        "zh": "布展需要一周。"
+      }
+    ]
+  },
+  "l'allievo": {
+    "text": "L'allievo ha superato il maestro.",
+    "zh": "弟子超过了师傅。"
   },
   "l'alloggio": {
     "text": "Cerco un alloggio per tre mesi.",
@@ -13605,7 +14298,16 @@
   },
   "l'angolo": {
     "text": "Il bar è all'angolo.",
-    "zh": "咖啡馆在拐角处。"
+    "zh": "咖啡馆在拐角处。",
+    "other": [
+      {
+        "for": [
+          "名. 角，角度"
+        ],
+        "text": "L'angolo deve essere di novanta gradi.",
+        "zh": "这个角必须是九十度。"
+      }
+    ]
   },
   "l'angolo cieco": {
     "text": "La moto era nell'angolo cieco.",
@@ -13626,6 +14328,10 @@
   "l'animale": {
     "text": "Qual è il tuo animale preferito?",
     "zh": "你最喜欢什么动物？"
+  },
+  "l'animazione": {
+    "text": "L'animazione dura trenta secondi.",
+    "zh": "动画长三十秒。"
   },
   "l'annata": {
     "text": "È un'ottima annata.",
@@ -13787,7 +14493,16 @@
   },
   "l'architettura": {
     "text": "Architettura dura cinque anni.",
-    "zh": "建筑学读五年。"
+    "zh": "建筑学读五年。",
+    "other": [
+      {
+        "for": [
+          "名. 建筑，建筑学"
+        ],
+        "text": "L'architettura del palazzo è barocca.",
+        "zh": "宫殿的建筑是巴洛克风格。"
+      }
+    ]
   },
   "l'arco": {
     "text": "Sotto l'arco passa la strada.",
@@ -13816,6 +14531,10 @@
   "l'argento": {
     "text": "L'argento costa meno dell'oro.",
     "zh": "银比金便宜。"
+  },
+  "l'argilla": {
+    "text": "L'argilla si cuoce nel forno.",
+    "zh": "陶土放进窑里烧。"
   },
   "l'argomento": {
     "text": "Cambiamo argomento, per favore.",
@@ -13880,7 +14599,20 @@
   },
   "l'arredamento": {
     "text": "L'arredamento è moderno.",
-    "zh": "布置很现代。"
+    "zh": "布置很现代。",
+    "other": [
+      {
+        "for": [
+          "名. 室内陈设，家装"
+        ],
+        "text": "L'arredamento è in legno chiaro.",
+        "zh": "家具陈设是浅色木头的。"
+      }
+    ]
+  },
+  "l'arredatore": {
+    "text": "L'arredatore sceglie le tende.",
+    "zh": "室内设计师在挑窗帘。"
   },
   "l'arrivo": {
     "text": "L'arrivo è alle venti.",
@@ -13894,6 +14626,14 @@
     "text": "Studio storia dell'arte.",
     "zh": "我学艺术史。"
   },
+  "l'arte astratta": {
+    "text": "Non capisco l'arte astratta.",
+    "zh": "我不懂抽象艺术。"
+  },
+  "l'arte contemporanea": {
+    "text": "L'arte contemporanea divide il pubblico.",
+    "zh": "当代艺术让观众意见分歧。"
+  },
   "l'articolo": {
     "text": "C'è un articolo sulla Cina.",
     "zh": "有一篇关于中国的文章。"
@@ -13904,7 +14644,16 @@
   },
   "l'artista": {
     "text": "L'artista vive a Firenze.",
-    "zh": "那位艺术家住在佛罗伦萨。"
+    "zh": "那位艺术家住在佛罗伦萨。",
+    "other": [
+      {
+        "for": [
+          "名. 艺术家，画家（阴阳同形）"
+        ],
+        "text": "L'artista firma il quadro in basso.",
+        "zh": "艺术家在画的下方签名。"
+      }
+    ]
   },
   "l'artrite": {
     "text": "L'artrite colpisce le mani.",
@@ -14056,6 +14805,10 @@
     "text": "L'associazione studentesca organizza gite.",
     "zh": "学生社团组织郊游。"
   },
+  "l'assonometria": {
+    "text": "L'assonometria mostra tre lati insieme.",
+    "zh": "轴测图同时表现三个面。"
+  },
   "l'assorbente": {
     "text": "Avete un assorbente?",
     "zh": "你们有卫生巾吗？"
@@ -14206,6 +14959,10 @@
     "text": "Chi è l'autore del libro?",
     "zh": "这本书的作者是谁？"
   },
+  "l'autoritratto": {
+    "text": "L'autoritratto è del 1500.",
+    "zh": "自画像作于 1500 年。"
+  },
   "l'autoscuola": {
     "text": "L'autoscuola organizza le lezioni di teoria.",
     "zh": "驾校安排理论课。"
@@ -14233,6 +14990,10 @@
   "l'autunno": {
     "text": "In autunno cadono le foglie.",
     "zh": "秋天树叶掉落。"
+  },
+  "l'avanguardia": {
+    "text": "L'avanguardia rompe con la tradizione.",
+    "zh": "先锋派打破传统。"
   },
   "l'avanzo": {
     "text": "Posso portare via gli avanzi?",
@@ -14446,6 +15207,10 @@
       "romana"
     ]
   },
+  "l'equilibrio": {
+    "text": "L'equilibrio della composizione è perfetto.",
+    "zh": "构图的平衡很完美。"
+  },
   "l'equipaggio": {
     "text": "L'equipaggio vi dà il benvenuto.",
     "zh": "机组人员欢迎各位。"
@@ -14470,6 +15235,10 @@
   "l'eredità": {
     "text": "Ha ricevuto la casa in eredità.",
     "zh": "他继承了这所房子。"
+  },
+  "l'ergonomia": {
+    "text": "L'ergonomia della sedia è ottima.",
+    "zh": "这把椅子符合人体工学。"
   },
   "l'ernia": {
     "text": "L'ernia fa male quando sollevo pesi.",
@@ -14579,7 +15348,16 @@
   },
   "l'esposizione": {
     "text": "L'esposizione presenta due temi.",
-    "zh": "呈示部呈现两个主题。"
+    "zh": "呈示部呈现两个主题。",
+    "other": [
+      {
+        "for": [
+          "名. 曝光；展览"
+        ],
+        "text": "L'esposizione è troppo lunga.",
+        "zh": "曝光时间太长。"
+      }
+    ]
   },
   "l'esposizione a sud": {
     "text": "L'esposizione a sud porta molta luce.",
@@ -14689,7 +15467,24 @@
   },
   "l'illuminazione": {
     "text": "L'illuminazione della galleria è accesa.",
-    "zh": "隧道的灯亮着。"
+    "zh": "隧道的灯亮着。",
+    "other": [
+      {
+        "for": [
+          "名. 照明，打光"
+        ],
+        "text": "L'illuminazione viene dall'alto.",
+        "zh": "光从上方来。"
+      }
+    ]
+  },
+  "l'illustratore": {
+    "text": "L'illustratore lavora per i bambini.",
+    "zh": "插画师画儿童插画。"
+  },
+  "l'illustrazione": {
+    "text": "L'illustrazione occupa due pagine.",
+    "zh": "插图占两页。"
   },
   "l'imbarazzo": {
     "text": "È diventato rosso per l'imbarazzo.",
@@ -14710,6 +15505,10 @@
   "l'immaginazione": {
     "text": "È solo frutto della tua immaginazione.",
     "zh": "那只是你的想象。"
+  },
+  "l'immagine coordinata": {
+    "text": "L'immagine coordinata comprende logo e colori.",
+    "zh": "视觉识别包括标志和颜色。"
   },
   "l'immatricolazione": {
     "text": "L'immatricolazione costa molto.",
@@ -14732,6 +15531,10 @@
   "l'immigrazione": {
     "text": "L'immigrazione è un tema politico.",
     "zh": "移民是个政治话题。"
+  },
+  "l'impaginazione": {
+    "text": "L'impaginazione è semplice e chiara.",
+    "zh": "排版简洁清楚。"
   },
   "l'impastatrice": {
     "text": "L'impastatrice fa molto rumore.",
@@ -14795,7 +15598,16 @@
   },
   "l'inaugurazione": {
     "text": "All'inaugurazione offriamo un rinfresco.",
-    "zh": "开业时我们准备茶点。"
+    "zh": "开业时我们准备茶点。",
+    "other": [
+      {
+        "for": [
+          "名. 开幕式"
+        ],
+        "text": "L'inaugurazione è giovedì alle sei.",
+        "zh": "开幕式在星期四六点。"
+      }
+    ]
   },
   "l'incarico": {
     "text": "Ha accettato l'incarico.",
@@ -14809,9 +15621,17 @@
     "text": "L'incendio è cominciato in cucina.",
     "zh": "火是从厨房烧起来的。"
   },
+  "l'inchiostro": {
+    "text": "L'inchiostro non è asciutto.",
+    "zh": "油墨还没干。"
+  },
   "l'incidente": {
     "text": "C'è stato un incidente.",
     "zh": "出了一起事故。"
+  },
+  "l'incisione": {
+    "text": "L'incisione è su rame.",
+    "zh": "版画刻在铜板上。"
   },
   "l'incrocio": {
     "text": "All'incrocio giri a destra.",
@@ -14960,6 +15780,10 @@
     "text": "Il cartello segna l'inizio del centro abitato.",
     "zh": "标志表示进入城镇范围。"
   },
+  "l'inquadratura": {
+    "text": "L'inquadratura taglia i piedi.",
+    "zh": "取景把脚切掉了。"
+  },
   "l'inquilino": {
     "text": "Il nuovo inquilino è molto gentile.",
     "zh": "新房客很和气。"
@@ -15013,6 +15837,10 @@
     "text": "Il caffè mi dà l'insonnia.",
     "zh": "咖啡让我失眠。"
   },
+  "l'installazione": {
+    "text": "L'installazione occupa tutta la sala.",
+    "zh": "装置占了整个展厅。"
+  },
   "l'insulina": {
     "text": "Faccio l'insulina prima di cena.",
     "zh": "我晚饭前打胰岛素。"
@@ -15032,6 +15860,10 @@
   "l'interesse": {
     "text": "L'interesse sul prestito è del tre per cento.",
     "zh": "贷款利息是百分之三。"
+  },
+  "l'interlinea": {
+    "text": "L'interlinea è stretta.",
+    "zh": "行距太窄。"
   },
   "l'intermezzo": {
     "text": "L'intermezzo è solo orchestrale.",
@@ -15312,7 +16144,20 @@
   },
   "l'ombra": {
     "text": "Sediamoci all'ombra.",
-    "zh": "我们坐到阴凉处吧。"
+    "zh": "我们坐到阴凉处吧。",
+    "other": [
+      {
+        "for": [
+          "名. 影子，阴影"
+        ],
+        "text": "L'ombra cade a destra.",
+        "zh": "影子落在右边。"
+      }
+    ]
+  },
+  "l'ombreggiatura": {
+    "text": "L'ombreggiatura si fa con la matita morbida.",
+    "zh": "阴影用软铅笔画。"
   },
   "l'ombrello": {
     "text": "Prendi l'ombrello, piove.",
@@ -15511,7 +16356,16 @@
   },
   "l'originale": {
     "text": "Porti l'originale e una copia.",
-    "zh": "请带原件和一份复印件。"
+    "zh": "请带原件和一份复印件。",
+    "other": [
+      {
+        "for": [
+          "名. 原作"
+        ],
+        "text": "L'originale è a Parigi.",
+        "zh": "原作在巴黎。"
+      }
+    ]
   },
   "l'origine": {
     "text": "È di origine cinese.",
@@ -15972,6 +16826,10 @@
     "text": "Vado al lavoro in bicicletta.",
     "zh": "我骑自行车上班。"
   },
+  "la biennale": {
+    "text": "La biennale di Venezia dura mesi.",
+    "zh": "威尼斯双年展持续数月。"
+  },
   "la bigiotteria": {
     "text": "La bigiotteria costa pochi euro.",
     "zh": "仿真首饰只要几欧元。"
@@ -16062,7 +16920,16 @@
   },
   "la bottega": {
     "text": "La bottega del calzolaio è chiusa.",
-    "zh": "鞋匠的小店关门了。"
+    "zh": "鞋匠的小店关门了。",
+    "other": [
+      {
+        "for": [
+          "名. 画坊，作坊（老师带徒弟）"
+        ],
+        "text": "Leonardo lavorò nella bottega di Verrocchio.",
+        "zh": "达芬奇在韦罗基奥的作坊工作过。"
+      }
+    ]
   },
   "la bottiglia": {
     "text": "Apriamo una bottiglia di vino.",
@@ -16074,7 +16941,16 @@
   },
   "la bozza": {
     "text": "Questa è solo una bozza.",
-    "zh": "这只是草稿。"
+    "zh": "这只是草稿。",
+    "other": [
+      {
+        "for": [
+          "名. 初稿，草稿"
+        ],
+        "text": "Mandami la bozza entro lunedì.",
+        "zh": "星期一前把初稿发给我。"
+      }
+    ]
   },
   "la braceria": {
     "text": "La braceria serve solo carne.",
@@ -16320,7 +17196,16 @@
   },
   "la carta": {
     "text": "Mi serve un foglio di carta.",
-    "zh": "我需要一张纸。"
+    "zh": "我需要一张纸。",
+    "other": [
+      {
+        "for": [
+          "名. 纸张，纸"
+        ],
+        "text": "La carta per acquerello è spessa.",
+        "zh": "水彩纸很厚。"
+      }
+    ]
   },
   "la carta d'identità": {
     "text": "La carta d'identità elettronica dura dieci anni.",
@@ -16329,6 +17214,10 @@
   "la carta d'imbarco": {
     "text": "Mostri la carta d'imbarco.",
     "zh": "请出示登机牌。"
+  },
+  "la carta da lucido": {
+    "text": "Ricalca il disegno sulla carta da lucido.",
+    "zh": "把图描在硫酸纸上。"
   },
   "la carta da regalo": {
     "text": "La carta da regalo è gratis.",
@@ -16380,7 +17269,16 @@
   },
   "la cartella": {
     "text": "Salva il file in questa cartella.",
-    "zh": "把文件存到这个文件夹。"
+    "zh": "把文件存到这个文件夹。",
+    "other": [
+      {
+        "for": [
+          "名. 文件夹（装图或电脑里的）"
+        ],
+        "text": "I disegni sono in una cartella rigida.",
+        "zh": "画稿装在硬文件夹里。"
+      }
+    ]
   },
   "la cartella clinica": {
     "text": "Posso avere la mia cartella clinica?",
@@ -16514,6 +17412,10 @@
   "la cena": {
     "text": "Ti invito a cena.",
     "zh": "我请你吃晚饭。"
+  },
+  "la ceramica": {
+    "text": "La ceramica di Faenza è famosa.",
+    "zh": "法恩扎的陶瓷很有名。"
   },
   "la cerimonia": {
     "text": "La cerimonia è in municipio.",
@@ -16745,6 +17647,10 @@
     "text": "Serve un po' di colla.",
     "zh": "需要一点胶水。"
   },
+  "la colla a caldo": {
+    "text": "La colla a caldo asciuga subito.",
+    "zh": "热熔胶马上就干。"
+  },
   "la collaborazione": {
     "text": "Grazie per la collaborazione.",
     "zh": "感谢您的合作。"
@@ -16755,7 +17661,16 @@
   },
   "la collezione": {
     "text": "Ha una bella collezione di francobolli.",
-    "zh": "他收藏了很多好邮票。"
+    "zh": "他收藏了很多好邮票。",
+    "other": [
+      {
+        "for": [
+          "名. 收藏，藏品"
+        ],
+        "text": "La collezione comprende sessanta disegni.",
+        "zh": "藏品包括六十张素描。"
+      }
+    ]
   },
   "la collezione autunno-inverno": {
     "text": "La collezione autunno-inverno è quasi pronta.",
@@ -16842,7 +17757,16 @@
   },
   "la composizione": {
     "text": "Studia composizione a Milano.",
-    "zh": "他在米兰学作曲。"
+    "zh": "他在米兰学作曲。",
+    "other": [
+      {
+        "for": [
+          "名. 构图，组成"
+        ],
+        "text": "La composizione è a triangolo.",
+        "zh": "构图是三角形的。"
+      }
+    ]
   },
   "la compressa": {
     "text": "Una compressa dopo i pasti.",
@@ -16924,7 +17848,16 @@
   },
   "la consegna": {
     "text": "La consegna è prevista per lunedì.",
-    "zh": "预计星期一送到。"
+    "zh": "预计星期一送到。",
+    "other": [
+      {
+        "for": [
+          "名. 交作业，交稿"
+        ],
+        "text": "La consegna del progetto è venerdì.",
+        "zh": "星期五交方案。"
+      }
+    ]
   },
   "la consegna a domicilio": {
     "text": "La consegna a domicilio è gratuita.",
@@ -16975,10 +17908,23 @@
     "text": "Ho freddo, mi dai una coperta?",
     "zh": "我冷，你给我一条毯子好吗？"
   },
+  "la copertina": {
+    "text": "La copertina del disco è bellissima.",
+    "zh": "唱片封面很美。"
+  },
   "la copia": {
     "text": "Mi servono due copie.",
     "zh": "我要两份。",
-    "form": "copie"
+    "form": "copie",
+    "other": [
+      {
+        "for": [
+          "名. 临摹品，复制品"
+        ],
+        "text": "Questa è una copia, non l'originale.",
+        "zh": "这是临摹品，不是原作。"
+      }
+    ]
   },
   "la copia autentica": {
     "text": "Serve una copia autentica del diploma.",
@@ -17024,7 +17970,16 @@
   },
   "la cornice": {
     "text": "Ho messo la foto in una cornice.",
-    "zh": "我把照片放进了相框。"
+    "zh": "我把照片放进了相框。",
+    "other": [
+      {
+        "for": [
+          "名. 画框"
+        ],
+        "text": "La cornice è dorata.",
+        "zh": "画框是金色的。"
+      }
+    ]
   },
   "la corona": {
     "text": "Sopra la nota c'è una corona.",
@@ -17036,7 +17991,16 @@
   },
   "la corrente": {
     "text": "È andata via la corrente.",
-    "zh": "停电了。"
+    "zh": "停电了。",
+    "other": [
+      {
+        "for": [
+          "名. 流派，思潮"
+        ],
+        "text": "Il futurismo è una corrente italiana.",
+        "zh": "未来主义是意大利流派。"
+      }
+    ]
   },
   "la correzione": {
     "text": "Ho finito la correzione dei compiti.",
@@ -17149,6 +18113,10 @@
     "text": "La crescita dell'economia è lenta.",
     "zh": "经济增长缓慢。"
   },
+  "la creta": {
+    "text": "La creta va tenuta umida.",
+    "zh": "黏土要保持湿润。"
+  },
   "la cripta": {
     "text": "La cripta è sotto l'altare.",
     "zh": "地下墓室在祭坛下面。"
@@ -17160,7 +18128,16 @@
   "la critica": {
     "text": "Accetto volentieri le critiche.",
     "zh": "我乐意接受批评。",
-    "form": "critiche"
+    "form": "critiche",
+    "other": [
+      {
+        "for": [
+          "名. 评论界，评论"
+        ],
+        "text": "La critica ha lodato la mostra.",
+        "zh": "评论界称赞了展览。"
+      }
+    ]
   },
   "la croce": {
     "text": "Metta una croce sulla risposta giusta.",
@@ -17241,7 +18218,16 @@
   },
   "la curva": {
     "text": "Dopo la curva c'è il paese.",
-    "zh": "过了弯道就是镇子。"
+    "zh": "过了弯道就是镇子。",
+    "other": [
+      {
+        "for": [
+          "名. 曲线"
+        ],
+        "text": "La curva della sedia segue la schiena.",
+        "zh": "椅子的曲线贴合背部。"
+      }
+    ]
   },
   "la curva pericolosa": {
     "text": "Dopo il ponte c'è una curva pericolosa.",
@@ -17795,7 +18781,16 @@
   },
   "la figura": {
     "text": "Guarda la figura a pagina dieci.",
-    "zh": "看第十页的图。"
+    "zh": "看第十页的图。",
+    "other": [
+      {
+        "for": [
+          "名. 人物；图形"
+        ],
+        "text": "La figura al centro è la Madonna.",
+        "zh": "中间的人物是圣母。"
+      }
+    ]
   },
   "la fila": {
     "text": "C'è una lunga fila alla cassa.",
@@ -17817,6 +18812,10 @@
     "text": "Posso aprire la finestra?",
     "zh": "我可以打开窗户吗？"
   },
+  "la finitura": {
+    "text": "La finitura è opaca.",
+    "zh": "表面是哑光的。"
+  },
   "la finta pelle": {
     "text": "La finta pelle costa meno.",
     "zh": "人造革便宜。"
@@ -17827,7 +18826,16 @@
   },
   "la firma": {
     "text": "Manca la firma sul modulo.",
-    "zh": "表格上缺签名。"
+    "zh": "表格上缺签名。",
+    "other": [
+      {
+        "for": [
+          "名. 签名，落款"
+        ],
+        "text": "La firma è in basso a destra.",
+        "zh": "落款在右下角。"
+      }
+    ]
   },
   "la firma digitale": {
     "text": "Il documento ha la firma digitale.",
@@ -17896,7 +18904,16 @@
   },
   "la forma": {
     "text": "Ha la forma di un cuore.",
-    "zh": "它是心形的。"
+    "zh": "它是心形的。",
+    "other": [
+      {
+        "for": [
+          "名. 造型，形状"
+        ],
+        "text": "La forma del vaso è semplice.",
+        "zh": "花瓶造型简单。"
+      }
+    ]
   },
   "la forma sonata": {
     "text": "La forma sonata ha tre parti.",
@@ -17933,7 +18950,16 @@
   },
   "la foto": {
     "text": "Ci fa una foto?",
-    "zh": "您能给我们拍张照吗？"
+    "zh": "您能给我们拍张照吗？",
+    "other": [
+      {
+        "for": [
+          "名. 照片，摄影图片"
+        ],
+        "text": "La foto è troppo scura per la stampa.",
+        "zh": "照片太暗，不能印。"
+      }
+    ]
   },
   "la fotocopia": {
     "text": "Serve una fotocopia del passaporto.",
@@ -17947,6 +18973,10 @@
         "zh": "我复印这一章。"
       }
     ]
+  },
+  "la fotografia": {
+    "text": "Studio fotografia da due anni.",
+    "zh": "我学摄影两年了。"
   },
   "la fototessera": {
     "text": "Servono quattro fototessere.",
@@ -18051,6 +19081,14 @@
   "la funivia": {
     "text": "La funivia porta in cima al monte.",
     "zh": "缆车通到山顶。"
+  },
+  "la funzione": {
+    "text": "La forma segue la funzione.",
+    "zh": "形式追随功能。"
+  },
+  "la fusione": {
+    "text": "La fusione del bronzo è difficile.",
+    "zh": "青铜铸造很难。"
   },
   "la gabbia": {
     "text": "Il canarino è uscito dalla gabbia.",
@@ -18182,7 +19220,16 @@
   },
   "la gomma": {
     "text": "Mi presti la gomma?",
-    "zh": "橡皮借我用一下好吗？"
+    "zh": "橡皮借我用一下好吗？",
+    "other": [
+      {
+        "for": [
+          "名. 橡皮"
+        ],
+        "text": "La gomma rovina la carta sottile.",
+        "zh": "橡皮会擦坏薄纸。"
+      }
+    ]
   },
   "la gomma da masticare": {
     "text": "Hai una gomma da masticare?",
@@ -18197,6 +19244,10 @@
       "neve"
     ]
   },
+  "la gomma pane": {
+    "text": "La gomma pane schiarisce il segno.",
+    "zh": "可塑橡皮能把线条擦淡。"
+  },
   "la gondola": {
     "text": "Il giro in gondola dura mezz'ora.",
     "zh": "贡多拉游览半小时。"
@@ -18208,6 +19259,10 @@
   "la graduatoria": {
     "text": "La graduatoria esce a settembre.",
     "zh": "排名名单九月公布。"
+  },
+  "la grafica": {
+    "text": "Studio grafica a Milano.",
+    "zh": "我在米兰学平面设计。"
   },
   "la grammatica": {
     "text": "La grammatica è difficile.",
@@ -18243,7 +19298,16 @@
   },
   "la griglia": {
     "text": "La griglia è già calda.",
-    "zh": "烤架已经热了。"
+    "zh": "烤架已经热了。",
+    "other": [
+      {
+        "for": [
+          "名. 网格（排版）"
+        ],
+        "text": "La griglia ha dodici colonne.",
+        "zh": "网格有十二栏。"
+      }
+    ]
   },
   "la grigliata mista": {
     "text": "La grigliata mista è per due persone.",
@@ -18305,7 +19369,16 @@
   },
   "la lampada": {
     "text": "Accendi la lampada.",
-    "zh": "把灯打开。"
+    "zh": "把灯打开。",
+    "other": [
+      {
+        "for": [
+          "名. 灯具，灯"
+        ],
+        "text": "La lampada è un classico del design.",
+        "zh": "这盏灯是设计经典。"
+      }
+    ]
   },
   "la lampada da tavolo": {
     "text": "Accendi la lampada da tavolo.",
@@ -18322,6 +19395,10 @@
   "la larghezza": {
     "text": "La larghezza è di due metri.",
     "zh": "宽两米。"
+  },
+  "la lastra": {
+    "text": "La lastra di zinco è pronta.",
+    "zh": "锌版准备好了。"
   },
   "la lattina": {
     "text": "Una lattina di birra, grazie.",
@@ -18453,6 +19530,13 @@
         ],
         "text": "La nuova linea è per i giovani.",
         "zh": "新产品线面向年轻人。"
+      },
+      {
+        "for": [
+          "名. 线条"
+        ],
+        "text": "La linea è continua.",
+        "zh": "线条是连续的。"
       }
     ]
   },
@@ -18488,6 +19572,10 @@
     "text": "La metto in lista d'attesa.",
     "zh": "我把您排进等位名单。"
   },
+  "la locandina": {
+    "text": "La locandina ha solo il titolo.",
+    "zh": "海报上只有片名。"
+  },
   "la lode": {
     "text": "Si è laureata con lode.",
     "zh": "她以优异成绩毕业。"
@@ -18502,7 +19590,16 @@
   },
   "la luce": {
     "text": "Spegni la luce.",
-    "zh": "关灯。"
+    "zh": "关灯。",
+    "other": [
+      {
+        "for": [
+          "名. 光线"
+        ],
+        "text": "La luce viene da sinistra.",
+        "zh": "光线从左边来。"
+      }
+    ]
   },
   "la luce abbagliante": {
     "text": "La luce abbagliante disturba chi arriva.",
@@ -18539,6 +19636,10 @@
   "la lumaca": {
     "text": "È lento come una lumaca.",
     "zh": "他慢得像蜗牛。"
+  },
+  "la luminosità": {
+    "text": "La luminosità dello schermo cambia i colori.",
+    "zh": "屏幕亮度会改变颜色。"
   },
   "la luna": {
     "text": "Stasera la luna è piena.",
@@ -18625,6 +19726,10 @@
     "text": "Questa maglietta è di cotone.",
     "zh": "这件 T 恤是棉的。"
   },
+  "la maiolica": {
+    "text": "La maiolica è decorata a mano.",
+    "zh": "彩陶是手工绘制的。"
+  },
   "la malattia": {
     "text": "È una malattia rara.",
     "zh": "这是一种罕见的病。"
@@ -18673,7 +19778,16 @@
   },
   "la mano": {
     "text": "Dammi la mano.",
-    "zh": "把手给我。"
+    "zh": "把手给我。",
+    "other": [
+      {
+        "for": [
+          "名. 手（阴性，复数 le mani）"
+        ],
+        "text": "Disegnare una mano è difficile.",
+        "zh": "画手很难。"
+      }
+    ]
   },
   "la mano destra": {
     "text": "La mano destra ha la melodia.",
@@ -18898,6 +20012,10 @@
     "text": "La messa è alle undici.",
     "zh": "弥撒十一点开始。"
   },
+  "la messa a fuoco": {
+    "text": "La messa a fuoco è sull'occhio.",
+    "zh": "对焦在眼睛上。"
+  },
   "la meta": {
     "text": "La nostra meta è la Sicilia.",
     "zh": "我们的目的地是西西里。"
@@ -18956,7 +20074,16 @@
   },
   "la misura": {
     "text": "Ha una misura più grande?",
-    "zh": "有大一号的吗？"
+    "zh": "有大一号的吗？",
+    "other": [
+      {
+        "for": [
+          "名. 尺寸，尺码"
+        ],
+        "text": "Segna la misura sul disegno.",
+        "zh": "把尺寸标在图上。"
+      }
+    ]
   },
   "la moda": {
     "text": "Milano è la capitale della moda.",
@@ -19074,6 +20201,10 @@
     "text": "Amo stare nella natura.",
     "zh": "我喜欢待在大自然里。"
   },
+  "la natura morta": {
+    "text": "La natura morta ha tre mele e una brocca.",
+    "zh": "静物画里有三个苹果和一个水罐。"
+  },
   "la nausea": {
     "text": "In macchina mi viene la nausea.",
     "zh": "我坐车会恶心。"
@@ -19186,7 +20317,16 @@
   },
   "la pagina": {
     "text": "Aprite il libro a pagina dieci.",
-    "zh": "把书翻到第十页。"
+    "zh": "把书翻到第十页。",
+    "other": [
+      {
+        "for": [
+          "名. 页，页面"
+        ],
+        "text": "La pagina ha due colonne.",
+        "zh": "页面分两栏。"
+      }
+    ]
   },
   "la palestra": {
     "text": "Vado in palestra dopo il lavoro.",
@@ -19256,7 +20396,16 @@
   },
   "la parete": {
     "text": "Appendo il quadro alla parete.",
-    "zh": "我把画挂在墙上。"
+    "zh": "我把画挂在墙上。",
+    "other": [
+      {
+        "for": [
+          "名. 墙面"
+        ],
+        "text": "Il quadro è appeso alla parete.",
+        "zh": "画挂在墙上。"
+      }
+    ]
   },
   "la parmigiana di melanzane": {
     "text": "La parmigiana di melanzane è senza carne.",
@@ -19498,6 +20647,10 @@
       "d'acqua"
     ]
   },
+  "la performance": {
+    "text": "La performance dura un'ora.",
+    "zh": "行为艺术持续一小时。"
+  },
   "la periferia": {
     "text": "Abitiamo in periferia.",
     "zh": "我们住在郊区。"
@@ -19537,7 +20690,16 @@
   "la pianta": {
     "text": "Dai l'acqua alle piante.",
     "zh": "给植物浇水。",
-    "form": "piante"
+    "form": "piante",
+    "other": [
+      {
+        "for": [
+          "名. 平面图（建筑）"
+        ],
+        "text": "Nella pianta manca la porta.",
+        "zh": "平面图上少画了门。"
+      }
+    ]
   },
   "la piastra": {
     "text": "Il panino va sulla piastra due minuti.",
@@ -19561,7 +20723,16 @@
   },
   "la pietra": {
     "text": "La casa è di pietra.",
-    "zh": "这房子是石头盖的。"
+    "zh": "这房子是石头盖的。",
+    "other": [
+      {
+        "for": [
+          "名. 石料，石头"
+        ],
+        "text": "La pietra è troppo dura da scolpire.",
+        "zh": "这石料太硬，不好雕。"
+      }
+    ]
   },
   "la pillola": {
     "text": "Prendo una pillola al giorno.",
@@ -19603,6 +20774,10 @@
     "text": "Studio la pittura italiana.",
     "zh": "我学习意大利绘画。"
   },
+  "la pittura a olio": {
+    "text": "La pittura a olio asciuga lentamente.",
+    "zh": "油画干得慢。"
+  },
   "la piuma": {
     "text": "Un cuscino di piume.",
     "zh": "羽毛枕头。",
@@ -19615,6 +20790,10 @@
   "la pizza al taglio": {
     "text": "La pizza al taglio si paga a peso.",
     "zh": "切块披萨按重量付钱。"
+  },
+  "la planimetria": {
+    "text": "La planimetria è allegata.",
+    "zh": "户型图在附件里。"
   },
   "la plastica": {
     "text": "Usiamo meno plastica.",
@@ -19848,7 +21027,16 @@
   },
   "la profondità": {
     "text": "La profondità del lago è sconosciuta.",
-    "zh": "湖有多深没人知道。"
+    "zh": "湖有多深没人知道。",
+    "other": [
+      {
+        "for": [
+          "名. 纵深感，深度"
+        ],
+        "text": "Nel quadro manca la profondità.",
+        "zh": "画里缺少纵深。"
+      }
+    ]
   },
   "la profumeria": {
     "text": "Lavora in una profumeria.",
@@ -19862,6 +21050,10 @@
         "zh": "香水店也卖面霜。"
       }
     ]
+  },
+  "la progettazione": {
+    "text": "La progettazione è durata sei mesi.",
+    "zh": "设计用了六个月。"
   },
   "la prolunga": {
     "text": "Ci vuole una prolunga, la presa è lontana.",
@@ -19879,6 +21071,10 @@
     "text": "Hai una buona pronuncia.",
     "zh": "你的发音很好。"
   },
+  "la proporzione": {
+    "text": "La proporzione tra testa e corpo è giusta.",
+    "zh": "头和身体的比例对。"
+  },
   "la proposta": {
     "text": "Accetto la tua proposta.",
     "zh": "我接受你的提议。"
@@ -19886,6 +21082,10 @@
   "la proroga": {
     "text": "Ho chiesto una proroga.",
     "zh": "我申请了延期。"
+  },
+  "la prospettiva": {
+    "text": "La prospettiva dà profondità.",
+    "zh": "透视产生纵深感。"
   },
   "la protesta": {
     "text": "La protesta è stata pacifica.",
@@ -19922,6 +21122,10 @@
   "la prova di lingua": {
     "text": "La prova di lingua è scritta e orale.",
     "zh": "语言考试分笔试和口试。"
+  },
+  "la prova di stampa": {
+    "text": "La prova di stampa è più scura.",
+    "zh": "打样颜色偏深。"
   },
   "la prova generale": {
     "text": "La prova generale è aperta al pubblico.",
@@ -20010,6 +21214,10 @@
   "la quinta": {
     "text": "La quinta do-sol è vuota.",
     "zh": "do-sol 五度很空。"
+  },
+  "la quota": {
+    "text": "Aggiungi la quota sotto la linea.",
+    "zh": "在线下面加上尺寸。"
   },
   "la rabbia": {
     "text": "Piangeva di rabbia.",
@@ -20164,7 +21372,16 @@
   },
   "la revisione": {
     "text": "La prima revisione si fa dopo quattro anni.",
-    "zh": "首次年检在四年后。"
+    "zh": "首次年检在四年后。",
+    "other": [
+      {
+        "for": [
+          "名. 看稿，改图"
+        ],
+        "text": "Domani ho la revisione con il professore.",
+        "zh": "明天教授给我看稿。"
+      }
+    ]
   },
   "la revisione della patente": {
     "text": "La revisione della patente è un nuovo esame.",
@@ -20248,8 +21465,19 @@
         ],
         "text": "La nota è sulla terza riga.",
         "zh": "音符在第三线上。"
+      },
+      {
+        "for": [
+          "名. 直尺，尺子"
+        ],
+        "text": "La riga è lunga trenta centimetri.",
+        "zh": "直尺长三十厘米。"
       }
     ]
+  },
+  "la rilegatura": {
+    "text": "La rilegatura è cucita a mano.",
+    "zh": "装订是手缝的。"
   },
   "la rimozione": {
     "text": "Qui c'è la rimozione forzata.",
@@ -20266,6 +21494,10 @@
   "la ripresa": {
     "text": "La ripresa torna nella tonalità iniziale.",
     "zh": "再现部回到主调。"
+  },
+  "la risoluzione": {
+    "text": "La risoluzione è troppo bassa per la stampa.",
+    "zh": "分辨率太低，不能印刷。"
   },
   "la risonanza magnetica": {
     "text": "La risonanza magnetica dura mezz'ora.",
@@ -20344,6 +21576,10 @@
     "text": "La ruota della bici è rotta.",
     "zh": "自行车轮子坏了。"
   },
+  "la ruota dei colori": {
+    "text": "La ruota dei colori aiuta a scegliere.",
+    "zh": "色轮有助于选色。"
+  },
   "la ruota di scorta": {
     "text": "La ruota di scorta è nel bagagliaio.",
     "zh": "备胎在后备箱里。"
@@ -20417,6 +21653,10 @@
     "text": "Ha avuto i documenti con la sanatoria.",
     "zh": "他在大赦中拿到了身份。"
   },
+  "la sanguigna": {
+    "text": "Leonardo disegnava spesso con la sanguigna.",
+    "zh": "达芬奇常用红粉笔画素描。"
+  },
   "la sanzione": {
     "text": "La sanzione è più alta di notte.",
     "zh": "夜间处罚更重。"
@@ -20441,6 +21681,10 @@
     "text": "La sartoria è in una piccola strada.",
     "zh": "裁缝店在一条小街上。"
   },
+  "la saturazione": {
+    "text": "Abbassa la saturazione della foto.",
+    "zh": "把照片饱和度调低。"
+  },
   "la sbarra": {
     "text": "La sbarra si abbassa e il treno arriva.",
     "zh": "栏杆放下，火车来了。"
@@ -20462,6 +21706,13 @@
         ],
         "text": "La scadenza per la domanda è venerdì.",
         "zh": "申请截止日期是星期五。"
+      },
+      {
+        "for": [
+          "名. 交稿日期，截止日期"
+        ],
+        "text": "La scadenza del concorso è il primo marzo.",
+        "zh": "比赛截止日期是三月一日。"
       }
     ]
   },
@@ -20483,6 +21734,13 @@
         ],
         "text": "Studio la scala di do.",
         "zh": "我练 C 音阶。"
+      },
+      {
+        "for": [
+          "名. 比例尺；楼梯"
+        ],
+        "text": "La scala del disegno è uno a cinquanta.",
+        "zh": "图的比例是一比五十。"
       }
     ]
   },
@@ -20594,7 +21852,16 @@
   },
   "la scultura": {
     "text": "È una scultura di Michelangelo.",
-    "zh": "这是米开朗琪罗的雕塑。"
+    "zh": "这是米开朗琪罗的雕塑。",
+    "other": [
+      {
+        "for": [
+          "名. 雕塑，雕刻"
+        ],
+        "text": "La scultura è alta cinque metri.",
+        "zh": "雕塑高五米。"
+      }
+    ]
   },
   "la scuola": {
     "text": "La scuola comincia alle otto.",
@@ -20720,6 +21987,10 @@
     "text": "Stiamo guardando una serie coreana.",
     "zh": "我们在追一部韩剧。"
   },
+  "la serigrafia": {
+    "text": "Con la serigrafia stampiamo magliette.",
+    "zh": "我们用丝网印 T 恤。"
+  },
   "la serratura": {
     "text": "Dobbiamo cambiare la serratura.",
     "zh": "我们得换锁。"
@@ -20752,6 +22023,14 @@
     "text": "Durante la settimana della moda gli alberghi sono pieni.",
     "zh": "时装周期间酒店爆满。"
   },
+  "la sezione": {
+    "text": "La sezione mostra le scale.",
+    "zh": "剖面图显示了楼梯。"
+  },
+  "la sfera": {
+    "text": "Comincia a ombreggiare una sfera.",
+    "zh": "从给球体画阴影练起。"
+  },
   "la sfida": {
     "text": "Imparare il cinese è una bella sfida.",
     "zh": "学中文是个很好的挑战。"
@@ -20770,7 +22049,16 @@
   },
   "la sfumatura": {
     "text": "Cerca una sfumatura diversa.",
-    "zh": "找一种不同的层次。"
+    "zh": "找一种不同的层次。",
+    "other": [
+      {
+        "for": [
+          "名. 渐变，过渡色"
+        ],
+        "text": "La sfumatura va dal blu al verde.",
+        "zh": "渐变从蓝到绿。"
+      }
+    ]
   },
   "la shopper": {
     "text": "Nella shopper entra il computer.",
@@ -20801,6 +22089,10 @@
     "text": "La parola casa ha due sillabe.",
     "zh": "casa 这个词有两个音节。",
     "form": "sillabe"
+  },
+  "la simmetria": {
+    "text": "La simmetria dà ordine alla facciata.",
+    "zh": "对称让立面显得有秩序。"
   },
   "la sincope": {
     "text": "La sincope sposta l'accento.",
@@ -20883,6 +22175,10 @@
     "text": "Questo farmaco provoca sonnolenza.",
     "zh": "这种药会使人犯困。"
   },
+  "la soprintendenza": {
+    "text": "La soprintendenza deve approvare i lavori.",
+    "zh": "工程须经文物局批准。"
+  },
   "la sordina": {
     "text": "Metti la sordina al violino.",
     "zh": "给小提琴装上弱音器。"
@@ -20910,6 +22206,10 @@
   "la spallina": {
     "text": "La spallina è caduta.",
     "zh": "肩带掉了。"
+  },
+  "la spaziatura": {
+    "text": "La spaziatura tra le lettere è larga.",
+    "zh": "字母间距很宽。"
   },
   "la spazzatura": {
     "text": "Porta fuori la spazzatura.",
@@ -20977,7 +22277,16 @@
   },
   "la squadra": {
     "text": "La mia squadra ha perso.",
-    "zh": "我支持的队输了。"
+    "zh": "我支持的队输了。",
+    "other": [
+      {
+        "for": [
+          "名. 三角尺"
+        ],
+        "text": "Con la squadra tracci un angolo retto.",
+        "zh": "用三角尺画个直角。"
+      }
+    ]
   },
   "la stagione": {
     "text": "Qual è la tua stagione preferita?",
@@ -20985,7 +22294,16 @@
   },
   "la stampa": {
     "text": "La stampa sul tessuto è nitida.",
-    "zh": "面料印花很清楚。"
+    "zh": "面料印花很清楚。",
+    "other": [
+      {
+        "for": [
+          "名. 印刷，打印"
+        ],
+        "text": "La stampa è a quattro colori.",
+        "zh": "印刷是四色的。"
+      }
+    ]
   },
   "la stampante": {
     "text": "La stampante non ha più carta.",
@@ -21170,7 +22488,16 @@
   },
   "la superficie": {
     "text": "La superficie del lago è calma.",
-    "zh": "湖面很平静。"
+    "zh": "湖面很平静。",
+    "other": [
+      {
+        "for": [
+          "名. 表面"
+        ],
+        "text": "La superficie è liscia.",
+        "zh": "表面光滑。"
+      }
+    ]
   },
   "la supposta": {
     "text": "Per il bambino c'è la supposta.",
@@ -21278,9 +22605,17 @@
       }
     ]
   },
+  "la tavola": {
+    "text": "La tavola è in formato A3.",
+    "zh": "图版是 A3 尺寸。"
+  },
   "la tavola calda": {
     "text": "La tavola calda è comoda a pranzo.",
     "zh": "简餐店午饭很方便。"
+  },
+  "la tavolozza": {
+    "text": "Il pittore pulisce la tavolozza.",
+    "zh": "画家在清洗调色板。"
   },
   "la tazza": {
     "text": "Questa tazza è di mia nonna.",
@@ -21288,7 +22623,16 @@
   },
   "la tecnica": {
     "text": "Conosce bene la tecnica del disegno.",
-    "zh": "他熟悉绘画技巧。"
+    "zh": "他熟悉绘画技巧。",
+    "other": [
+      {
+        "for": [
+          "名. 技法，技术"
+        ],
+        "text": "La tecnica è olio su tela.",
+        "zh": "技法是布面油画。"
+      }
+    ]
   },
   "la tecnologia": {
     "text": "La tecnologia cambia la nostra vita.",
@@ -21297,6 +22641,10 @@
   "la teglia": {
     "text": "Metti la teglia in forno.",
     "zh": "把烤盘放进烤箱。"
+  },
+  "la tela": {
+    "text": "La tela misura due metri.",
+    "zh": "画布有两米。"
   },
   "la telecamera": {
     "text": "La telecamera è sopra la cassa.",
@@ -21309,6 +22657,10 @@
   "la televisione": {
     "text": "La sera guardo la televisione.",
     "zh": "晚上我看电视。"
+  },
+  "la tempera": {
+    "text": "La tempera si asciuga in fretta.",
+    "zh": "水粉干得快。"
   },
   "la temperatura": {
     "text": "La temperatura scende di notte.",
@@ -21406,6 +22758,14 @@
     "text": "La tintoria lavora per molte aziende.",
     "zh": "染厂为很多企业加工。"
   },
+  "la tipografia": {
+    "text": "La tipografia vuole il file in PDF.",
+    "zh": "印刷厂要 PDF 文件。"
+  },
+  "la tiratura": {
+    "text": "La tiratura è di cento copie.",
+    "zh": "印数是一百份。"
+  },
   "la toccata": {
     "text": "La toccata è molto virtuosistica.",
     "zh": "托卡塔很炫技。"
@@ -21416,7 +22776,16 @@
   },
   "la tonalità": {
     "text": "La tonalità è di re maggiore.",
-    "zh": "调是 D 大调。"
+    "zh": "调是 D 大调。",
+    "other": [
+      {
+        "for": [
+          "名. 色调"
+        ],
+        "text": "La tonalità è troppo fredda.",
+        "zh": "色调太冷了。"
+      }
+    ]
   },
   "la tonica": {
     "text": "La melodia finisce sulla tonica.",
@@ -21678,7 +23047,16 @@
   },
   "la vernice": {
     "text": "Attenzione, vernice fresca!",
-    "zh": "小心，油漆未干！"
+    "zh": "小心，油漆未干！",
+    "other": [
+      {
+        "for": [
+          "名. 上光油，清漆"
+        ],
+        "text": "La vernice protegge il quadro.",
+        "zh": "上光油保护画作。"
+      }
+    ]
   },
   "la verruca": {
     "text": "La verruca si toglie con il freddo.",
@@ -21711,6 +23089,10 @@
   "la vigna": {
     "text": "A settembre si lavora nella vigna.",
     "zh": "九月在葡萄园里干活。"
+  },
+  "la vignetta": {
+    "text": "L'ultima vignetta fa ridere.",
+    "zh": "最后一格很好笑。"
   },
   "la villa": {
     "text": "Hanno una villa sul lago.",
@@ -21869,6 +23251,10 @@
   "la voltura": {
     "text": "Per la luce bisogna fare la voltura.",
     "zh": "用电要办过户。"
+  },
+  "la xilografia": {
+    "text": "La xilografia nasce in Cina.",
+    "zh": "木刻版画起源于中国。"
   },
   "la zampa": {
     "text": "Il gatto si lecca la zampa.",
@@ -22547,6 +23933,10 @@
     "text": "Il volo fa scalo a Dubai.",
     "zh": "航班在迪拜经停。"
   },
+  "lo scalpello": {
+    "text": "Lo scalpello è di acciaio.",
+    "zh": "凿子是钢的。"
+  },
   "lo scambio": {
     "text": "Faccio uno scambio linguistico con Anna.",
     "zh": "我和安娜做语言交换。"
@@ -22678,7 +24068,16 @@
   },
   "lo sfondo": {
     "text": "Lo sfondo del cartello è bianco.",
-    "zh": "标志的底色是白的。"
+    "zh": "标志的底色是白的。",
+    "other": [
+      {
+        "for": [
+          "名. 背景（画面）"
+        ],
+        "text": "Lo sfondo è troppo scuro.",
+        "zh": "背景太暗了。"
+      }
+    ]
   },
   "lo sforzo": {
     "text": "Fai un piccolo sforzo!",
@@ -22710,7 +24109,16 @@
   },
   "lo smalto": {
     "text": "Lo smalto rosso è finito.",
-    "zh": "红色指甲油卖完了。"
+    "zh": "红色指甲油卖完了。",
+    "other": [
+      {
+        "for": [
+          "名. 釉，珐琅"
+        ],
+        "text": "Lo smalto è lucido.",
+        "zh": "釉面光亮。"
+      }
+    ]
   },
   "lo smarrimento": {
     "text": "Ho denunciato lo smarrimento del passaporto.",
@@ -22738,6 +24146,13 @@
         ],
         "text": "Il fa è nel primo spazio.",
         "zh": "fa 在第一间。"
+      },
+      {
+        "for": [
+          "名. 空间，留白"
+        ],
+        "text": "Lascia più spazio intorno al titolo.",
+        "zh": "标题周围多留点空。"
       }
     ]
   },
@@ -22779,7 +24194,16 @@
   },
   "lo spessore": {
     "text": "Lo spessore del vetro è di un centimetro.",
-    "zh": "玻璃厚一厘米。"
+    "zh": "玻璃厚一厘米。",
+    "other": [
+      {
+        "for": [
+          "名. 厚度，粗细"
+        ],
+        "text": "Aumenta lo spessore della linea.",
+        "zh": "把线条加粗。"
+      }
+    ]
   },
   "lo spettacolo": {
     "text": "Lo spettacolo inizia alle nove.",
@@ -23059,7 +24483,17 @@
   "lucido": {
     "text": "Per guidare bisogna essere lucidi.",
     "zh": "开车必须头脑清醒。",
-    "form": "lucidi"
+    "form": "lucidi",
+    "other": [
+      {
+        "for": [
+          "形. 光亮的，亮面的"
+        ],
+        "text": "La foto è su carta lucida.",
+        "zh": "照片印在光面纸上。",
+        "form": "lucida"
+      }
+    ]
   },
   "luglio": {
     "text": "A luglio andiamo al mare.",
@@ -23495,6 +24929,10 @@
     "text": "L'infermiera viene a misurare la pressione.",
     "zh": "护士来量血压。"
   },
+  "modellare": {
+    "text": "È facile modellare la creta.",
+    "zh": "黏土容易塑形。"
+  },
   "moderare la velocità": {
     "text": "Bisogna moderare la velocità vicino alle scuole.",
     "zh": "学校附近要降低车速。"
@@ -23734,7 +25172,16 @@
   },
   "nero": {
     "text": "Prendo un caffè nero.",
-    "zh": "我要一杯黑咖啡。"
+    "zh": "我要一杯黑咖啡。",
+    "other": [
+      {
+        "for": [
+          "形. 黑色的，墨黑的"
+        ],
+        "text": "Il contorno è nero.",
+        "zh": "轮廓是黑色的。"
+      }
+    ]
   },
   "nervoso": {
     "text": "È nervoso prima della gara.",
@@ -24005,6 +25452,11 @@
   "onesto": {
     "text": "È un uomo onesto.",
     "zh": "他是个诚实的人。"
+  },
+  "opaco": {
+    "text": "Voglio una stampa su carta opaca.",
+    "zh": "我要印在哑光纸上。",
+    "form": "opaca"
   },
   "operare": {
     "text": "Lo operano domani mattina.",
@@ -24571,7 +26023,16 @@
   "piegare": {
     "text": "Piega i vestiti.",
     "zh": "把衣服叠好。",
-    "form": "piega"
+    "form": "piega",
+    "other": [
+      {
+        "for": [
+          "动. 折叠，弯折"
+        ],
+        "text": "Bisogna piegare il foglio a metà.",
+        "zh": "要把纸对折。"
+      }
+    ]
   },
   "pieno": {
     "text": "Il bicchiere è pieno.",
@@ -25059,6 +26520,10 @@
     "text": "Il lago è molto profondo.",
     "zh": "湖很深。"
   },
+  "progettare": {
+    "text": "Voglio progettare mobili per bambini.",
+    "zh": "我想设计儿童家具。"
+  },
   "proibire": {
     "text": "Mia madre mi ha proibito di uscire.",
     "zh": "妈妈不准我出门。",
@@ -25252,7 +26717,16 @@
   "quadrato": {
     "text": "Vorrei una pizza quadrata.",
     "zh": "我要一块方形披萨。",
-    "form": "quadrata"
+    "form": "quadrata",
+    "other": [
+      {
+        "for": [
+          "形. 正方形的"
+        ],
+        "text": "Il formato quadrato va bene per il web.",
+        "zh": "正方形规格适合网页。"
+      }
+    ]
   },
   "qualche": {
     "text": "Ho qualche domanda.",
@@ -25559,6 +27033,10 @@
       "a",
       "piedi"
     ]
+  },
+  "restaurare": {
+    "text": "Ci vogliono anni per restaurare l'affresco.",
+    "zh": "修复壁画要好几年。"
   },
   "restituire": {
     "text": "Devo restituire i libri entro venerdì.",
@@ -26009,6 +27487,10 @@
     "zh": "名单上没有您的名字。",
     "form": "risulta"
   },
+  "ritagliare": {
+    "text": "Devi ritagliare la figura.",
+    "zh": "你得把图形剪下来。"
+  },
   "ritardando": {
     "text": "Qui si suona ritardando.",
     "zh": "这里要渐慢演奏。"
@@ -26115,6 +27597,11 @@
     "text": "Il vento ruppe i vetri.",
     "zh": "风打破了玻璃。"
   },
+  "ruvido": {
+    "text": "La carta è ruvida.",
+    "zh": "纸面粗糙。",
+    "form": "ruvida"
+  },
   "sa": {
     "text": "Nessuno sa la risposta.",
     "zh": "没人知道答案。"
@@ -26190,7 +27677,16 @@
   "salvare": {
     "text": "I pompieri hanno salvato il gatto.",
     "zh": "消防员救下了那只猫。",
-    "form": "salvato"
+    "form": "salvato",
+    "other": [
+      {
+        "for": [
+          "动. 保存（文件）"
+        ],
+        "text": "Ricordati di salvare il file.",
+        "zh": "记得保存文件。"
+      }
+    ]
   },
   "salve": {
     "text": "Salve, vorrei un'informazione.",
@@ -26472,6 +27968,10 @@
     "zh": "T 恤褪色了。",
     "form": "scolorita"
   },
+  "scolpire": {
+    "text": "Imparo a scolpire il legno.",
+    "zh": "我在学雕木头。"
+  },
   "scomodo": {
     "text": "La sedia è scomoda.",
     "zh": "椅子坐着不舒服。",
@@ -26587,7 +28087,17 @@
   "scuro": {
     "text": "Ha i capelli scuri.",
     "zh": "他的头发是深色的。",
-    "form": "scuri"
+    "form": "scuri",
+    "other": [
+      {
+        "for": [
+          "形. 深色的，暗部的"
+        ],
+        "text": "Le parti scure danno volume.",
+        "zh": "暗部产生体积感。",
+        "form": "scure"
+      }
+    ]
   },
   "scusa": {
     "text": "Scusa, sono in ritardo.",
@@ -26865,6 +28375,10 @@
     "zh": "我向你挑战下象棋。",
     "form": "sfido"
   },
+  "sfocato": {
+    "text": "Lo sfondo è sfocato.",
+    "zh": "背景是虚的。"
+  },
   "sfornare": {
     "text": "Ho appena sfornato il pane.",
     "zh": "我刚把面包取出烤箱。",
@@ -26898,7 +28412,16 @@
   "sfumare": {
     "text": "Sfuma la carne con il vino bianco.",
     "zh": "肉里淋白葡萄酒收汁。",
-    "form": "sfuma"
+    "form": "sfuma",
+    "other": [
+      {
+        "for": [
+          "动. 晕染，使渐变"
+        ],
+        "text": "Con il dito si può sfumare il carboncino.",
+        "zh": "可以用手指晕开炭笔。"
+      }
+    ]
   },
   "sgombrare": {
     "text": "Con il giallo sgombra l'incrocio.",
@@ -27255,7 +28778,16 @@
   },
   "sottile": {
     "text": "La pizza romana è sottile.",
-    "zh": "罗马披萨很薄。"
+    "zh": "罗马披萨很薄。",
+    "other": [
+      {
+        "for": [
+          "形. 细的，薄的"
+        ],
+        "text": "Usa una penna sottile.",
+        "zh": "用细笔。"
+      }
+    ]
   },
   "sotto": {
     "text": "Il gatto è sotto il letto.",
@@ -27401,7 +28933,16 @@
   },
   "spesso": {
     "text": "Vado spesso a teatro.",
-    "zh": "我经常去看戏。"
+    "zh": "我经常去看戏。",
+    "other": [
+      {
+        "for": [
+          "形. 厚的；副. 经常"
+        ],
+        "text": "Serve un cartone più spesso.",
+        "zh": "需要更厚的纸板。"
+      }
+    ]
   },
   "spettare": {
     "text": "A chi spetta la riparazione?",
@@ -27535,6 +29076,13 @@
         ],
         "text": "Devo stampare la tesi.",
         "zh": "我得把论文打印出来。"
+      },
+      {
+        "for": [
+          "动. 印刷，打印"
+        ],
+        "text": "Dobbiamo stampare duecento manifesti.",
+        "zh": "我们得印两百张海报。"
       }
     ]
   },
@@ -27928,7 +29476,16 @@
   "tagliare": {
     "text": "Taglia il pane, per favore.",
     "zh": "请切面包。",
-    "form": "taglia"
+    "form": "taglia",
+    "other": [
+      {
+        "for": [
+          "动. 裁，剪"
+        ],
+        "text": "Bisogna tagliare il cartone dritto.",
+        "zh": "纸板要裁直。"
+      }
+    ]
   },
   "tagliare a dadini": {
     "text": "Devi tagliare a dadini le carote.",
@@ -28260,7 +29817,16 @@
   },
   "trasparente": {
     "text": "Il parabrezza deve essere pulito e trasparente.",
-    "zh": "挡风玻璃必须干净透明。"
+    "zh": "挡风玻璃必须干净透明。",
+    "other": [
+      {
+        "for": [
+          "形. 透明的（材料）"
+        ],
+        "text": "La sedia è trasparente.",
+        "zh": "椅子是透明的。"
+      }
+    ]
   },
   "trasporre": {
     "text": "Si può trasporre l'aria di un tono.",
