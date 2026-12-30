@@ -1,0 +1,1542 @@
+[
+  {
+    "name": "jugyougahajimaru",
+    "trans": [
+      "连语 课开始了，上课（自动词，自动1）"
+    ],
+    "notation": "授業(じゅぎょう)が始(はじ)まる"
+  },
+  {
+    "name": "jugyouwohajimeru",
+    "trans": [
+      "连语 开始讲课（他动词，他动2）"
+    ],
+    "notation": "授業(じゅぎょう)を始(はじ)める"
+  },
+  {
+    "name": "shokujigaowaru",
+    "trans": [
+      "连语 饭吃完了（自动词，自动1）"
+    ],
+    "notation": "食事(しょくじ)が終(お)わる"
+  },
+  {
+    "name": "shokujiwooeru",
+    "trans": [
+      "连语 吃完饭（他动词，他动2）"
+    ],
+    "notation": "食事(しょくじ)を終(お)える"
+  },
+  {
+    "name": "doagashimaru",
+    "trans": [
+      "连语 门关上了（自动词，自动1）"
+    ],
+    "notation": "ドアが閉(し)まる"
+  },
+  {
+    "name": "doawoshimeru",
+    "trans": [
+      "连语 把门关上（他动词，他动2）"
+    ],
+    "notation": "ドアを閉(し)める"
+  },
+  {
+    "name": "kurumagatomaru",
+    "trans": [
+      "连语 车停下来了（自动词，自动1）"
+    ],
+    "notation": "車(くるま)が止(と)まる"
+  },
+  {
+    "name": "kurumawotomeru",
+    "trans": [
+      "连语 把车停下（他动词，他动2）"
+    ],
+    "notation": "車(くるま)を止(と)める"
+  },
+  {
+    "name": "nitteigakimaru",
+    "trans": [
+      "连语 日程定下来了（自动词，自动1）"
+    ],
+    "notation": "日程(にってい)が決(き)まる"
+  },
+  {
+    "name": "nitteiwokimeru",
+    "trans": [
+      "连语 把日程定下来（他动词，他动2）"
+    ],
+    "notation": "日程(にってい)を決(き)める"
+  },
+  {
+    "name": "kagigakakaru",
+    "trans": [
+      "连语 锁上了（自动词，自动1）"
+    ],
+    "notation": "鍵(かぎ)がかかる"
+  },
+  {
+    "name": "kagiwokakeru",
+    "trans": [
+      "连语 上锁，把门锁上（他动词，他动2）"
+    ],
+    "notation": "鍵(かぎ)をかける"
+  },
+  {
+    "name": "saifugamitsukaru",
+    "trans": [
+      "连语 钱包找到了（自动词，自动1）"
+    ],
+    "notation": "財布(さいふ)が見(み)つかる"
+  },
+  {
+    "name": "saifuwomitsukeru",
+    "trans": [
+      "连语 找到钱包，发现钱包（他动词，他动2）"
+    ],
+    "notation": "財布(さいふ)を見(み)つける"
+  },
+  {
+    "name": "yoteigakawaru",
+    "trans": [
+      "连语 计划变了（自动词，自动1）"
+    ],
+    "notation": "予定(よてい)が変(か)わる"
+  },
+  {
+    "name": "yoteiwokaeru",
+    "trans": [
+      "连语 改变计划（他动词，他动2）"
+    ],
+    "notation": "予定(よてい)を変(か)える"
+  },
+  {
+    "name": "nedangaagaru",
+    "trans": [
+      "连语 价格涨了（自动词，自动1）"
+    ],
+    "notation": "値段(ねだん)が上(あ)がる"
+  },
+  {
+    "name": "nedanwoageru",
+    "trans": [
+      "连语 提高价格（他动词，他动2）"
+    ],
+    "notation": "値段(ねだん)を上(あ)げる"
+  },
+  {
+    "name": "ondogasagaru",
+    "trans": [
+      "连语 温度降下来了（自动词，自动1）"
+    ],
+    "notation": "温度(おんど)が下(さ)がる"
+  },
+  {
+    "name": "ondowosageru",
+    "trans": [
+      "连语 把温度调低（他动词，他动2）"
+    ],
+    "notation": "温度(おんど)を下(さ)げる"
+  },
+  {
+    "name": "hitogaatsumaru",
+    "trans": [
+      "连语 人聚过来，聚集了很多人（自动词，自动1）"
+    ],
+    "notation": "人(ひと)が集(あつ)まる"
+  },
+  {
+    "name": "hitowoatsumeru",
+    "trans": [
+      "连语 召集人，把人找来（他动词，他动2）"
+    ],
+    "notation": "人(ひと)を集(あつ)める"
+  },
+  {
+    "name": "pointogatamaru",
+    "trans": [
+      "连语 积分攒起来了（自动词，自动1）"
+    ],
+    "notation": "ポイントが貯(た)まる"
+  },
+  {
+    "name": "pointowotameru",
+    "trans": [
+      "连语 攒积分（他动词，他动2）"
+    ],
+    "notation": "ポイントを貯(た)める"
+  },
+  {
+    "name": "suupugaatatamaru",
+    "trans": [
+      "连语 汤热好了（自动词，自动1）"
+    ],
+    "notation": "スープが温(あたた)まる"
+  },
+  {
+    "name": "suupuwoatatameru",
+    "trans": [
+      "连语 把汤热一下（他动词，他动2）"
+    ],
+    "notation": "スープを温(あたた)める"
+  },
+  {
+    "name": "irogamazaru",
+    "trans": [
+      "连语 颜色混在一起（自动词，自动1）"
+    ],
+    "notation": "色(いろ)が混(ま)ざる"
+  },
+  {
+    "name": "irowomazeru",
+    "trans": [
+      "连语 把颜色混在一起，调色（他动词，他动2）"
+    ],
+    "notation": "色(いろ)を混(ま)ぜる"
+  },
+  {
+    "name": "inochigatasukaru",
+    "trans": [
+      "连语 保住性命，得救（自动词，自动1）"
+    ],
+    "notation": "命(いのち)が助(たす)かる"
+  },
+  {
+    "name": "inochiwotasukeru",
+    "trans": [
+      "连语 救命（他动词，他动2）"
+    ],
+    "notation": "命(いのち)を助(たす)ける"
+  },
+  {
+    "name": "kimochigatsutawaru",
+    "trans": [
+      "连语 心意传达到了（自动词，自动1）"
+    ],
+    "notation": "気持(きも)ちが伝(つた)わる"
+  },
+  {
+    "name": "kimochiwotsutaeru",
+    "trans": [
+      "连语 表达心意，告诉对方自己的想法（他动词，他动2）"
+    ],
+    "notation": "気持(きも)ちを伝(つた)える"
+  },
+  {
+    "name": "hizagamagaru",
+    "trans": [
+      "连语 膝盖弯曲（自动词，自动1）"
+    ],
+    "notation": "膝(ひざ)が曲(ま)がる"
+  },
+  {
+    "name": "hizawomageru",
+    "trans": [
+      "连语 弯曲膝盖（他动词，他动2）"
+    ],
+    "notation": "膝(ひざ)を曲(ま)げる"
+  },
+  {
+    "name": "boorugaataru",
+    "trans": [
+      "连语 被球打中，球碰到（自动词，自动1）"
+    ],
+    "notation": "ボールが当(あ)たる"
+  },
+  {
+    "name": "booruwoateru",
+    "trans": [
+      "连语 用球打中，把球砸到（他动词，他动2）"
+    ],
+    "notation": "ボールを当(あ)てる"
+  },
+  {
+    "name": "atamagabutsukaru",
+    "trans": [
+      "连语 头撞上（自动词，自动1）"
+    ],
+    "notation": "頭(あたま)がぶつかる"
+  },
+  {
+    "name": "atamawobutsukeru",
+    "trans": [
+      "连语 撞到头（他动词，他动2）"
+    ],
+    "notation": "頭(あたま)をぶつける"
+  },
+  {
+    "name": "kamigakasanaru",
+    "trans": [
+      "连语 纸叠在一起（自动词，自动1）"
+    ],
+    "notation": "紙(かみ)が重(かさ)なる"
+  },
+  {
+    "name": "kamiwokasaneru",
+    "trans": [
+      "连语 把纸叠起来（他动词，他动2）"
+    ],
+    "notation": "紙(かみ)を重(かさ)ねる"
+  },
+  {
+    "name": "ikengamatomaru",
+    "trans": [
+      "连语 意见统一了（自动词，自动1）"
+    ],
+    "notation": "意見(いけん)がまとまる"
+  },
+  {
+    "name": "ikenwomatomeru",
+    "trans": [
+      "连语 归纳意见，统一意见（他动词，他动2）"
+    ],
+    "notation": "意見(いけん)をまとめる"
+  },
+  {
+    "name": "anagaumaru",
+    "trans": [
+      "连语 坑填上了（自动词，自动1）"
+    ],
+    "notation": "穴(あな)が埋(う)まる"
+  },
+  {
+    "name": "anawoumeru",
+    "trans": [
+      "连语 把坑填上（他动词，他动2）"
+    ],
+    "notation": "穴(あな)を埋(う)める"
+  },
+  {
+    "name": "kanouseigahirogaru",
+    "trans": [
+      "连语 可能性变多，路子变宽（自动词，自动1）"
+    ],
+    "notation": "可能性(かのうせい)が広(ひろ)がる"
+  },
+  {
+    "name": "kanouseiwohirogeru",
+    "trans": [
+      "连语 拓宽可能性（他动词，他动2）"
+    ],
+    "notation": "可能性(かのうせい)を広(ひろ)げる"
+  },
+  {
+    "name": "uwasagahiromaru",
+    "trans": [
+      "连语 传闻传开了（自动词，自动1）"
+    ],
+    "notation": "うわさが広(ひろ)まる"
+  },
+  {
+    "name": "uwasawohiromeru",
+    "trans": [
+      "连语 到处传闲话，散布传闻（他动词，他动2）"
+    ],
+    "notation": "うわさを広(ひろ)める"
+  },
+  {
+    "name": "kanshingatakamaru",
+    "trans": [
+      "连语 越来越受关注，关心程度提高（自动词，自动1）"
+    ],
+    "notation": "関心(かんしん)が高(たか)まる"
+  },
+  {
+    "name": "kanshinwotakameru",
+    "trans": [
+      "连语 提高关注度，让人更关心（他动词，他动2）"
+    ],
+    "notation": "関心(かんしん)を高(たか)める"
+  },
+  {
+    "name": "bagamoriagaru",
+    "trans": [
+      "连语 气氛热闹起来（自动词，自动1）"
+    ],
+    "notation": "場(ば)が盛(も)り上(あ)がる"
+  },
+  {
+    "name": "bawomoriageru",
+    "trans": [
+      "连语 活跃气氛，炒热气氛（他动词，他动2）"
+    ],
+    "notation": "場(ば)を盛(も)り上(あ)げる"
+  },
+  {
+    "name": "gamengakirikawaru",
+    "trans": [
+      "连语 画面切换了（自动词，自动1）"
+    ],
+    "notation": "画面(がめん)が切(き)り替(か)わる"
+  },
+  {
+    "name": "gamenwokirikaeru",
+    "trans": [
+      "连语 切换画面（他动词，他动2）"
+    ],
+    "notation": "画面(がめん)を切(き)り替(か)える"
+  },
+  {
+    "name": "denwagatsunagaru",
+    "trans": [
+      "连语 电话接通了（自动词，自动1）"
+    ],
+    "notation": "電話(でんわ)がつながる"
+  },
+  {
+    "name": "denwawotsunagu",
+    "trans": [
+      "连语 转接电话，接通电话（他动词，他动1）"
+    ],
+    "notation": "電話(でんわ)をつなぐ"
+  },
+  {
+    "name": "yubigahasamaru",
+    "trans": [
+      "连语 手指被夹住（自动词，自动1）"
+    ],
+    "notation": "指(ゆび)が挟(はさ)まる"
+  },
+  {
+    "name": "yubiwohasamu",
+    "trans": [
+      "连语 夹到手指（他动词，他动1）"
+    ],
+    "notation": "指(ゆび)を挟(はさ)む"
+  },
+  {
+    "name": "madogaaku",
+    "trans": [
+      "连语 窗户开了（自动词，自动1）"
+    ],
+    "notation": "窓(まど)が開(あ)く"
+  },
+  {
+    "name": "madowoakeru",
+    "trans": [
+      "连语 打开窗户（他动词，他动2）"
+    ],
+    "notation": "窓(まど)を開(あ)ける"
+  },
+  {
+    "name": "sekigaaku",
+    "trans": [
+      "连语 座位空出来（自动词，自动1）"
+    ],
+    "notation": "席(せき)が空(あ)く"
+  },
+  {
+    "name": "sekiwoakeru",
+    "trans": [
+      "连语 腾出座位（他动词，他动2）"
+    ],
+    "notation": "席(せき)を空(あ)ける"
+  },
+  {
+    "name": "denkigatsuku",
+    "trans": [
+      "连语 灯亮了（自动词，自动1）"
+    ],
+    "notation": "電気(でんき)がつく"
+  },
+  {
+    "name": "denkiwotsukeru",
+    "trans": [
+      "连语 把灯打开（他动词，他动2）"
+    ],
+    "notation": "電気(でんき)をつける"
+  },
+  {
+    "name": "iegatatsu",
+    "trans": [
+      "连语 房子盖起来（自动词，自动1）"
+    ],
+    "notation": "家(いえ)が建(た)つ"
+  },
+  {
+    "name": "iewotateru",
+    "trans": [
+      "连语 盖房子（他动词，他动2）"
+    ],
+    "notation": "家(いえ)を建(た)てる"
+  },
+  {
+    "name": "keikakugatatsu",
+    "trans": [
+      "连语 计划定得下来（自动词，自动1）"
+    ],
+    "notation": "計画(けいかく)が立(た)つ"
+  },
+  {
+    "name": "keikakuwotateru",
+    "trans": [
+      "连语 制定计划（他动词，他动2）"
+    ],
+    "notation": "計画(けいかく)を立(た)てる"
+  },
+  {
+    "name": "nimotsugatodoku",
+    "trans": [
+      "连语 包裹到了（自动词，自动1）"
+    ],
+    "notation": "荷物(にもつ)が届(とど)く"
+  },
+  {
+    "name": "nimotsuwotodokeru",
+    "trans": [
+      "连语 把包裹送到（他动词，他动2）"
+    ],
+    "notation": "荷物(にもつ)を届(とど)ける"
+  },
+  {
+    "name": "kodomogasodatsu",
+    "trans": [
+      "连语 孩子长大（自动词，自动1）"
+    ],
+    "notation": "子供(こども)が育(そだ)つ"
+  },
+  {
+    "name": "kodomowosodateru",
+    "trans": [
+      "连语 养育孩子（他动词，他动2）"
+    ],
+    "notation": "子供(こども)を育(そだ)てる"
+  },
+  {
+    "name": "shigotogasusumu",
+    "trans": [
+      "连语 工作有进展（自动词，自动1）"
+    ],
+    "notation": "仕事(しごと)が進(すす)む"
+  },
+  {
+    "name": "shigotowosusumeru",
+    "trans": [
+      "连语 推进工作（他动词，他动2）"
+    ],
+    "notation": "仕事(しごと)を進(すす)める"
+  },
+  {
+    "name": "hanashigatsuzuku",
+    "trans": [
+      "连语 话聊得下去，话没断（自动词，自动1）"
+    ],
+    "notation": "話(はなし)が続(つづ)く"
+  },
+  {
+    "name": "hanashiwotsuzukeru",
+    "trans": [
+      "连语 继续说下去（他动词，他动2）"
+    ],
+    "notation": "話(はなし)を続(つづ)ける"
+  },
+  {
+    "name": "shouhinganarabu",
+    "trans": [
+      "连语 商品摆成一排，商品上架（自动词，自动1）"
+    ],
+    "notation": "商品(しょうひん)が並(なら)ぶ"
+  },
+  {
+    "name": "shouhinwonaraberu",
+    "trans": [
+      "连语 把商品摆好（他动词，他动2）"
+    ],
+    "notation": "商品(しょうひん)を並(なら)べる"
+  },
+  {
+    "name": "dougugasorou",
+    "trans": [
+      "连语 工具齐了（自动词，自动1）"
+    ],
+    "notation": "道具(どうぐ)がそろう"
+  },
+  {
+    "name": "douguwosoroeru",
+    "trans": [
+      "连语 备齐工具（他动词，他动2）"
+    ],
+    "notation": "道具(どうぐ)をそろえる"
+  },
+  {
+    "name": "heyagakatazuku",
+    "trans": [
+      "连语 房间变整齐了（自动词，自动1）"
+    ],
+    "notation": "部屋(へや)が片付(かたづ)く"
+  },
+  {
+    "name": "heyawokatazukeru",
+    "trans": [
+      "连语 收拾房间（他动词，他动2）"
+    ],
+    "notation": "部屋(へや)を片付(かたづ)ける"
+  },
+  {
+    "name": "yumegakanau",
+    "trans": [
+      "连语 梦想实现（自动词，自动1）"
+    ],
+    "notation": "夢(ゆめ)がかなう"
+  },
+  {
+    "name": "yumewokanaeru",
+    "trans": [
+      "连语 实现梦想（他动词，他动2）"
+    ],
+    "notation": "夢(ゆめ)をかなえる"
+  },
+  {
+    "name": "hitogakizutsuku",
+    "trans": [
+      "连语 人受到伤害（自动词，自动1）"
+    ],
+    "notation": "人(ひと)が傷(きず)つく"
+  },
+  {
+    "name": "hitowokizutsukeru",
+    "trans": [
+      "连语 伤害别人（他动词，他动2）"
+    ],
+    "notation": "人(ひと)を傷(きず)つける"
+  },
+  {
+    "name": "junbigatotonou",
+    "trans": [
+      "连语 准备就绪（自动词，自动1）"
+    ],
+    "notation": "準備(じゅんび)が整(ととの)う"
+  },
+  {
+    "name": "junbiwototonoeru",
+    "trans": [
+      "连语 把准备工作做好（他动词，他动2）"
+    ],
+    "notation": "準備(じゅんび)を整(ととの)える"
+  },
+  {
+    "name": "chokingafueru",
+    "trans": [
+      "连语 存款多了（自动词，自动2）"
+    ],
+    "notation": "貯金(ちょきん)が増(ふ)える"
+  },
+  {
+    "name": "chokinwofuyasu",
+    "trans": [
+      "连语 增加存款，多存钱（他动词，他动1）"
+    ],
+    "notation": "貯金(ちょきん)を増(ふ)やす"
+  },
+  {
+    "name": "biirugahieru",
+    "trans": [
+      "连语 啤酒冰好了（自动词，自动2）"
+    ],
+    "notation": "ビールが冷(ひ)える"
+  },
+  {
+    "name": "biiruwohiyasu",
+    "trans": [
+      "连语 把啤酒冰上（他动词，他动1）"
+    ],
+    "notation": "ビールを冷(ひ)やす"
+  },
+  {
+    "name": "ochagasameru",
+    "trans": [
+      "连语 茶凉了（自动词，自动2）"
+    ],
+    "notation": "お茶(ちゃ)が冷(さ)める"
+  },
+  {
+    "name": "ochawosamasu",
+    "trans": [
+      "连语 把茶晾凉（他动词，他动1）"
+    ],
+    "notation": "お茶(ちゃ)を冷(さ)ます"
+  },
+  {
+    "name": "megasameru",
+    "trans": [
+      "连语 醒来（自动词，自动2）"
+    ],
+    "notation": "目(め)が覚(さ)める"
+  },
+  {
+    "name": "mewosamasu",
+    "trans": [
+      "连语 醒来，睁开眼（他动词，他动1）"
+    ],
+    "notation": "目(め)を覚(さ)ます"
+  },
+  {
+    "name": "koorigatokeru",
+    "trans": [
+      "连语 冰化了（自动词，自动2）"
+    ],
+    "notation": "氷(こおり)が溶(と)ける"
+  },
+  {
+    "name": "kooriwotokasu",
+    "trans": [
+      "连语 把冰化开（他动词，他动1）"
+    ],
+    "notation": "氷(こおり)を溶(と)かす"
+  },
+  {
+    "name": "sakanaganigeru",
+    "trans": [
+      "连语 鱼跑了（自动词，自动2）"
+    ],
+    "notation": "魚(さかな)が逃(に)げる"
+  },
+  {
+    "name": "sakanawonigasu",
+    "trans": [
+      "连语 把鱼放走（他动词，他动1）"
+    ],
+    "notation": "魚(さかな)を逃(に)がす"
+  },
+  {
+    "name": "gomigamoeru",
+    "trans": [
+      "连语 垃圾烧着（自动词，自动2）"
+    ],
+    "notation": "ごみが燃(も)える"
+  },
+  {
+    "name": "gomiwomoyasu",
+    "trans": [
+      "连语 烧垃圾（他动词，他动1）"
+    ],
+    "notation": "ごみを燃(も)やす"
+  },
+  {
+    "name": "higegahaeru",
+    "trans": [
+      "连语 长胡子（自动词，自动2）"
+    ],
+    "notation": "ひげが生(は)える"
+  },
+  {
+    "name": "higewohayasu",
+    "trans": [
+      "连语 留胡子（他动词，他动1）"
+    ],
+    "notation": "ひげを生(は)やす"
+  },
+  {
+    "name": "pangakogeru",
+    "trans": [
+      "连语 面包烤焦了（自动词，自动2）"
+    ],
+    "notation": "パンが焦(こ)げる"
+  },
+  {
+    "name": "panwokogasu",
+    "trans": [
+      "连语 把面包烤焦（他动词，他动1）"
+    ],
+    "notation": "パンを焦(こ)がす"
+  },
+  {
+    "name": "fukuganureru",
+    "trans": [
+      "连语 衣服湿了（自动词，自动2）"
+    ],
+    "notation": "服(ふく)が濡(ぬ)れる"
+  },
+  {
+    "name": "fukuwonurasu",
+    "trans": [
+      "连语 把衣服弄湿（他动词，他动1）"
+    ],
+    "notation": "服(ふく)を濡(ぬ)らす"
+  },
+  {
+    "name": "hanagakareru",
+    "trans": [
+      "连语 花枯了（自动词，自动2）"
+    ],
+    "notation": "花(はな)が枯(か)れる"
+  },
+  {
+    "name": "hanawokarasu",
+    "trans": [
+      "连语 把花养死（他动词，他动1）"
+    ],
+    "notation": "花(はな)を枯(か)らす"
+  },
+  {
+    "name": "kaatengayureru",
+    "trans": [
+      "连语 窗帘摆动（自动词，自动2）"
+    ],
+    "notation": "カーテンが揺(ゆ)れる"
+  },
+  {
+    "name": "kaatenwoyurasu",
+    "trans": [
+      "连语 吹动窗帘，晃动窗帘（他动词，他动1）"
+    ],
+    "notation": "カーテンを揺(ゆ)らす"
+  },
+  {
+    "name": "himitsugamoreru",
+    "trans": [
+      "连语 秘密泄露（自动词，自动2）"
+    ],
+    "notation": "秘密(ひみつ)が漏(も)れる"
+  },
+  {
+    "name": "himitsuwomorasu",
+    "trans": [
+      "连语 泄露秘密（他动词，他动1）"
+    ],
+    "notation": "秘密(ひみつ)を漏(も)らす"
+  },
+  {
+    "name": "jikangazureru",
+    "trans": [
+      "连语 时间错开了，时间有偏差（自动词，自动2）"
+    ],
+    "notation": "時間(じかん)がずれる"
+  },
+  {
+    "name": "jikanwozurasu",
+    "trans": [
+      "连语 错开时间，挪时间（他动词，他动1）"
+    ],
+    "notation": "時間(じかん)をずらす"
+  },
+  {
+    "name": "oyugawaku",
+    "trans": [
+      "连语 水开了（自动词，自动1）"
+    ],
+    "notation": "お湯(ゆ)が沸(わ)く"
+  },
+  {
+    "name": "oyuwowakasu",
+    "trans": [
+      "连语 烧开水（他动词，他动1）"
+    ],
+    "notation": "お湯(ゆ)を沸(わ)かす"
+  },
+  {
+    "name": "kamigakawaku",
+    "trans": [
+      "连语 头发干了（自动词，自动1）"
+    ],
+    "notation": "髪(かみ)が乾(かわ)く"
+  },
+  {
+    "name": "kamiwokawakasu",
+    "trans": [
+      "连语 把头发弄干，吹头发（他动词，他动1）"
+    ],
+    "notation": "髪(かみ)を乾(かわ)かす"
+  },
+  {
+    "name": "taijuugaheru",
+    "trans": [
+      "连语 体重轻了（自动词，自动1）"
+    ],
+    "notation": "体重(たいじゅう)が減(へ)る"
+  },
+  {
+    "name": "taijuuwoherasu",
+    "trans": [
+      "连语 减轻体重（他动词，他动1）"
+    ],
+    "notation": "体重(たいじゅう)を減(へ)らす"
+  },
+  {
+    "name": "karadagaugoku",
+    "trans": [
+      "连语 身体动起来（自动词，自动1）"
+    ],
+    "notation": "体(からだ)が動(うご)く"
+  },
+  {
+    "name": "karadawougokasu",
+    "trans": [
+      "连语 活动身体，做运动（他动词，他动1）"
+    ],
+    "notation": "体(からだ)を動(うご)かす"
+  },
+  {
+    "name": "beruganaru",
+    "trans": [
+      "连语 铃响（自动词，自动1）"
+    ],
+    "notation": "ベルが鳴(な)る"
+  },
+  {
+    "name": "beruwonarasu",
+    "trans": [
+      "连语 按铃，摇铃（他动词，他动1）"
+    ],
+    "notation": "ベルを鳴(な)らす"
+  },
+  {
+    "name": "kamihikoukigatobu",
+    "trans": [
+      "连语 纸飞机飞起来（自动词，自动1）"
+    ],
+    "notation": "紙飛行機(かみひこうき)が飛(と)ぶ"
+  },
+  {
+    "name": "kamihikoukiwotobasu",
+    "trans": [
+      "连语 放纸飞机（他动词，他动1）"
+    ],
+    "notation": "紙飛行機(かみひこうき)を飛(と)ばす"
+  },
+  {
+    "name": "youjigasumu",
+    "trans": [
+      "连语 事情办完了（自动词，自动1）"
+    ],
+    "notation": "用事(ようじ)が済(す)む"
+  },
+  {
+    "name": "youjiwosumasu",
+    "trans": [
+      "连语 把事情办完（他动词，他动1）"
+    ],
+    "notation": "用事(ようじ)を済(す)ます"
+  },
+  {
+    "name": "mondaigaokiru",
+    "trans": [
+      "连语 出问题（自动词，自动2）"
+    ],
+    "notation": "問題(もんだい)が起(お)きる"
+  },
+  {
+    "name": "mondaiwookosu",
+    "trans": [
+      "连语 惹事，闹出问题（他动词，他动1）"
+    ],
+    "notation": "問題(もんだい)を起(お)こす"
+  },
+  {
+    "name": "supiidogaochiru",
+    "trans": [
+      "连语 速度慢下来了（自动词，自动2）"
+    ],
+    "notation": "スピードが落(お)ちる"
+  },
+  {
+    "name": "supiidowootosu",
+    "trans": [
+      "连语 减速（他动词，他动1）"
+    ],
+    "notation": "スピードを落(お)とす"
+  },
+  {
+    "name": "joukyakugaoriru",
+    "trans": [
+      "连语 乘客下车（自动词，自动2）"
+    ],
+    "notation": "乗客(じょうきゃく)が降(お)りる"
+  },
+  {
+    "name": "joukyakuwoorosu",
+    "trans": [
+      "连语 让乘客下车（他动词，他动1）"
+    ],
+    "notation": "乗客(じょうきゃく)を降(お)ろす"
+  },
+  {
+    "name": "jikangasugiru",
+    "trans": [
+      "连语 时间过去（自动词，自动2）"
+    ],
+    "notation": "時間(じかん)が過(す)ぎる"
+  },
+  {
+    "name": "jikanwosugosu",
+    "trans": [
+      "连语 度过时间（他动词，他动1）"
+    ],
+    "notation": "時間(じかん)を過(す)ごす"
+  },
+  {
+    "name": "kamiganobiru",
+    "trans": [
+      "连语 头发长长了（自动词，自动2）"
+    ],
+    "notation": "髪(かみ)が伸(の)びる"
+  },
+  {
+    "name": "kamiwonobasu",
+    "trans": [
+      "连语 把头发留长（他动词，他动1）"
+    ],
+    "notation": "髪(かみ)を伸(の)ばす"
+  },
+  {
+    "name": "shimekiriganobiru",
+    "trans": [
+      "连语 截止日期推迟了（自动词，自动2）"
+    ],
+    "notation": "締(し)め切(き)りが延(の)びる"
+  },
+  {
+    "name": "shimekiriwonobasu",
+    "trans": [
+      "连语 推迟截止日期（他动词，他动1）"
+    ],
+    "notation": "締(し)め切(き)りを延(の)ばす"
+  },
+  {
+    "name": "pasokongakowareru",
+    "trans": [
+      "连语 电脑坏了（自动词，自动2）"
+    ],
+    "notation": "パソコンが壊(こわ)れる"
+  },
+  {
+    "name": "pasokonwokowasu",
+    "trans": [
+      "连语 把电脑弄坏（他动词，他动1）"
+    ],
+    "notation": "パソコンを壊(こわ)す"
+  },
+  {
+    "name": "fukugayogoreru",
+    "trans": [
+      "连语 衣服脏了（自动词，自动2）"
+    ],
+    "notation": "服(ふく)が汚(よご)れる"
+  },
+  {
+    "name": "fukuwoyogosu",
+    "trans": [
+      "连语 把衣服弄脏（他动词，他动1）"
+    ],
+    "notation": "服(ふく)を汚(よご)す"
+  },
+  {
+    "name": "ochagakoboreru",
+    "trans": [
+      "连语 茶洒出来了（自动词，自动2）"
+    ],
+    "notation": "お茶(ちゃ)がこぼれる"
+  },
+  {
+    "name": "ochawokobosu",
+    "trans": [
+      "连语 把茶弄洒（他动词，他动1）"
+    ],
+    "notation": "お茶(ちゃ)をこぼす"
+  },
+  {
+    "name": "botangahazureru",
+    "trans": [
+      "连语 扣子松开了（自动词，自动2）"
+    ],
+    "notation": "ボタンが外(はず)れる"
+  },
+  {
+    "name": "botanwohazusu",
+    "trans": [
+      "连语 解开扣子（他动词，他动1）"
+    ],
+    "notation": "ボタンを外(はず)す"
+  },
+  {
+    "name": "kabingataoreru",
+    "trans": [
+      "连语 花瓶倒了（自动词，自动2）"
+    ],
+    "notation": "花瓶(かびん)が倒(たお)れる"
+  },
+  {
+    "name": "kabinwotaosu",
+    "trans": [
+      "连语 把花瓶碰倒（他动词，他动1）"
+    ],
+    "notation": "花瓶(かびん)を倒(たお)す"
+  },
+  {
+    "name": "tegahanareru",
+    "trans": [
+      "连语 手松开了，手离开（自动词，自动2）"
+    ],
+    "notation": "手(て)が離(はな)れる"
+  },
+  {
+    "name": "tewohanasu",
+    "trans": [
+      "连语 松开手（他动词，他动1）"
+    ],
+    "notation": "手(て)を離(はな)す"
+  },
+  {
+    "name": "kaogakakureru",
+    "trans": [
+      "连语 脸被遮住（自动词，自动2）"
+    ],
+    "notation": "顔(かお)が隠(かく)れる"
+  },
+  {
+    "name": "kaowokakusu",
+    "trans": [
+      "连语 遮住脸，把脸藏起来（他动词，他动1）"
+    ],
+    "notation": "顔(かお)を隠(かく)す"
+  },
+  {
+    "name": "mizuganagareru",
+    "trans": [
+      "连语 水流动（自动词，自动2）"
+    ],
+    "notation": "水(みず)が流(なが)れる"
+  },
+  {
+    "name": "mizuwonagasu",
+    "trans": [
+      "连语 放水，冲水（他动词，他动1）"
+    ],
+    "notation": "水(みず)を流(なが)す"
+  },
+  {
+    "name": "baransugakuzureru",
+    "trans": [
+      "连语 失去平衡（自动词，自动2）"
+    ],
+    "notation": "バランスが崩(くず)れる"
+  },
+  {
+    "name": "baransuwokuzusu",
+    "trans": [
+      "连语 没站稳，失去平衡（他动词，他动1）"
+    ],
+    "notation": "バランスを崩(くず)す"
+  },
+  {
+    "name": "hakogatsubureru",
+    "trans": [
+      "连语 盒子压扁了（自动词，自动2）"
+    ],
+    "notation": "箱(はこ)がつぶれる"
+  },
+  {
+    "name": "hakowotsubusu",
+    "trans": [
+      "连语 把盒子压扁（他动词，他动1）"
+    ],
+    "notation": "箱(はこ)をつぶす"
+  },
+  {
+    "name": "shiirugahagareru",
+    "trans": [
+      "连语 贴纸掉下来，贴纸翘开（自动词，自动2）"
+    ],
+    "notation": "シールがはがれる"
+  },
+  {
+    "name": "shiiruwohagasu",
+    "trans": [
+      "连语 把贴纸揭下来（他动词，他动1）"
+    ],
+    "notation": "シールをはがす"
+  },
+  {
+    "name": "jitenshaganaoru",
+    "trans": [
+      "连语 自行车修好了（自动词，自动1）"
+    ],
+    "notation": "自転車(じてんしゃ)が直(なお)る"
+  },
+  {
+    "name": "jitenshawonaosu",
+    "trans": [
+      "连语 修自行车（他动词，他动1）"
+    ],
+    "notation": "自転車(じてんしゃ)を直(なお)す"
+  },
+  {
+    "name": "kazeganaoru",
+    "trans": [
+      "连语 感冒好了（自动词，自动1）"
+    ],
+    "notation": "風邪(かぜ)が治(なお)る"
+  },
+  {
+    "name": "kazewonaosu",
+    "trans": [
+      "连语 把感冒治好（他动词，他动1）"
+    ],
+    "notation": "風邪(かぜ)を治(なお)す"
+  },
+  {
+    "name": "gohanganokoru",
+    "trans": [
+      "连语 饭剩下了（自动词，自动1）"
+    ],
+    "notation": "ご飯(はん)が残(のこ)る"
+  },
+  {
+    "name": "gohanwonokosu",
+    "trans": [
+      "连语 把饭剩下，没吃完（他动词，他动1）"
+    ],
+    "notation": "ご飯(はん)を残(のこ)す"
+  },
+  {
+    "name": "kazegautsuru",
+    "trans": [
+      "连语 被传染感冒（自动词，自动1）"
+    ],
+    "notation": "風邪(かぜ)がうつる"
+  },
+  {
+    "name": "kazewoutsusu",
+    "trans": [
+      "连语 把感冒传染给别人（他动词，他动1）"
+    ],
+    "notation": "風邪(かぜ)をうつす"
+  },
+  {
+    "name": "motonimodoru",
+    "trans": [
+      "连语 恢复原状（自动词，自动1）"
+    ],
+    "notation": "元(もと)に戻(もど)る"
+  },
+  {
+    "name": "motonimodosu",
+    "trans": [
+      "连语 放回原处，恢复原样（他动词，他动1）"
+    ],
+    "notation": "元(もと)に戻(もど)す"
+  },
+  {
+    "name": "sentakukigamawaru",
+    "trans": [
+      "连语 洗衣机在转（自动词，自动1）"
+    ],
+    "notation": "洗濯機(せんたくき)が回(まわ)る"
+  },
+  {
+    "name": "sentakukiwomawasu",
+    "trans": [
+      "连语 开洗衣机洗衣服（他动词，他动1）"
+    ],
+    "notation": "洗濯機(せんたくき)を回(まわ)す"
+  },
+  {
+    "name": "itogatooru",
+    "trans": [
+      "连语 线穿过去了（自动词，自动1）"
+    ],
+    "notation": "糸(いと)が通(とお)る"
+  },
+  {
+    "name": "itowotoosu",
+    "trans": [
+      "连语 穿线（他动词，他动1）"
+    ],
+    "notation": "糸(いと)を通(とお)す"
+  },
+  {
+    "name": "heyagachirakaru",
+    "trans": [
+      "连语 房间乱了（自动词，自动1）"
+    ],
+    "notation": "部屋(へや)が散(ち)らかる"
+  },
+  {
+    "name": "heyawochirakasu",
+    "trans": [
+      "连语 把房间弄乱（他动词，他动1）"
+    ],
+    "notation": "部屋(へや)を散(ち)らかす"
+  },
+  {
+    "name": "kyakuganoru",
+    "trans": [
+      "连语 乘客上车（自动词，自动1）"
+    ],
+    "notation": "客(きゃく)が乗(の)る"
+  },
+  {
+    "name": "kyakuwonoseru",
+    "trans": [
+      "连语 载客，让乘客上车（他动词，他动2）"
+    ],
+    "notation": "客(きゃく)を乗(の)せる"
+  },
+  {
+    "name": "shashinganoru",
+    "trans": [
+      "连语 照片登出来（自动词，自动1）"
+    ],
+    "notation": "写真(しゃしん)が載(の)る"
+  },
+  {
+    "name": "shashinwonoseru",
+    "trans": [
+      "连语 登照片，发照片（他动词，他动2）"
+    ],
+    "notation": "写真(しゃしん)を載(の)せる"
+  },
+  {
+    "name": "saragawareru",
+    "trans": [
+      "连语 盘子碎了（自动词，自动2）"
+    ],
+    "notation": "皿(さら)が割(わ)れる"
+  },
+  {
+    "name": "sarawowaru",
+    "trans": [
+      "连语 把盘子打碎（他动词，他动1）"
+    ],
+    "notation": "皿(さら)を割(わ)る"
+  },
+  {
+    "name": "denwagakireru",
+    "trans": [
+      "连语 电话断了（自动词，自动2）"
+    ],
+    "notation": "電話(でんわ)が切(き)れる"
+  },
+  {
+    "name": "denwawokiru",
+    "trans": [
+      "连语 挂断电话（他动词，他动1）"
+    ],
+    "notation": "電話(でんわ)を切(き)る"
+  },
+  {
+    "name": "sakanagayakeru",
+    "trans": [
+      "连语 鱼烤好了（自动词，自动2）"
+    ],
+    "notation": "魚(さかな)が焼(や)ける"
+  },
+  {
+    "name": "sakanawoyaku",
+    "trans": [
+      "连语 烤鱼（他动词，他动1）"
+    ],
+    "notation": "魚(さかな)を焼(や)く"
+  },
+  {
+    "name": "fukurogayabureru",
+    "trans": [
+      "连语 袋子破了（自动词，自动2）"
+    ],
+    "notation": "袋(ふくろ)が破(やぶ)れる"
+  },
+  {
+    "name": "fukurowoyaburu",
+    "trans": [
+      "连语 把袋子撕开（他动词，他动1）"
+    ],
+    "notation": "袋(ふくろ)を破(やぶ)る"
+  },
+  {
+    "name": "edagaoreru",
+    "trans": [
+      "连语 树枝断了（自动词，自动2）"
+    ],
+    "notation": "枝(えだ)が折(お)れる"
+  },
+  {
+    "name": "edawooru",
+    "trans": [
+      "连语 折断树枝（他动词，他动1）"
+    ],
+    "notation": "枝(えだ)を折(お)る"
+  },
+  {
+    "name": "haganukeru",
+    "trans": [
+      "连语 牙掉了（自动词，自动2）"
+    ],
+    "notation": "歯(は)が抜(ぬ)ける"
+  },
+  {
+    "name": "hawonuku",
+    "trans": [
+      "连语 拔牙（他动词，他动1）"
+    ],
+    "notation": "歯(は)を抜(ぬ)く"
+  },
+  {
+    "name": "kutsuganugeru",
+    "trans": [
+      "连语 鞋掉了（自动词，自动2）"
+    ],
+    "notation": "靴(くつ)が脱(ぬ)げる"
+  },
+  {
+    "name": "kutsuwonugu",
+    "trans": [
+      "连语 脱鞋（他动词，他动1）"
+    ],
+    "notation": "靴(くつ)を脱(ぬ)ぐ"
+  },
+  {
+    "name": "hongaureru",
+    "trans": [
+      "连语 书卖得好，书卖出去了（自动词，自动2）"
+    ],
+    "notation": "本(ほん)が売(う)れる"
+  },
+  {
+    "name": "honwouru",
+    "trans": [
+      "连语 卖书（他动词，他动1）"
+    ],
+    "notation": "本(ほん)を売(う)る"
+  },
+  {
+    "name": "tsukaregatoreru",
+    "trans": [
+      "连语 疲劳消除（自动词，自动2）"
+    ],
+    "notation": "疲(つか)れが取(と)れる"
+  },
+  {
+    "name": "tsukarewotoru",
+    "trans": [
+      "连语 消除疲劳（他动词，他动1）"
+    ],
+    "notation": "疲(つか)れを取(と)る"
+  },
+  {
+    "name": "gokaigatokeru",
+    "trans": [
+      "连语 误会解开了（自动词，自动2）"
+    ],
+    "notation": "誤解(ごかい)が解(と)ける"
+  },
+  {
+    "name": "gokaiwotoku",
+    "trans": [
+      "连语 消除误会（他动词，他动1）"
+    ],
+    "notation": "誤解(ごかい)を解(と)く"
+  },
+  {
+    "name": "higakieru",
+    "trans": [
+      "连语 火灭了（自动词，自动2）"
+    ],
+    "notation": "火(ひ)が消(き)える"
+  },
+  {
+    "name": "hiwokesu",
+    "trans": [
+      "连语 把火灭掉，关火（他动词，他动1）"
+    ],
+    "notation": "火(ひ)を消(け)す"
+  },
+  {
+    "name": "dengengahairu",
+    "trans": [
+      "连语 电源开了，开机了（自动词，自动1）"
+    ],
+    "notation": "電源(でんげん)が入(はい)る"
+  },
+  {
+    "name": "dengenwoireru",
+    "trans": [
+      "连语 打开电源（他动词，他动2）"
+    ],
+    "notation": "電源(でんげん)を入(い)れる"
+  },
+  {
+    "name": "genkigaderu",
+    "trans": [
+      "连语 有精神了（自动词，自动2）"
+    ],
+    "notation": "元気(げんき)が出(で)る"
+  },
+  {
+    "name": "genkiwodasu",
+    "trans": [
+      "连语 打起精神（他动词，他动1）"
+    ],
+    "notation": "元気(げんき)を出(だ)す"
+  },
+  {
+    "name": "kodomogaumareru",
+    "trans": [
+      "连语 孩子出生（自动词，自动2）"
+    ],
+    "notation": "子供(こども)が生(う)まれる"
+  },
+  {
+    "name": "kodomowoumu",
+    "trans": [
+      "连语 生孩子（他动词，他动1）"
+    ],
+    "notation": "子供(こども)を産(う)む"
+  },
+  {
+    "name": "hanningatsukamaru",
+    "trans": [
+      "连语 犯人被抓住（自动词，自动1）"
+    ],
+    "notation": "犯人(はんにん)が捕(つか)まる"
+  },
+  {
+    "name": "hanninwotsukamaeru",
+    "trans": [
+      "连语 抓住犯人（他动词，他动2）"
+    ],
+    "notation": "犯人(はんにん)を捕(つか)まえる"
+  },
+  {
+    "name": "kagiganakunaru",
+    "trans": [
+      "连语 钥匙不见了（自动词，自动1）"
+    ],
+    "notation": "鍵(かぎ)がなくなる"
+  },
+  {
+    "name": "kagiwonakusu",
+    "trans": [
+      "连语 弄丢钥匙（他动词，他动1）"
+    ],
+    "notation": "鍵(かぎ)をなくす"
+  },
+  {
+    "name": "shuppatsugaokureru",
+    "trans": [
+      "连语 出发晚了（自动词，自动2）"
+    ],
+    "notation": "出発(しゅっぱつ)が遅(おく)れる"
+  },
+  {
+    "name": "shuppatsuwookuraseru",
+    "trans": [
+      "连语 推迟出发（他动词，他动2）"
+    ],
+    "notation": "出発(しゅっぱつ)を遅(おく)らせる"
+  },
+  {
+    "name": "akachanganeru",
+    "trans": [
+      "连语 宝宝睡着，宝宝睡觉（自动词，自动2）"
+    ],
+    "notation": "赤(あか)ちゃんが寝(ね)る"
+  },
+  {
+    "name": "akachanwonekaseru",
+    "trans": [
+      "连语 哄宝宝睡觉，把宝宝放下躺着（他动词，他动2）"
+    ],
+    "notation": "赤(あか)ちゃんを寝(ね)かせる"
+  }
+]

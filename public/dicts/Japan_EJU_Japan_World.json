@@ -1,0 +1,2459 @@
+[
+  {
+    "name": "shakaikeiyakusetsu",
+    "trans": [
+      "名 社会契约论"
+    ],
+    "notation": "社会契約説(しゃかいけいやくせつ)"
+  },
+  {
+    "name": "hounoshihai",
+    "trans": [
+      "连语 法治（法律约束统治者）"
+    ],
+    "notation": "法(ほう)の支配(しはい)"
+  },
+  {
+    "name": "shizenken",
+    "trans": [
+      "名 自然权利，天赋权利"
+    ],
+    "notation": "自然権(しぜんけん)"
+  },
+  {
+    "name": "chokusetsuminshusei",
+    "trans": [
+      "名 直接民主制"
+    ],
+    "notation": "直接民主制(ちょくせつみんしゅせい)"
+  },
+  {
+    "name": "rikkenshugi",
+    "trans": [
+      "名 立宪主义"
+    ],
+    "notation": "立憲主義(りっけんしゅぎ)"
+  },
+  {
+    "name": "daitouryousei",
+    "trans": [
+      "名 总统制"
+    ],
+    "notation": "大統領制(だいとうりょうせい)"
+  },
+  {
+    "name": "handaitouryousei",
+    "trans": [
+      "名 半总统制"
+    ],
+    "notation": "半大統領制(はんだいとうりょうせい)"
+  },
+  {
+    "name": "yoron",
+    "trans": [
+      "名 舆论"
+    ],
+    "notation": "世論(よろん)"
+  },
+  {
+    "name": "sankenbunritsu",
+    "trans": [
+      "名 三权分立"
+    ],
+    "notation": "三権分立(さんけんぶんりつ)"
+  },
+  {
+    "name": "rippou",
+    "trans": [
+      "名·自动3 立法"
+    ],
+    "notation": "立法(りっぽう)"
+  },
+  {
+    "name": "niinsei",
+    "trans": [
+      "名 两院制"
+    ],
+    "notation": "二院制(にいんせい)"
+  },
+  {
+    "name": "shuugiin",
+    "trans": [
+      "名 众议院"
+    ],
+    "notation": "衆議院(しゅうぎいん)"
+  },
+  {
+    "name": "sangiin",
+    "trans": [
+      "名 参议院"
+    ],
+    "notation": "参議院(さんぎいん)"
+  },
+  {
+    "name": "naikakusouridaijin",
+    "trans": [
+      "名 内阁总理大臣，首相"
+    ],
+    "notation": "内閣総理大臣(ないかくそうりだいじん)"
+  },
+  {
+    "name": "giinnaikakusei",
+    "trans": [
+      "名 议会内阁制"
+    ],
+    "notation": "議院内閣制(ぎいんないかくせい)"
+  },
+  {
+    "name": "naikakufushinninketsugi",
+    "trans": [
+      "名 内阁不信任决议"
+    ],
+    "notation": "内閣不信任決議(ないかくふしんにんけつぎ)"
+  },
+  {
+    "name": "soujishoku",
+    "trans": [
+      "名·自动3 （内阁）总辞职"
+    ],
+    "notation": "総辞職(そうじしょく)"
+  },
+  {
+    "name": "kokumudaijin",
+    "trans": [
+      "名 国务大臣，内阁成员"
+    ],
+    "notation": "国務大臣(こくむだいじん)"
+  },
+  {
+    "name": "kakugi",
+    "trans": [
+      "名 内阁会议"
+    ],
+    "notation": "閣議(かくぎ)"
+  },
+  {
+    "name": "seirei",
+    "trans": [
+      "名 政令（内阁制定的命令）"
+    ],
+    "notation": "政令(せいれい)"
+  },
+  {
+    "name": "saikousaibansho",
+    "trans": [
+      "名 最高法院"
+    ],
+    "notation": "最高裁判所(さいこうさいばんしょ)"
+  },
+  {
+    "name": "kokuminshinsa",
+    "trans": [
+      "名 国民审查（国民投票审查最高法院法官）"
+    ],
+    "notation": "国民審査(こくみんしんさ)"
+  },
+  {
+    "name": "sanshinsei",
+    "trans": [
+      "名 三审制"
+    ],
+    "notation": "三審制(さんしんせい)"
+  },
+  {
+    "name": "ikenshinsaken",
+    "trans": [
+      "名 违宪审查权"
+    ],
+    "notation": "違憲審査権(いけんしんさけん)"
+  },
+  {
+    "name": "dangaisaibansho",
+    "trans": [
+      "名 弹劾法院（审判法官是否应被罢免）"
+    ],
+    "notation": "弾劾裁判所(だんがいさいばんしょ)"
+  },
+  {
+    "name": "saiban'inseido",
+    "trans": [
+      "名 裁判员制度（国民参与刑事审判）"
+    ],
+    "notation": "裁判員制度(さいばんいんせいど)"
+  },
+  {
+    "name": "kokuminshuken",
+    "trans": [
+      "名 国民主权"
+    ],
+    "notation": "国民主権(こくみんしゅけん)"
+  },
+  {
+    "name": "heiwashugi",
+    "trans": [
+      "名 和平主义"
+    ],
+    "notation": "平和主義(へいわしゅぎ)"
+  },
+  {
+    "name": "kihontekijinken",
+    "trans": [
+      "名 基本人权"
+    ],
+    "notation": "基本的人権(きほんてきじんけん)"
+  },
+  {
+    "name": "jiyuuken",
+    "trans": [
+      "名 自由权"
+    ],
+    "notation": "自由権(じゆうけん)"
+  },
+  {
+    "name": "shakaiken",
+    "trans": [
+      "名 社会权"
+    ],
+    "notation": "社会権(しゃかいけん)"
+  },
+  {
+    "name": "seizonken",
+    "trans": [
+      "名 生存权"
+    ],
+    "notation": "生存権(せいぞんけん)"
+  },
+  {
+    "name": "sanseiken",
+    "trans": [
+      "名 参政权"
+    ],
+    "notation": "参政権(さんせいけん)"
+  },
+  {
+    "name": "koukyounofukushi",
+    "trans": [
+      "连语 公共福利"
+    ],
+    "notation": "公共(こうきょう)の福祉(ふくし)"
+  },
+  {
+    "name": "hounomotonobyoudou",
+    "trans": [
+      "连语 法律面前人人平等"
+    ],
+    "notation": "法(ほう)の下(もと)の平等(びょうどう)"
+  },
+  {
+    "name": "shinkyounojiyuu",
+    "trans": [
+      "连语 宗教信仰自由"
+    ],
+    "notation": "信教(しんきょう)の自由(じゆう)"
+  },
+  {
+    "name": "shirukenri",
+    "trans": [
+      "连语 知情权"
+    ],
+    "notation": "知(し)る権利(けんり)"
+  },
+  {
+    "name": "kankyouken",
+    "trans": [
+      "名 环境权"
+    ],
+    "notation": "環境権(かんきょうけん)"
+  },
+  {
+    "name": "kenpoukaisei",
+    "trans": [
+      "名 修改宪法"
+    ],
+    "notation": "憲法改正(けんぽうかいせい)"
+  },
+  {
+    "name": "futsuusenkyo",
+    "trans": [
+      "名 普选（不以财产限制选举权）"
+    ],
+    "notation": "普通選挙(ふつうせんきょ)"
+  },
+  {
+    "name": "hireidaihyousei",
+    "trans": [
+      "名 比例代表制"
+    ],
+    "notation": "比例代表制(ひれいだいひょうせい)"
+  },
+  {
+    "name": "shousenkyokusei",
+    "trans": [
+      "名 小选区制（一区选一人）"
+    ],
+    "notation": "小選挙区制(しょうせんきょくせい)"
+  },
+  {
+    "name": "shihyou",
+    "trans": [
+      "名 死票（投给落选者的选票）"
+    ],
+    "notation": "死票(しひょう)"
+  },
+  {
+    "name": "ippyounokakusa",
+    "trans": [
+      "连语 选票价值不平等"
+    ],
+    "notation": "一票(いっぴょう)の格差(かくさ)"
+  },
+  {
+    "name": "yotou",
+    "trans": [
+      "名 执政党"
+    ],
+    "notation": "与党(よとう)"
+  },
+  {
+    "name": "renritsuseiken",
+    "trans": [
+      "名 联合政府"
+    ],
+    "notation": "連立政権(れんりつせいけん)"
+  },
+  {
+    "name": "mutouhasou",
+    "trans": [
+      "名 无党派选民"
+    ],
+    "notation": "無党派層(むとうはそう)"
+  },
+  {
+    "name": "atsuryokudantai",
+    "trans": [
+      "名 压力集团，利益集团"
+    ],
+    "notation": "圧力団体(あつりょくだんたい)"
+  },
+  {
+    "name": "chihoujichi",
+    "trans": [
+      "名 地方自治"
+    ],
+    "notation": "地方自治(ちほうじち)"
+  },
+  {
+    "name": "shuchou",
+    "trans": [
+      "名 地方行政首长（知事、市长等）"
+    ],
+    "notation": "首長(しゅちょう)"
+  },
+  {
+    "name": "jourei",
+    "trans": [
+      "名 条例（地方自治体制定的法规）"
+    ],
+    "notation": "条例(じょうれい)"
+  },
+  {
+    "name": "chokusetsuseikyuuken",
+    "trans": [
+      "名 直接请求权（居民联名提出要求）"
+    ],
+    "notation": "直接請求権(ちょくせつせいきゅうけん)"
+  },
+  {
+    "name": "rikooru",
+    "trans": [
+      "名·他动3 罢免请求；（缺陷产品的）召回"
+    ],
+    "notation": "リコール"
+  },
+  {
+    "name": "juumintouhyou",
+    "trans": [
+      "名 居民投票"
+    ],
+    "notation": "住民投票(じゅうみんとうひょう)"
+  },
+  {
+    "name": "chihoubunken",
+    "trans": [
+      "名 地方分权"
+    ],
+    "notation": "地方分権(ちほうぶんけん)"
+  },
+  {
+    "name": "chihoukoufuzei",
+    "trans": [
+      "名 地方交付税（国家拨给地方的财源）"
+    ],
+    "notation": "地方交付税(ちほうこうふぜい)"
+  },
+  {
+    "name": "kokusairengou",
+    "trans": [
+      "名 联合国"
+    ],
+    "notation": "国際連合(こくさいれんごう)"
+  },
+  {
+    "name": "anzenhoshourijikai",
+    "trans": [
+      "名 （联合国）安全理事会"
+    ],
+    "notation": "安全保障理事会(あんぜんほしょうりじかい)"
+  },
+  {
+    "name": "jouninrijikoku",
+    "trans": [
+      "名 常任理事国"
+    ],
+    "notation": "常任理事国(じょうにんりじこく)"
+  },
+  {
+    "name": "kyohiken",
+    "trans": [
+      "名 否决权"
+    ],
+    "notation": "拒否権(きょひけん)"
+  },
+  {
+    "name": "heiwaijikatsudou",
+    "trans": [
+      "名 （联合国）维持和平行动，PKO"
+    ],
+    "notation": "平和維持活動(へいわいじかつどう)"
+  },
+  {
+    "name": "kokusaishihousaibansho",
+    "trans": [
+      "名 国际法院"
+    ],
+    "notation": "国際司法裁判所(こくさいしほうさいばんしょ)"
+  },
+  {
+    "name": "shuudan'anzenhoshou",
+    "trans": [
+      "名 集体安全保障"
+    ],
+    "notation": "集団安全保障(しゅうだんあんぜんほしょう)"
+  },
+  {
+    "name": "hikakusangensoku",
+    "trans": [
+      "名 无核三原则"
+    ],
+    "notation": "非核三原則(ひかくさんげんそく)"
+  },
+  {
+    "name": "nichibeianzenhoshoujouyaku",
+    "trans": [
+      "名 日美安全保障条约"
+    ],
+    "notation": "日米安全保障条約(にちべいあんぜんほしょうじょうやく)"
+  },
+  {
+    "name": "jieitai",
+    "trans": [
+      "名 自卫队"
+    ],
+    "notation": "自衛隊(じえいたい)"
+  },
+  {
+    "name": "ryoukai",
+    "trans": [
+      "名 领海"
+    ],
+    "notation": "領海(りょうかい)"
+  },
+  {
+    "name": "haitatekikeizaisuiiki",
+    "trans": [
+      "名 专属经济区"
+    ],
+    "notation": "排他的経済水域(はいたてきけいざいすいいき)"
+  },
+  {
+    "name": "ryoudomondai",
+    "trans": [
+      "名 领土问题"
+    ],
+    "notation": "領土問題(りょうどもんだい)"
+  },
+  {
+    "name": "kokusaihou",
+    "trans": [
+      "名 国际法"
+    ],
+    "notation": "国際法(こくさいほう)"
+  },
+  {
+    "name": "kakugunshuku",
+    "trans": [
+      "名 核裁军"
+    ],
+    "notation": "核軍縮(かくぐんしゅく)"
+  },
+  {
+    "name": "kakukakusanboushijouyaku",
+    "trans": [
+      "名 不扩散核武器条约"
+    ],
+    "notation": "核拡散防止条約(かくかくさんぼうしじょうやく)"
+  },
+  {
+    "name": "shihonshugikeizai",
+    "trans": [
+      "名 资本主义经济"
+    ],
+    "notation": "資本主義経済(しほんしゅぎけいざい)"
+  },
+  {
+    "name": "keikakukeizai",
+    "trans": [
+      "名 计划经济"
+    ],
+    "notation": "計画経済(けいかくけいざい)"
+  },
+  {
+    "name": "kishousei",
+    "trans": [
+      "名 稀缺性"
+    ],
+    "notation": "希少性(きしょうせい)"
+  },
+  {
+    "name": "kikaihiyou",
+    "trans": [
+      "名 机会成本"
+    ],
+    "notation": "機会費用(きかいひよう)"
+  },
+  {
+    "name": "miezarute",
+    "trans": [
+      "连语 看不见的手"
+    ],
+    "notation": "見(み)えざる手(て)"
+  },
+  {
+    "name": "yuukoujuyou",
+    "trans": [
+      "名 有效需求"
+    ],
+    "notation": "有効需要(ゆうこうじゅよう)"
+  },
+  {
+    "name": "gijutsukakushin",
+    "trans": [
+      "名 技术革新，创新"
+    ],
+    "notation": "技術革新(ぎじゅつかくしん)"
+  },
+  {
+    "name": "chiisanaseifu",
+    "trans": [
+      "连语 小政府（少干预经济）"
+    ],
+    "notation": "小(ちい)さな政府(せいふ)"
+  },
+  {
+    "name": "juyoukyokusen",
+    "trans": [
+      "名 需求曲线"
+    ],
+    "notation": "需要曲線(じゅようきょくせん)"
+  },
+  {
+    "name": "kyoukyuu",
+    "trans": [
+      "名·他动3 供给，供应"
+    ],
+    "notation": "供給(きょうきゅう)"
+  },
+  {
+    "name": "kinkoukakaku",
+    "trans": [
+      "名 均衡价格"
+    ],
+    "notation": "均衡価格(きんこうかかく)"
+  },
+  {
+    "name": "daitaizai",
+    "trans": [
+      "名 替代品"
+    ],
+    "notation": "代替財(だいたいざい)"
+  },
+  {
+    "name": "kakakudanryokusei",
+    "trans": [
+      "名 价格弹性"
+    ],
+    "notation": "価格弾力性(かかくだんりょくせい)"
+  },
+  {
+    "name": "kasen",
+    "trans": [
+      "名 寡头垄断"
+    ],
+    "notation": "寡占(かせん)"
+  },
+  {
+    "name": "dokusenkinshihou",
+    "trans": [
+      "名 反垄断法"
+    ],
+    "notation": "独占禁止法(どくせんきんしほう)"
+  },
+  {
+    "name": "karuteru",
+    "trans": [
+      "名 卡特尔（企业间的价格、产量协定）"
+    ],
+    "notation": "カルテル"
+  },
+  {
+    "name": "shijounoshippai",
+    "trans": [
+      "连语 市场失灵"
+    ],
+    "notation": "市場(しじょう)の失敗(しっぱい)"
+  },
+  {
+    "name": "gaibufukeizai",
+    "trans": [
+      "名 负外部性，外部不经济"
+    ],
+    "notation": "外部不経済(がいぶふけいざい)"
+  },
+  {
+    "name": "jouhounohitaishousei",
+    "trans": [
+      "连语 信息不对称"
+    ],
+    "notation": "情報(じょうほう)の非対称性(ひたいしょうせい)"
+  },
+  {
+    "name": "koukyouzai",
+    "trans": [
+      "名 公共物品"
+    ],
+    "notation": "公共財(こうきょうざい)"
+  },
+  {
+    "name": "kakei",
+    "trans": [
+      "名 家庭（经济主体之一）；家庭收支"
+    ],
+    "notation": "家計(かけい)"
+  },
+  {
+    "name": "kashobunshotoku",
+    "trans": [
+      "名 可支配收入"
+    ],
+    "notation": "可処分所得(かしょぶんしょとく)"
+  },
+  {
+    "name": "kabushikigaisha",
+    "trans": [
+      "名 股份有限公司"
+    ],
+    "notation": "株式会社(かぶしきがいしゃ)"
+  },
+  {
+    "name": "kabunushi",
+    "trans": [
+      "名 股东"
+    ],
+    "notation": "株主(かぶぬし)"
+  },
+  {
+    "name": "setsubitoushi",
+    "trans": [
+      "名 设备投资"
+    ],
+    "notation": "設備投資(せつびとうし)"
+  },
+  {
+    "name": "takokusekikigyou",
+    "trans": [
+      "名 跨国公司"
+    ],
+    "notation": "多国籍企業(たこくせききぎょう)"
+  },
+  {
+    "name": "fukakachi",
+    "trans": [
+      "名 附加值"
+    ],
+    "notation": "付加価値(ふかかち)"
+  },
+  {
+    "name": "kokunaisouseisan",
+    "trans": [
+      "名 国内生产总值，GDP"
+    ],
+    "notation": "国内総生産(こくないそうせいさん)"
+  },
+  {
+    "name": "kokuminsoushotoku",
+    "trans": [
+      "名 国民总收入，GNI"
+    ],
+    "notation": "国民総所得(こくみんそうしょとく)"
+  },
+  {
+    "name": "keizaiseichouritsu",
+    "trans": [
+      "名 经济增长率"
+    ],
+    "notation": "経済成長率(けいざいせいちょうりつ)"
+  },
+  {
+    "name": "meimokuchi",
+    "trans": [
+      "名 名义值"
+    ],
+    "notation": "名目値(めいもくち)"
+  },
+  {
+    "name": "jisshitsuchingin",
+    "trans": [
+      "名 实际工资"
+    ],
+    "notation": "実質賃金(じっしつちんぎん)"
+  },
+  {
+    "name": "sanmentoukanogensoku",
+    "trans": [
+      "连语 三面等值原则"
+    ],
+    "notation": "三面等価(さんめんとうか)の原則(げんそく)"
+  },
+  {
+    "name": "keikijunkan",
+    "trans": [
+      "名 经济周期"
+    ],
+    "notation": "景気循環(けいきじゅんかん)"
+  },
+  {
+    "name": "infureeshon",
+    "trans": [
+      "名 通货膨胀"
+    ],
+    "notation": "インフレーション"
+  },
+  {
+    "name": "defureeshon",
+    "trans": [
+      "名 通货紧缩"
+    ],
+    "notation": "デフレーション"
+  },
+  {
+    "name": "sutagufureeshon",
+    "trans": [
+      "名 滞胀"
+    ],
+    "notation": "スタグフレーション"
+  },
+  {
+    "name": "furoo",
+    "trans": [
+      "名 流量（一定期间的量）"
+    ],
+    "notation": "フロー"
+  },
+  {
+    "name": "kin'yuuseisaku",
+    "trans": [
+      "名 货币政策"
+    ],
+    "notation": "金融政策(きんゆうせいさく)"
+  },
+  {
+    "name": "nipponginkou",
+    "trans": [
+      "名 日本银行（日本的中央银行）"
+    ],
+    "notation": "日本銀行(にっぽんぎんこう)"
+  },
+  {
+    "name": "koukaishijousousa",
+    "trans": [
+      "名 公开市场操作"
+    ],
+    "notation": "公開市場操作(こうかいしじょうそうさ)"
+  },
+  {
+    "name": "seisakukinri",
+    "trans": [
+      "名 政策利率"
+    ],
+    "notation": "政策金利(せいさくきんり)"
+  },
+  {
+    "name": "kin'yuukanwa",
+    "trans": [
+      "名 货币宽松"
+    ],
+    "notation": "金融緩和(きんゆうかんわ)"
+  },
+  {
+    "name": "chokusetsukin'yuu",
+    "trans": [
+      "名 直接融资"
+    ],
+    "notation": "直接金融(ちょくせつきんゆう)"
+  },
+  {
+    "name": "kansetsukin'yuu",
+    "trans": [
+      "名 间接融资"
+    ],
+    "notation": "間接金融(かんせつきんゆう)"
+  },
+  {
+    "name": "shin'yousouzou",
+    "trans": [
+      "名 信用创造（存款创造）"
+    ],
+    "notation": "信用創造(しんようそうぞう)"
+  },
+  {
+    "name": "kanritsuukaseido",
+    "trans": [
+      "名 管理通货制度"
+    ],
+    "notation": "管理通貨制度(かんりつうかせいど)"
+  },
+  {
+    "name": "kin'yuunojiyuuka",
+    "trans": [
+      "连语 金融自由化"
+    ],
+    "notation": "金融(きんゆう)の自由化(じゆうか)"
+  },
+  {
+    "name": "zaiseiseisaku",
+    "trans": [
+      "名 财政政策"
+    ],
+    "notation": "財政政策(ざいせいせいさく)"
+  },
+  {
+    "name": "saishutsu",
+    "trans": [
+      "名 财政支出（一个财年）"
+    ],
+    "notation": "歳出(さいしゅつ)"
+  },
+  {
+    "name": "chokusetsuzei",
+    "trans": [
+      "名 直接税"
+    ],
+    "notation": "直接税(ちょくせつぜい)"
+  },
+  {
+    "name": "kansetsuzei",
+    "trans": [
+      "名 间接税"
+    ],
+    "notation": "間接税(かんせつぜい)"
+  },
+  {
+    "name": "shouhizei",
+    "trans": [
+      "名 消费税"
+    ],
+    "notation": "消費税(しょうひぜい)"
+  },
+  {
+    "name": "ruishinkazei",
+    "trans": [
+      "名 累进征税"
+    ],
+    "notation": "累進課税(るいしんかぜい)"
+  },
+  {
+    "name": "shotokunosaibunpai",
+    "trans": [
+      "连语 收入再分配"
+    ],
+    "notation": "所得(しょとく)の再分配(さいぶんぱい)"
+  },
+  {
+    "name": "kokusai",
+    "trans": [
+      "名 国债"
+    ],
+    "notation": "国債(こくさい)"
+  },
+  {
+    "name": "akajikokusai",
+    "trans": [
+      "名 赤字国债"
+    ],
+    "notation": "赤字国債(あかじこくさい)"
+  },
+  {
+    "name": "koukyoutoushi",
+    "trans": [
+      "名 公共投资"
+    ],
+    "notation": "公共投資(こうきょうとうし)"
+  },
+  {
+    "name": "shoushikoureika",
+    "trans": [
+      "名 少子老龄化"
+    ],
+    "notation": "少子高齢化(しょうしこうれいか)"
+  },
+  {
+    "name": "goukeitokushushusshouritsu",
+    "trans": [
+      "名 总和生育率"
+    ],
+    "notation": "合計特殊出生率(ごうけいとくしゅしゅっしょうりつ)"
+  },
+  {
+    "name": "seisannenreijinkou",
+    "trans": [
+      "名 劳动年龄人口（15—64岁）"
+    ],
+    "notation": "生産年齢人口(せいさんねんれいじんこう)"
+  },
+  {
+    "name": "shakaihoken",
+    "trans": [
+      "名 社会保险"
+    ],
+    "notation": "社会保険(しゃかいほけん)"
+  },
+  {
+    "name": "koutekifujo",
+    "trans": [
+      "名 公共救助，社会救助"
+    ],
+    "notation": "公的扶助(こうてきふじょ)"
+  },
+  {
+    "name": "kokuminkaihoken",
+    "trans": [
+      "名 全民医保"
+    ],
+    "notation": "国民皆保険(こくみんかいほけん)"
+  },
+  {
+    "name": "kaigohoken",
+    "trans": [
+      "名 护理保险"
+    ],
+    "notation": "介護保険(かいごほけん)"
+  },
+  {
+    "name": "nenkin",
+    "trans": [
+      "名 养老金"
+    ],
+    "notation": "年金(ねんきん)"
+  },
+  {
+    "name": "fukahoushiki",
+    "trans": [
+      "名 现收现付制"
+    ],
+    "notation": "賦課方式(ふかほうしき)"
+  },
+  {
+    "name": "zaibatsukaitai",
+    "trans": [
+      "名 解散财阀（日本战后改革之一）"
+    ],
+    "notation": "財閥解体(ざいばつかいたい)"
+  },
+  {
+    "name": "nouchikaikaku",
+    "trans": [
+      "名 农地改革"
+    ],
+    "notation": "農地改革(のうちかいかく)"
+  },
+  {
+    "name": "tokuju",
+    "trans": [
+      "名 特需（战争等带来的特殊需求）"
+    ],
+    "notation": "特需(とくじゅ)"
+  },
+  {
+    "name": "koudokeizaiseichou",
+    "trans": [
+      "名 经济高速增长"
+    ],
+    "notation": "高度経済成長(こうどけいざいせいちょう)"
+  },
+  {
+    "name": "shotokubaizoukeikaku",
+    "trans": [
+      "名 收入倍增计划"
+    ],
+    "notation": "所得倍増計画(しょとくばいぞうけいかく)"
+  },
+  {
+    "name": "baburukeizai",
+    "trans": [
+      "名 泡沫经济"
+    ],
+    "notation": "バブル経済(けいざい)"
+  },
+  {
+    "name": "furyousaiken",
+    "trans": [
+      "名 不良债权，坏账"
+    ],
+    "notation": "不良債権(ふりょうさいけん)"
+  },
+  {
+    "name": "sangyoukouzou",
+    "trans": [
+      "名 产业结构"
+    ],
+    "notation": "産業構造(さんぎょうこうぞう)"
+  },
+  {
+    "name": "daisanjisangyou",
+    "trans": [
+      "名 第三产业"
+    ],
+    "notation": "第三次産業(だいさんじさんぎょう)"
+  },
+  {
+    "name": "sangyounokuudouka",
+    "trans": [
+      "连语 产业空心化"
+    ],
+    "notation": "産業(さんぎょう)の空洞化(くうどうか)"
+  },
+  {
+    "name": "chuushoukigyou",
+    "trans": [
+      "名 中小企业"
+    ],
+    "notation": "中小企業(ちゅうしょうきぎょう)"
+  },
+  {
+    "name": "shitauke",
+    "trans": [
+      "名 转包，分包；承包商"
+    ],
+    "notation": "下請(したう)け"
+  },
+  {
+    "name": "shokuryoujikyuuritsu",
+    "trans": [
+      "名 食物自给率（常译“粮食自给率”）"
+    ],
+    "notation": "食料自給率(しょくりょうじきゅうりつ)"
+  },
+  {
+    "name": "jibasangyou",
+    "trans": [
+      "名 地方传统产业"
+    ],
+    "notation": "地場産業(じばさんぎょう)"
+  },
+  {
+    "name": "kawasereeto",
+    "trans": [
+      "名 汇率"
+    ],
+    "notation": "為替(かわせ)レート"
+  },
+  {
+    "name": "endaka",
+    "trans": [
+      "名 日元升值"
+    ],
+    "notation": "円高(えんだか)"
+  },
+  {
+    "name": "en'yasu",
+    "trans": [
+      "名 日元贬值"
+    ],
+    "notation": "円安(えんやす)"
+  },
+  {
+    "name": "koteisoubasei",
+    "trans": [
+      "名 固定汇率制"
+    ],
+    "notation": "固定相場制(こていそうばせい)"
+  },
+  {
+    "name": "hendousoubasei",
+    "trans": [
+      "名 浮动汇率制"
+    ],
+    "notation": "変動相場制(へんどうそうばせい)"
+  },
+  {
+    "name": "purazagoui",
+    "trans": [
+      "名 广场协议"
+    ],
+    "notation": "プラザ合意(ごうい)"
+  },
+  {
+    "name": "kokusaishuushi",
+    "trans": [
+      "名 国际收支"
+    ],
+    "notation": "国際収支(こくさいしゅうし)"
+  },
+  {
+    "name": "keijoushuushi",
+    "trans": [
+      "名 经常项目收支"
+    ],
+    "notation": "経常収支(けいじょうしゅうし)"
+  },
+  {
+    "name": "hikakuyuui",
+    "trans": [
+      "名 比较优势"
+    ],
+    "notation": "比較優位(ひかくゆうい)"
+  },
+  {
+    "name": "hogoboueki",
+    "trans": [
+      "名 保护贸易"
+    ],
+    "notation": "保護貿易(ほごぼうえき)"
+  },
+  {
+    "name": "kanzei",
+    "trans": [
+      "名 关税"
+    ],
+    "notation": "関税(かんぜい)"
+  },
+  {
+    "name": "kokusaitsuukakikin",
+    "trans": [
+      "名 国际货币基金组织，IMF"
+    ],
+    "notation": "国際通貨基金(こくさいつうかききん)"
+  },
+  {
+    "name": "sekaibouekikikan",
+    "trans": [
+      "名 世界贸易组织，WTO"
+    ],
+    "notation": "世界貿易機関(せかいぼうえききかん)"
+  },
+  {
+    "name": "chiikikeizaitougou",
+    "trans": [
+      "名 区域经济一体化"
+    ],
+    "notation": "地域経済統合(ちいきけいざいとうごう)"
+  },
+  {
+    "name": "jiyuubouekikyoutei",
+    "trans": [
+      "名 自由贸易协定，FTA"
+    ],
+    "notation": "自由貿易協定(じゆうぼうえききょうてい)"
+  },
+  {
+    "name": "oushuurengou",
+    "trans": [
+      "名 欧洲联盟，欧盟"
+    ],
+    "notation": "欧州連合(おうしゅうれんごう)"
+  },
+  {
+    "name": "tounan'ajiashokokurengou",
+    "trans": [
+      "名 东南亚国家联盟，东盟"
+    ],
+    "notation": "東南(とうなん)アジア諸国連合(しょこくれんごう)"
+  },
+  {
+    "name": "nanbokumondai",
+    "trans": [
+      "名 南北问题（发达国家与发展中国家的差距）"
+    ],
+    "notation": "南北問題(なんぼくもんだい)"
+  },
+  {
+    "name": "monokaruchaakeizai",
+    "trans": [
+      "名 单一经济（依赖少数初级产品）"
+    ],
+    "notation": "モノカルチャー経済(けいざい)"
+  },
+  {
+    "name": "ruisekisaimu",
+    "trans": [
+      "名 累积债务"
+    ],
+    "notation": "累積債務(るいせきさいむ)"
+  },
+  {
+    "name": "yondaikougaibyou",
+    "trans": [
+      "名 （日本的）四大公害病"
+    ],
+    "notation": "四大公害病(よんだいこうがいびょう)"
+  },
+  {
+    "name": "minamatabyou",
+    "trans": [
+      "名 水俣病"
+    ],
+    "notation": "水俣病(みなまたびょう)"
+  },
+  {
+    "name": "kankyoukihonhou",
+    "trans": [
+      "名 环境基本法"
+    ],
+    "notation": "環境基本法(かんきょうきほんほう)"
+  },
+  {
+    "name": "kankyouasesumento",
+    "trans": [
+      "名 环境影响评价"
+    ],
+    "notation": "環境(かんきょう)アセスメント"
+  },
+  {
+    "name": "onshitsukoukagasu",
+    "trans": [
+      "名 温室气体"
+    ],
+    "notation": "温室効果(おんしつこうか)ガス"
+  },
+  {
+    "name": "kyoutogiteisho",
+    "trans": [
+      "名 京都议定书"
+    ],
+    "notation": "京都議定書(きょうとぎていしょ)"
+  },
+  {
+    "name": "parikyoutei",
+    "trans": [
+      "名 巴黎协定"
+    ],
+    "notation": "パリ協定(きょうてい)"
+  },
+  {
+    "name": "ozonsou",
+    "trans": [
+      "名 臭氧层"
+    ],
+    "notation": "オゾン層(そう)"
+  },
+  {
+    "name": "sanseiu",
+    "trans": [
+      "名 酸雨"
+    ],
+    "notation": "酸性雨(さんせいう)"
+  },
+  {
+    "name": "sabakuka",
+    "trans": [
+      "名·自动3 荒漠化"
+    ],
+    "notation": "砂漠化(さばくか)"
+  },
+  {
+    "name": "seibutsutayousei",
+    "trans": [
+      "名 生物多样性"
+    ],
+    "notation": "生物多様性(せいぶつたようせい)"
+  },
+  {
+    "name": "ramusaarujouyaku",
+    "trans": [
+      "名 拉姆萨尔公约，湿地公约"
+    ],
+    "notation": "ラムサール条約(じょうやく)"
+  },
+  {
+    "name": "chikyuusamitto",
+    "trans": [
+      "名 地球峰会，联合国环境与发展大会"
+    ],
+    "notation": "地球(ちきゅう)サミット"
+  },
+  {
+    "name": "junkangatashakai",
+    "trans": [
+      "名 循环型社会"
+    ],
+    "notation": "循環型社会(じゅんかんがたしゃかい)"
+  },
+  {
+    "name": "saiseikanouenerugii",
+    "trans": [
+      "名 可再生能源"
+    ],
+    "notation": "再生可能(さいせいかのう)エネルギー"
+  },
+  {
+    "name": "kasekinenryou",
+    "trans": [
+      "名 化石燃料"
+    ],
+    "notation": "化石燃料(かせきねんりょう)"
+  },
+  {
+    "name": "genshiryokuhatsuden",
+    "trans": [
+      "名 核能发电"
+    ],
+    "notation": "原子力発電(げんしりょくはつでん)"
+  },
+  {
+    "name": "keiyakujiyuunogensoku",
+    "trans": [
+      "连语 契约自由原则"
+    ],
+    "notation": "契約自由(けいやくじゆう)の原則(げんそく)"
+  },
+  {
+    "name": "kashitsusekinin",
+    "trans": [
+      "名 过错责任"
+    ],
+    "notation": "過失責任(かしつせきにん)"
+  },
+  {
+    "name": "seinennenrei",
+    "trans": [
+      "名 成年年龄"
+    ],
+    "notation": "成年年齢(せいねんねんれい)"
+  },
+  {
+    "name": "shouhishakeiyakuhou",
+    "trans": [
+      "名 消费者合同法"
+    ],
+    "notation": "消費者契約法(しょうひしゃけいやくほう)"
+  },
+  {
+    "name": "kuuringuofu",
+    "trans": [
+      "名 冷静期内无条件解约"
+    ],
+    "notation": "クーリングオフ"
+  },
+  {
+    "name": "seizoubutsusekininhou",
+    "trans": [
+      "名 产品责任法"
+    ],
+    "notation": "製造物責任法(せいぞうぶつせきにんほう)"
+  },
+  {
+    "name": "shouhishachou",
+    "trans": [
+      "名 消费者厅"
+    ],
+    "notation": "消費者庁(しょうひしゃちょう)"
+  },
+  {
+    "name": "roudoukijunhou",
+    "trans": [
+      "名 劳动基准法"
+    ],
+    "notation": "労働基準法(ろうどうきじゅんほう)"
+  },
+  {
+    "name": "roudousanken",
+    "trans": [
+      "名 劳动三权"
+    ],
+    "notation": "労働三権(ろうどうさんけん)"
+  },
+  {
+    "name": "roudoukumiai",
+    "trans": [
+      "名 工会"
+    ],
+    "notation": "労働組合(ろうどうくみあい)"
+  },
+  {
+    "name": "dantaikoushou",
+    "trans": [
+      "名 集体谈判"
+    ],
+    "notation": "団体交渉(だんたいこうしょう)"
+  },
+  {
+    "name": "shuushinkoyou",
+    "trans": [
+      "名 终身雇佣"
+    ],
+    "notation": "終身雇用(しゅうしんこよう)"
+  },
+  {
+    "name": "nenkoujoretsu",
+    "trans": [
+      "名 年功序列，论资排辈（按工龄定工资和职位）"
+    ],
+    "notation": "年功序列(ねんこうじょれつ)"
+  },
+  {
+    "name": "hiseikikoyou",
+    "trans": [
+      "名 非正式雇佣"
+    ],
+    "notation": "非正規雇用(ひせいきこよう)"
+  },
+  {
+    "name": "danjokoyoukikaikintouhou",
+    "trans": [
+      "名 男女雇佣机会均等法"
+    ],
+    "notation": "男女雇用機会均等法(だんじょこようきかいきんとうほう)"
+  },
+  {
+    "name": "ikujikyuugyou",
+    "trans": [
+      "名 育儿休假"
+    ],
+    "notation": "育児休業(いくじきゅうぎょう)"
+  },
+  {
+    "name": "waakuraifubaransu",
+    "trans": [
+      "名 工作与生活的平衡"
+    ],
+    "notation": "ワークライフバランス"
+  },
+  {
+    "name": "kanzenshitsugyouritsu",
+    "trans": [
+      "名 完全失业率"
+    ],
+    "notation": "完全失業率(かんぜんしつぎょうりつ)"
+  },
+  {
+    "name": "karoushi",
+    "trans": [
+      "名·自动3 过劳死"
+    ],
+    "notation": "過労死(かろうし)"
+  },
+  {
+    "name": "dejitarudebaido",
+    "trans": [
+      "名 数字鸿沟，信息差距"
+    ],
+    "notation": "デジタルデバイド"
+  },
+  {
+    "name": "mediariterashii",
+    "trans": [
+      "名 媒介素养（辨别和运用信息的能力）"
+    ],
+    "notation": "メディアリテラシー"
+  },
+  {
+    "name": "jouhoutsuushingijutsu",
+    "trans": [
+      "名 信息通信技术，ICT"
+    ],
+    "notation": "情報通信技術(じょうほうつうしんぎじゅつ)"
+  },
+  {
+    "name": "kojinjouhou",
+    "trans": [
+      "名 个人信息"
+    ],
+    "notation": "個人情報(こじんじょうほう)"
+  },
+  {
+    "name": "chitekizaisanken",
+    "trans": [
+      "名 知识产权"
+    ],
+    "notation": "知的財産権(ちてきざいさんけん)"
+  },
+  {
+    "name": "infoomudokonsento",
+    "trans": [
+      "名 知情同意（医生说明、患者同意）"
+    ],
+    "notation": "インフォームドコンセント"
+  },
+  {
+    "name": "idenshikumikae",
+    "trans": [
+      "名 转基因，基因重组"
+    ],
+    "notation": "遺伝子組(いでんしく)み換(か)え"
+  },
+  {
+    "name": "sekaijinkensengen",
+    "trans": [
+      "名 世界人权宣言"
+    ],
+    "notation": "世界人権宣言(せかいじんけんせんげん)"
+  },
+  {
+    "name": "aparutoheito",
+    "trans": [
+      "名 （南非旧时的）种族隔离制度"
+    ],
+    "notation": "アパルトヘイト"
+  },
+  {
+    "name": "nanmin",
+    "trans": [
+      "名 难民"
+    ],
+    "notation": "難民(なんみん)"
+  },
+  {
+    "name": "tabunkakyousei",
+    "trans": [
+      "名 多文化共存"
+    ],
+    "notation": "多文化共生(たぶんかきょうせい)"
+  },
+  {
+    "name": "hinkon",
+    "trans": [
+      "名 贫困"
+    ],
+    "notation": "貧困(ひんこん)"
+  },
+  {
+    "name": "seifukaihatsuenjo",
+    "trans": [
+      "名 政府开发援助，ODA"
+    ],
+    "notation": "政府開発援助(せいふかいはつえんじょ)"
+  },
+  {
+    "name": "jizokukanounakaihatsu",
+    "trans": [
+      "连语 可持续发展"
+    ],
+    "notation": "持続可能(じぞくかのう)な開発(かいはつ)"
+  },
+  {
+    "name": "hyoujunjishigosen",
+    "trans": [
+      "名 标准时经线"
+    ],
+    "notation": "標準時子午線(ひょうじゅんじしごせん)"
+  },
+  {
+    "name": "hizukehenkousen",
+    "trans": [
+      "名 国际日期变更线"
+    ],
+    "notation": "日付変更線(ひづけへんこうせん)"
+  },
+  {
+    "name": "jisa",
+    "trans": [
+      "名 时差"
+    ],
+    "notation": "時差(じさ)"
+  },
+  {
+    "name": "ido",
+    "trans": [
+      "名 纬度"
+    ],
+    "notation": "緯度(いど)"
+  },
+  {
+    "name": "merukatoruzuhou",
+    "trans": [
+      "名 墨卡托投影法"
+    ],
+    "notation": "メルカトル図法(ずほう)"
+  },
+  {
+    "name": "seikyohouizuhou",
+    "trans": [
+      "名 等距方位投影法"
+    ],
+    "notation": "正距方位図法(せいきょほういずほう)"
+  },
+  {
+    "name": "shukushaku",
+    "trans": [
+      "名 比例尺"
+    ],
+    "notation": "縮尺(しゅくしゃく)"
+  },
+  {
+    "name": "toukousen",
+    "trans": [
+      "名 等高线"
+    ],
+    "notation": "等高線(とうこうせん)"
+  },
+  {
+    "name": "chirijouhoushisutemu",
+    "trans": [
+      "名 地理信息系统，GIS"
+    ],
+    "notation": "地理情報(ちりじょうほう)システム"
+  },
+  {
+    "name": "henseifuu",
+    "trans": [
+      "名 西风（中纬度盛行西风）"
+    ],
+    "notation": "偏西風(へんせいふう)"
+  },
+  {
+    "name": "bouekifuu",
+    "trans": [
+      "名 信风"
+    ],
+    "notation": "貿易風(ぼうえきふう)"
+  },
+  {
+    "name": "kisetsufuu",
+    "trans": [
+      "名 季风"
+    ],
+    "notation": "季節風(きせつふう)"
+  },
+  {
+    "name": "nettaiurin",
+    "trans": [
+      "名 热带雨林"
+    ],
+    "notation": "熱帯雨林(ねったいうりん)"
+  },
+  {
+    "name": "sabanakikou",
+    "trans": [
+      "名 热带草原气候"
+    ],
+    "notation": "サバナ気候(きこう)"
+  },
+  {
+    "name": "chichuukaiseikikou",
+    "trans": [
+      "名 地中海气候"
+    ],
+    "notation": "地中海性気候(ちちゅうかいせいきこう)"
+  },
+  {
+    "name": "seigankaiyouseikikou",
+    "trans": [
+      "名 温带海洋性气候"
+    ],
+    "notation": "西岸海洋性気候(せいがんかいようせいきこう)"
+  },
+  {
+    "name": "ondanshitsujunkikou",
+    "trans": [
+      "名 温暖湿润气候（亚热带湿润气候）"
+    ],
+    "notation": "温暖湿潤気候(おんだんしつじゅんきこう)"
+  },
+  {
+    "name": "reitai",
+    "trans": [
+      "名 亚寒带"
+    ],
+    "notation": "冷帯(れいたい)"
+  },
+  {
+    "name": "uonzu",
+    "trans": [
+      "名 气温降水量图"
+    ],
+    "notation": "雨温図(うおんず)"
+  },
+  {
+    "name": "eikyuutoudo",
+    "trans": [
+      "名 永久冻土"
+    ],
+    "notation": "永久凍土(えいきゅうとうど)"
+  },
+  {
+    "name": "pureeto",
+    "trans": [
+      "名 （地球的）板块；盘子，牌子"
+    ],
+    "notation": "プレート"
+  },
+  {
+    "name": "zouzantai",
+    "trans": [
+      "名 造山带"
+    ],
+    "notation": "造山帯(ぞうざんたい)"
+  },
+  {
+    "name": "senjouchi",
+    "trans": [
+      "名 冲积扇"
+    ],
+    "notation": "扇状地(せんじょうち)"
+  },
+  {
+    "name": "sankakusu",
+    "trans": [
+      "名 三角洲"
+    ],
+    "notation": "三角州(さんかくす)"
+  },
+  {
+    "name": "riasukaigan",
+    "trans": [
+      "名 里亚斯型海岸"
+    ],
+    "notation": "リアス海岸(かいがん)"
+  },
+  {
+    "name": "fiyorudo",
+    "trans": [
+      "名 峡湾"
+    ],
+    "notation": "フィヨルド"
+  },
+  {
+    "name": "karusutochikei",
+    "trans": [
+      "名 喀斯特地貌"
+    ],
+    "notation": "カルスト地形(ちけい)"
+  },
+  {
+    "name": "katsudansou",
+    "trans": [
+      "名 活动断层"
+    ],
+    "notation": "活断層(かつだんそう)"
+  },
+  {
+    "name": "ekijoukagenshou",
+    "trans": [
+      "名 （地基）液化现象"
+    ],
+    "notation": "液状化現象(えきじょうかげんしょう)"
+  },
+  {
+    "name": "tsunami",
+    "trans": [
+      "名 海啸"
+    ],
+    "notation": "津波(つなみ)"
+  },
+  {
+    "name": "hazaadomappu",
+    "trans": [
+      "名 灾害风险地图"
+    ],
+    "notation": "ハザードマップ"
+  },
+  {
+    "name": "bousai",
+    "trans": [
+      "名 防灾"
+    ],
+    "notation": "防災(ぼうさい)"
+  },
+  {
+    "name": "kaso",
+    "trans": [
+      "名 人口过度稀少"
+    ],
+    "notation": "過疎(かそ)"
+  },
+  {
+    "name": "jinkoupiramiddo",
+    "trans": [
+      "名 人口金字塔"
+    ],
+    "notation": "人口(じんこう)ピラミッド"
+  },
+  {
+    "name": "jinkoubakuhatsu",
+    "trans": [
+      "名 人口爆炸"
+    ],
+    "notation": "人口爆発(じんこうばくはつ)"
+  },
+  {
+    "name": "genkaishuuraku",
+    "trans": [
+      "名 极限村落（老人过半、难以维持的村落）"
+    ],
+    "notation": "限界集落(げんかいしゅうらく)"
+  },
+  {
+    "name": "doonatsukagenshou",
+    "trans": [
+      "名 空心化现象（市中心居民外迁）"
+    ],
+    "notation": "ドーナツ化現象(かげんしょう)"
+  },
+  {
+    "name": "suramu",
+    "trans": [
+      "名 贫民窟"
+    ],
+    "notation": "スラム"
+  },
+  {
+    "name": "hiitoairandogenshou",
+    "trans": [
+      "名 热岛效应"
+    ],
+    "notation": "ヒートアイランド現象(げんしょう)"
+  },
+  {
+    "name": "yakihatanougyou",
+    "trans": [
+      "名 刀耕火种，烧荒农业"
+    ],
+    "notation": "焼畑農業(やきはたのうぎょう)"
+  },
+  {
+    "name": "puranteeshon",
+    "trans": [
+      "名 （热带的）种植园"
+    ],
+    "notation": "プランテーション"
+  },
+  {
+    "name": "kongounougyou",
+    "trans": [
+      "名 混合农业"
+    ],
+    "notation": "混合農業(こんごうのうぎょう)"
+  },
+  {
+    "name": "yuuboku",
+    "trans": [
+      "名·自动3 游牧"
+    ],
+    "notation": "遊牧(ゆうぼく)"
+  },
+  {
+    "name": "tekkouseki",
+    "trans": [
+      "名 铁矿石"
+    ],
+    "notation": "鉄鉱石(てっこうせき)"
+  },
+  {
+    "name": "reametaru",
+    "trans": [
+      "名 稀有金属"
+    ],
+    "notation": "レアメタル"
+  },
+  {
+    "name": "taiheiyouberuto",
+    "trans": [
+      "名 太平洋带状工业区"
+    ],
+    "notation": "太平洋(たいへいよう)ベルト"
+  },
+  {
+    "name": "habukuukou",
+    "trans": [
+      "名 枢纽机场"
+    ],
+    "notation": "ハブ空港(くうこう)"
+  },
+  {
+    "name": "isuramukyou",
+    "trans": [
+      "名 伊斯兰教"
+    ],
+    "notation": "イスラム教(きょう)"
+  },
+  {
+    "name": "hinduukyou",
+    "trans": [
+      "名 印度教"
+    ],
+    "notation": "ヒンドゥー教(きょう)"
+  },
+  {
+    "name": "kouyougo",
+    "trans": [
+      "名 官方语言"
+    ],
+    "notation": "公用語(こうようご)"
+  },
+  {
+    "name": "hisupanikku",
+    "trans": [
+      "名 （美国的）西语裔，拉美裔"
+    ],
+    "notation": "ヒスパニック"
+  },
+  {
+    "name": "kenrishouten",
+    "trans": [
+      "名 权利法案"
+    ],
+    "notation": "権利章典(けんりしょうてん)"
+  },
+  {
+    "name": "sangyoukakumei",
+    "trans": [
+      "名 工业革命"
+    ],
+    "notation": "産業革命(さんぎょうかくめい)"
+  },
+  {
+    "name": "dokuritsusengen",
+    "trans": [
+      "名 独立宣言"
+    ],
+    "notation": "独立宣言(どくりつせんげん)"
+  },
+  {
+    "name": "furansukakumei",
+    "trans": [
+      "名 法国大革命"
+    ],
+    "notation": "フランス革命(かくめい)"
+  },
+  {
+    "name": "jinkensengen",
+    "trans": [
+      "名 人权宣言"
+    ],
+    "notation": "人権宣言(じんけんせんげん)"
+  },
+  {
+    "name": "naporeonhouten",
+    "trans": [
+      "名 拿破仑法典"
+    ],
+    "notation": "ナポレオン法典(ほうてん)"
+  },
+  {
+    "name": "wiinkaigi",
+    "trans": [
+      "名 维也纳会议"
+    ],
+    "notation": "ウィーン会議(かいぎ)"
+  },
+  {
+    "name": "monroosengen",
+    "trans": [
+      "名 门罗宣言"
+    ],
+    "notation": "モンロー宣言(せんげん)"
+  },
+  {
+    "name": "kurimiasensou",
+    "trans": [
+      "名 克里米亚战争"
+    ],
+    "notation": "クリミア戦争(せんそう)"
+  },
+  {
+    "name": "tanjimaato",
+    "trans": [
+      "名 坦齐马特（奥斯曼帝国的近代化改革）"
+    ],
+    "notation": "タンジマート"
+  },
+  {
+    "name": "nanbokusensou",
+    "trans": [
+      "名 美国南北战争"
+    ],
+    "notation": "南北戦争(なんぼくせんそう)"
+  },
+  {
+    "name": "doitsuteikoku",
+    "trans": [
+      "名 德意志帝国"
+    ],
+    "notation": "ドイツ帝国(ていこく)"
+  },
+  {
+    "name": "suezuunga",
+    "trans": [
+      "名 苏伊士运河"
+    ],
+    "notation": "スエズ運河(うんが)"
+  },
+  {
+    "name": "teikokushugi",
+    "trans": [
+      "名 帝国主义"
+    ],
+    "notation": "帝国主義(ていこくしゅぎ)"
+  },
+  {
+    "name": "shokuminchi",
+    "trans": [
+      "名 殖民地"
+    ],
+    "notation": "植民地(しょくみんち)"
+  },
+  {
+    "name": "afurikabunkatsu",
+    "trans": [
+      "名 （列强）瓜分非洲"
+    ],
+    "notation": "アフリカ分割(ぶんかつ)"
+  },
+  {
+    "name": "indodaihanran",
+    "trans": [
+      "名 印度民族大起义"
+    ],
+    "notation": "インド大反乱(だいはんらん)"
+  },
+  {
+    "name": "ahensensou",
+    "trans": [
+      "名 鸦片战争"
+    ],
+    "notation": "アヘン戦争(せんそう)"
+  },
+  {
+    "name": "nichibeishuukoutsuushoujouyaku",
+    "trans": [
+      "名 日美修好通商条约"
+    ],
+    "notation": "日米修好通商条約(にちべいしゅうこうつうしょうじょうやく)"
+  },
+  {
+    "name": "meijiishin",
+    "trans": [
+      "名 明治维新"
+    ],
+    "notation": "明治維新(めいじいしん)"
+  },
+  {
+    "name": "shokusankougyou",
+    "trans": [
+      "名 殖产兴业（发展近代工业的政策）"
+    ],
+    "notation": "殖産興業(しょくさんこうぎょう)"
+  },
+  {
+    "name": "nisshinsensou",
+    "trans": [
+      "名 甲午战争"
+    ],
+    "notation": "日清戦争(にっしんせんそう)"
+  },
+  {
+    "name": "nichirosensou",
+    "trans": [
+      "名 日俄战争"
+    ],
+    "notation": "日露戦争(にちろせんそう)"
+  },
+  {
+    "name": "kankokuheigou",
+    "trans": [
+      "名 日本吞并朝鲜半岛（1910年）"
+    ],
+    "notation": "韓国併合(かんこくへいごう)"
+  },
+  {
+    "name": "shingaikakumei",
+    "trans": [
+      "名 辛亥革命"
+    ],
+    "notation": "辛亥革命(しんがいかくめい)"
+  },
+  {
+    "name": "sangokukyoushou",
+    "trans": [
+      "名 三国协约"
+    ],
+    "notation": "三国協商(さんごくきょうしょう)"
+  },
+  {
+    "name": "saraebojiken",
+    "trans": [
+      "名 萨拉热窝事件"
+    ],
+    "notation": "サラエボ事件(じけん)"
+  },
+  {
+    "name": "roshiakakumei",
+    "trans": [
+      "名 俄国革命"
+    ],
+    "notation": "ロシア革命(かくめい)"
+  },
+  {
+    "name": "minzokujiketsu",
+    "trans": [
+      "名 民族自决"
+    ],
+    "notation": "民族自決(みんぞくじけつ)"
+  },
+  {
+    "name": "verusaiyujouyaku",
+    "trans": [
+      "名 凡尔赛条约"
+    ],
+    "notation": "ヴェルサイユ条約(じょうやく)"
+  },
+  {
+    "name": "kokusairenmei",
+    "trans": [
+      "名 国际联盟（1920年成立）"
+    ],
+    "notation": "国際連盟(こくさいれんめい)"
+  },
+  {
+    "name": "waimaarukenpou",
+    "trans": [
+      "名 魏玛宪法"
+    ],
+    "notation": "ワイマール憲法(けんぽう)"
+  },
+  {
+    "name": "washintonkaigi",
+    "trans": [
+      "名 华盛顿会议"
+    ],
+    "notation": "ワシントン会議(かいぎ)"
+  },
+  {
+    "name": "goshiundou",
+    "trans": [
+      "名 五四运动"
+    ],
+    "notation": "五(ご)・四運動(しうんどう)"
+  },
+  {
+    "name": "sekaikyoukou",
+    "trans": [
+      "名 世界经济危机，大萧条"
+    ],
+    "notation": "世界恐慌(せかいきょうこう)"
+  },
+  {
+    "name": "nyuudiiruseisaku",
+    "trans": [
+      "名 （美国的）新政"
+    ],
+    "notation": "ニューディール政策(せいさく)"
+  },
+  {
+    "name": "burokkukeizai",
+    "trans": [
+      "名 集团经济（排他的经济圈）"
+    ],
+    "notation": "ブロック経済(けいざい)"
+  },
+  {
+    "name": "fashizumu",
+    "trans": [
+      "名 法西斯主义"
+    ],
+    "notation": "ファシズム"
+  },
+  {
+    "name": "manshuujihen",
+    "trans": [
+      "名 九一八事变"
+    ],
+    "notation": "満州事変(まんしゅうじへん)"
+  },
+  {
+    "name": "nicchuusensou",
+    "trans": [
+      "名 日本全面侵华战争，（中国的）全民族抗战"
+    ],
+    "notation": "日中戦争(にっちゅうせんそう)"
+  },
+  {
+    "name": "dokusofukashinjouyaku",
+    "trans": [
+      "名 苏德互不侵犯条约"
+    ],
+    "notation": "独(どく)ソ不可侵条約(ふかしんじょうやく)"
+  },
+  {
+    "name": "taiheiyousensou",
+    "trans": [
+      "名 太平洋战争"
+    ],
+    "notation": "太平洋戦争(たいへいようせんそう)"
+  },
+  {
+    "name": "yarutakaidan",
+    "trans": [
+      "名 雅尔塔会议"
+    ],
+    "notation": "ヤルタ会談(かいだん)"
+  },
+  {
+    "name": "potsudamusengen",
+    "trans": [
+      "名 波茨坦公告"
+    ],
+    "notation": "ポツダム宣言(せんげん)"
+  },
+  {
+    "name": "reisen",
+    "trans": [
+      "名 冷战"
+    ],
+    "notation": "冷戦(れいせん)"
+  },
+  {
+    "name": "maasharupuran",
+    "trans": [
+      "名 马歇尔计划"
+    ],
+    "notation": "マーシャルプラン"
+  },
+  {
+    "name": "kitataiseiyoujouyakukikou",
+    "trans": [
+      "名 北大西洋公约组织，北约"
+    ],
+    "notation": "北大西洋条約機構(きたたいせいようじょうやくきこう)"
+  },
+  {
+    "name": "warushawajouyakukikou",
+    "trans": [
+      "名 华沙条约组织，华约"
+    ],
+    "notation": "ワルシャワ条約機構(じょうやくきこう)"
+  },
+  {
+    "name": "chousensensou",
+    "trans": [
+      "名 朝鲜战争"
+    ],
+    "notation": "朝鮮戦争(ちょうせんせんそう)"
+  },
+  {
+    "name": "sanfuranshisukoheiwajouyaku",
+    "trans": [
+      "名 旧金山对日和约"
+    ],
+    "notation": "サンフランシスコ平和条約(へいわじょうやく)"
+  },
+  {
+    "name": "ajiaafurikakaigi",
+    "trans": [
+      "名 亚非会议，万隆会议"
+    ],
+    "notation": "アジア・アフリカ会議(かいぎ)"
+  },
+  {
+    "name": "heiwagogensoku",
+    "trans": [
+      "名 和平共处五项原则"
+    ],
+    "notation": "平和五原則(へいわごげんそく)"
+  },
+  {
+    "name": "afurikanotoshi",
+    "trans": [
+      "连语 非洲年"
+    ],
+    "notation": "アフリカの年(とし)"
+  },
+  {
+    "name": "kyuubakiki",
+    "trans": [
+      "名 古巴导弹危机"
+    ],
+    "notation": "キューバ危機(きき)"
+  },
+  {
+    "name": "betonamusensou",
+    "trans": [
+      "名 越南战争"
+    ],
+    "notation": "ベトナム戦争(せんそう)"
+  },
+  {
+    "name": "nicchuukokkouseijouka",
+    "trans": [
+      "名 中日邦交正常化"
+    ],
+    "notation": "日中国交正常化(にっちゅうこっこうせいじょうか)"
+  },
+  {
+    "name": "chuutousensou",
+    "trans": [
+      "名 中东战争"
+    ],
+    "notation": "中東戦争(ちゅうとうせんそう)"
+  },
+  {
+    "name": "sekiyuyushutsukokukikou",
+    "trans": [
+      "名 石油输出国组织，欧佩克"
+    ],
+    "notation": "石油輸出国機構(せきゆゆしゅつこくきこう)"
+  },
+  {
+    "name": "sekiyukiki",
+    "trans": [
+      "名 石油危机"
+    ],
+    "notation": "石油危機(せきゆきき)"
+  },
+  {
+    "name": "berurinnokabe",
+    "trans": [
+      "连语 柏林墙"
+    ],
+    "notation": "ベルリンの壁(かべ)"
+  },
+  {
+    "name": "marutakaidan",
+    "trans": [
+      "名 马耳他会晤"
+    ],
+    "notation": "マルタ会談(かいだん)"
+  },
+  {
+    "name": "sorenkaitai",
+    "trans": [
+      "名 苏联解体"
+    ],
+    "notation": "ソ連解体(れんかいたい)"
+  },
+  {
+    "name": "wangansensou",
+    "trans": [
+      "名 海湾战争"
+    ],
+    "notation": "湾岸戦争(わんがんせんそう)"
+  },
+  {
+    "name": "yuugosurabiafunsou",
+    "trans": [
+      "名 南斯拉夫内战"
+    ],
+    "notation": "ユーゴスラビア紛争(ふんそう)"
+  },
+  {
+    "name": "doujitahatsutero",
+    "trans": [
+      "名 “9·11”恐怖袭击事件；连环恐怖袭击"
+    ],
+    "notation": "同時多発(どうじたはつ)テロ"
+  },
+  {
+    "name": "guroobarizeeshon",
+    "trans": [
+      "名 全球化"
+    ],
+    "notation": "グローバリゼーション"
+  },
+  {
+    "name": "kasenbu",
+    "trans": [
+      "名 画线部分"
+    ],
+    "notation": "下線部(かせんぶ)"
+  },
+  {
+    "name": "kuuran",
+    "trans": [
+      "名 空格，空栏"
+    ],
+    "notation": "空欄(くうらん)"
+  },
+  {
+    "name": "tekitounamono",
+    "trans": [
+      "连语 恰当的一项"
+    ],
+    "notation": "適当(てきとう)なもの"
+  },
+  {
+    "name": "kumiawase",
+    "trans": [
+      "名 （选项的）组合，搭配"
+    ],
+    "notation": "組(く)み合(あ)わせ"
+  },
+  {
+    "name": "gaitousuru",
+    "trans": [
+      "自动3 符合，属于"
+    ],
+    "notation": "該当(がいとう)する"
+  },
+  {
+    "name": "suii",
+    "trans": [
+      "名·自动3 变化，演变"
+    ],
+    "notation": "推移(すいい)"
+  },
+  {
+    "name": "shimeru",
+    "trans": [
+      "他动2 占，占据"
+    ],
+    "notation": "占(し)める"
+  },
+  {
+    "name": "wariai",
+    "trans": [
+      "名 比例"
+    ],
+    "notation": "割合(わりあい)"
+  },
+  {
+    "name": "yokobai",
+    "trans": [
+      "名 持平，停滞不变"
+    ],
+    "notation": "横(よこ)ばい"
+  },
+  {
+    "name": "uchiwake",
+    "trans": [
+      "名 明细，构成"
+    ],
+    "notation": "内訳(うちわけ)"
+  },
+  {
+    "name": "hanrei",
+    "trans": [
+      "名 图例"
+    ],
+    "notation": "凡例(はんれい)"
+  }
+]
