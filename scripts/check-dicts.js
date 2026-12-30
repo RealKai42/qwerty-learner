@@ -697,11 +697,20 @@ readTexts().forEach(({ id, title, titleZh, words, text, ...rest }) => {
   })
 })
 // A chapter whose words have moved can lose its text. It then needs another one, or the text can go.
-const cet4 = entries.find(({ id }) => id === 'cet4')
-const cet4Chapters = listChapters(cet4, readWords(cet4.url))
-const withText = Object.keys(matchTexts(readTexts(), cet4Chapters)).length
-const textCount = readJson(`${FOLDER}/cet4.json`).length
-if (withText < textCount) errors.push(`chapter texts: cet4 has ${textCount} texts, but only ${withText} chapters find one`)
+// A file of texts has the id of the dictionary that they were written for.
+const chapterTexts = readTexts()
+fs.readdirSync(path.join(root, FOLDER))
+  .filter((file) => file.endsWith('.json'))
+  .forEach((file) => {
+    const dictionary = entries.find(({ id }) => id === path.basename(file, '.json'))
+    if (!dictionary) return errors.push(`${FOLDER}/${file} is not named after a dictionary`)
+    const offered = new Set(
+      Object.values(matchTexts(chapterTexts, listChapters(dictionary, readWords(dictionary.url)))).map(({ id }) => id),
+    )
+    readJson(path.join(FOLDER, file)).forEach(({ id }) => {
+      if (!offered.has(id)) errors.push(`${FOLDER}/${file}: no chapter of ${dictionary.id} finds the text ${id}`)
+    })
+  })
 
 // The irregular forms of the words, as strings that the card shows. Alternatives have a slash between them.
 Object.entries(readJson('examples/forms.json')).forEach(([name, { v, n, a, m, ...rest }]) => {
