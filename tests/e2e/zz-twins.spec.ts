@@ -93,7 +93,7 @@ for (const pace of [30, 5]) {
       const say = (el: HTMLMediaElement, what: string) => {
         if (!ids.has(el)) ids.set(el, (count += 1))
         log.push(
-          `${Math.round(performance.now())} #${ids.get(el)} ${what} rs=${el.readyState} ns=${el.networkState} err=${el.error?.code ?? '-'} now=${name(el.currentSrc)}`,
+          `${Math.round(performance.now())} #${ids.get(el)} ${what} rs=${el.readyState} ns=${el.networkState} dur=${el.duration} at=${el.currentTime} now=${name(el.currentSrc)}`,
         )
       }
       const events = [
@@ -110,6 +110,7 @@ for (const pace of [30, 5]) {
         'abort',
         'error',
         'stalled',
+        'durationchange',
         'suspend',
         'waiting',
       ]
@@ -134,6 +135,11 @@ for (const pace of [30, 5]) {
         watch(this)
         load.call(this)
         say(this, 'LOAD')
+      }
+      const { play: outer } = HTMLAudioElement.prototype
+      HTMLAudioElement.prototype.play = function () {
+        say(this, 'ASKED')
+        return outer.call(this)
       }
       proto.play = function () {
         watch(this)
