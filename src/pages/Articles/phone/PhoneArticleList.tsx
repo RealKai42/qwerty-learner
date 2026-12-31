@@ -15,6 +15,7 @@ import { createStudy } from '../study/study'
 import type { ArticleItem, ArticleListData } from '../useArticleList'
 import { getActiveStudy, hasPlace, isDone, useArticleList, useArticleListData } from '../useArticleList'
 import { useArticleSaving } from '../useArticleSaving'
+import { useChapterTextItems } from '../useChapterTextItems'
 import { useIsPasteAsked } from '../usePaste'
 import PasteSheet from './PasteSheet'
 import ToastRow from '@/components/ToastRow'
@@ -70,6 +71,7 @@ function List({ data }: { data: ArticleListData }) {
   const navigate = useNavigate()
   const setNotice = useSetAtom(articleNoticeAtom)
   const list = useArticleList(data)
+  const chapterTexts = useChapterTextItems(data)
   const { query, isSearching, last, shownOwn, ownCount, pickedItems, shown, kind, kinds, getPlace } = list
   const [draft, setDraft] = useState(readPasteDraft)
   const [isPasting, setIsPasting] = useState(useIsPasteAsked())
@@ -111,13 +113,14 @@ function List({ data }: { data: ArticleListData }) {
               {text ? `${t('common.wordCount', { total: text.wordCount.toLocaleString() })}${t('common.comma')}${getPlace(item)}` : detail}
             </span>
           </span>
-          {library && (
+          {(library || (item.isChapterText && isPlaceShown)) && (
             <span
               className={`shrink-0 text-[13px] whitespace-nowrap tabular-nums ${isPlaceShown ? 'text-brand' : 'text-muted-foreground'}`}
             >
               {isPlaceShown
                 ? `${isDone(item) ? '✓ ' : ''}${getPlace(item)}`
-                : `${t(`article.levels.${library.level}`)}${t('common.comma')}${t('common.wordCount', { total: library.wordCount.toLocaleString() })}`}
+                : library &&
+                  `${t(`article.levels.${library.level}`)}${t('common.comma')}${t('common.wordCount', { total: library.wordCount.toLocaleString() })}`}
             </span>
           )}
         </button>
@@ -205,6 +208,17 @@ function List({ data }: { data: ArticleListData }) {
                 setMessage({ text: t('article.paste.discarded'), undo: () => keep(draft) })
               }}
             />
+            {chapterTexts && chapterTexts.shown.length > 0 && (
+              <section aria-label={chapterTexts.title} className="mt-5">
+                <h2 className={HEADING}>{chapterTexts.title}</h2>
+                <ul>{chapterTexts.shown.map(renderRow)}</ul>
+                {chapterTexts.total > chapterTexts.shown.length && (
+                  <button type="button" className={`h-11 text-[15px] text-brand ${FOCUS_RING}`} onClick={chapterTexts.showAll}>
+                    {t('article.showAll', { total: chapterTexts.total })}
+                  </button>
+                )}
+              </section>
+            )}
             {shownOwn.length > 0 && (
               <section aria-label={t('article.own')} className="mt-5">
                 <h2 className={HEADING}>{t('article.own')}</h2>
@@ -223,7 +237,7 @@ function List({ data }: { data: ArticleListData }) {
               </section>
             )}
             <section aria-label={t('article.library')} className="mt-5">
-              <h2 className={HEADING}>{t('article.library')}</h2>
+              <h2 className={HEADING}>{t(chapterTexts && !chapterTexts.isEnglish ? 'article.libraryEnglish' : 'article.library')}</h2>
               <div
                 role="group"
                 aria-label={t('article.kind')}
