@@ -1,0 +1,1 @@
+import{j as e,ah as s}from"./index-ac939105.js";globalThis.jotaiAtomCache=globalThis.jotaiAtomCache||{cache:new Map,get(t,a){return this.cache.has(t)?this.cache.get(t):(this.cache.set(t,a),a)}};function h({className:t,children:a}){return e("div",{role:"status",className:s("flex shrink-0 justify-center not-empty:py-2",t),children:a})}export{h as T};
