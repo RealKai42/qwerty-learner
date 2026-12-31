@@ -106,7 +106,7 @@ Pick a dictionary and type through its chapters. After a chapter, you can type a
 
 ### Use Them: Short Texts, Sentences and Articles
 
-- **A short text after each chapter**: A little story or article with the words you just typed. They stand out in bold, and can be left out for a second round. There are **3,700+** of them, for CET-4, CET-6, Kaoyan, Gaokao, IELTS, TOEFL, GRE, PTE, TEM-4, TEM-8, KET, PET, Cambridge Young Learners, New Concept English and several series of new middle and high school textbooks, and some for Korean, German, French and Spanish. The texts and their Chinese are written by AI. Each one had a separate check and was revised, and mistakes are still possible.
+- **A short text after each chapter**: A little story or article with the words you just typed. They stand out in bold, and can be left out for a second round. There are **3,900+** of them, for CET-4, CET-6, Kaoyan, Gaokao, IELTS, TOEFL, GRE, PTE, TEM-4, TEM-8, KET, PET, Cambridge Young Learners, New Concept English and several series of new middle and high school textbooks, and some for Korean, German, French and Spanish. The texts and their Chinese are written by AI. Each one had a separate check and was revised, and mistakes are still possible.
 - **Sentences**: The example sentences of your dictionary. Type them as you see them, then with blanks, and the next day from the Chinese alone. For English dictionaries.
 - **Articles**: **300+ articles** with Chinese translations: fables, classics, speeches, poems and technical writing. You can also paste in your own.
 - **Daily Five**: Five words a day. Guess each word from the phrases it is used in, at one of three levels.
