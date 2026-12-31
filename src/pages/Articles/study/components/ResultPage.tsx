@@ -1,10 +1,12 @@
-import { hasDictionary } from '../dictionary'
 import { countLearnable, getResult, hasNext } from '../study'
 import type { Study } from '../useStudy'
 import { MainButton, OtherButton } from './StudyButtons'
 import StudyEnd from './StudyEnd'
 import { useIsJustShown } from '@/hooks/useIsJustShown'
 import { useEnter } from '@/pages/Memorize/useEnter'
+import { usePlanSettings } from '@/pages/Typing/components/DailyReview/useDailyReview'
+import { countTomorrow } from '@/utils/memorize'
+import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** The last letter and Enter can come close together. In milliseconds. */
@@ -17,8 +19,19 @@ export default function ResultPage({ page }: { page: Study }) {
   const words = study.extra
     ? study.words.filter(({ name }) => study.extra?.includes(name))
     : study.words.filter(({ name }) => page.unitOf.get(name) === study.unit)
-  const savedCount = hasDictionary(study.dict) ? words.filter(({ name }) => page.rows?.has(name)).length : 0
   const missed = words.filter(({ name }) => getResult(study, name) === 'missed')
+  const settings = usePlanSettings()
+  const [tomorrowCount, setTomorrowCount] = useState(0)
+  const names = words.map(({ name }) => name).join('\n')
+  useEffect(() => {
+    let isStale = false
+    countTomorrow(settings, new Set(names.split('\n')))
+      .then((count) => !isStale && setTomorrowCount(count))
+      .catch((error) => console.error('读取明天的复习时出错：', error))
+    return () => {
+      isStale = true
+    }
+  }, [settings, names])
   const isJustShown = useIsJustShown(MIN_TIME)
   const goOn = () => {
     if (!isJustShown()) page.leaveResult()
@@ -60,7 +73,8 @@ export default function ResultPage({ page }: { page: Study }) {
     >
       <p className="mt-2 text-[15px] leading-relaxed text-secondary-foreground tabular-nums">
         {detail}
-        {savedCount > 0 && t('study.result.tomorrow', { count: savedCount })}
+        {tomorrowCount > 0 &&
+          t(tomorrowCount < words.length ? 'study.result.tomorrowSome' : 'study.result.tomorrow', { count: tomorrowCount })}
       </p>
       {missed.length > 0 && (
         <ul className="mt-5 divide-y divide-border border-y border-border">

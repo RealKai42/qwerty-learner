@@ -2087,6 +2087,8 @@
       "some_other": "{{total}} 个词，{{right}} 个一次默对，下面 {{count}} 个没有。",
       "tomorrow_one": "明天这 {{count}} 个都会进「今日复习」。",
       "tomorrow_other": "明天这 {{count}} 个都会进「今日复习」。",
+      "tomorrowSome_one": "明天其中 {{count}} 个会进「今日复习」。",
+      "tomorrowSome_other": "明天其中 {{count}} 个会进「今日复习」。",
       "read": "读这篇文章",
       "goOnReading": "接着读",
       "nextWords_one": "背下一段的 {{count}} 个",

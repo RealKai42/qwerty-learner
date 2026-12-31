@@ -243,6 +243,36 @@ test('a long text has sections, each with its words', async ({ page }) => {
   await expect(goOnCard(page)).toContainText(/生词背了 0 \/ \d+/)
 })
 
+test('all the words of an article come the next day, also when they are more than the new words of a day', async ({ page }) => {
+  await openText(page, LONG)
+  const count = Number(/(\d+) 个/.exec((await button(page, /^先背第 1 段的/).textContent()) ?? '')?.[1])
+  expect(count).toBeGreaterThan(10)
+  const words = (await list(page).locator('[lang="en"]').allTextContents()).slice(0, count)
+  await startLearning(page)
+  await learn(page, words)
+  await expect(page.getByText(`明天这 ${count} 个都会进「今日复习」。`)).toBeVisible()
+  await page.clock.setSystemTime(Date.now() + 26 * 60 * 60 * 1000)
+  await page.goto('/')
+  await expect(button(page, `今日复习 ${count} 词`)).toBeVisible()
+})
+
+test('the meaning of a word stays at it when the page moves a little', async ({ page }) => {
+  await openText(page, LONG)
+  await button(page, '直接读').click()
+  const word = text(page).getByText('torrent', { exact: true })
+  await word.click()
+  const tip = page.getByTestId('word-tip')
+  await expect(tip).toBeVisible()
+  const getGap = async () => Math.round(((await word.boundingBox())?.y ?? 0) - ((await tip.boundingBox())?.y ?? 0))
+  const gap = await getGap()
+  const top = (await word.boundingBox())?.y ?? 0
+  await page.mouse.wheel(0, 30)
+  await expect.poll(async () => (await word.boundingBox())?.y).toBeLessThan(top)
+  await expect.poll(getGap).toBe(gap)
+  await page.mouse.wheel(0, 300)
+  await expect(tip).toHaveCount(0)
+})
+
 test('a deleted article takes its dictionary with it, and brings it back', async ({ page }) => {
   await openText(page)
   await startLearning(page)

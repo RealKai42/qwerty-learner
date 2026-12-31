@@ -22,6 +22,11 @@ export type StudiedWord = NamedWord & {
   mistakeCount: number
   /** The first day that the user was asked for it. */
   learnedDay?: number
+  /**
+   * For a word of an article, which was typed from memory on the day that the user met it: the day after. The user was told
+   * that it comes then, so it is a review and takes no place of a new word.
+   */
+  promisedDay?: number
   /** Whether it is one of the words that the user has chosen to learn: of the dictionary, or of the word book. */
   isWanted?: boolean
   /** The last answer of today on a card. */
@@ -68,6 +73,8 @@ const MIN_SHARE = 0.2
 /** How many reviews or new words come at once after the ones of the day. */
 const MORE_REVIEWS = 20
 export const MORE_NEW_WORDS = 10
+
+const isPromised = ({ promisedDay }: StudiedWord, today: number) => promisedDay !== undefined && promisedDay <= today
 
 export const isDone = ({ today }: StudiedWord) => today?.isRecalled === true
 
@@ -163,12 +170,13 @@ export function pickReviews(studied: readonly StudiedWord[], today: number, coun
 
 /** What there is to do now. Everything that was answered today is taken off, so it is the rest of the day after a break. */
 export function makePlan({ studied, fresh, today, newPerDay, isMore = false }: PlanOptions): Plan {
-  const due = sortDue(studied, today)
-  const met = sortMet(studied, today)
+  const unasked = sortMet(studied, today)
+  const met = unasked.filter((word) => !isPromised(word, today))
+  const due: StudiedWord[] = [...unasked.filter((word) => isPromised(word, today)), ...sortDue(studied, today)]
   const answered = studied.filter((word) => word.today)
   // A word that was typed from memory in a chapter is done too. When it was wrong, it comes back tomorrow and not today.
   const dictated = studied.filter((word) => !word.today && word.dictated)
-  const isNewToday = ({ today, dictated }: StudiedWord) => (today ? today.isFirstDay : dictated === 'new')
+  const isNewToday = (word: StudiedWord) => !isPromised(word, today) && (word.today ? word.today.isFirstDay : word.dictated === 'new')
   const doneToday = [...answered, ...dictated]
   const newToday = doneToday.filter(isNewToday).length
   const reviewedToday = doneToday.length - newToday

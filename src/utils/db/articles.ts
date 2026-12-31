@@ -276,6 +276,10 @@ export async function readProgress(id: string): Promise<IArticleProgress | undef
   return progress
 }
 
+/** The dictionaries with the words of the articles that the user reads. */
+export const readStudyDicts = async (): Promise<Set<string>> =>
+  new Set((await articleDB.progress.toArray()).flatMap(({ study }) => study?.dict ?? []))
+
 /** What the database has, also when this tab has a change that is not saved yet. */
 export const readSavedProgress = (id: string) => articleDB.progress.get(id).catch(() => undefined)
 

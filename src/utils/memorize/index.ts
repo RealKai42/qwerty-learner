@@ -11,6 +11,7 @@ import { isTakenOut } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { MemorizeConfig } from '@/store/memorizeAtom'
 import type { PracticeWord } from '@/store/wordBookAtom'
+import { readStudyDicts } from '@/utils/db/articles'
 import { readCards } from '@/utils/db/cards'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { isKnownWord } from '@/utils/db/known-words'
@@ -80,7 +81,12 @@ const WORK_TIME = 12
 
 /** Every English word that the user has typed or was asked. `names` also has the ones that are left out. */
 async function readStudied(today: number) {
-  const [practice, { answers, days }] = await Promise.all([readEnglishPractice(), readAnswers()])
+  const [practice, { answers, days }, studyDicts] = await Promise.all([
+    readEnglishPractice(),
+    readAnswers(),
+    // The review also works without the articles.
+    readStudyDicts().catch(() => new Set<string>()),
+  ])
   const missing = readMissingWords()
   const names = new Set<string>()
   const studied: StudiedWord[] = []
@@ -90,6 +96,8 @@ async function readStudied(today: number) {
     dicts: string[],
     rest: Pick<StudiedWord, 'firstDay' | 'lastPracticeDay' | 'mistakeCount'>,
     practiced: DayResult[],
+    /** The first day that it was typed from memory, also when that was too soon to count. */
+    memoryDay?: number,
   ) => {
     names.add(word)
     if (missing.has(getScheduleKey('en', word)) || isKnown(word)) return
@@ -99,12 +107,15 @@ async function readStudied(today: number) {
     const answer = answers.get(word)
     const results = uniteResults(practiced, answer?.results ?? [])
     const last = answer?.last.day === today ? answer.last : undefined
+    const isOfArticle = memoryDay !== undefined && [dict, ...otherDicts].some((dict) => studyDicts.has(dict))
+    const wasAsked = results.some(({ day }) => day < today)
     studied.push({
       word,
       dict,
       otherDicts,
       ...rest,
       learnedDay: results[0]?.day,
+      promisedDay: isOfArticle && !wasAsked ? memoryDay + 1 : undefined,
       state: getState(word, results),
       dictated: last ? undefined : readDictated(results, today),
       today: last && { isRecalled: last.isRecalled, askedAs: last.askedAs, isFirstDay: results[0].day >= today },
@@ -124,6 +135,7 @@ async function readStudied(today: number) {
       Array.from(new Set(dicts)),
       { firstDay: history.firstDay, lastPracticeDay: history.lastDay, mistakeCount },
       getPracticeResults(history, answers.get(word)?.results[0]?.day),
+      history.results[0]?.day,
     )
   }
   answers.forEach(({ dicts }, word) => {
@@ -176,8 +188,11 @@ export type PlanSettings = Pick<MemorizeConfig, 'newPerDay' | 'source'> & {
   hasFresh: boolean
 }
 
-async function readPlan({ newPerDay, source, place, hasFresh }: PlanSettings, isMore = false): Promise<Plan & { today: number }> {
-  const today = toDay(new Date())
+async function readPlan(
+  { newPerDay, source, place, hasFresh }: PlanSettings,
+  isMore = false,
+  today = toDay(new Date()),
+): Promise<Plan & { today: number }> {
   const [{ studied, names }, wanted] = await Promise.all([readStudied(today), readWanted({ source, place, hasFresh })])
   const isNew = ({ word }: { word: string }) => /[a-z]/i.test(word) && !names.has(word) && !isKnown(word)
   const fresh = hasFresh ? wanted.words.filter(isNew) : []
@@ -192,6 +207,12 @@ export async function countToday(settings: PlanSettings): Promise<TodayCount> {
   const { words } = await readPlan(settings)
   const freshCount = words.filter(({ kind }) => kind === 'fresh').length
   return freshCount === words.length ? { total: 0, freshCount: 0 } : { total: words.length, freshCount }
+}
+
+/** How many of these words come in the review of tomorrow, when nothing is done until then. */
+export async function countTomorrow(settings: PlanSettings, names: ReadonlySet<string>): Promise<number> {
+  const { words } = await readPlan({ ...settings, hasFresh: false }, false, toDay(new Date()) + 1)
+  return words.filter(({ word }) => names.has(word)).length
 }
 
 /** How many English words are left to review, for a user of the cards who practices another language now. */
@@ -316,7 +337,7 @@ export async function readSummary(settings: PlanSettings): Promise<DaySummary> {
     recalledCount: asked.filter(isRecalled).length,
     newCount: asked.filter(({ today }) => today?.isFirstDay).length,
     forgotten: asked.filter((word) => !isRecalled(word)).map(({ word, dict }) => ({ word, dict })),
-    tomorrowCount: studied.filter(({ state }) => state?.dueDay === today + 1).length,
+    tomorrowCount: studied.filter(({ state, promisedDay }) => (state?.dueDay ?? promisedDay) === today + 1).length,
     streak: countStreak(days, today),
     leftCount: makePlan({ studied, fresh: [], today, newPerDay: settings.newPerDay }).leftCount,
   }

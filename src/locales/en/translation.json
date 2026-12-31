@@ -2087,6 +2087,8 @@
       "some_other": "{{right}} of {{total}} right the first time. These {{count}} did not come at once.",
       "tomorrow_one": " It comes up in tomorrow’s review.",
       "tomorrow_other": " All {{count}} come up in tomorrow’s review.",
+      "tomorrowSome_one": " {{count}} of them comes up in tomorrow’s review.",
+      "tomorrowSome_other": " {{count}} of them come up in tomorrow’s review.",
       "read": "Read the article",
       "goOnReading": "Go on reading",
       "nextWords_one": "Learn {{count}} word of the next part",

@@ -224,6 +224,20 @@ test.describe('the words of a day', () => {
     expect(plan.newCount).toBe(3)
   })
 
+  test('the words of an article all come the day after, and take no place of a new word', () => {
+    const promised = (word: string) => ({ ...met(word, TODAY - 1), promisedDay: TODAY })
+    const studied = Array.from({ length: 14 }, (_, i) => promised(`word${i}`))
+    const more = Array.from({ length: 5 }, (_, i) => due(`due${i}`, TODAY - 3))
+    const plan = makePlan({ studied: [...studied, ...more], fresh, today: TODAY, newPerDay: 10 })
+    expect(plan).toMatchObject({ reviewCount: 19, newCount: 10 })
+    // The same after they were answered.
+    const done = studied.map(({ word }) => ({ ...answered(word, true, true), promisedDay: TODAY }))
+    expect(makePlan({ studied: [...done, ...more], fresh, today: TODAY, newPerDay: 10 })).toMatchObject({ reviewCount: 5, newCount: 10 })
+    // It is too soon on the day of the article.
+    const early = [{ ...met('soon', TODAY), promisedDay: TODAY + 1 }]
+    expect(makePlan({ studied: early, fresh: [], today: TODAY, newPerDay: 10 }).words).toEqual([])
+  })
+
   test('what was typed from memory in a chapter today is taken off, and a wrong one waits until tomorrow', () => {
     const typed = (word: string, dictated: StudiedWord['dictated']) => ({ ...due(word, TODAY, TODAY + 1), dictated })
     const studied = [typed('new', 'new'), typed('due', 'review'), typed('early', undefined)]

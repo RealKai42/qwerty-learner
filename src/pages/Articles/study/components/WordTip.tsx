@@ -4,6 +4,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const GAP = 8
+/** The page can move a little under the finger, or when the buttons below it change. */
+const MAX_SCROLL = 60
 
 export type Tip = {
   /** The word that it belongs to. */
@@ -17,7 +19,10 @@ export type Tip = {
 
 type WordTipProps = { tip: Tip; onClose: () => void }
 
-/** The meaning of a word, right at the word. Esc, a click elsewhere and scrolling close it. */
+/** A word with a hyphen can be on two lines. The first of them has the start. */
+const getStart = (element: Element) => element.getClientRects()[0] ?? element.getBoundingClientRect()
+
+/** The meaning of a word, right at the word. Esc, a click elsewhere and scrolling away close it. */
 export default function WordTip({ tip, onClose }: WordTipProps) {
   const { t } = useTranslation()
   const { element, name, text, sound, action } = tip
@@ -28,15 +33,27 @@ export default function WordTip({ tip, onClose }: WordTipProps) {
   const hasAction = !!action
   const isPressable = !!sound || hasAction
 
-  useLayoutEffect(() => {
+  const putAtWord = () => {
     const box = ref.current?.getBoundingClientRect()
     if (!box) return
-    // A word with a hyphen can be on two lines. The first of them has the start.
-    const [word = element.getBoundingClientRect()] = Array.from(element.getClientRects())
+    const word = getStart(element)
     const above = word.top - box.height - GAP
     const left = Math.min(Math.max(GAP, word.left + word.width / 2 - box.width / 2), window.innerWidth - box.width - GAP)
     setPlace({ left, top: above > GAP ? above : word.bottom + GAP })
-  }, [element, name, text, isPressable, hasAction])
+  }
+  const putAtWordRef = useRef(putAtWord)
+  putAtWordRef.current = putAtWord
+  useLayoutEffect(() => putAtWordRef.current(), [element, name, text, isPressable, hasAction])
+
+  useEffect(() => {
+    const { top } = getStart(element)
+    const onScroll = () => {
+      if (!element.isConnected || Math.abs(getStart(element).top - top) > MAX_SCROLL) onCloseRef.current()
+      else putAtWordRef.current()
+    }
+    window.addEventListener('scroll', onScroll, true)
+    return () => window.removeEventListener('scroll', onScroll, true)
+  }, [element])
 
   useEffect(() => {
     const close = (event: Event) => {
@@ -49,12 +66,10 @@ export default function WordTip({ tip, onClose }: WordTipProps) {
       onCloseRef.current()
     }
     window.addEventListener('pointerdown', close, true)
-    window.addEventListener('scroll', close, true)
     window.addEventListener('resize', close)
     window.addEventListener('keydown', onKeyDown, true)
     return () => {
       window.removeEventListener('pointerdown', close, true)
-      window.removeEventListener('scroll', close, true)
       window.removeEventListener('resize', close)
       window.removeEventListener('keydown', onKeyDown, true)
     }
