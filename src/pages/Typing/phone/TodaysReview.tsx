@@ -15,7 +15,7 @@ export default function TodaysReview({ room }: { room: number }) {
   const dictId = useAtomValue(currentDictIdAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
   const isReviewing = useAtomValue(chapterReviewAtom) !== null
-  const { total: count } = useReviewCount(dictId)
+  const count = useReviewCount(dictId)
   const start = useStartReview()
   if (count === 0 || dictId === DAILY_REVIEW_ID || isMissedPractice || isReviewing) return null
 

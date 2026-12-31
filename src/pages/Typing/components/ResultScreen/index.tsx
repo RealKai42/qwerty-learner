@@ -80,6 +80,7 @@ const ResultScreen = () => {
     typeChapterText,
     exportWords,
     repeat,
+    canDictate,
     dictate,
     practiceMissed,
     goNext,
@@ -298,11 +299,13 @@ const ResultScreen = () => {
                     {t('result.repeat')}
                   </Button>
                 </Tooltip>
-                <Tooltip content={<Shortcut keys="Shift + Enter" isOnColor />}>
-                  <Button variant="outline" size="lg" type="button" onClick={dictate}>
-                    {t('result.dictation')}
-                  </Button>
-                </Tooltip>
+                {canDictate && (
+                  <Tooltip content={<Shortcut keys="Shift + Enter" isOnColor />}>
+                    <Button variant="outline" size="lg" type="button" onClick={dictate}>
+                      {t('result.dictation')}
+                    </Button>
+                  </Tooltip>
+                )}
               </>
             )}
             {canPracticeMissed && (

@@ -5,6 +5,11 @@ const cet4 = Array.from(
   new Set<string>(JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf8')).map(({ name }: { name: string }) => name)),
 )
 
+// The words are on show, so that a test can read which one comes.
+test.beforeEach(({ page }) =>
+  page.addInitScript(() => localStorage.setItem('mistakesConfig', '{"isDictation":false,"isTransVisible":true}')),
+)
+
 /** Opens the review of CET-4 with these practice records from earlier, oldest first. */
 async function openReview(page: Page, records: { word: string; wrongCount: number }[]) {
   // This visit creates the database.

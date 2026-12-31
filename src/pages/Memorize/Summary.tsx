@@ -60,12 +60,14 @@ export default function Summary({
   const [opened, setOpened] = useState<PracticeWord>()
   const [hasNoMore, setHasNoMore] = useState(false)
   const forgotten = useForgotten(summary.forgotten)
-  const { todayCount, recalledCount, newCount, tomorrowCount, streak, leftCount } = summary
+  const { todayCount, recalledCount, newCount, tomorrowCount, streak, leftCount, metCount } = summary
   const gap = i18n.language === 'zh' ? '' : ' '
 
   const canHaveNew = settings.source === 'wordBook' || isEnglish(settings.place?.dictId)
   const isWordBookEmpty = settings.source === 'wordBook' && summary.progress?.totalCount === 0
-  const canHaveMore = leftCount > 0 || (canHaveNew && !hasNoMore && !isWordBookEmpty)
+  // Those who want no new words only get the ones that they have practiced.
+  const wantsNew = settings.newPerDay > 0
+  const canHaveMore = leftCount > 0 || (wantsNew ? canHaveNew && !hasNoMore && !isWordBookEmpty : metCount > 0)
   const isLoadingRef = useRef(false)
   const more = async () => {
     if (isLoadingRef.current) return
@@ -89,19 +91,24 @@ export default function Summary({
   const note =
     leftCount > 0
       ? t('memorize.done.left', { total: leftCount })
-      : isWordBookEmpty
-        ? t('memorize.done.wordBookEmpty')
-        : !canHaveNew && !isBesideLanguage
-          ? t('memorize.done.notEnglish')
-          : hasNoMore
-            ? t(settings.source === 'wordBook' ? 'memorize.done.noMoreWordBook' : 'memorize.done.noMore')
-            : undefined
+      : !wantsNew
+        ? undefined
+        : isWordBookEmpty
+          ? t('memorize.done.wordBookEmpty')
+          : !canHaveNew && !isBesideLanguage
+            ? t('memorize.done.notEnglish')
+            : hasNoMore
+              ? t(settings.source === 'wordBook' ? 'memorize.done.noMoreWordBook' : 'memorize.done.noMore')
+              : undefined
   const tomorrow = tomorrowCount > 0 ? t('memorize.done.tomorrow', { total: tomorrowCount }) : t('memorize.done.tomorrowNone')
-  const isGalleryOffered = settings.source === 'dict' && !canHaveMore && !isBesideLanguage
-  const moreText = leftCount > 0 ? t('memorize.done.moreReviews') : t('memorize.done.more', { total: MORE_NEW_WORDS })
+  const isGalleryOffered = settings.source === 'dict' && wantsNew && !canHaveMore && !isBesideLanguage
+  const moreText =
+    leftCount > 0
+      ? t('memorize.done.moreReviews')
+      : t('memorize.done.more', { total: wantsNew ? MORE_NEW_WORDS : Math.min(MORE_NEW_WORDS, metCount) })
   const other = canHaveMore
     ? { text: moreText, onClick: more }
-    : isWordBookEmpty
+    : wantsNew && isWordBookEmpty
       ? { text: t('memorize.done.useDict'), onClick: () => setConfig({ source: 'dict' }) }
       : isGalleryOffered
         ? { text: t('memorize.done.gallery'), onClick: openGallery }

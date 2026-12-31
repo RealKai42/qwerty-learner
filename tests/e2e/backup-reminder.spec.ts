@@ -1,6 +1,6 @@
 import type { Row } from './backup-helpers'
 import { START, chapterRecord, readStorage, wordRecord, writeData } from './backup-helpers'
-import { type Page, expect, readWord, test } from './setup'
+import { type Page, expect, readWord, showMistakes, test } from './setup'
 
 const now = Date.now()
 const DAY = 86_400_000
@@ -30,6 +30,7 @@ async function finish(
     chapterRecords: Array.from({ length: chapters }, (_, i) => chapterRecord(START + i, [])),
     wordRecords: [...rows, ...['cancel', 'explosive'].map((word) => wordRecord(word, START, { wrongCount: 1, mistakes: { 0: ['x'] } }))],
   })
+  await showMistakes(page)
   await page.goto('/error-book')
   await page.getByRole('button', { name: '开始练习' }).click()
   await expect.poll(() => readWord(page)).not.toBe('')

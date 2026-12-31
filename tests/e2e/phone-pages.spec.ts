@@ -81,7 +81,7 @@ test('the dictionaries of the introduction open the real ones', async ({ page })
 
 test('the error book has a word in each row, and leads to its practice on the phone', async ({ page }) => {
   await emulatePhone(page)
-  await setBefore(page, { hasStartedOnPhone: true })
+  await setBefore(page, { hasStartedOnPhone: true, mistakesConfig: { isDictation: false, isTransVisible: true } })
   await openWithRecords(page, [
     { word: 'explosive', daysAgo: 1, wrongCount: 2 },
     { word: 'numerous', daysAgo: 1, wrongCount: 1 },

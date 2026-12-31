@@ -42,6 +42,7 @@ import {
   currentDictInfoAtom,
   fontSizeConfigAtom,
   isLetterCountHiddenAtom,
+  isReviewingListAtom,
   isShowExampleAtom,
   keySoundsConfigAtom,
   loopWordConfigAtom,
@@ -90,9 +91,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const dispatch = useContext(TypingDispatchContext)!
   const { isOpen: isDictation, type: dictationType, isListening } = useAtomValue(activeDictationConfigAtom)
   const dictation = isDictation ? dictationType : undefined
-  const { id: dictId, language } = useAtomValue(currentDictInfoAtom)
+  const { id: reviewedListId, language } = useAtomValue(currentDictInfoAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
-  const hasReviewNote = isDictation && !isListening && (dictId === DAILY_REVIEW_ID || isMissedPractice)
+  const isReviewingList = useAtomValue(isReviewingListAtom)
+  const hasReviewNote = isDictation && !isListening && (isReviewingList || isMissedPractice)
   const chapterReview = useAtomValue(chapterReviewAtom)
   const loopConfig = useAtomValue(loopWordConfigAtom)
   const loopTimes = chapterReview ? 1 : loopConfig.times
@@ -552,7 +554,9 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       text={t(chapterReview.earlierCount > 0 ? 'autoReview.noteOnPhone' : 'autoReview.noteMissedOnPhone', { total: words.length })}
     />
   ) : !isTyping && index === 0 && hasReviewNote ? (
-    <UndoToast text={t(isMissedPractice ? 'missedPractice.noteOnPhone' : 'dailyReview.noteOnPhone')} />
+    <UndoToast
+      text={t(isMissedPractice || reviewedListId !== DAILY_REVIEW_ID ? 'missedPractice.noteOnPhone' : 'dailyReview.noteOnPhone')}
+    />
   ) : null
   const tip =
     isRevealed && !typing.isDone

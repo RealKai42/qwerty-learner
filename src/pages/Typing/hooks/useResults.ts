@@ -8,11 +8,13 @@ import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'
 import { getDictionaryName } from '@/i18n/dictionary'
 import {
+  activeDictationConfigAtom,
   currentChapterAtom,
   currentDictIdAtom,
   currentDictInfoAtom,
   isListeningAtom,
   isReviewModeAtom,
+  isReviewingListAtom,
   randomConfigAtom,
   reviewModeInfoAtom,
   wordDictationConfigAtom,
@@ -54,6 +56,8 @@ export function useResults() {
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const isListening = useAtomValue(isListeningAtom)
+  const isReviewingList = useAtomValue(isReviewingListAtom)
+  const [{ isOpen: isDictation }, setIsDictation] = useAtom(activeDictationConfigAtom)
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
 
@@ -160,6 +164,8 @@ export function useResults() {
   }
 
   const canRepeat = isChapter && !isMissedPractice
+  /** Not when the same words come from memory anyway. */
+  const canDictate = canRepeat && !(isReviewingList && isDictation && !isListening)
   /** The text that uses the words of this chapter, once they were typed. It is there after the missed words as well. */
   const textOfChapter = useChapterText(currentDictInfo.id, currentChapter)
   const chapterText = isChapter && practicedCount > 0 ? textOfChapter : undefined
@@ -191,9 +197,11 @@ export function useResults() {
       return
     }
 
-    setWordDictationConfig((old) => ({ ...old, isOpen: true, openBy: 'auto' }))
+    // The mistakes have a switch of their own, which the user finds on the next time too.
+    if (isReviewingList) setIsDictation(true)
+    else setWordDictationConfig((old) => ({ ...old, isOpen: true, openBy: 'auto' }))
     repeatChapter(randomConfig.isOpen)
-  }, [canRepeat, setWordDictationConfig, repeatChapter, randomConfig.isOpen])
+  }, [canRepeat, isReviewingList, setIsDictation, setWordDictationConfig, repeatChapter, randomConfig.isOpen])
 
   const practiceMissed = useCallback(() => {
     if (!canPracticeMissed) return
@@ -290,6 +298,7 @@ export function useResults() {
     SummaryIcon,
     summary: missedSummary || reviewSummary || summary,
     canRepeat,
+    canDictate,
     canPracticeMissed,
     chapterText,
     typeChapterText,
