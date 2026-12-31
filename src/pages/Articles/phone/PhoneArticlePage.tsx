@@ -20,6 +20,7 @@ import PhoneNotice from '@/components/phone/PhoneNotice'
 import PhoneWaiting from '@/components/phone/PhoneWaiting'
 import PracticeHeader from '@/components/phone/PracticeHeader'
 import { runWhenClosed } from '@/hooks/useCloseOnBack'
+import { useIsAfterChapter } from '@/hooks/useLeaveArticle'
 import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
 import { AfterPaint } from '@/pages/Typing/phone/AfterPaint'
 import PhoneMenu from '@/pages/Typing/phone/PhoneMenu'
@@ -40,6 +41,7 @@ export default function PhoneArticlePage({ id }: { id: string }) {
   const { t, i18n } = useTranslation()
   const page = useArticlePage({ id })
   const { article, status, round, mode, isTyping, isWhole, practice, outcome, results, readAloud, leave, index } = page
+  const isAfterChapter = useIsAfterChapter()
   const [openSheet, setOpenSheet] = useState<'parts' | 'menu'>()
   const close = () => setOpenSheet(undefined)
   const [later] = useState(() => new AfterPaint())
@@ -80,7 +82,7 @@ export default function PhoneArticlePage({ id }: { id: string }) {
         {page.hasSaveFailed ? <SaveFailed text={t('article.saveFailed')} onRetry={page.saveAgain} /> : <SaveFailureNotice />}
         <header className="shrink-0">
           <PracticeHeader
-            tab={article?.library?.chapterText ? 'words' : 'articles'}
+            tab={isAfterChapter ? 'words' : 'articles'}
             place={{ name, ...place }}
             onPlace={isTyping ? () => open('parts') : () => leave()}
             onTab={() => {

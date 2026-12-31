@@ -14,15 +14,16 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import { memorizeConfigAtom } from '@/store/memorizeAtom'
 import type { PlanSettings } from '@/utils/memorize'
 import { useAtomValue } from 'jotai'
+import type { ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** A look and a click for most words, and typing the forgotten ones, which come again. New ones are mostly forgotten. */
 const SECONDS = { review: 11, new: 24 }
 
-type StartProps = { session: LoadedSession; settings: PlanSettings; onStart: () => void }
+type StartProps = { session: LoadedSession; settings: PlanSettings; otherReview?: ReactNode; onStart: () => void }
 
 /** What there is to do today, before the first card. */
-export default function Start({ session, settings, onStart }: StartProps) {
+export default function Start({ session, settings, otherReview, onStart }: StartProps) {
   const { t } = useTranslation()
   const isPhone = useIsPhone()
   const { goal, source } = useAtomValue(memorizeConfigAtom)
@@ -81,6 +82,7 @@ export default function Start({ session, settings, onStart }: StartProps) {
               <Kbd isOnColor>Enter</Kbd>
             </Button>
           )}
+          {otherReview}
         </div>
       </div>
       {isPhone && (

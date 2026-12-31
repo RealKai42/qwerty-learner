@@ -196,8 +196,43 @@ export const readDueWords = async (language: LanguageType): Promise<Pick<WordSch
 
 /** How many words are left for today. Once the review is done, no more words are offered until tomorrow. */
 export async function countTodaysReview(language: LanguageType): Promise<number> {
-  const { due, rest } = await getDueWords(language)
-  return Math.min((rest ?? due).length, DAILY_REVIEW_LENGTH)
+  return (await readTodaysReview(language)).count
+}
+
+export type TodaysReview = {
+  /** How many words are left of the review of today. */
+  count: number
+  /** Whether the user has done one today. */
+  isDone: boolean
+  /** Whether there are words for another one after it. */
+  hasMore: boolean
+}
+
+export async function readTodaysReview(language: LanguageType): Promise<TodaysReview> {
+  const { saved, due, rest } = await getDueWords(language)
+  return {
+    count: Math.min((rest ?? due).length, DAILY_REVIEW_LENGTH),
+    isDone: rest?.length === 0 && !!saved.words[language]?.length,
+    hasMore: due.length > 0,
+  }
+}
+
+/** For how many days a language that the user has left is still offered. */
+const OFFER_DAYS = 30
+
+/** The language with words to review that was practiced last, for those who learn it beside English. */
+export async function readOtherReview(): Promise<{ language: LanguageType; count: number } | undefined> {
+  const { words } = await getSchedule()
+  const today = toDay(new Date())
+  const lastDays = new Map<LanguageType, number>()
+  words.forEach(({ language, lastDay }) => {
+    if (language !== 'en' && lastDay > today - OFFER_DAYS) lastDays.set(language, Math.max(lastDays.get(language) ?? 0, lastDay))
+  })
+  for (const [language] of Array.from(lastDays).sort((a, b) => b[1] - a[1])) {
+    const { count } = await readTodaysReview(language)
+    if (count > 0) return { language, count }
+  }
+  return undefined
 }
 
 /**

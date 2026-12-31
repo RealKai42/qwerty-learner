@@ -88,12 +88,14 @@ export default function PhoneSentencePage() {
       ) : isEmpty || isFinished ? (
         <PhoneNotice
           title={t(isEmpty ? page.emptyTitle : 'sentence.result.finishedDictionary')}
-          detail={isEmpty ? t('sentence.emptyDetail') : dictionaryName}
+          detail={isEmpty ? t(page.isOtherLanguage ? 'sentence.otherLanguageDetail' : 'sentence.emptyDetail') : dictionaryName}
           actions={[
             isEmpty
               ? { text: t('sentence.openDefault'), onClick: () => page.openDict('cet4') }
               : { text: t('sentence.result.restart'), onClick: () => goToGroup(0) },
-            { text: t('sentence.chooseDictionary'), onClick: page.openGallery },
+            isEmpty && page.isOtherLanguage
+              ? { text: t('sentence.backToWords'), onClick: page.openWords }
+              : { text: t('sentence.chooseDictionary'), onClick: page.openGallery },
           ]}
         />
       ) : !session ? (

@@ -27,6 +27,9 @@ const results = (page: Page) => page.getByRole('region', { name: '练习结果' 
 const kind = (page: Page, name: string) => page.getByRole('group', { name: '题材' }).getByRole('button', { name, exact: true })
 const button = (page: Page, name: string | RegExp) => page.getByRole('button', { name })
 
+/** The texts of a dictionary are above the articles. */
+const setDictionaryWithoutTexts = (page: Page) => page.addInitScript(() => localStorage.setItem('currentDict', '"coder"'))
+
 async function open(page: Page, path = '/articles') {
   await page.goto(path)
   await expect(pasteEntry(page)).toBeVisible()
@@ -577,6 +580,7 @@ test.describe('the search', () => {
   })
 
   test('the arrow keys lead from the search to the results and back', async ({ page }) => {
+    await setDictionaryWithoutTexts(page)
     await open(page)
     await search(page).fill('狄更斯')
     await expect(rows(page)).not.toHaveCount(0)
@@ -860,6 +864,7 @@ test.describe('the way through the pages', () => {
   })
 
   test('the arrow keys choose an article', async ({ page }) => {
+    await setDictionaryWithoutTexts(page)
     await open(page)
     for (const key of ['ArrowDown', 'ArrowDown', 'ArrowUp', 'Enter']) await page.keyboard.press(key)
     await expect(text(page)).toHaveText(FOX[0])
