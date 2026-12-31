@@ -25,12 +25,14 @@ type PasteSheetProps = {
   /** The text that waits since the last time. */
   draft: PasteDraft | undefined
   onChange: (draft: PasteDraft | undefined) => void
+  /** Takes a text that was just pasted, unless it is one that has to be looked at here. */
+  onPasted: (text: string) => Promise<boolean>
   /** With the article that has the same text already, if there is one. */
-  onStart: (name: string, lines: CleanLine[], sameId?: string) => void
+  onStart: (name: string, lines: CleanLine[], isCode: boolean, sameId?: string) => void
 }
 
 /** A text of the user: one box to paste it, and then a look at what will be typed. */
-export default function PasteSheet({ isOpen, onClose, draft, onChange, onStart }: PasteSheetProps) {
+export default function PasteSheet({ isOpen, onClose, draft, onChange, onPasted, onStart }: PasteSheetProps) {
   const { t } = useTranslation()
   const keep = (draft: PasteDraft | undefined) => {
     savePasteDraft(draft)
@@ -38,21 +40,32 @@ export default function PasteSheet({ isOpen, onClose, draft, onChange, onStart }
   }
   return (
     <Sheet isOpen={isOpen} onClose={onClose} title={t('article.paste.title')}>
-      {draft?.text ? <Preview draft={draft} onChange={keep} onStart={onStart} /> : <PasteBox onPaste={keep} />}
+      {draft?.text ? (
+        <Preview draft={draft} onChange={keep} onStart={onStart} />
+      ) : (
+        <PasteBox
+          onPaste={async (text) => {
+            if (await onPasted(text)) return true
+            const draft = toPasteDraft(text)
+            if (draft.text) keep(draft)
+            return !!draft.text
+          }}
+        />
+      )}
     </Sheet>
   )
 }
 
-function PasteBox({ onPaste }: { onPaste: (draft: PasteDraft) => void }) {
+/** `onPaste` tells whether there is any English in it. */
+function PasteBox({ onPaste }: { onPaste: (text: string) => Promise<boolean> }) {
   const { t } = useTranslation()
   const [text, setText] = useState('')
   const [problem, setProblem] = useState<string>()
   const boxRef = useRef<HTMLTextAreaElement>(null)
 
-  const take = (input: string) => {
+  const take = async (input: string) => {
     if (!input.trim()) return
-    const draft = toPasteDraft(input)
-    if (draft.text) return onPaste(draft)
+    if (await onPaste(input)) return
     setText(input)
     setProblem(t('article.box.nothing'))
   }
@@ -86,7 +99,7 @@ function PasteBox({ onPaste }: { onPaste: (draft: PasteDraft) => void }) {
         }}
         onChange={({ target }) => {
           setProblem(undefined)
-          if (!text.trim() && target.value.trim().length >= PASTED_LENGTH) return take(target.value)
+          if (!text.trim() && target.value.trim().length >= PASTED_LENGTH) return void take(target.value)
           setText(target.value)
         }}
       />
@@ -200,7 +213,7 @@ function Preview({ draft, onChange, onStart }: PreviewProps) {
           type="button"
           className={PHONE_PRIMARY_BUTTON}
           disabled={lines.length === 0}
-          onClick={async () => onStart(name.trim() || ownName, lines, await findSame(lines, wordCount))}
+          onClick={async () => onStart(name.trim() || ownName, lines, isCode, await findSame(lines, wordCount))}
         >
           {t(sameId !== undefined ? 'article.paste.goOn' : 'article.paste.start')}
         </button>

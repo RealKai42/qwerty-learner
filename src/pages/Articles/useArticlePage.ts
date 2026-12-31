@@ -1,7 +1,18 @@
 import type { LineResult } from '../Sentence/SentenceTyper'
 import { useReadAloud } from '../Sentence/useReadAloud'
 import type { Article, Results } from './article'
-import { createProgress, editArticle, findUntyped, isStarted, loadArticle, placeAt, startOver, toResults, touch } from './article'
+import {
+  createProgress,
+  editArticle,
+  findUntyped,
+  isStarted,
+  loadArticle,
+  moveStudy,
+  placeAt,
+  startOver,
+  toResults,
+  touch,
+} from './article'
 import type { ArticleLocationState, ArticleNotice } from './articleState'
 import { articleNoticeAtom } from './articleState'
 import type { CleanLine } from './cleanText'
@@ -9,6 +20,7 @@ import { createPastedArticle } from './pasteArticle'
 import { savePasteDraft } from './pasteDraft'
 import { pickBlanks } from './pickBlanks'
 import { finishRound, recordFinishedArticle } from './rounds'
+import { createStudy } from './study/study'
 import { useArticleSaving } from './useArticleSaving'
 import { useArticleInvite } from '@/components/Donation'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
@@ -53,7 +65,7 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
   const { t, i18n } = useTranslation()
   const navigate = useNavigate()
   const location = useLocation()
-  const { isFromList, outcome } = (location.state as ArticleLocationState | null) ?? {}
+  const { isFromList, outcome, way } = (location.state as ArticleLocationState | null) ?? {}
   const leave = useLeaveArticle()
   const { hasFailed: hasSaveFailed, retry: saveAgain } = useArticleSaving()
   const [hasAskedForVoice, setHasAskedForVoice] = useState(false)
@@ -82,7 +94,7 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
 
   /** Stays at this article, in the same place of the history. */
   const show = (state: Pick<ArticleLocationState, 'outcome'>) =>
-    navigate(getArticleUrl(id), { replace: true, state: { isFromList, ...state } })
+    navigate(getArticleUrl(id), { replace: true, state: { isFromList, way, ...state } })
 
   const getMode = ({ library }: Article, { mode = config.mode }: IArticleProgress): SentenceMode =>
     !ARTICLE_MODES.includes(mode) || (mode === 'translation' && !library) ? 'copy' : mode
@@ -223,11 +235,17 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
   }
 
   /** Opens a text as an article, or the one that has the same text already. */
-  const start = (name: string, lines: CleanLine[], sameId?: string) => {
+  const start = (name: string, lines: CleanLine[], isCode = false, sameId?: string) => {
     savePasteDraft(undefined)
-    const next = sameId ?? createPastedArticle(name, lines)
+    const next = sameId ?? createPastedArticle(name, lines, isCode ? undefined : createStudy())
     if (sameId !== undefined) showNotice({ kind: 'pastedBefore' }, sameId)
     if (next !== id) navigate(getArticleUrl(next), { replace: true, state: { isFromList } })
+  }
+
+  /** Goes to the text that was pasted over this one. It can be this one. */
+  const openText = (opened: { id: string; isOld: boolean }) => {
+    if (opened.id === id) return showNotice({ kind: 'pastedBefore' })
+    navigate(getArticleUrl(opened.id), { replace: true, state: { isFromList } })
   }
 
   /** Changes the text of an article that the user has pasted. */
@@ -238,7 +256,7 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
     const results: Results = new Map(Array.from(round.results).filter(([line]) => ids.has(line)))
     const same = edited.lines.findIndex(({ id }) => id === round.progress.line)
     const place = placeAt(edited, results, same < 0 ? Math.min(round.progress.index, edited.lines.length - 1) : same)
-    const progress = touch({ ...round.progress, ...place })
+    const progress = touch({ ...round.progress, ...place, ...moveStudy(round.progress, article, edited) })
     savePastedArticle(edited.text, edited.lines, progress)
     setArticle(edited)
     setRound({ progress, results })
@@ -368,6 +386,7 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
     typeRest,
     startExercise,
     start,
+    openText,
     saveEdit,
     showNotice,
     hideNotice: () => setMessage(undefined),

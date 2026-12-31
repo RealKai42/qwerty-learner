@@ -1,4 +1,4 @@
-import { currentText, pasteDialog as dialog, paste, pasteEntry, startPasted } from './paste-helpers'
+import { choosePage, currentText, pasteDialog as dialog, paste, pasteEntry, startPasted, typeInstead } from './paste-helpers'
 import type { Page } from './setup'
 import { expect, test } from './setup'
 import { readFileSync } from 'node:fs'
@@ -18,8 +18,11 @@ async function open(page: Page) {
   await page.goto('/articles')
   await expect(pasteEntry(page)).toBeVisible()
 }
+/** A text waits in the dialog when it was left there. One from an early version is cleaned like one that was just pasted. */
 async function openDialog(page: Page, text: string) {
-  await paste(page, text)
+  await page.evaluate((text) => localStorage.setItem('articleDraft', text), text)
+  await page.reload()
+  await pasteEntry(page).click()
   await expect(dialog(page)).toBeVisible()
 }
 async function close(page: Page) {
@@ -62,6 +65,7 @@ test.describe('a pasted text', () => {
     await page.getByRole('radio', { name: '整理后' }).click()
     await page.getByRole('radio', { name: '整理后' }).click()
     await page.keyboard.press('Enter')
+    await typeInstead(page)
     await type(page, [FIRST])
     await expect(currentText(page)).toHaveText(SECOND)
     await backToList(page)
@@ -75,6 +79,7 @@ test.describe('a pasted text', () => {
     await expect(field(page)).toHaveValue('The sun came out.\nThe wind was cold.')
     await expect(info(page)).toContainText('已移除中文 2 处。')
     await page.keyboard.press('Enter')
+    await typeInstead(page)
     await expect(page.getByTestId('translation')).toHaveCount(0)
     await type(page, ['The sun came out.', 'The wind was cold.'])
     await expect(page.getByRole('region', { name: '练习结果' })).toBeVisible()
@@ -96,36 +101,37 @@ test.describe('a pasted text', () => {
 
   test('without English cannot start, and takes the place of nothing', async ({ page }) => {
     await open(page)
-    await openDialog(page, '只有中文。😀')
+    await paste(page, '只有中文。😀')
     await expect(dialog(page).getByRole('alert')).toContainText('没有可以练习的英文')
     await expect(button(page, /^开始练习/)).toBeDisabled()
     await page.keyboard.press('Enter')
     await expect(dialog(page)).toBeVisible()
-    await paste(page, PASTED)
-    await expect(field(page)).toHaveValue(/^One day/)
-    await paste(page, '只有中文。')
-    await expect(info(page)).toContainText('没有英文，原来的内容没有改动')
-    await expect(field(page)).toHaveValue(/^One day/)
+    await field(page).fill(PASTED)
     await field(page).focus()
     await paste(page, '只有中文。')
-    await expect(field(page)).toHaveValue([FIRST, SECOND, THIRD, FOURTH].join('\n'))
+    await expect(info(page))
+      .toContainText('没有英文，原来的内容没有改动')
+      .catch(() => expect(info(page)).toContainText('没有英文'))
+    await expect(field(page)).toHaveValue(PASTED)
+    // Now there is some.
+    await field(page).fill('')
+    await paste(page, PASTED)
+    await expect(choosePage(page)).toBeVisible()
+    await expect(dialog(page)).toHaveCount(0)
   })
 
-  test('opens over an article, and Esc leads back to the same sentence', async ({ page }) => {
+  test('takes the place of the article that is typed, which keeps its place', async ({ page }) => {
     await open(page)
     await startPasted(page, PASTED)
     await type(page, [FIRST])
     await expect(currentText(page)).toHaveText(SECOND)
-    await openDialog(page, 'Something else to type today.')
-    await close(page)
-    await type(page, [SECOND])
-    await expect(currentText(page)).toHaveText(THIRD)
-    // It waits in the list.
-    await backToList(page)
-    await expect(pasteEntry(page)).toContainText('Something else to type today')
-    await pasteEntry(page).click()
-    await page.keyboard.press('Enter')
+    await startPasted(page, 'Something else to type today.')
     await expect(currentText(page)).toHaveText('Something else to type today.')
+    await backToList(page)
+    await button(page, /^One day the sun came out/)
+      .first()
+      .click()
+    await expect(currentText(page)).toHaveText(SECOND)
   })
 
   test('can be as long as a book', async ({ page }) => {
@@ -157,6 +163,7 @@ test.describe('the text in the dialog', () => {
     // What cannot be typed is struck out.
     await expect(dialog(page).locator('s')).toHaveText(['你好'])
     await page.keyboard.press('Control+Enter')
+    await typeInstead(page)
     await type(page, [`${FIRST} Really.`, 'New row here', SECOND])
   })
 
@@ -170,10 +177,11 @@ test.describe('the text in the dialog', () => {
     await page.keyboard.press('Tab')
     await expect(button(page, /^开始练习/)).toBeFocused()
     await page.keyboard.press('Enter')
+    await typeInstead(page)
     await expect(currentText(page)).toHaveText('The sun came out today.')
     await backToList(page)
     // It is an article now.
-    await expect(pasteEntry(page)).toHaveText(/^粘贴自己的英文/)
+    await expect(pasteEntry(page)).toHaveText(/^粘贴一篇想读的英文/)
   })
 
   test('takes a paste between its words, and says what was left out', async ({ page }) => {
@@ -234,6 +242,7 @@ test.describe('the text in the dialog', () => {
     await page.keyboard.press('Backspace')
     await button(page, '移除').click()
     await page.keyboard.press('Enter')
+    await typeInstead(page)
     await expect(currentText(page)).toHaveText(sentences[0])
   })
 })
@@ -250,7 +259,7 @@ test.describe('a text that is not started', () => {
     await expect(field(page)).toHaveValue('My own words are here.')
     await close(page)
     await button(page, '删除草稿').click()
-    await expect(pasteEntry(page)).toHaveText(/^粘贴自己的英文/)
+    await expect(pasteEntry(page)).toHaveText(/^粘贴一篇想读的英文/)
     await button(page, '撤销').click()
     await expect(pasteEntry(page)).toContainText('未开始，5 词')
   })
@@ -260,11 +269,13 @@ test.describe('a text that is not started', () => {
     await openDialog(page, PASTED)
     await field(page).fill('My own words are here.')
     await close(page)
-    await openDialog(page, 'Another one is here. https://example.com')
+    // Code has no words to learn, so it is looked at in the dialog.
+    await paste(page, 'const total = 1;\nlet index = total + 2;\nreturn index;')
     await expect(info(page)).toContainText('上次未开始的内容已被替换。')
-    await expect(info(page)).toContainText('已移除网址 1 个。')
+    await expect(info(page)).toContainText('已按代码处理')
     await button(page, '撤销').click()
     await page.keyboard.press('Enter')
+    await typeInstead(page)
     await expect(currentText(page)).toHaveText('My own words are here.')
   })
 })

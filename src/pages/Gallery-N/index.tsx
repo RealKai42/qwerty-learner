@@ -2,7 +2,7 @@ import DictDialog from './DictDialog'
 import DictRequest from './DictRequest'
 import DictSearchInput from './DictSearchInput'
 import DictSearchResults from './DictSearchResults'
-import { ImportLink } from './MyDictionaries'
+import { ArticleWordsLink, ImportLink } from './MyDictionaries'
 import RecentDictionaries from './RecentDictionaries'
 import ShelfBrowser from './ShelfBrowser'
 import type { DictPractice } from './hooks/useDictPractices'
@@ -178,6 +178,7 @@ export default function GalleryPage() {
       actions={
         isPhone ? undefined : (
           <>
+            <ArticleWordsLink className={buttonVariants({ variant: 'ghost' })} />
             <ImportLink className={buttonVariants({ variant: 'ghost' })} />
             <DictRequest />
           </>

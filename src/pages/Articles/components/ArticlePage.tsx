@@ -4,6 +4,7 @@ import SaveFailed from '../../Sentence/components/SaveFailed'
 import SentenceSetting from '../../Sentence/components/SentenceSetting'
 import VoiceNotice from '../../Sentence/components/VoiceNotice'
 import { TextLanguageProvider } from '../../Sentence/textLanguage'
+import { openPastedText } from '../study/paste'
 import { useArticlePage } from '../useArticlePage'
 import { usePaste } from '../usePaste'
 import { ArticleNameButton, PartButton } from './ArticleButtons'
@@ -24,14 +25,21 @@ import MoreMenu from '@/pages/Typing/components/MoreMenu'
 import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
 import KeyboardNotice from '@/pages/Typing/components/WordPanel/components/KeyboardNotice'
 import { articleConfigAtom } from '@/store/articleAtom'
+import type { IArticleProgress } from '@/utils/db/articles'
 import { useAtom } from 'jotai'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Navigate } from 'react-router-dom'
 import IconPencil from '~icons/tabler/pencil'
 
+type ArticlePageProps = {
+  id: string
+  /** Learns the new words of a pasted article before it is read. */
+  onChooseWords?: (progress: IArticleProgress) => void
+}
+
 /** One article on a computer: the typing, its results, and the editor of a pasted one. Another article needs a new key. */
-export default function ArticlePage({ id }: { id: string }) {
+export default function ArticlePage({ id, onChooseWords }: ArticlePageProps) {
   const { t } = useTranslation()
   const needsKeyboard = useNeedsKeyboard()
   const [session, setSession] = useState<PasteSession>()
@@ -41,7 +49,15 @@ export default function ArticlePage({ id }: { id: string }) {
   useLeaveOnEscape(() => leave())
 
   // Over the article, so that Esc leads back to the same sentence.
-  usePaste((text) => {
+  const openText = async (text: string) => {
+    const opened = await openPastedText(text)
+    if (!opened) return false
+    readAloud.stop()
+    page.openText(opened)
+    return true
+  }
+  usePaste(async (text) => {
+    if (await openText(text)) return
     readAloud.stop()
     setSession(createPasteSession(text))
   })
@@ -59,6 +75,13 @@ export default function ArticlePage({ id }: { id: string }) {
         </div>
         <div className="ml-auto flex shrink-0 items-center gap-0.5 lg:gap-1.5">
           {article && mode && isTyping && !page.isExercise && <HintSwitcher hints={page.hints} value={mode} onChange={page.setMode} />}
+          {article?.text && round && onChooseWords && isTyping && !page.isExercise && (
+            <Tooltip content={t('study.chooseDetail')} placement="bottom">
+              <button type="button" className={`${TOOL_BUTTON} ${TOOL_OFF}`} onClick={() => onChooseWords(round.progress)}>
+                {t('study.chooseWords')}
+              </button>
+            </Tooltip>
+          )}
           {article?.text && isTyping && !page.isExercise && (
             <Tooltip content={t('article.edit.title')} placement="bottom">
               <button
@@ -143,10 +166,10 @@ export default function ArticlePage({ id }: { id: string }) {
           setSession(undefined)
           if (isChanged) page.showNotice({ kind: 'unsavedEdit' })
         }}
-        onDone={({ name, lines }, sameId) => {
+        onDone={({ name, lines, isCode }, sameId) => {
           setSession(undefined)
           if (session?.article) page.saveEdit(name, lines)
-          else page.start(name, lines, sameId)
+          else page.start(name, lines, isCode, sameId)
         }}
       />
     </TextLanguageProvider>

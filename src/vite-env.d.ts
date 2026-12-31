@@ -12,6 +12,8 @@ declare const WORD_SENSES: { version: string; without: string[] }
 /** The version in the names of the files with the meanings of common words. */
 declare const MEANINGS_VERSION: string
 declare const WORD_LIBRARY_VERSION: string
+/** The version in the names of the files that tell how difficult a word is. */
+declare const STUDY_WORDS_VERSION: string
 /** The version in the names of the files of the chapter texts, and the dictionaries with a text for a chapter. */
 declare const CHAPTER_TEXTS: { version: string; dicts: string[] }
 /** The version in the name of the file with the words of the articles. */

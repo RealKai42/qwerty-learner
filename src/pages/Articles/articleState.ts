@@ -11,6 +11,8 @@ export type ArticleLocationState = {
   isFromList?: boolean
   /** Set when the results are on show. */
   outcome?: Outcome
+  /** Something else than the next step of an article whose words are learned: typing its sentences, or changing the words. */
+  way?: 'type' | 'choose'
 }
 
 export type ArticleNotice = { kind: 'resumed' | 'pastedBefore' | 'unsavedEdit' }

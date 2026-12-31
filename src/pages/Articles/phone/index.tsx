@@ -1,5 +1,7 @@
+import ArticleEntry from '../study/components/ArticleEntry'
 import PhoneArticleList from './PhoneArticleList'
 import PhoneArticlePage from './PhoneArticlePage'
+import PhoneFrame from '@/components/phone/PhoneFrame'
 import { usePhonePractice } from '@/components/phone/usePhonePractice'
 import { useSearchParams } from 'react-router-dom'
 
@@ -8,5 +10,13 @@ export default function PhoneArticlesPage() {
   const [params] = useSearchParams()
   const id = params.get('id')
   usePhonePractice()
-  return id ? <PhoneArticlePage key={id} id={id} /> : <PhoneArticleList />
+  if (!id) return <PhoneArticleList />
+  return (
+    <ArticleEntry
+      key={id}
+      id={id}
+      renderTyping={() => <PhoneArticlePage id={id} />}
+      renderFrame={(page) => <PhoneFrame>{page}</PhoneFrame>}
+    />
+  )
 }

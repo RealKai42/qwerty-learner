@@ -2,6 +2,8 @@ import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
 import type { SentenceMistake, SentenceMode, WordKeys } from './sentences'
 import { isMistakeList, isSentenceMode, withValidKeys } from './sentences'
+import type { IStudy } from './study'
+import { isStudy } from './study'
 import { noteRemaining } from '@/utils/backup-folder/removed'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
@@ -15,6 +17,8 @@ export type ArticleLine = {
   id: number
   text: string
   paragraph: number
+  /** A row of code as it was, with its spaces, and signs that no keyboard has. The text has what can be typed. */
+  code?: string
 }
 
 /** An article that the user has pasted, without its text. */
@@ -59,6 +63,8 @@ export interface IArticleProgress {
   phoneScores?: Partial<Record<SentenceMode, ArticleScore>>
   /** The words with a mistake in the last round, in lower case. */
   missed: string[]
+  /** For someone who learns the words of the article before reading it. */
+  study?: IStudy
   // 单位为 ms
   usedAt: number
 }
@@ -117,7 +123,12 @@ const isObject = (value: unknown): value is Record<string, unknown> => typeof va
 
 const isTextRow = (value: unknown) =>
   isObject(value) && isText(value.id) && isText(value.name) && isCount(value.wordCount) && isCount(value.createdAt)
-const isLine = (value: unknown) => isObject(value) && isCount(value.id) && isText(value.text) && isCount(value.paragraph)
+const isLine = (value: unknown) =>
+  isObject(value) &&
+  isCount(value.id) &&
+  isText(value.text) &&
+  isCount(value.paragraph) &&
+  (value.code === undefined || typeof value.code === 'string')
 const isLineList = (value: unknown) =>
   Array.isArray(value) && value.length > 0 && value.every(isLine) && new Set(value.map(({ id }) => id)).size === value.length
 const isScore = (value: unknown) => isObject(value) && isCount(value.wpm) && isCount(value.accuracy)
@@ -132,7 +143,8 @@ export const isProgressRow = (value: unknown): value is IArticleProgress =>
   isScores(value.scores) &&
   (value.phoneScores === undefined || isScores(value.phoneScores)) &&
   Array.isArray(value.missed) &&
-  value.missed.every((word) => typeof word === 'string')
+  value.missed.every((word) => typeof word === 'string') &&
+  (value.study === undefined || isStudy(value.study))
 export const isRecordRow = (value: unknown): value is IArticleRecord =>
   isObject(value) &&
   [value.id, value.article, value.round].every(isText) &&

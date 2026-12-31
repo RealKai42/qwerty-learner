@@ -1,6 +1,7 @@
 import type { CleanLine } from './cleanText'
 import { countWords } from './cleanText'
 import { findPart, splitParts } from './parts'
+import { moveToText } from './study/study'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
 import { fetchChapterText, isChapterTextId } from '@/utils/chapterTexts'
@@ -61,8 +62,8 @@ export function preloadArticle(id: string) {
 }
 
 /** The start of the text, for an article that has no name. */
-export function toArticleName(lines: { text: string }[]): string {
-  const [{ text }] = lines
+export function toArticleName(lines: { text: string; code?: string }[]): string {
+  const { text } = lines.find(({ code }) => code === undefined) ?? lines[0]
   const words = text.split(' ')
   return words.length <= 8 ? text.replace(/[.,;:]$/, '') : `${words.slice(0, 6).join(' ')}…`
 }
@@ -146,6 +147,15 @@ export type Outcome = {
   before?: ArticleScore
 }
 
+/** The words to learn go with the text that has changed. */
+export const moveStudy = ({ study }: IArticleProgress, before: Article, after: Article) =>
+  study && { study: moveToText(study, before.lines, after.lines) }
+
+const withoutCode = (lines: ArticleLine[]) => {
+  const text = lines.filter(({ code }) => code === undefined)
+  return text.length > 0 ? text : lines
+}
+
 /** Changes the text of an article that the user has pasted. The sentences that stay keep their results. */
 export function editArticle(article: Article & { text: IArticleText }, texts: CleanLine[], newName: string) {
   const oldLines = new Map<string, ArticleLine[]>()
@@ -155,7 +165,7 @@ export function editArticle(article: Article & { text: IArticleText }, texts: Cl
   const lines = texts.map((line, index) => ({ id: firstNewId + index, ...oldLines.get(line.text)?.shift(), ...line }))
   const { text } = article
   const name = newName || toArticleName(lines)
-  return { id: article.id, text: { ...text, name, wordCount: countWords(lines) }, lines, starts: splitParts(lines) }
+  return { id: article.id, text: { ...text, name, wordCount: countWords(withoutCode(lines)) }, lines, starts: splitParts(lines) }
 }
 
 /** Saves another text and name for an article. The user goes on with the same sentence, if it is still there. */
@@ -167,5 +177,5 @@ export async function saveEditedArticle(article: Article, name: string, texts: C
   const results = toResults(edited, records)
   const same = edited.lines.findIndex(({ id }) => id === old.line)
   const place = placeAt(edited, results, same < 0 ? Math.min(old.index, edited.lines.length - 1) : same)
-  savePastedArticle(edited.text, edited.lines, touch({ ...old, ...place }))
+  savePastedArticle(edited.text, edited.lines, touch({ ...old, ...place, ...moveStudy(old, article, edited) }))
 }

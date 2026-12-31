@@ -1,0 +1,142 @@
+import {
+  changeWords,
+  finishWords,
+  followDictionary,
+  getCurrentWords,
+  getSectionWords,
+  getSections,
+  goBack,
+  goOn,
+  learnLooked,
+  leaveResult,
+  moveToText,
+  restartStudy,
+  startLearning,
+  startReading,
+} from '../../src/pages/Articles/study/study'
+import type { IStudy } from '../../src/utils/db/study'
+import { isStudy } from '../../src/utils/db/study'
+import { expect, test } from '@playwright/test'
+
+const lines = ['The privy man.', 'A riotous day.', 'It was foul.', 'No new word.', 'A flabby cat.', 'The constructor left.'].map(
+  (text, id) => ({ id, text }),
+)
+const toWord = (name: string, line: number, form = name) => ({ name, line, form, at: lines[line].text.indexOf(form) })
+const words = [toWord('privy', 0), toWord('riotous', 1), toWord('foul', 2), toWord('flabby', 4), toWord('constructor', 5)]
+/** Three sections: two words, one word and none, and two words. */
+const start = () => startLearning({ words, starts: [0, 2, 4], dict: 'my-abcdef' }, lines)
+const namesOf = (list: { name: string }[]) => list.map(({ name }) => name)
+const learn = (study: IStudy, missed: string[] = []) => leaveResult(finishWords(study, lines, missed), lines)
+
+test('goes through the words and the text of each section to the end', () => {
+  let study = start()
+  expect(getSections(study, lines)).toEqual([
+    [0, 2],
+    [2, 4],
+    [4, 6],
+  ])
+  const seen: string[] = []
+  for (let i = 0; study.step !== 'end' && i < 20; i++) {
+    expect(isStudy(JSON.parse(JSON.stringify(study)))).toBe(true)
+    seen.push(study.step === 'words' ? namesOf(getCurrentWords(study, lines)).join() : `text ${study.unit}`)
+    study = study.step === 'words' ? learn(study) : goOn(study, lines)
+  }
+  expect(seen).toEqual(['privy,riotous', 'text 0', 'foul', 'text 1', 'flabby,constructor', 'text 2'])
+})
+
+test('a section without a new word begins with its text, and a word that every object has is one', () => {
+  const study = startLearning({ words: [words[4]], starts: [0, 4], dict: undefined }, lines)
+  expect(study.step).toBe('text')
+  expect(goOn(study, lines)).toMatchObject({ step: 'words', unit: 1 })
+})
+
+test('the words that were looked up come back to the same place in the text', () => {
+  const reading: IStudy = { ...learn(start()), seen: 1, looked: [toWord('day', 1)] }
+  const learning = learnLooked(reading, lines)
+  expect(namesOf(getCurrentWords(learning, lines))).toEqual(['day'])
+  const back = learn(learning)
+  expect(back).toMatchObject({ step: 'text', unit: 0, seen: 1, results: { day: 'ok', privy: 'ok' } })
+  expect(back.extra).toBeUndefined()
+  expect(back.looked).toEqual([])
+})
+
+test('many looked up words are learned in parts, and none is lost', () => {
+  const looked = Array.from({ length: 20 }, (_, i) => ({ name: `word${i}`, line: 0, at: 4, form: 'privy' }))
+  const learning = learnLooked({ ...startReading(lines, []), looked }, lines)
+  expect(getCurrentWords(learning, lines)).toHaveLength(16)
+  expect(learn(learning).looked).toHaveLength(4)
+  expect(learning.words).toHaveLength(20)
+})
+
+test('leaving the rest of the words out leads to the text at once', () => {
+  expect(finishWords(start(), lines, ['riotous'], [])).toMatchObject({ step: 'text', results: { privy: 'ok', riotous: 'missed' } })
+  // What was not even copied is still to be learned.
+  expect(finishWords(start(), lines, ['privy'], ['riotous'])).toMatchObject({ step: 'text', results: { privy: 'missed' } })
+})
+
+test('the section before is there again, and its words are not asked again', () => {
+  const second = goOn(learn(start()), lines)
+  const first = goBack(second, lines)
+  expect(first).toMatchObject({ unit: 0, step: 'text' })
+  expect(first && goBack(first, lines)).toBeUndefined()
+  expect(first && goOn(first, lines)).toMatchObject({ unit: 1, step: 'words' })
+})
+
+test('from the start, all words are new again', () => {
+  expect(restartStudy(goOn(learn(start()), lines), lines)).toMatchObject({ unit: 0, step: 'words', results: {} })
+})
+
+test('without the last word of its section, the text is next', () => {
+  const study = changeWords(start(), lines, { words: words.slice(2), starts: [0, 2, 4] })
+  expect(study.step).toBe('text')
+})
+
+test.describe('after the text was edited', () => {
+  const second = goOn(learn(start()), lines)
+
+  test('the words and the sections stay with their sentences', () => {
+    const edited = [{ id: 90, text: 'A new start.' }, ...lines]
+    const study = moveToText(second, lines, edited)
+    expect(study.words).toEqual(second.words)
+    expect(getSections(study, edited)).toEqual([
+      [0, 3],
+      [3, 5],
+      [5, 7],
+    ])
+    expect(study.unit).toBe(1)
+  })
+
+  test('a word goes to another sentence that has it, and is gone when none has', () => {
+    const edited = [{ id: 91, text: 'The fowl and a foul privy man.' }, ...lines.slice(3)]
+    const study = moveToText(second, lines, edited)
+    expect(study.words.find(({ name }) => name === 'foul')).toEqual({ name: 'foul', line: 91, at: 15, form: 'foul' })
+    expect(namesOf(study.words)).toEqual(['privy', 'foul', 'flabby', 'constructor'])
+    // The section of "foul" begins later now.
+    expect(getSections(study, edited)).toEqual([
+      [0, 1],
+      [1, 2],
+      [2, 4],
+    ])
+  })
+
+  test('sections at the end can be empty, and are left out', () => {
+    const edited = lines.slice(0, 3)
+    const study = moveToText(second, lines, edited)
+    expect(getSections(study, edited)).toEqual([
+      [0, 2],
+      [2, 3],
+      [3, 3],
+    ])
+    expect(goOn({ ...study, step: 'text' }, edited).step).toBe('end')
+  })
+})
+
+test('the words follow what the user changes in the dictionary', () => {
+  const study = { ...learn(start()), step: 'text' as const }
+  const names = new Set(['privee', 'riotous', 'foul', 'flabby'])
+  const next = followDictionary(study, lines, names, (name) => (name === 'privy' ? 'privee' : undefined))
+  expect(namesOf(getSectionWords(next, lines))).toEqual(['privee', 'riotous'])
+  expect(next.results).toMatchObject({ privee: 'ok' })
+  expect(namesOf(next.words)).not.toContain('constructor')
+  expect(followDictionary(study, lines, new Set(namesOf(words)), () => undefined)).toBe(study)
+})

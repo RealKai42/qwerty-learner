@@ -23,7 +23,7 @@ const rate = (trans) => {
   return 1 + (PART.test(text) ? 2 : 0) + (text.length >= 3 && text.length <= 80 ? 1 : 0)
 }
 
-const collectWordLibrary = () => {
+const collect = () => {
   const dictionaries = listDictionaries().filter(({ language }) => language === 'en')
   const order = [
     ...FIRST.map((id) => dictionaries.find((dictionary) => dictionary.id === id)),
@@ -69,6 +69,10 @@ const collectWordLibrary = () => {
   })
   return letters
 }
+
+let library
+/** Two files are made of it, and reading all dictionaries takes some seconds. */
+const collectWordLibrary = () => (library ??= collect())
 
 /** Vite plugin that serves /word-library/<letter>.<version>.json, and tells the app the version. */
 const wordLibraryPlugin = () => {

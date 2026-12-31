@@ -44,7 +44,10 @@ export default function PasteEntry({ draft, onOpen, onDiscard }: PasteEntryProps
           </>
         ) : (
           <>
-            <span className="min-w-0 flex-1 truncate text-secondary-foreground">{t('article.paste.open')}</span>
+            <span className="min-w-0 flex-1">
+              <span className="block truncate font-medium text-foreground">{t('study.paste.open')}</span>
+              <span className="block truncate text-[13px] leading-5 text-muted-foreground">{t('study.paste.detail')}</span>
+            </span>
             <Shortcut keys={formatHotkey(CTRL === 'Control' ? 'meta+v' : 'ctrl+v')} />
           </>
         )}

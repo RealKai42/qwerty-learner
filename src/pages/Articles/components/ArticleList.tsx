@@ -1,13 +1,16 @@
 import SaveFailed from '../../Sentence/components/SaveFailed'
-import { loadArticle, preloadArticle, saveEditedArticle, startOver } from '../article'
+import { loadArticle, preloadArticle, saveEditedArticle } from '../article'
 import type { ArticleLocationState } from '../articleState'
 import { articleNoticeAtom } from '../articleState'
 import { createPastedArticle } from '../pasteArticle'
 import { EMPTY_DRAFT, readPasteDraft, savePasteDraft } from '../pasteDraft'
+import { chooseWordsOf, deleteOwn, restartOwn } from '../study/list'
+import { openPastedText } from '../study/paste'
+import { createStudy } from '../study/study'
 import type { ArticleItem, ArticleListData } from '../useArticleList'
-import { hasPlace, isDone, useArticleList, useArticleListData } from '../useArticleList'
+import { getActiveStudy, hasPlace, isDone, useArticleList, useArticleListData } from '../useArticleList'
 import { useArticleSaving } from '../useArticleSaving'
-import { usePaste } from '../usePaste'
+import { useIsPasteAsked, usePaste } from '../usePaste'
 import ArticleMenu from './ArticleMenu'
 import ArticleSearchInput from './ArticleSearchInput'
 import LibrarySources from './LibrarySources'
@@ -25,7 +28,6 @@ import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useScrollMemory } from '@/hooks/usePageMemory'
 import { getArticleUrl } from '@/utils/articleUrl'
-import { deletePastedArticle, saveProgress } from '@/utils/db/articles'
 import { isControlChosenByKeyboard, isControlFocused, isDialogOpen } from '@/utils/hotkeys'
 import { useSetAtom } from 'jotai'
 import type { KeyboardEvent, ReactNode } from 'react'
@@ -79,8 +81,9 @@ function List({ data, onOpen }: ListProps) {
   const setNotice = useSetAtom(articleNoticeAtom)
   const list = useArticleList(data)
   const { query, setQuery, isSearching, kinds, kind, setKind, last, shownOwn, pickedItems, shown, getPlace } = list
-  const [session, setSession] = useState<PasteSession>()
   const [draft, setDraft] = useState(readPasteDraft)
+  const isPasteAsked = useIsPasteAsked()
+  const [session, setSession] = useState<PasteSession | undefined>(isPasteAsked ? { draft: draft ?? EMPTY_DRAFT } : undefined)
   const [message, setMessage] = useState<{ key: number; text: string; action?: { name: string; onClick: () => void } }>()
   const listRef = useRef<HTMLDivElement>(null)
   const searchRef = useRef<HTMLDivElement>(null)
@@ -95,11 +98,11 @@ function List({ data, onOpen }: ListProps) {
     if (last) open(last.id)
   }
 
-  const start = ({ name, lines }: PasteResult, sameId?: string) => {
+  const start = ({ name, lines, isCode }: PasteResult, sameId?: string) => {
     setSession(undefined)
     savePasteDraft(undefined)
     leftFrom = undefined
-    const id = sameId ?? createPastedArticle(name, lines)
+    const id = sameId ?? createPastedArticle(name, lines, isCode ? undefined : createStudy())
     setNotice(sameId === undefined ? undefined : { id, notice: { kind: 'pastedBefore' } })
     onOpen(id)
   }
@@ -108,7 +111,18 @@ function List({ data, onOpen }: ListProps) {
     setSession(undefined)
     if (article) await saveEditedArticle(article, name, lines)
   }
-  usePaste((text) => setSession(createPasteSession(text)))
+  const openText = async (text: string) => {
+    const opened = await openPastedText(text)
+    if (!opened) return false
+    setSession(undefined)
+    leftFrom = undefined
+    setNotice(opened.isOld ? { id: opened.id, notice: { kind: 'pastedBefore' } } : undefined)
+    onOpen(opened.id)
+    return true
+  }
+  usePaste(async (text) => {
+    if (!(await openText(text))) setSession(createPasteSession(text))
+  })
 
   // A new article above, or one less, must not move the row that the user has opened.
   useLayoutEffect(() => {
@@ -163,28 +177,35 @@ function List({ data, onOpen }: ListProps) {
   const onKeyDownRef = useRef(onKeyDown)
   onKeyDownRef.current = onKeyDown
 
-  const renderMenu = ({ id, name, text, progress }: ArticleItem) =>
-    text && (
-      <ArticleMenu
-        name={name}
-        onRestart={async () => {
-          const article = await loadArticle(id)
-          if (article && progress) saveProgress(startOver(article, progress))
-          open(id)
-        }}
-        onEdit={async () => {
-          const article = await loadArticle(id)
-          if (!article) return
-          // It can say that the changes are not saved.
-          setMessage(undefined)
-          setSession(createEditSession(article))
-        }}
-        onDelete={async () => {
-          const undo = await deletePastedArticle(id)
-          setMessage({ key: Date.now(), text: t('article.deleted', { name }), action: { name: t('wordBook.undo'), onClick: undo } })
-        }}
-      />
+  const renderMenu = (item: ArticleItem) => {
+    const { id, name, text, progress } = item
+    const study = getActiveStudy(progress)
+    return (
+      text && (
+        <ArticleMenu
+          name={name}
+          isStudy={!!study}
+          hasWords={!!study?.words.length}
+          onWords={async () => open(id, { way: await chooseWordsOf(item) })}
+          onRestart={async () => {
+            await restartOwn(item)
+            open(id)
+          }}
+          onEdit={async () => {
+            const article = await loadArticle(id)
+            if (!article) return
+            // It can say that the changes are not saved.
+            setMessage(undefined)
+            setSession(createEditSession(article))
+          }}
+          onDelete={async () => {
+            const undo = await deleteOwn(item)
+            setMessage({ key: Date.now(), text: t('article.deleted', { name }), action: { name: t('wordBook.undo'), onClick: undo } })
+          }}
+        />
+      )
     )
+  }
 
   const renderName = (item: ArticleItem): ReactNode => (
     <span className="min-w-0 flex-1">
@@ -326,7 +347,7 @@ function List({ data, onOpen }: ListProps) {
                 </button>
                 {/* The same as the row, for those who look for a button. */}
                 <Button type="button" tabIndex={-1} className="relative gap-2" onClick={goOn}>
-                  {t('article.goOn')}
+                  {t(getActiveStudy(last.progress) ? 'study.list.goOn' : 'article.goOn')}
                   <Kbd isOnColor>Enter</Kbd>
                 </Button>
                 {last.text && <div className="relative">{renderMenu(last)}</div>}
@@ -421,6 +442,7 @@ function List({ data, onOpen }: ListProps) {
               action: { name: t('article.notice.editAgain'), onClick: () => setSession(createEditSession(article)) },
             })
         }}
+        onPasted={openText}
         onDone={session?.article ? saveEdit : start}
       />
     </PageFrame>

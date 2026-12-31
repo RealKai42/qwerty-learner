@@ -4,12 +4,14 @@ import type { ArticlePick } from './pickArticles'
 import { readArticlePicks } from './readArticlePicks'
 import { finishTypedArticle } from './rounds'
 import { isNameFound, searchLibrary } from './searchArticles'
+import { getUnlearned } from './study/study'
 import { useArticleSaving } from './useArticleSaving'
 import { usePageMemory } from '@/hooks/usePageMemory'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
 import type { IArticleProgress, IArticleText } from '@/utils/db/articles'
 import { readAllProgress, readArticleTexts } from '@/utils/db/articles'
+import type { IStudy } from '@/utils/db/study'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -66,11 +68,20 @@ export type ArticleItem = {
   progress?: IArticleProgress
 }
 
+/** For someone who learns the words of an article before it is read. */
+export const getActiveStudy = (progress?: IArticleProgress) => (progress?.study?.step === 'typing' ? undefined : progress?.study)
+
 /** An article that was only opened has a place too, at its start. */
 export const hasPlace = (progress?: IArticleProgress) => !!progress && (isStarted(progress) || progress.finishCount > 0)
-export const isDone = ({ progress }: ArticleItem) => !!progress && progress.finishCount > 0 && !isStarted(progress)
-const isInProgress = ({ progress, text }: ArticleItem) =>
-  progress ? isStarted(progress) || (!!text && progress.finishCount === 0) : !!text
+export const isDone = ({ progress }: ArticleItem) => {
+  const study = getActiveStudy(progress)
+  return study ? study.step === 'end' : !!progress && progress.finishCount > 0 && !isStarted(progress)
+}
+const isInProgress = (item: ArticleItem) => {
+  const { progress, text } = item
+  if (getActiveStudy(progress)) return !isDone(item)
+  return progress ? isStarted(progress) || (!!text && progress.finishCount === 0) : !!text
+}
 const getTime = ({ progress, text }: ArticleItem) => progress?.usedAt ?? text?.createdAt ?? 0
 
 /** The articles in the order of the list, those of the user before those of the library. */
@@ -113,8 +124,23 @@ export function useArticleList({ texts, progress, picks }: ArticleListData) {
     return [{ ...item, detail: t('article.practicedWords', { total: words.length, words: shownWords }) }]
   })
 
+  const describeStudy = (study: IStudy) => {
+    const { step, count, starts, unit, words } = study
+    if (step === 'new') return count ? t('study.list.chosen', { count }) : t('study.list.notStarted')
+    if (step === 'end') return t('study.list.done')
+    const countStarts = (starts: IStudy['starts']) => new Set(starts.filter((start) => start !== null)).size
+    const total = countStarts(starts)
+    const learned = words.length - getUnlearned(study).length
+    const parts = [
+      total > 1 && t('study.sectionOf', { number: Math.max(1, countStarts(starts.slice(0, unit + 1))), total }),
+      words.length > 0 && t('study.list.learned', { learned, total: words.length }),
+    ].filter(Boolean)
+    return parts.join(t('common.comma')) || t('study.list.reading')
+  }
   const getPlace = ({ progress }: ArticleItem) => {
     if (!progress) return t('article.notStarted')
+    const study = getActiveStudy(progress)
+    if (study) return describeStudy(study)
     if (progress.finishCount > 0 && !isStarted(progress)) return t('article.done')
     return progress.partCount > 1
       ? t('article.partOf', { number: progress.part + 1, total: progress.partCount })

@@ -37,24 +37,26 @@ export type PasteSession = {
   article?: Article
 }
 
-export type PasteResult = { name: string; lines: CleanLine[] }
+export type PasteResult = { name: string; lines: CleanLine[]; isCode?: boolean }
 
 type PasteDialogProps = {
   session: PasteSession | undefined
   /** `isChanged` when an article was changed, but not saved. */
   onClose: (isChanged: boolean) => void
+  /** Takes a text that is pasted into the empty dialog, unless it is one that has to be looked at here. */
+  onPasted?: (text: string) => Promise<boolean>
   /** With the article that has the same text already, if there is one. */
   onDone: (result: PasteResult, sameId?: string) => void
 }
 
-export default function PasteDialog({ session, onClose, onDone }: PasteDialogProps) {
+export default function PasteDialog({ session, onClose, onPasted, onDone }: PasteDialogProps) {
   // The content stays while the dialog fades out.
   const lastRef = useRef(session)
   if (session) lastRef.current = session
   const closeRef = useRef<() => void>()
   return (
     <DialogRoot open={!!session} onOpenChange={(isOpen) => !isOpen && closeRef.current?.()}>
-      {lastRef.current && <Content session={lastRef.current} closeRef={closeRef} onClose={onClose} onDone={onDone} />}
+      {lastRef.current && <Content session={lastRef.current} closeRef={closeRef} onClose={onClose} onPasted={onPasted} onDone={onDone} />}
     </DialogRoot>
   )
 }
@@ -97,7 +99,7 @@ type Message = {
 
 type BodyProps = ContentProps & { rootRef: React.RefObject<HTMLDivElement>; focusTextRef: React.MutableRefObject<(() => void) | undefined> }
 
-function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: BodyProps) {
+function Body({ session, closeRef, onClose, onPasted, onDone, rootRef, focusTextRef }: BodyProps) {
   const { t } = useTranslation()
   const { article } = session
   const [draft, setDraft] = useState(session.draft)
@@ -182,11 +184,11 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
     if (lines.length === 0) return
     const id = article ? undefined : await findSame(lines, wordCount)
     if (article) saveEditDraft(article.id, undefined)
-    onDone({ name: name.trim() || ownName, lines }, id)
+    onDone({ name: name.trim() || ownName, lines, isCode: draft.isCode }, id)
   }
   closeRef.current = () => onClose(!!article && readEditDraft(article.id) !== undefined)
 
-  const takePasted = (event: React.ClipboardEvent) => {
+  const takePasted = async (event: React.ClipboardEvent) => {
     const pasted = event.clipboardData.getData('text/plain')
     if (!pasted.trim()) return
     event.preventDefault()
@@ -202,6 +204,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
       if (list) setMessage({ text: list })
       return
     }
+    if (isEmpty && !article && (await onPasted?.(pasted))) return
     const next = article ? { ...toPasteDraft(pasted), name } : toPasteDraft(pasted)
     // The text that is there is better than nothing.
     if (!next.text && !isEmpty) return setMessage({ text: t('article.paste.noEnglish') })

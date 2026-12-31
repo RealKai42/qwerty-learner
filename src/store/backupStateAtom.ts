@@ -5,6 +5,7 @@ import type { SavedPlace } from './dictPlaceAtom'
 import { allPlacesAtom, currentPlaceAtom, openChapterAtom } from './dictPlaceAtom'
 import { storedMemorizeConfigAtom } from './memorizeAtom'
 import { sentenceConfigAtom } from './sentenceAtom'
+import { studyConfigAtom } from './studyAtom'
 import type { InterfaceLanguage } from '@/i18n'
 import i18n, { changeInterfaceLanguage } from '@/i18n'
 import { isDeletedDict } from '@/resources/customDictionaryIndex'
@@ -76,6 +77,7 @@ const SETTINGS = {
   sentenceConfig: sentenceConfigAtom,
   articleConfig: articleConfigAtom,
   memorizeConfig: storedMemorizeConfigAtom,
+  studyConfig: studyConfigAtom,
   autoReview: autoReviewConfigAtom,
 } as unknown as Record<string, SettingAtom>
 const LANGUAGE_KEY = 'interfaceLanguage'

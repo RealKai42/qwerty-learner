@@ -1,0 +1,10 @@
+import atomForConfig from './atomForConfig'
+
+/** The words above this level are new for the user. As in `WordEntry`, from junior high school to IELTS. */
+export const STUDY_LEVELS = [0, 1, 2, 3, 4] as const
+
+export const studyConfigAtom = atomForConfig('studyConfig', {
+  level: 2,
+  /** Words that the user has taken out of an article. No other article offers them again. */
+  known: [] as string[],
+})

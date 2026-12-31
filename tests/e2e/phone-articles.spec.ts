@@ -56,15 +56,18 @@ const place = (page: Page, name: string | RegExp) => page.locator('header').getB
 
 /** Puts a text into the box, and starts to type it. */
 async function startPasted(page: Page, text: string, name?: string) {
-  await page.getByRole('button', { name: '粘贴自己的英文' }).tap()
+  await page.getByRole('button', { name: /^粘贴一篇想读的英文/ }).tap()
   const box = sheet(page).getByRole('textbox', { name: '英文' })
   await box.focus()
   await paste(page, text)
-  await expect(box).toHaveCount(0)
-  if (name !== undefined) await sheet(page).getByRole('textbox', { name: '文章名' }).fill(name)
-  await sheet(page)
-    .getByRole('button', { name: /^(开始|继续)练习$/ })
-    .tap()
+  await expect(sheet(page)).toHaveCount(0)
+  // The one that is typed already goes on at once.
+  await expect(page.getByTestId('study-choose').or(currentLine(page)).first()).toBeVisible()
+  if (await page.getByTestId('study-choose').isVisible()) {
+    if (name !== undefined) await page.getByRole('textbox', { name: '文章名' }).fill(name)
+    await page.getByRole('button', { name: /：更多$/ }).tap()
+    await sheet(page).getByRole('button', { name: '逐句打' }).tap()
+  }
   await expect(currentLine(page)).toBeVisible()
   await expect(sheet(page)).toHaveCount(0)
   // A key in the place of the button could be the second of two taps on it.
@@ -310,7 +313,7 @@ test('a text of the user is cleaned, typed, deleted and brought back', async ({ 
 
 test('a text that is not started waits in the list, and can be pasted anew', async ({ page }) => {
   await open(page)
-  await page.getByRole('button', { name: '粘贴自己的英文' }).tap()
+  await page.getByRole('button', { name: /^粘贴一篇想读的英文/ }).tap()
   const box = sheet(page).getByRole('textbox', { name: '英文' })
   await box.focus()
   await paste(page, '只有中文。')
@@ -318,15 +321,17 @@ test('a text that is not started waits in the list, and can be pasted anew', asy
   // A keyboard can put the text in without a paste.
   await box.fill('')
   await box.fill(OWN)
-  await expect(sheet(page).getByRole('status')).toContainText('10 词，2 句')
+  await expect(page.getByTestId('study-choose')).toBeVisible()
   await page.goBack()
-  await expect(sheet(page)).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /更多$/ })).toBeVisible()
+  // It was left in the box by the version of before.
+  await page.evaluate((text) => localStorage.setItem('articleDraft', text), OWN)
   await page.reload()
   await page.getByRole('button', { name: /未开始，10 词/ }).tap()
   await sheet(page).getByRole('button', { name: '重新粘贴' }).tap()
   await expect(box).toBeEmpty()
   await page.goBack()
-  await expect(page.getByRole('button', { name: '粘贴自己的英文' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /^粘贴一篇想读的英文/ })).toBeVisible()
 })
 
 test('the search finds an article, and the back button leads to the list and then out', async ({ page }) => {

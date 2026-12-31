@@ -4,15 +4,16 @@ import { Button, buttonVariants } from '@/components/ui/button'
 import { Disclosure } from '@/components/ui/disclosure'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
+import { PASTE_STATE } from '@/pages/Articles/usePaste'
 import { readIndex } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { showNotice } from '@/store/noticeAtom'
 import type { Dictionary } from '@/typings'
 import { getCustomDictsVersion, restoreCustomDict, subscribeToCustomDicts } from '@/utils/db/custom-dicts'
-import { cn } from '@/utils/ui'
 import { useMemo, useSyncExternalStore } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
+import IconArticle from '~icons/tabler/article'
 import IconPlus from '~icons/tabler/plus'
 
 /** The dictionaries that the user has made, the latest first. */
@@ -80,6 +81,17 @@ export function ImportLink({ className }: { className: string }) {
   )
 }
 
+/** An article that the user wants to read makes a dictionary too. */
+export function ArticleWordsLink({ className }: { className: string }) {
+  const { t } = useTranslation()
+  return (
+    <Link to="/articles" state={PASTE_STATE} className={className}>
+      <IconArticle className="mr-1 -ml-0.5 h-4 w-4" aria-hidden />
+      {t('study.gallery')}
+    </Link>
+  )
+}
+
 type MyDictionariesProps = {
   practices: Map<string, DictPractice>
   currentDictId: string
@@ -98,7 +110,10 @@ export default function MyDictionaries({ practices, currentDictId, onOpen }: MyD
         <p className="mt-2 max-w-lg text-sm leading-6 text-muted-foreground">
           {t(isPhone ? 'phone.ownDictsDetail' : 'gallery.myEmptyDetail')}
         </p>
-        {!isPhone && <ImportLink className={cn(buttonVariants(), 'mt-6')} />}
+        <div className="mt-6 flex flex-wrap justify-center gap-2">
+          <ArticleWordsLink className={buttonVariants({ size: isPhone ? 'lg' : undefined })} />
+          {!isPhone && <ImportLink className={buttonVariants({ variant: 'outline' })} />}
+        </div>
         <DeletedDictionaries />
       </div>
     )

@@ -1,0 +1,179 @@
+import type { Article, LineScoreInMode, Results } from '../article'
+import { findUntyped, placeAt, startOver, touch } from '../article'
+import { finishRound, recordFinishedArticle } from '../rounds'
+import type { TypedLine } from '../useArticlePage'
+import { saveDictionary, useDictRows } from './dictionary'
+import { loadMeanings } from './loadWords'
+import {
+  createStudy,
+  finishWords,
+  followDictionary,
+  getCurrentWords,
+  getSections,
+  getUnits,
+  goBack,
+  goOn,
+  learnAgain,
+  learnLooked,
+  leaveResult,
+  readAgain,
+} from './study'
+import { useArticleWords, useMeanings, useWordIndex } from './useWords'
+import type { FoundWord } from './words'
+import { toFoundWord, toKey } from './words'
+import { useLatestState } from '@/hooks/useLatestState'
+import { getCorrectedName } from '@/resources/customDictionaryIndex'
+import type { IArticleProgress, IArticleText } from '@/utils/db/articles'
+import { saveArticleRecord, saveProgress } from '@/utils/db/articles'
+import type { IStudy, StudyWord } from '@/utils/db/study'
+import { useEffect, useRef } from 'react'
+
+export type OwnArticle = Article & { text: IArticleText }
+export type LoadedStudy = { article: OwnArticle; progress: IArticleProgress; results: Results }
+
+/** What the user reads about a word. */
+export type StudyWordInfo = { name: string; trans: string[]; usphone: string; ukphone: string }
+
+/** The way through one article. Every step is saved at once, so that the user can close the page at any time. */
+export function useStudy(loaded: LoadedStudy) {
+  const { article } = loaded
+  const { lines } = article
+  const [state = loaded, setState, stateRef] = useLatestState<Pick<LoadedStudy, 'progress' | 'results'>>()
+  const getState = () => stateRef.current ?? loaded
+  const { progress, results } = state
+  const { study = createStudy() } = progress
+
+  const save = (study: IStudy, change: Partial<IArticleProgress> = {}) => {
+    const { progress, results } = getState()
+    const next = touch({ ...progress, ...change, study })
+    saveProgress(next)
+    setState({ progress: next, results: next.round === progress.round ? results : new Map() })
+  }
+  const getStudy = () => getState().progress.study ?? study
+  const update = (change: (study: IStudy) => IStudy) => {
+    const old = getStudy()
+    const next = change(old)
+    if (next !== old) save(next)
+  }
+
+  const { index, hasFailed, retry } = useWordIndex()
+  const words = useArticleWords(index, lines)
+  const rows = useDictRows(study.dict)
+
+  // The user can correct and delete the words on the page of the dictionary.
+  const updateRef = useRef(update)
+  updateRef.current = update
+  const { dict } = study
+  useEffect(() => {
+    if (!rows || !dict) return
+    updateRef.current((study) =>
+      study.dict === dict ? followDictionary(study, lines, new Set(rows.keys()), (name) => getCorrectedName(dict, name)) : study,
+    )
+  }, [rows, dict, lines])
+
+  // For the words that the dictionary could not be made for.
+  const without = rows === null ? study.words : []
+  useMeanings(index, index ? without.map(({ form }) => toKey(index, form)) : [])
+  const find = (word: StudyWord): FoundWord | undefined => {
+    const line = lines.findIndex(({ id }) => id === word.line)
+    if (!words || line < 0) return undefined
+    return toFoundWord(words.index, lines, words.isTech, toKey(words.index, word.form), { line, at: word.at, text: word.form })
+  }
+  const getInfo = (name: string): StudyWordInfo => {
+    const row = rows?.get(name)
+    if (row) return row
+    const word = study.words.find((word) => word.name === name)
+    return { name, trans: [], usphone: '', ukphone: '', ...(word && find(word)), ...(word && { name }) }
+  }
+
+  return {
+    article,
+    study,
+    progress,
+    results,
+    words,
+    rows,
+    isIndexMissing: hasFailed,
+    retry,
+    save,
+    getInfo,
+    currentWords: getCurrentWords(study, lines),
+    unitOf: getUnits(study, lines),
+    sections: getSections(study, lines),
+
+    setPlay: (play: IStudy['play']) => update((study) => ({ ...study, play })),
+    finishWords: (missed: string[], rest?: string[]) => update((study) => finishWords(study, lines, missed, rest)),
+    repeatWords: () => update((study) => ({ ...study, step: 'words', play: undefined })),
+    leaveResult: () => update((study) => leaveResult(study, lines)),
+    addLooked: (word: StudyWord) =>
+      update((study) => {
+        const { looked = [] } = study
+        return looked.some(({ name }) => name === word.name) ? study : { ...study, looked: [...looked, word] }
+      }),
+    removeLooked: (name: string) => update((study) => ({ ...study, looked: study.looked?.filter((word) => word.name !== name) })),
+    setSeen: (seen: number) => {
+      if (getStudy().seen !== seen) update((study) => ({ ...study, seen }))
+    },
+    goBack: () => update((study) => goBack(study, lines) ?? study),
+    goOn: (canLearn: boolean) => {
+      const next = goOn(getStudy(), lines, { canLearn })
+      const { progress, results } = getState()
+      // Whoever has typed all of it, a section at a time, has finished the article in that way too.
+      if (next.step !== 'end' || findUntyped(article, results).length > 0) return save(next)
+      const end = finishRound(article, progress, results, 'copy')
+      recordFinishedArticle(article)
+      save(next, end.progress)
+    },
+    learnLooked: async () => {
+      if (!index) return
+      const study = getStudy()
+      await loadMeanings(
+        index,
+        (study.looked ?? []).map(({ form }) => toKey(index, form)),
+      )
+      const looked = (study.looked ?? []).flatMap((word) => {
+        const found = find(word)
+        return found ? { ...found, name: word.name } : []
+      })
+      const next = learnLooked(study, lines)
+      const known = next.words.filter(({ name }) => !looked.some((word) => word.name === name))
+      const dict = await saveDictionary(
+        next,
+        article.text.name,
+        lines,
+        [...known.map(({ name }) => getInfo(name)), ...looked].sort(byOrder(next)),
+      )
+      save({ ...next, dict })
+    },
+    learnAgain: (words: StudyWord[]) => update((study) => learnAgain(study, words)),
+    readAgain: () => {
+      const { progress } = getState()
+      const { round, line, index, part, typedCount } = startOver(article, progress)
+      save(readAgain(getStudy()), { round, line, index, part, typedCount })
+    },
+    /** Before the sentences are typed on their own page: the first one of this section that is left. */
+    goToSection: () => {
+      const { results } = getState()
+      const study = getStudy()
+      const [from, to] = getSections(study, lines)[study.unit] ?? [0, lines.length]
+      const untyped = findUntyped(article, results).find((index) => index >= from && index < to)
+      save(study, placeAt(article, results, untyped ?? from))
+    },
+    typeLine: (index: number, result: TypedLine) => {
+      const { progress, results } = getState()
+      const line = lines[index].id
+      const score: LineScoreInMode = { ...result, mode: 'copy' }
+      const nextResults = new Map(results).set(line, score)
+      const next = touch({ ...progress, ...placeAt(article, nextResults, Math.min(index + 1, lines.length - 1)) })
+      saveArticleRecord({ article: article.id, round: progress.round, line, mode: 'copy', ...result }, next)
+      setState({ progress: next, results: nextResults })
+    },
+  }
+}
+
+const byOrder = ({ words }: IStudy) => {
+  const places = new Map(words.map(({ name }, index) => [name, index]))
+  return (a: { name: string }, b: { name: string }) => (places.get(a.name) ?? 0) - (places.get(b.name) ?? 0)
+}
+
+export type Study = ReturnType<typeof useStudy>

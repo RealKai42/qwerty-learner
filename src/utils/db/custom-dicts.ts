@@ -333,6 +333,43 @@ export async function addCustomWord(dictId: string, word: NewWord, now = Date.no
   return id
 }
 
+/**
+ * Makes the dictionary have these words and no others, in this order. A word that stays keeps its row, so that its records
+ * and its former spellings stay with it, and one that comes back gets its old row.
+ */
+export async function setCustomWords(dictId: string, words: (NewWord & { chapter: number })[], now = Date.now()) {
+  await changeCustomDicts(async () => {
+    const rows = await wordsOf(dictId).toArray()
+    const rowByKey = new Map<string, ICustomWord>()
+    rows.forEach((row) => {
+      const key = toNameKey(row.name)
+      const other = rowByKey.get(key)
+      if (!other || (other.deleted && (!row.deleted || row.updatedAt > other.updatedAt))) rowByKey.set(key, row)
+    })
+    const kept = new Set<string>()
+    const changed: ICustomWord[] = []
+    words.forEach(({ name, trans, usphone, ukphone, chapter }, order) => {
+      const old = rowByKey.get(toNameKey(name))
+      const next = { name: old?.name ?? name, trans, usphone, ukphone, chapter, order }
+      if (!old) return changed.push({ ...next, id: createWordId(dictId, now), dict: dictId, updatedAt: now })
+      kept.add(old.id)
+      const isSame =
+        !old.deleted &&
+        old.trans.join('\n') === trans.join('\n') &&
+        old.usphone === usphone &&
+        old.ukphone === ukphone &&
+        old.chapter === chapter &&
+        old.order === order
+      if (!isSame) changed.push({ ...old, ...next, deleted: undefined, updatedAt: timeAfter(old, now) })
+    })
+    rows.forEach((row) => {
+      if (!row.deleted && !kept.has(row.id)) changed.push({ ...row, deleted: true, updatedAt: timeAfter(row, now) })
+    })
+    await customDictDB.words.bulkPut(changed)
+  })
+  await showChange([dictId])
+}
+
 /** Merges the dictionaries of a backup, and lets the pages know them. */
 export async function mergeCustomDictBackup(backup: CustomDictBackup): Promise<{ preview: CustomDictPreview; undo?: () => Promise<void> }> {
   const { preview, undo } = await mergeCustomDicts(backup)

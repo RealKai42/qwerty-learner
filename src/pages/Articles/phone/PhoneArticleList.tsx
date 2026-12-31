@@ -1,6 +1,6 @@
 import SaveFailed from '../../Sentence/components/SaveFailed'
-import { loadArticle, preloadArticle, startOver } from '../article'
-import type { ArticleNotice } from '../articleState'
+import { preloadArticle } from '../article'
+import type { ArticleLocationState, ArticleNotice } from '../articleState'
 import { articleNoticeAtom } from '../articleState'
 import { countWords } from '../cleanText'
 import ArticleSearchInput from '../components/ArticleSearchInput'
@@ -9,9 +9,13 @@ import { parseDraft } from '../draft'
 import { createPastedArticle } from '../pasteArticle'
 import type { PasteDraft } from '../pasteDraft'
 import { findOwnName, readPasteDraft, savePasteDraft } from '../pasteDraft'
+import { chooseWordsOf, deleteOwn, restartOwn } from '../study/list'
+import { openPastedText } from '../study/paste'
+import { createStudy } from '../study/study'
 import type { ArticleItem, ArticleListData } from '../useArticleList'
-import { hasPlace, isDone, useArticleList, useArticleListData } from '../useArticleList'
+import { getActiveStudy, hasPlace, isDone, useArticleList, useArticleListData } from '../useArticleList'
 import { useArticleSaving } from '../useArticleSaving'
+import { useIsPasteAsked } from '../usePaste'
 import PasteSheet from './PasteSheet'
 import ToastRow from '@/components/ToastRow'
 import UndoToast from '@/components/UndoToast'
@@ -27,7 +31,6 @@ import { useScrollMemory } from '@/hooks/usePageMemory'
 import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
 import PhoneMenu from '@/pages/Typing/phone/PhoneMenu'
 import { getArticleUrl } from '@/utils/articleUrl'
-import { deletePastedArticle, saveProgress } from '@/utils/db/articles'
 import { useSetAtom } from 'jotai'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -69,7 +72,7 @@ function List({ data }: { data: ArticleListData }) {
   const list = useArticleList(data)
   const { query, isSearching, last, shownOwn, ownCount, pickedItems, shown, kind, kinds, getPlace } = list
   const [draft, setDraft] = useState(readPasteDraft)
-  const [isPasting, setIsPasting] = useState(false)
+  const [isPasting, setIsPasting] = useState(useIsPasteAsked())
   const [chosen, setChosen] = useState<ArticleItem>()
   const [message, setMessage] = useState<Message>()
   const pageRef = useRef<HTMLDivElement | null>(null)
@@ -81,9 +84,9 @@ function List({ data }: { data: ArticleListData }) {
     return () => window.clearTimeout(timer)
   }, [message])
 
-  const open = (id: string, kind: ArticleNotice['kind'] = 'resumed') => {
+  const open = (id: string, kind: ArticleNotice['kind'] = 'resumed', way?: ArticleLocationState['way']) => {
     setNotice({ id, notice: { kind } })
-    navigate(getArticleUrl(id), { state: { isFromList: true } })
+    navigate(getArticleUrl(id), { state: { isFromList: true, way } })
   }
 
   const renderRow = (item: ArticleItem) => {
@@ -184,7 +187,7 @@ function List({ data }: { data: ArticleListData }) {
                     <span className="block truncate text-[13px] leading-5 text-muted-foreground">{getPlace(last)}</span>
                   </span>
                   <span className="flex h-8 shrink-0 items-center rounded-full bg-primary px-3 text-[15px] font-medium text-primary-foreground">
-                    {t('article.goOn')}
+                    {t(getActiveStudy(last.progress) ? 'study.list.goOn' : 'article.goOn')}
                   </span>
                 </button>
                 {last.text && renderMore(last)}
@@ -275,23 +278,34 @@ function List({ data }: { data: ArticleListData }) {
         onClose={() => setIsPasting(false)}
         draft={draft}
         onChange={setDraft}
-        onStart={(name, lines, sameId) => {
+        onPasted={async (text) => {
+          const opened = await openPastedText(text)
+          if (!opened) return false
+          setIsPasting(false)
+          runWhenClosed(() => open(opened.id, opened.isOld ? 'pastedBefore' : 'resumed'))
+          return true
+        }}
+        onStart={(name, lines, isCode, sameId) => {
           savePasteDraft(undefined)
           setIsPasting(false)
-          const id = sameId ?? createPastedArticle(name, lines)
+          const id = sameId ?? createPastedArticle(name, lines, isCode ? undefined : createStudy())
           runWhenClosed(() => open(id, sameId === undefined ? 'resumed' : 'pastedBefore'))
         }}
       />
       <OwnArticleSheet
         item={chosen}
         onClose={() => setChosen(undefined)}
-        onRestart={async ({ id, progress }) => {
-          const article = await loadArticle(id)
-          if (article && progress) saveProgress(startOver(article, progress))
-          runWhenClosed(() => open(id))
+        onWords={async (item) => {
+          const way = await chooseWordsOf(item)
+          runWhenClosed(() => open(item.id, 'resumed', way))
         }}
-        onDelete={async ({ id, name }) => {
-          const undo = await deletePastedArticle(id)
+        onRestart={async (item) => {
+          await restartOwn(item)
+          runWhenClosed(() => open(item.id))
+        }}
+        onDelete={async (item) => {
+          const { name } = item
+          const undo = await deleteOwn(item)
           setMessage({ text: t('article.deleted', { name }), undo })
         }}
       />
@@ -331,7 +345,10 @@ function PasteEntry({ draft, onOpen, onDiscard }: PasteEntryProps) {
             </span>
           </span>
         ) : (
-          t('article.paste.open')
+          <span className="min-w-0">
+            <span className="block font-medium text-foreground">{t('study.paste.open')}</span>
+            <span className="block text-[13px] leading-5 text-muted-foreground">{t('study.paste.detail')}</span>
+          </span>
         )}
       </button>
       {waiting && (
@@ -351,16 +368,18 @@ function PasteEntry({ draft, onOpen, onDiscard }: PasteEntryProps) {
 type OwnArticleSheetProps = {
   item: ArticleItem | undefined
   onClose: () => void
+  onWords: (item: ArticleItem) => void
   onRestart: (item: ArticleItem) => void
   onDelete: (item: ArticleItem) => void
 }
 
 /** What the user can do with an article of their own. The text is only changed on a computer. */
-function OwnArticleSheet({ item, onClose, onRestart, onDelete }: OwnArticleSheetProps) {
+function OwnArticleSheet({ item, onClose, onWords, onRestart, onDelete }: OwnArticleSheetProps) {
   const { t } = useTranslation()
   // The name stays while the sheet goes away.
   const lastRef = useRef(item)
   if (item) lastRef.current = item
+  const study = getActiveStudy(lastRef.current?.progress)
   const choose = (action: (item: ArticleItem) => void) => () => {
     if (item) action(item)
     onClose()
@@ -368,8 +387,11 @@ function OwnArticleSheet({ item, onClose, onRestart, onDelete }: OwnArticleSheet
   return (
     <Sheet isOpen={!!item} onClose={onClose} title={lastRef.current?.name ?? ''}>
       <div className="flex flex-col gap-2.5">
+        <button type="button" className={PHONE_BUTTON} onClick={choose(onWords)}>
+          {t(study?.words.length ? 'study.changeWords' : 'study.chooseWords')}
+        </button>
         <button type="button" className={PHONE_BUTTON} onClick={choose(onRestart)}>
-          {t('article.restart')}
+          {t(study ? 'study.list.restart' : 'article.restart')}
         </button>
         <button type="button" className={`${PHONE_BUTTON} text-destructive!`} onClick={choose(onDelete)}>
           {t('article.delete')}
