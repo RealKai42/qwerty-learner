@@ -14,8 +14,10 @@ export const SHORT_ANSWER_BREAK = 1500
 export const EXAM_ANSWERS_DICT = 'ielts-listening-answers'
 
 /** The meaning of a word. The first line of an answer says only what it is, as the rest is what is read, and would give it away. */
-export const getMeaning = (word: Pick<Word, 'notation' | 'trans'>, language: LanguageType, isAnswerHidden: boolean) =>
-  (isAnswerHidden && isExamAnswer(word, language) ? word.trans.slice(0, 1) : word.trans).join('；')
+export function getMeaning(word: Pick<Word, 'notation' | 'trans'>, language: LanguageType, isAnswerHidden: boolean): string {
+  if (!isExamAnswer(word, language)) return word.trans.join('；')
+  return isAnswerHidden ? word.trans[0] : word.trans.join('：')
+}
 
 const MONTHS = 'January February March April May June July August September October November December'.split(' ')
 const SHORT_MONTHS: Record<string, string[]> = {
