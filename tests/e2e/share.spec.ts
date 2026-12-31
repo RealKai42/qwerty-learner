@@ -68,6 +68,12 @@ function expectFileName(download: Download, name: string) {
   expect([name, name.replace(/ /g, '_'), 'download']).toContain(download.suggestedFilename())
 }
 
+/**
+ * For tests that change the picture again and again. The paper that falls over the results takes most of the time of a machine
+ * without a graphics card, and every click there waits for several frames.
+ */
+const holdPaper = (page: Page) => page.emulateMedia({ reducedMotion: 'reduce' })
+
 /** Types CET-4 chapter 1, with one wrong key. */
 async function finishChapter(page: Page) {
   await page.goto('/')
@@ -162,10 +168,12 @@ test.describe('after a chapter of words', () => {
     expect(file.equals(Buffer.from(shownBytes))).toBe(true)
   })
 
-  test('the dark picture and another illustration are one press away', async ({ page }) => {
+  test('the dark picture is one press away, and the light one is too', async ({ page }) => {
+    await holdPaper(page)
     await finishChapter(page)
     await openShare(page, '分享你的成绩给朋友')
     const light = await readPicture(page)
+    expect(LIGHT_GROUNDS).toContain(light.ground)
 
     await button(page, '深色').click()
     await expect(button(page, '深色')).toHaveAttribute('aria-pressed', 'true')
@@ -176,10 +184,14 @@ test.describe('after a chapter of words', () => {
     await button(page, '深色').click()
     const lightAgain = await readNewPicture(page, dark)
     expect(lightAgain.ground).toBe(light.ground)
+  })
 
-    // Nine illustrations come one after another, and the ninth press is back at the first.
-    const grounds = [lightAgain.ground]
-    let last = lightAgain
+  test('nine illustrations come one after another, and then the first again', async ({ page }) => {
+    await holdPaper(page)
+    await finishChapter(page)
+    await openShare(page, '分享你的成绩给朋友')
+    let last = await readPicture(page)
+    const grounds = [last.ground]
     for (let press = 0; press < 9; press++) {
       await button(page, '换一张插画').click()
       last = await readNewPicture(page, last)
