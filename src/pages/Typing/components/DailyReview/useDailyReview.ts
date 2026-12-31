@@ -88,7 +88,10 @@ export function useLeftReviewCount(isReady: boolean): number | undefined {
   return count
 }
 
-/** Opens the review of today: the cards for English, and for other languages a list in place of the current chapter. */
+/**
+ * Opens the review of today: the cards for English, and for other languages a list in place of the current chapter.
+ * `language` is for another one than that of the current dictionary.
+ */
 export function useStartReview() {
   const { t } = useTranslation()
   const { language } = useAtomValue(currentDictInfoAtom)
@@ -100,15 +103,16 @@ export function useStartReview() {
 
   /** Returns whether there was a word to review. */
   return useCallback(
-    async (options?: { isMore: boolean }): Promise<boolean> => {
-      if (language === 'en') {
+    async (options?: { isMore?: boolean; language?: LanguageType }): Promise<boolean> => {
+      const chosen = options?.language ?? language
+      if (chosen === 'en') {
         navigate(START_CARDS_PATH, { state: nextPageState })
         return true
       }
       if (isLoadingRef.current) return true
       isLoadingRef.current = true
       try {
-        const words = await startTodaysReview(language, options)
+        const words = await startTodaysReview(chosen, options)
         if (words.length > 0 && isOpenRef.current) start(DAILY_REVIEW_ID, words)
         return words.length > 0
       } catch (error) {

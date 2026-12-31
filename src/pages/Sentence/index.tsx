@@ -65,13 +65,23 @@ export default function SentencePage() {
             <div className="flex">
               <EmptyMessage
                 title={t(isEmpty ? page.emptyTitle : 'sentence.result.finishedDictionary')}
-                detail={isEmpty ? t('sentence.emptyDetail') : getDictionaryName(dictionary)}
+                detail={
+                  isEmpty
+                    ? t(page.isOtherLanguage ? 'sentence.otherLanguageDetail' : 'sentence.emptyDetail')
+                    : getDictionaryName(dictionary)
+                }
               />
             </div>
             <div className="-mt-10 flex gap-3">
-              <Button type="button" onClick={page.openGallery}>
-                {t('sentence.chooseDictionary')}
-              </Button>
+              {isEmpty && page.isOtherLanguage ? (
+                <Button type="button" onClick={page.openWords}>
+                  {t('sentence.backToWords')}
+                </Button>
+              ) : (
+                <Button type="button" onClick={page.openGallery}>
+                  {t('sentence.chooseDictionary')}
+                </Button>
+              )}
               <Button type="button" variant="outline" onClick={() => (isEmpty ? page.openDict('cet4') : goToGroup(0))}>
                 {t(isEmpty ? 'sentence.openDefault' : 'sentence.result.restart')}
               </Button>

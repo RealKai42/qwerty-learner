@@ -113,7 +113,13 @@ test.describe('the articles', () => {
     await expect(library(page).getByRole('listitem').first()).toContainText('狐狸和葡萄')
     await expect(library(page).getByRole('listitem').filter({ hasText: '双城记' })).toContainText('较难')
 
-    // The arrow keys go through them too.
+    // The arrow keys go through them too, after the texts of the dictionary.
+    const texts = page.getByRole('region', { name: '「CET-4」的短文' }).getByRole('listitem')
+    await expect(texts).toHaveCount(3)
+    for (const text of await texts.all()) {
+      await page.keyboard.press('ArrowDown')
+      await expect(text.getByRole('button')).toBeFocused()
+    }
     await page.keyboard.press('ArrowDown')
     await expect(first.getByRole('button')).toBeFocused()
 
