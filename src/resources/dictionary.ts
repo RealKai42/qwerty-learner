@@ -18,7 +18,7 @@ const chinaExam: DictionaryResource[] = [
   {
     id: 'cet4-outline',
     name: '四级大纲词汇',
-    description: '按四级大纲收词，含基础词，按字母排列，适合从头背',
+    description: '按四级大纲收词，含基础词，按字母排列',
     category: '中国考试',
     tags: ['大学英语'],
     url: '/dicts/cet4-outline.json',

@@ -606,6 +606,11 @@
       "continue": "Continue",
       "continueName": "Continue {{name}}"
     },
+    "startHere": {
+      "label": "Start here",
+      "start": "Start",
+      "startName": "Start {{name}}"
+    },
     "languages": "Language",
     "moreLanguages": "More",
     "fewerLanguages": "Less",
@@ -985,6 +990,7 @@
     },
     "start": "Start practicing",
     "slogan": "Words learning and English muscle memory training software designed for keyboard workers",
+    "otherLanguages": "Also for Japanese, Korean, German, French and 5 more languages",
     "freeFor": "Open source, non-profit, and free for {{days, number}} days."
   },
   "keyboard": {

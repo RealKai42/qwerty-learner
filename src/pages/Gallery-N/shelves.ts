@@ -1,13 +1,13 @@
 import { getShelfText } from '@/i18n/dictionary'
 import { dictionaries, idDictionaryMap } from '@/resources/dictionary'
-import type { DictionaryLanguage, DictionarySet, DictionaryTab } from '@/resources/dictionaryShelves'
+import type { DictionaryLanguage, DictionarySet, DictionaryTab, StartingPoint } from '@/resources/dictionaryShelves'
 import { dictionaryLanguages, dictionaryTabs, dictionaryVolumes, supersededDictionaries } from '@/resources/dictionaryShelves'
 import type { Dictionary } from '@/typings'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
 
 /** Dictionaries in a grid of cards, or the volumes of a set. */
 export type ShelfBlock = { dictionaries: Dictionary[] } | { set: DictionarySet }
-export type ArrangedShelf = { name: string; hint?: string; blocks: ShelfBlock[] }
+export type ArrangedShelf = { name: string; hint?: string; startWith?: StartingPoint[]; blocks: ShelfBlock[] }
 export type ArrangedTab = Omit<DictionaryTab, 'shelves'> & { shelves: ArrangedShelf[] }
 export type ShelfPosition = { tab: number; shelf: number }
 
@@ -37,7 +37,7 @@ function arrangeTabs(): ArrangedTab[] {
 
   return dictionaryTabs.map((tab, tabIndex) => ({
     ...tab,
-    shelves: tab.shelves.map(({ name, hint, items }, shelfIndex) => {
+    shelves: tab.shelves.map(({ name, hint, startWith, items }, shelfIndex) => {
       const blocks: ShelfBlock[] = []
       ;[...items, ...(unlisted.get(`${tabIndex}-${shelfIndex}`) ?? [])].forEach((item) => {
         if (typeof item !== 'string') {
@@ -49,7 +49,7 @@ function arrangeTabs(): ArrangedTab[] {
         if (last && 'dictionaries' in last) last.dictionaries.push(dictionary)
         else blocks.push({ dictionaries: [dictionary] })
       })
-      return { name, hint, blocks }
+      return { name, hint, startWith, blocks }
     }),
   }))
 }

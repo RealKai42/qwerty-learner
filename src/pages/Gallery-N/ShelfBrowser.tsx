@@ -2,6 +2,7 @@ import DictionaryCard from './DictionaryCard'
 import DictionarySetRow from './DictionarySetRow'
 import LanguageSwitch, { OWN } from './LanguageSwitch'
 import MyDictionaries from './MyDictionaries'
+import StartHere from './StartHere'
 import type { DictPractice } from './hooks/useDictPractices'
 import type { ArrangedShelf, ShelfPosition } from './shelves'
 import { MY_TAB, arrangedTabs, getLanguagePosition, getShelfPosition, isListed, languageShelves } from './shelves'
@@ -10,7 +11,7 @@ import { useIndicator } from '@/components/ui/indicator'
 import { CHIP, FOCUS_RING } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { getShelfText } from '@/i18n/dictionary'
-import type { DictionaryTab } from '@/resources/dictionaryShelves'
+import type { DictionaryTab, StartingPoint } from '@/resources/dictionaryShelves'
 import { RadioGroup } from 'radix-ui'
 import type { ComponentType, RefObject, SVGProps } from 'react'
 import { useEffect, useRef, useState } from 'react'
@@ -79,7 +80,12 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
   if (shown.language !== language) setShown({ language, isNew: true })
   const tabs = languageShelves.find(({ id }) => id === language)?.tabs ?? []
   // The dictionaries of the user have a tab of their own, after the ones of the site.
-  const { shelves, isOnePage } = isMine ? { shelves: [], isOnePage: false } : arrangedTabs[position.tab]
+  const { shelves, isOnePage, startWith } = isMine ? { shelves: [], isOnePage: false, startWith: undefined } : arrangedTabs[position.tab]
+  // Whoever has practiced one of these dictionaries has found the way.
+  const hasBegun = Array.from(listProps.practices.keys()).some((id) => {
+    const { tab, shelf } = getShelfPosition(id)
+    return tab === position.tab && (isOnePage || shelf === position.shelf)
+  })
 
   return (
     <>
@@ -134,6 +140,7 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
       )}
 
       <div key={language ?? OWN} className={`pt-4 ${shown.isNew ? 'shelves-in' : ''}`}>
+        {startWith && !hasBegun && <StartHere points={startWith} onOpen={listProps.onOpen} />}
         {isMine ? (
           <MyDictionaries {...listProps} />
         ) : isOnePage ? (
@@ -146,14 +153,18 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
             ))}
           </div>
         ) : (
-          <ShelfContent key={`${position.tab}-${position.shelf}`} shelf={shelves[position.shelf]} {...listProps} />
+          <ShelfContent key={`${position.tab}-${position.shelf}`} shelf={shelves[position.shelf]} isNew={!hasBegun} {...listProps} />
         )}
       </div>
     </>
   )
 }
 
-function ShelfContent({ shelf: { hint, blocks }, practices, currentDictId, onOpen }: ShelfListProps & { shelf: ArrangedShelf }) {
+/** With `isNew`, the cards say which dictionary to begin with. */
+function ShelfContent(props: ShelfListProps & { shelf: ArrangedShelf; isNew?: boolean }) {
+  const { shelf, isNew, practices, currentDictId, onOpen } = props
+  const { hint, startWith, blocks } = shelf
+  const isStillNew = ({ id, sameExam }: StartingPoint) => (sameExam ? ![id, ...sameExam].some((id) => practices.has(id)) : isNew)
   return (
     <>
       {hint && <p className="mb-1.5 text-[13px] text-muted-foreground">{getShelfText(hint)}</p>}
@@ -180,6 +191,7 @@ function ShelfContent({ shelf: { hint, blocks }, practices, currentDictId, onOpe
                     dictionary={dictionary}
                     practice={practices.get(dictionary.id)}
                     isCurrent={dictionary.id === currentDictId}
+                    startNote={startWith?.find((point) => point.id === dictionary.id && isStillNew(point))?.note}
                     onOpen={onOpen}
                   />
                 ))}
