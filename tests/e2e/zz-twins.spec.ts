@@ -163,6 +163,8 @@ for (const pace of [30, 5]) {
       await page.keyboard.type('ljvf', { delay: pace })
       await word(page, 'до́ма')
       await expect.poll(async () => (await getPlayed()).at(-1), { timeout: 5000 }).toBe(TWIN_FILES[2])
+      await page.waitForTimeout(1500)
+      if (test.info().repeatEachIndex < 6) throw new Error('print the log')
     } catch (error) {
       const log = await page.evaluate(() => (window as Window & { __log?: string[] }).__log ?? [])
       console.log(`PROBELOG ${pace}\n${log.map((line) => `PL ${line}`).join('\n')}`)
