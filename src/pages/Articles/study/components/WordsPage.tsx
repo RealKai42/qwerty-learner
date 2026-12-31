@@ -87,72 +87,78 @@ export default function WordsPage({ page }: { page: Study }) {
   )
   const skipText = t(study.extra && !study.isPaused ? 'study.words.leave' : 'study.words.skip')
 
+  // On a phone on its side, what the word means is beside it.
+  const half = 'low:min-w-0 low:flex-1'
   const face = (
     <div
-      className={`mx-auto flex w-full max-w-[640px] flex-1 flex-col text-center ${isPhone ? 'pt-1 pb-2' : 'pt-[clamp(8px,calc((100vh-640px)*0.35),80px)] pb-6'}`}
+      className={`mx-auto flex w-full max-w-[640px] flex-1 flex-col text-center low:max-w-none low:flex-row low:items-center low:gap-4 ${isPhone ? 'pt-1 pb-2' : 'pt-[clamp(8px,calc((100vh-640px)*0.35),80px)] pb-6'}`}
     >
-      <p role="status" className="mb-3 text-[13px] text-muted-foreground tabular-nums phone:mb-1.5 phone:text-[15px] low:mb-0">
-        {status}
-      </p>
-      <div key={turn} role="heading" aria-level={2} aria-label={isHidden ? undefined : name}>
-        <PhoneWord
-          typing={typing}
-          version={version}
-          width={isPhone ? Math.min(window.innerWidth, 520) - 16 : WIDTH}
-          scale={isPhone && isLow ? 0.75 : 1}
-          isPeeking={false}
-          isLetterCountHidden={pass === 2 && !isLetterCountShown}
-          wrong={wrong}
-          shakeCount={shakeCount}
-          onPeek={noop}
-        />
+      <div className={half}>
+        <p role="status" className="mb-3 text-[13px] text-muted-foreground tabular-nums phone:mb-1.5 phone:text-[15px] low:mb-0">
+          {status}
+        </p>
+        <div key={turn} role="heading" aria-level={2} aria-label={isHidden ? undefined : name}>
+          <PhoneWord
+            typing={typing}
+            version={version}
+            width={isLow ? window.innerWidth / 2 - 32 : isPhone ? Math.min(window.innerWidth, 520) - 16 : WIDTH}
+            scale={isPhone && isLow ? 0.75 : 1}
+            isPeeking={false}
+            isLetterCountHidden={pass === 2 && !isLetterCountShown}
+            wrong={wrong}
+            shakeCount={shakeCount}
+            onPeek={noop}
+          />
+        </div>
+        <div className="mt-1 flex min-h-9 items-center justify-center gap-1.5 phone:min-h-11 low:mt-0 low:min-h-0">
+          {!isHidden && (
+            <>
+              {isPhoneticOpen && <Phonetic word={info} isEnglish />}
+              <WordPronunciationIcon
+                key={turn}
+                word={info}
+                lang="en"
+                autoPlay={isAutoPlay}
+                canUsePreloaded
+                label={t('common.playPronunciation')}
+                className="h-8 w-8 phone:h-11 phone:w-11"
+                iconClassName="mx-auto h-5 w-5"
+              />
+            </>
+          )}
+        </div>
       </div>
-      <div className="mt-1 flex min-h-9 items-center justify-center gap-1.5 phone:min-h-11 low:mt-0 low:min-h-0">
-        {!isHidden && (
-          <>
-            {isPhoneticOpen && <Phonetic word={info} isEnglish />}
-            <WordPronunciationIcon
-              key={turn}
-              word={info}
-              lang="en"
-              autoPlay={isAutoPlay}
-              canUsePreloaded
-              label={t('common.playPronunciation')}
-              className="h-8 w-8 phone:h-11 phone:w-11"
-              iconClassName="mx-auto h-5 w-5"
-            />
-          </>
-        )}
+      <div className={half}>
+        <div
+          lang="zh-Hans"
+          data-testid="study-meaning"
+          className="mt-2 line-clamp-4 text-xl leading-relaxed text-foreground phone:mt-1 phone:line-clamp-3 phone:text-lg low:mt-0 low:line-clamp-2 low:text-base"
+        >
+          {info.trans.length > 0 ? info.trans.map((row, index) => <p key={index}>{row}</p>) : <p>{t('study.words.noMeaning')}</p>}
+        </div>
+        <p
+          lang="en"
+          translate="no"
+          data-testid="study-sentence"
+          className="mx-auto mt-5 max-w-[600px] text-[17px] leading-relaxed text-secondary-foreground phone:mt-2 phone:line-clamp-4 phone:text-[15px] low:mt-1 low:line-clamp-2! low:leading-snug"
+        >
+          <Before text={line.slice(0, word.at)} />
+          {isHidden ? (
+            <span
+              aria-label={t('study.words.blank')}
+              className="mx-0.5 inline-block border-b-2 border-brand-line align-baseline"
+              style={{ width: `${Math.max(4, word.form.length) * 0.55}em` }}
+            >
+              &nbsp;
+            </span>
+          ) : (
+            <strong className="font-semibold text-foreground">{word.form}</strong>
+          )}
+          {line.slice(word.at + word.form.length)}
+        </p>
       </div>
-      <div
-        lang="zh-Hans"
-        data-testid="study-meaning"
-        className="mt-2 line-clamp-4 text-xl leading-relaxed text-foreground phone:mt-1 phone:line-clamp-3 phone:text-lg low:mt-0 low:line-clamp-2 low:text-base"
-      >
-        {info.trans.length > 0 ? info.trans.map((row, index) => <p key={index}>{row}</p>) : <p>{t('study.words.noMeaning')}</p>}
-      </div>
-      <p
-        lang="en"
-        translate="no"
-        data-testid="study-sentence"
-        className="mx-auto mt-5 max-w-[600px] text-[17px] leading-relaxed text-secondary-foreground phone:mt-2 phone:line-clamp-4 phone:text-[15px] low:mt-1 low:line-clamp-2"
-      >
-        <Before text={line.slice(0, word.at)} />
-        {isHidden ? (
-          <span
-            aria-label={t('study.words.blank')}
-            className="mx-0.5 inline-block border-b-2 border-brand-line align-baseline"
-            style={{ width: `${Math.max(4, word.form.length) * 0.55}em` }}
-          >
-            &nbsp;
-          </span>
-        ) : (
-          <strong className="font-semibold text-foreground">{word.form}</strong>
-        )}
-        {line.slice(word.at + word.form.length)}
-      </p>
       {!isPhone && lastInfo && (
-        <p className="mt-auto truncate pt-4 text-[13px] text-muted-foreground">
+        <p className="mt-auto truncate pt-4 text-[13px] text-muted-foreground low:hidden">
           {t('study.words.last')}{' '}
           <span lang="en" translate="no" className="font-mono text-secondary-foreground">
             {lastInfo.name}
@@ -196,10 +202,10 @@ export default function WordsPage({ page }: { page: Study }) {
 }
 
 /** A long sentence shows the end of what is before the word, so that the word itself is always in view on a phone. */
-const MAX_BEFORE = 90
 function Before({ text }: { text: string }) {
   const isPhone = useIsPhone()
-  if (!isPhone || text.length <= MAX_BEFORE) return <>{text}</>
-  const rest = text.slice(-MAX_BEFORE)
+  const max = useIsLow() ? 40 : 90
+  if (!isPhone || text.length <= max) return <>{text}</>
+  const rest = text.slice(-max)
   return <>…{rest.slice(rest.indexOf(' ') + 1)}</>
 }

@@ -380,7 +380,7 @@ export default function ChoosePage(props: ChoosePageProps) {
           <div className={`shrink-0 text-[13px] leading-5 text-muted-foreground ${isPhone ? 'px-column pb-2' : 'px-1 pb-3'}`}>
             <p>
               {t('common.wordCount', { total: text.wordCount.toLocaleString() })}
-              {t('common.comma')}
+              {t('study.reading.stop')}
               {t(isPhone ? 'study.choose.phoneHint' : 'study.choose.hint')} {note}
             </p>
             {(clutter.length > 0 || beforeClutter) && (
