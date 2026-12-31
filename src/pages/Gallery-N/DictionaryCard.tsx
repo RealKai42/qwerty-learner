@@ -1,7 +1,7 @@
 import type { DictPractice } from './hooks/useDictPractices'
 import { followPointer } from '@/components/magicui/spotlight'
 import { FOCUS_RING } from '@/components/ui/styles'
-import { getDictionaryDescription, getDictionaryName } from '@/i18n/dictionary'
+import { getDictionaryDescription, getDictionaryName, getShelfText } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { getPhrases } from '@/utils/getPhrases'
 import { useTranslation } from 'react-i18next'
@@ -14,6 +14,8 @@ type DictionaryCardProps = {
   dictionary: Dictionary
   practice?: DictPractice
   isCurrent: boolean
+  /** Says that a beginner starts with this one. */
+  startNote?: string
   /** Replaces the description of the dictionary on the card. */
   description?: string
   /** Looks focused, while the focus is in the search box. */
@@ -21,12 +23,14 @@ type DictionaryCardProps = {
   onOpen: (dictId: string) => void
 }
 
-export default function DictionaryCard({ dictionary, practice, isCurrent, description, isMarked, onOpen }: DictionaryCardProps) {
+export default function DictionaryCard({ dictionary, practice, isCurrent, startNote, description, isMarked, onOpen }: DictionaryCardProps) {
   const { t } = useTranslation()
   const { chapterCount } = dictionary
   const name = getDictionaryName(dictionary)
   const shownDescription = description ?? getOwnDescription(dictionary)
   const phrases = getPhrases(shownDescription)
+  // CET-4 is the current one before anything is chosen. Any other was chosen by the user.
+  const isCurrentShown = isCurrent && !(startNote && dictionary.id === 'cet4')
   const progress = practice ? Math.ceil((practice.practicedChapterCount / chapterCount) * 100) : 0
 
   return (
@@ -36,7 +40,7 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
       onClick={() => onOpen(dictionary.id)}
       onPointerMove={followPointer}
       // A search can find hundreds. The ones out of view are not laid out until they are scrolled to.
-      className={`spotlight flex h-28 flex-col rounded-lg border px-4 py-3 text-left [content-visibility:auto] active:bg-accent-press phone:h-auto ${FOCUS_RING} ${isMarked ? 'ring-2 ring-ring' : ''}`}
+      className={`spotlight flex h-28 flex-col rounded-lg border px-4 py-3 text-left [content-visibility:auto] active:bg-accent-press phone:h-auto ${startNote ? 'border-brand-line bg-brand-soft [--ground:color-mix(in_srgb,var(--primary)_8%,var(--background))]' : ''} ${FOCUS_RING} ${isMarked ? 'ring-2 ring-ring' : ''}`}
     >
       <span
         className="w-full truncate text-[15px] leading-5 font-medium text-foreground phone:line-clamp-2 phone:text-[17px] phone:leading-snug phone:whitespace-normal"
@@ -60,7 +64,11 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
       )}
       <span className="mt-auto flex w-full items-center gap-3 text-[13px] leading-5 text-muted-foreground tabular-nums phone:pt-1.5">
         <span>{t('common.wordCount', { total: dictionary.length })}</span>
-        {isCurrent && <span className="text-brand-strong">{t('gallery.current')}</span>}
+        {isCurrentShown ? (
+          <span className="text-brand-strong">{t('gallery.current')}</span>
+        ) : (
+          startNote && <span className="font-medium text-brand-strong">{getShelfText(startNote)}</span>
+        )}
         {practice?.isFinished ? (
           <span className="ml-auto flex items-center gap-1 text-brand-strong">
             <IconCheck className="h-3.5 w-3.5" aria-hidden />

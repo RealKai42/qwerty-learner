@@ -1,4 +1,5 @@
 import { listDictionaries, loadResource } from '../../scripts/dictionaries'
+import type { DictionaryTab } from '../../src/resources/dictionaryShelves'
 import { emulatePhone } from './phone-helpers'
 import { type Page, closeNewDialog, expect, readWord, test } from './setup'
 
@@ -45,9 +46,9 @@ test('a new user sees no recent practice, and starts a dictionary with one butto
   await page.goto('/gallery')
   await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toBeVisible()
   await expect(recent(page)).toHaveCount(0)
-  // Nothing was practiced yet, and still it is the one on the practice page.
-  await expect(page.getByText('正在练习')).toHaveCount(1)
-  await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toContainText('正在练习')
+  // It is the one on the practice page already, but nothing was practiced yet.
+  await expect(page.getByText('正在练习')).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toContainText('四级从这本开始')
 
   await page.getByRole('radio', { name: '中小学' }).click()
   await page.getByRole('button', { name: /^人教版 旧版 三上，/ }).click()
@@ -327,3 +328,62 @@ test('on a phone, the languages after the sixth are behind a key, and the chosen
   await expect(shown).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /西语/])
   await context.close()
 })
+
+test('a beginner sees which dictionary to begin with, until one of them is practiced', async ({ page }) => {
+  const start = page.getByRole('region', { name: '从这本开始' })
+  await page.goto('/gallery?language=de')
+  await expect(start).toContainText('歌德 A1')
+  await start.getByRole('button', { name: '开始练 歌德 A1' }).click()
+  await expect.poll(() => readWord(page)).toBe('hallo')
+
+  await addFinishedChapters(page, chapters('german-gaozhong', 1, 1_700_000_000))
+  await page.goto('/gallery?language=de')
+  await expect(page.getByRole('button', { name: /^歌德 A1/ })).toBeVisible()
+  await expect(start).toHaveCount(0)
+  // Another language is still new.
+  await page.getByRole('radio', { name: '韩语' }).click()
+  await expect(start).toContainText('延世韩国语 1')
+})
+
+test('for the exams in English, the cards themselves say where to begin', async ({ page }) => {
+  await page.goto('/gallery?language=en')
+  await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toContainText('四级从这本开始')
+  await expect(page.getByRole('button', { name: /^CET-6 六级/ })).toContainText('六级从这本开始')
+  await page.getByRole('radio', { name: '考研', exact: true }).click()
+  await expect(page.getByText('从这本开始')).toHaveCount(1)
+
+  // Whoever has practiced for one exam can still be new to the other.
+  await addFinishedChapters(page, chapters('cet4-outline', 1, 1_700_000_000))
+  await page.goto('/gallery?language=en')
+  await page.getByRole('radio', { name: '四六级', exact: true }).click()
+  await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toContainText('正在练习')
+  await expect(page.getByRole('button', { name: /^CET-6 六级/ })).toContainText('六级从这本开始')
+})
+
+test('every dictionary to begin with is on its own shelf', () => {
+  const { dictionaryTabs } = loadResource('dictionaryShelves.ts') as { dictionaryTabs: DictionaryTab[] }
+  dictionaryTabs.forEach((tab) => {
+    const own = tab.shelves.flatMap(({ items, startWith }) => {
+      const ids = items.flatMap((item) => (typeof item === 'string' ? [item] : item.volumes.map(([id]) => id)))
+      startWith?.forEach(({ id }) => expect(ids, id).toContain(id))
+      return ids
+    })
+    tab.startWith?.forEach(({ id }) => expect(own, id).toContain(id))
+  })
+})
+
+for (const [from, link] of [
+  ['/sentences', '句子'],
+  ['/memorize', '记单词'],
+]) {
+  test(`another language starts with its words, also when the gallery was opened from ${from}`, async ({ page }) => {
+    await page.goto(from)
+    await expect(page.getByRole('link', { name: link, exact: true })).toHaveAttribute('aria-current', 'page')
+    if (from === '/sentences') await page.getByRole('link', { name: '词库', exact: true }).click()
+    else await page.getByRole('button', { name: '换词典' }).click()
+    await page.getByRole('radio', { name: '德语' }).click()
+    await page.getByRole('button', { name: '开始练 歌德 A1' }).click()
+    await expect.poll(() => readWord(page)).toBe('hallo')
+    await expect(page).toHaveURL(/:\d+\/$/)
+  })
+}

@@ -1,6 +1,7 @@
 import type { PageLocationState } from '@/hooks/useBackToPractice'
 import { useNextPageState, usePracticePath } from '@/hooks/useBackToPractice'
 import { chooseShownChapter } from '@/pages/Typing/shownChapter'
+import { idDictionaryMap } from '@/resources/dictionary'
 import type { DictPlace } from '@/store/dictPlaceAtom'
 import { openChapterAtom } from '@/store/dictPlaceAtom'
 import { sentenceDictIdAtom } from '@/store/sentenceAtom'
@@ -19,7 +20,7 @@ export const useIsForSentences = () => {
   return usePracticePath() === '/sentences' && !isForCards
 }
 
-/** Opens a chapter on the practice page, or the cards when the gallery was opened from them, or the sentences of the dictionary. The sentences leave the place in the words as it is. */
+/** Opens a chapter on the practice page, or, for English, the cards when the gallery was opened from them, or the sentences of the dictionary. The sentences leave the place in the words as it is. */
 export default function useOpenChapter() {
   const openChapter = useSetAtom(openChapterAtom)
   const navigate = useNavigate()
@@ -30,7 +31,10 @@ export default function useOpenChapter() {
 
   return useCallback(
     (dictId: string, { chapter, progress }: DictPlace, isChosen = false) => {
-      if (isForSentences) {
+      // The sentences and the cards are for English. A beginner of another language would find an empty page there.
+      const language = idDictionaryMap[dictId]?.language ?? 'en'
+      const hasOnlyWords = !['en', 'code'].includes(language)
+      if (isForSentences && !hasOnlyWords) {
         setSentenceDict(dictId)
         // Otherwise, the sentences go on where they stopped.
         const state: SentenceLocationState = isChosen ? { chapter } : {}
@@ -39,7 +43,7 @@ export default function useOpenChapter() {
       }
       chooseShownChapter()
       openChapter({ dictId, chapter, progress })
-      if (isForCards) navigate('/memorize', { state: { from, depth } satisfies PageLocationState })
+      if (isForCards && !hasOnlyWords) navigate('/memorize', { state: { from, depth } satisfies PageLocationState })
       else navigate('/')
     },
     [depth, from, isForCards, isForSentences, navigate, openChapter, setSentenceDict],

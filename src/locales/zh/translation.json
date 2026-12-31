@@ -606,6 +606,11 @@
       "continue": "继续",
       "continueName": "继续 {{name}}"
     },
+    "startHere": {
+      "label": "从这本开始",
+      "start": "开始练",
+      "startName": "开始练 {{name}}"
+    },
     "languages": "语言",
     "moreLanguages": "更多",
     "fewerLanguages": "收起",
@@ -985,6 +990,7 @@
     },
     "start": "开始练习",
     "slogan": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件",
+    "otherLanguages": "也能练日、韩、德、法等 9 种外语",
     "freeFor": "开源、非盈利，已经免费开了 {{days, number}} 天。"
   },
   "keyboard": {
