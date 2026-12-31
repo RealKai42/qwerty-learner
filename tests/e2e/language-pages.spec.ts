@@ -58,16 +58,20 @@ test.describe('while another language is practiced', () => {
     await expect.poll(() => readWord(page)).toMatch(/^_+/)
   })
 
-  test('English cards that are due are one click away, and the dictionary stays', async ({ page }) => {
-    await addGerman(page)
-    await addEnglishCards(page)
-    await page.goto('/memorize')
-    await expect(page.getByRole('heading', { name: '今天有 3 个德语词要复习' })).toBeVisible()
-    await page.getByRole('button', { name: '还有 2 个英语词要复习' }).click()
-    await expect(page.getByRole('button', { name: /看答案/ })).toBeVisible()
-    await page.keyboard.press('Escape')
-    await expect.poll(() => readWord(page)).toBe('hallo')
-  })
+  for (const hasStarted of [false, true]) {
+    const who = hasStarted ? 'who has begun with the cards before' : 'who has only practiced'
+    test(`English cards that are due are one click away for a user ${who}, and the dictionary stays`, async ({ page }) => {
+      await setBefore(page, { memorizeConfig: { newPerDay: 10, goal: 'spell', source: 'dict', hasStarted } })
+      await addGerman(page)
+      await addEnglishCards(page)
+      await page.goto('/memorize')
+      await expect(page.getByRole('heading', { name: '今天有 3 个德语词要复习' })).toBeVisible()
+      await page.getByRole('button', { name: '还有 2 个英语词要复习' }).click()
+      await expect(page.getByRole('button', { name: /看答案/ })).toBeVisible()
+      await page.keyboard.press('Escape')
+      await expect.poll(() => readWord(page)).toBe('hallo')
+    })
+  }
 
   test('the texts of the dictionary come first, and the articles say that they are in English', async ({ page }) => {
     await addGerman(page)

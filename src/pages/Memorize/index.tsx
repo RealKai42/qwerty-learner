@@ -107,6 +107,8 @@ export default function MemorizePage() {
             clear()
             setIsBesideLanguage(true)
             setIsPlaying(true)
+            // The settings may stay the same, and then nothing else loads the words. If they change, that load takes the place of this one.
+            load()
           }}
           renderFailure={renderFailure}
         />
