@@ -1,7 +1,7 @@
 import { toSoundFile, toSpoken } from '@/utils/spokenWord'
 import { getSpokenWords } from '@/utils/spokenWords'
 import { expect, test } from '@playwright/test'
-import { existsSync, readdirSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
 
 test('a German word is read without the labels and short forms of the dictionary', () => {
   expect(toSpoken('der/die Bekannte', 'de')).toBe('der Bekannte')
@@ -28,6 +28,14 @@ test('the sounds of Italian, Portuguese and Indonesian words are on this site', 
   expect(existsSync(`public/sounds/it/${toSoundFile("l'amico")}`)).toBe(true)
   expect(existsSync(`public/sounds/pt/${toSoundFile('o comboio')}`)).toBe(true)
   expect(existsSync(`public/sounds/id/${toSoundFile('selamat siang')}`)).toBe(true)
+})
+
+test('every word of the dictionaries of Brazil has a sound with the accent of Brazil', () => {
+  for (const name of ['Brazil', 'Trade_Brazil', 'Power_Cars_Brazil']) {
+    const words: { name: string }[] = JSON.parse(readFileSync(`public/dicts/Portuguese_${name}.json`, 'utf8'))
+    const missing = words.filter(({ name }) => !existsSync(`public/sounds/pt-br/${toSoundFile(toSpoken(name, 'pt-br'))}`))
+    expect(missing.map(({ name }) => name)).toEqual([])
+  }
 })
 
 test('an Italian word is read without the short one before it', () => {

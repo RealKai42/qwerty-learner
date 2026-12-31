@@ -60,7 +60,7 @@ function CardOnShow({ session, cards, word }: CardProps) {
   const { typing, type, giveUp, playKeySound } = typed
   const isTyping = phase === 'copy' || phase === 'spell'
   const nextWord = queue[1]
-  usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, 'en'), undefined, true)
+  usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, 'en'), undefined, true, { language: 'en' })
 
   const days =
     word.again && word.state ? { forgotten: 0, recalled: word.state.dueDay - session.today } : previewDays(word.state, session.today)

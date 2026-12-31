@@ -2,7 +2,8 @@ import { SoundIcon } from './SoundIcon'
 import type { TooltipProps } from '@/components/Tooltip'
 import Tooltip from '@/components/Tooltip'
 import usePronunciationSound from '@/hooks/usePronunciation'
-import type { Word } from '@/typings'
+import { getOwnDict } from '@/hooks/useWordAccent'
+import type { LanguageType, Word } from '@/typings'
 import { useCallback, useEffect, useImperativeHandle, useRef } from 'react'
 import React from 'react'
 import { useTranslation } from 'react-i18next'
@@ -21,7 +22,9 @@ const Icon = React.forwardRef<
   WordPronunciationIconRef,
   {
     word: Word
-    lang: string
+    lang: LanguageType
+    /** The dictionary of the word, for one that does not bring it along. */
+    dictId?: string
     className?: string
     iconClassName?: string
     autoPlay?: boolean
@@ -42,6 +45,7 @@ const Icon = React.forwardRef<
     {
       word,
       lang,
+      dictId,
       className,
       iconClassName,
       autoPlay = false,
@@ -63,7 +67,7 @@ const Icon = React.forwardRef<
       canUsePreloaded ? undefined : false,
       word.notation,
       canUsePreloaded,
-      lang === 'en',
+      { language: lang, dict: dictId ?? getOwnDict(word) },
       isPaused,
     )
 

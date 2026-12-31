@@ -1,0 +1,4364 @@
+[
+  {
+    "name": "a empresa",
+    "trans": [
+      "名. 公司，厂商"
+    ]
+  },
+  {
+    "name": "a fábrica",
+    "trans": [
+      "名. 工厂，厂家"
+    ]
+  },
+  {
+    "name": "o fornecedor",
+    "trans": [
+      "名. 供应商，供货厂家（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o cliente",
+    "trans": [
+      "名. 客户，客人（女性用 a）"
+    ]
+  },
+  {
+    "name": "o comprador",
+    "trans": [
+      "名. 买方，采购员（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o vendedor",
+    "trans": [
+      "名. 销售员，业务员；卖方（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o gerente",
+    "trans": [
+      "名. 经理，主管（女性用 a）"
+    ]
+  },
+  {
+    "name": "o dono",
+    "trans": [
+      "名. 老板，店主（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o mercado",
+    "trans": [
+      "名. （某国、某行业的）市场，销路"
+    ]
+  },
+  {
+    "name": "o concorrente",
+    "trans": [
+      "名. （某一家）竞争对手，同行（女性用 a）"
+    ]
+  },
+  {
+    "name": "o produto",
+    "trans": [
+      "名. 产品，商品"
+    ]
+  },
+  {
+    "name": "o catálogo",
+    "trans": [
+      "名. 产品目录，图册"
+    ]
+  },
+  {
+    "name": "a amostra",
+    "trans": [
+      "名. 样品，货样"
+    ]
+  },
+  {
+    "name": "o modelo",
+    "trans": [
+      "名. 型号，款"
+    ]
+  },
+  {
+    "name": "a marca",
+    "trans": [
+      "名. 品牌"
+    ]
+  },
+  {
+    "name": "o tamanho",
+    "trans": [
+      "名. 尺寸，大小"
+    ]
+  },
+  {
+    "name": "a cor",
+    "trans": [
+      "名. 颜色，色号（复数 -es）"
+    ]
+  },
+  {
+    "name": "a quantidade",
+    "trans": [
+      "名. 数量，订货量"
+    ]
+  },
+  {
+    "name": "a qualidade",
+    "trans": [
+      "名. 质量，（货的）好坏"
+    ]
+  },
+  {
+    "name": "o preço",
+    "trans": [
+      "名. 价格，价钱"
+    ]
+  },
+  {
+    "name": "o desconto",
+    "trans": [
+      "名. 折扣，让价"
+    ]
+  },
+  {
+    "name": "o orçamento",
+    "trans": [
+      "名. 估价单，报价（服务、定做常用）；预算"
+    ]
+  },
+  {
+    "name": "negociar",
+    "trans": [
+      "动. 谈判，谈价"
+    ]
+  },
+  {
+    "name": "o contrato",
+    "trans": [
+      "名. 合同，协议书"
+    ]
+  },
+  {
+    "name": "a compra",
+    "trans": [
+      "名. 采购，进货"
+    ]
+  },
+  {
+    "name": "a venda",
+    "trans": [
+      "名. 销售，卖出"
+    ]
+  },
+  {
+    "name": "o pedido",
+    "trans": [
+      "名. 订单，订货；请求"
+    ]
+  },
+  {
+    "name": "o custo",
+    "trans": [
+      "名. 成本，费用"
+    ]
+  },
+  {
+    "name": "o lucro",
+    "trans": [
+      "名. 利润，赚头"
+    ]
+  },
+  {
+    "name": "o pagamento",
+    "trans": [
+      "名. 付款，货款"
+    ]
+  },
+  {
+    "name": "o banco",
+    "trans": [
+      "名. 银行，开户行"
+    ]
+  },
+  {
+    "name": "a moeda",
+    "trans": [
+      "名. 货币，币种；硬币"
+    ]
+  },
+  {
+    "name": "o dólar",
+    "trans": [
+      "名. 美元，美金（复数 -es）"
+    ]
+  },
+  {
+    "name": "o recibo",
+    "trans": [
+      "名. 收据，收条"
+    ]
+  },
+  {
+    "name": "a importação",
+    "trans": [
+      "名. 进口，进口业务（复数 -ões）"
+    ]
+  },
+  {
+    "name": "importar",
+    "trans": [
+      "动. 进口，从国外进货"
+    ]
+  },
+  {
+    "name": "a exportação",
+    "trans": [
+      "名. 出口，外销（复数 -ões）"
+    ]
+  },
+  {
+    "name": "exportar",
+    "trans": [
+      "动. 出口，销往国外"
+    ]
+  },
+  {
+    "name": "o imposto",
+    "trans": [
+      "名. 税，税金"
+    ]
+  },
+  {
+    "name": "a mercadoria",
+    "trans": [
+      "名. 货物，货品"
+    ]
+  },
+  {
+    "name": "enviar",
+    "trans": [
+      "动. 寄，发（货、邮件、文件）"
+    ]
+  },
+  {
+    "name": "o navio",
+    "trans": [
+      "名. 货轮，大船"
+    ]
+  },
+  {
+    "name": "o porto",
+    "trans": [
+      "名. 港口，码头"
+    ]
+  },
+  {
+    "name": "o caminhão",
+    "trans": [
+      "名. 卡车，货车（复数 -ões；葡萄牙写法少 nh 两个字母）"
+    ]
+  },
+  {
+    "name": "o depósito",
+    "trans": [
+      "名. 仓库，存货的地方；存款"
+    ]
+  },
+  {
+    "name": "a entrega",
+    "trans": [
+      "名. 交货，送货"
+    ]
+  },
+  {
+    "name": "receber",
+    "trans": [
+      "动. 收到，收取（货、款）"
+    ]
+  },
+  {
+    "name": "o atraso",
+    "trans": [
+      "名. 延误，耽搁"
+    ]
+  },
+  {
+    "name": "a garantia",
+    "trans": [
+      "名. 保修，质保"
+    ]
+  },
+  {
+    "name": "a reunião",
+    "trans": [
+      "名. 会议，碰头会（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o importador",
+    "trans": [
+      "名. 进口商（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o exportador",
+    "trans": [
+      "名. 出口商（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o atacadista",
+    "trans": [
+      "名. 批发商（女性用 a，葡萄牙说 grossista）"
+    ]
+  },
+  {
+    "name": "o varejista",
+    "trans": [
+      "名. 零售商（女性用 a，葡萄牙说 retalhista）"
+    ]
+  },
+  {
+    "name": "o atacado",
+    "trans": [
+      "名. 批发（葡萄牙说 venda por grosso）"
+    ]
+  },
+  {
+    "name": "o varejo",
+    "trans": [
+      "名. 零售，零售业（葡萄牙说 retalho）"
+    ]
+  },
+  {
+    "name": "o distribuidor",
+    "trans": [
+      "名. 经销商，分销商（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o representante comercial",
+    "trans": [
+      "名. 销售代理（拿佣金替厂家跑业务，女性用 a；复数 -ais）"
+    ]
+  },
+  {
+    "name": "o representante exclusivo",
+    "trans": [
+      "名. 独家代理（女性用 a，阴性词尾 -a）"
+    ]
+  },
+  {
+    "name": "o cliente em potencial",
+    "trans": [
+      "名. 潜在客户（女性用 a）"
+    ]
+  },
+  {
+    "name": "a prospecção",
+    "trans": [
+      "名. 开发客户，寻找新客户（复数 -ões，葡萄牙少一个 c）"
+    ]
+  },
+  {
+    "name": "prospectar",
+    "trans": [
+      "动. 开发（客户、市场）（葡萄牙少一个 c）"
+    ]
+  },
+  {
+    "name": "o lead",
+    "trans": [
+      "名. 销售线索，留下联系方式的意向客户（英语词）"
+    ]
+  },
+  {
+    "name": "a carteira de clientes",
+    "trans": [
+      "名. （业务员手里的）全部客户，客户群"
+    ]
+  },
+  {
+    "name": "o setor de compras",
+    "trans": [
+      "名. 采购部（葡萄牙说 departamento de compras）"
+    ]
+  },
+  {
+    "name": "o tomador de decisão",
+    "trans": [
+      "名. 决策人，拍板的人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o público-alvo",
+    "trans": [
+      "名. 目标客户群"
+    ]
+  },
+  {
+    "name": "o nicho de mercado",
+    "trans": [
+      "名. 小众市场，细分市场里的空当"
+    ]
+  },
+  {
+    "name": "a indicação",
+    "trans": [
+      "名. 介绍，推荐（复数 -ões）"
+    ]
+  },
+  {
+    "name": "fidelizar",
+    "trans": [
+      "动. 留住（客户），让客户长期买"
+    ]
+  },
+  {
+    "name": "a feira de negócios",
+    "trans": [
+      "名. 商贸展会"
+    ]
+  },
+  {
+    "name": "o pavilhão",
+    "trans": [
+      "名. 展馆（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o estande",
+    "trans": [
+      "名. 展位，展台（葡萄牙用英语原词）"
+    ]
+  },
+  {
+    "name": "o expositor",
+    "trans": [
+      "名. 参展商（阴性 -a）；陈列架"
+    ]
+  },
+  {
+    "name": "o crachá",
+    "trans": [
+      "名. 胸牌，工牌（有名字挂在身上的）"
+    ]
+  },
+  {
+    "name": "o credenciamento",
+    "trans": [
+      "名. （展会、活动的）报到登记，领证"
+    ]
+  },
+  {
+    "name": "o cartão de visita",
+    "trans": [
+      "名. 名片（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o fôlder",
+    "trans": [
+      "名. 折页宣传单（英语词；葡萄牙说 desdobrável）"
+    ]
+  },
+  {
+    "name": "o material de divulgação",
+    "trans": [
+      "名. 宣传资料"
+    ]
+  },
+  {
+    "name": "o mostruário",
+    "trans": [
+      "名. 样品册，（业务员带着的）一套样品"
+    ]
+  },
+  {
+    "name": "a linha de produtos",
+    "trans": [
+      "名. 产品线，产品系列"
+    ]
+  },
+  {
+    "name": "o portfólio",
+    "trans": [
+      "名. （公司的）全部产品、业务介绍；作品集"
+    ]
+  },
+  {
+    "name": "a rodada de negócios",
+    "trans": [
+      "名. 商务对接会（买家和供应商一对一轮流谈）"
+    ]
+  },
+  {
+    "name": "o networking",
+    "trans": [
+      "名. 拓展人脉（英语词）"
+    ]
+  },
+  {
+    "name": "a marca própria",
+    "trans": [
+      "名. 自有品牌，贴牌（葡萄牙也说 marca branca）"
+    ]
+  },
+  {
+    "name": "a exclusividade",
+    "trans": [
+      "名. 独家（代理、销售）权"
+    ]
+  },
+  {
+    "name": "o segmento",
+    "trans": [
+      "名. 行业领域，细分行业"
+    ]
+  },
+  {
+    "name": "atuar",
+    "trans": [
+      "动. （在某行业、市场）经营，从事业务"
+    ]
+  },
+  {
+    "name": "o showroom",
+    "trans": [
+      "名. 产品陈列室，样品间（英语词）"
+    ]
+  },
+  {
+    "name": "a visita à fábrica",
+    "trans": [
+      "名. 参观工厂"
+    ]
+  },
+  {
+    "name": "entrar em contato",
+    "trans": [
+      "短语. 联系（后接 com，葡萄牙最后一个词多一个 c）"
+    ]
+  },
+  {
+    "name": "retornar a ligação",
+    "trans": [
+      "短语. 回电话"
+    ]
+  },
+  {
+    "name": "o site",
+    "trans": [
+      "名. 公司网站，网站"
+    ]
+  },
+  {
+    "name": "a cotação",
+    "trans": [
+      "名. 报价，报价单；汇率牌价（复数 -ões）"
+    ]
+  },
+  {
+    "name": "cotar",
+    "trans": [
+      "动. 询价，让人报价"
+    ]
+  },
+  {
+    "name": "solicitar uma cotação",
+    "trans": [
+      "短语. （正式地）询价，请对方报价"
+    ]
+  },
+  {
+    "name": "a proposta comercial",
+    "trans": [
+      "名. 商业报价书，正式方案（复数 -ais）"
+    ]
+  },
+  {
+    "name": "a validade da proposta",
+    "trans": [
+      "名. 报价有效期"
+    ]
+  },
+  {
+    "name": "o preço unitário",
+    "trans": [
+      "名. 单价"
+    ]
+  },
+  {
+    "name": "o preço de tabela",
+    "trans": [
+      "名. 标价，目录价（打折前）"
+    ]
+  },
+  {
+    "name": "o preço de atacado",
+    "trans": [
+      "名. 批发价（葡萄牙说 preço por grosso）"
+    ]
+  },
+  {
+    "name": "o preço-alvo",
+    "trans": [
+      "名. 目标价，客户心里的价位"
+    ]
+  },
+  {
+    "name": "a faixa de preço",
+    "trans": [
+      "名. 价格区间，价位"
+    ]
+  },
+  {
+    "name": "o custo-benefício",
+    "trans": [
+      "名. 性价比（葡萄牙说 relação qualidade-preço）"
+    ]
+  },
+  {
+    "name": "a margem de lucro",
+    "trans": [
+      "名. 利润率，利润空间"
+    ]
+  },
+  {
+    "name": "o desconto por volume",
+    "trans": [
+      "名. 量大的优惠，数量折扣"
+    ]
+  },
+  {
+    "name": "a contraproposta",
+    "trans": [
+      "名. 还盘，还价方案"
+    ]
+  },
+  {
+    "name": "cobrir a oferta",
+    "trans": [
+      "短语. 给出不高于别家的价，跟价"
+    ]
+  },
+  {
+    "name": "negociável",
+    "trans": [
+      "形. 可以商量的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "chegar no preço",
+    "trans": [
+      "短语. （口语）把价格做到买家要的数"
+    ]
+  },
+  {
+    "name": "fechar negócio",
+    "trans": [
+      "短语. 成交，谈成生意"
+    ]
+  },
+  {
+    "name": "sem compromisso",
+    "trans": [
+      "短语. 不用承诺购买，买不买都行"
+    ]
+  },
+  {
+    "name": "o reajuste",
+    "trans": [
+      "名. 调价，涨价（合同、价目表按期进行）"
+    ]
+  },
+  {
+    "name": "reajustar",
+    "trans": [
+      "动. 调整（价格、工资），多指上调"
+    ]
+  },
+  {
+    "name": "repassar o custo",
+    "trans": [
+      "短语. 把增加的成本转给客户"
+    ]
+  },
+  {
+    "name": "a queda de preço",
+    "trans": [
+      "名. 降价，价格下跌"
+    ]
+  },
+  {
+    "name": "a guerra de preços",
+    "trans": [
+      "名. 价格战"
+    ]
+  },
+  {
+    "name": "o preço FOB",
+    "trans": [
+      "名. 离岸价（买方付海运费）"
+    ]
+  },
+  {
+    "name": "o preço CIF",
+    "trans": [
+      "名. 到岸价（含海运费和保险）"
+    ]
+  },
+  {
+    "name": "o Incoterm",
+    "trans": [
+      "名. 国际贸易术语（规定谁付运费、谁担风险）"
+    ]
+  },
+  {
+    "name": "o prazo de entrega",
+    "trans": [
+      "名. 交货期"
+    ]
+  },
+  {
+    "name": "a pronta entrega",
+    "trans": [
+      "名. 现货，马上能交货"
+    ]
+  },
+  {
+    "name": "sob encomenda",
+    "trans": [
+      "短语. 接单才做，订做"
+    ]
+  },
+  {
+    "name": "sob medida",
+    "trans": [
+      "短语. 按尺寸定做，量身定制（葡萄牙介词用 à）"
+    ]
+  },
+  {
+    "name": "o pedido mínimo",
+    "trans": [
+      "名. 起订量（英语缩写 MOQ）"
+    ]
+  },
+  {
+    "name": "o frete incluso",
+    "trans": [
+      "名. 包运费（葡萄牙说 portes incluídos）"
+    ]
+  },
+  {
+    "name": "a ficha técnica",
+    "trans": [
+      "名. 产品规格书，技术参数表"
+    ]
+  },
+  {
+    "name": "a amostra grátis",
+    "trans": [
+      "名. 免费样品"
+    ]
+  },
+  {
+    "name": "a amostra de pré-produção",
+    "trans": [
+      "名. 产前样（大货开做前的确认样）"
+    ]
+  },
+  {
+    "name": "aprovar a amostra",
+    "trans": [
+      "短语. 确认样品"
+    ]
+  },
+  {
+    "name": "a contra-amostra",
+    "trans": [
+      "名. 留样，封样（留着以后对照）"
+    ]
+  },
+  {
+    "name": "o protótipo",
+    "trans": [
+      "名. 原型，手板"
+    ]
+  },
+  {
+    "name": "o código do produto",
+    "trans": [
+      "名. 产品编号，货号"
+    ]
+  },
+  {
+    "name": "o SKU",
+    "trans": [
+      "名. 库存单位，最小货品编码（英语缩写）"
+    ]
+  },
+  {
+    "name": "o item",
+    "trans": [
+      "名. （单子上的）一项，一款货（复数 -ns）"
+    ]
+  },
+  {
+    "name": "fora de linha",
+    "trans": [
+      "短语. 停产，不再做了"
+    ]
+  },
+  {
+    "name": "o similar",
+    "trans": [
+      "名. 替代款，同类产品（复数 -es）"
+    ]
+  },
+  {
+    "name": "o logotipo",
+    "trans": [
+      "名. 公司标志，商标图案"
+    ]
+  },
+  {
+    "name": "a arte",
+    "trans": [
+      "名. （包装、印刷的）设计稿"
+    ]
+  },
+  {
+    "name": "personalizado",
+    "trans": [
+      "形. 定制的（印名字、标志等）"
+    ]
+  },
+  {
+    "name": "o valor total",
+    "trans": [
+      "名. 总金额（复数 -es）"
+    ]
+  },
+  {
+    "name": "a especificação",
+    "trans": [
+      "名. 规格，技术要求（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o acabamento",
+    "trans": [
+      "名. 表面处理，做工收尾"
+    ]
+  },
+  {
+    "name": "o peso líquido",
+    "trans": [
+      "名. 净重"
+    ]
+  },
+  {
+    "name": "o peso bruto",
+    "trans": [
+      "名. 毛重（含包装）"
+    ]
+  },
+  {
+    "name": "a tolerância dimensional",
+    "trans": [
+      "名. 尺寸公差（复数 -ais）"
+    ]
+  },
+  {
+    "name": "bivolt",
+    "trans": [
+      "形. 双电压的，110 和 220 伏通用（单复数相同）"
+    ]
+  },
+  {
+    "name": "a voltagem",
+    "trans": [
+      "名. 电压（各地不同，常见 127 或 220 伏，葡萄牙说 tensão）"
+    ]
+  },
+  {
+    "name": "o plugue",
+    "trans": [
+      "名. （电器线上的）插头（葡萄牙说 ficha）"
+    ]
+  },
+  {
+    "name": "a tomada",
+    "trans": [
+      "名. 电源插座"
+    ]
+  },
+  {
+    "name": "o carregador",
+    "trans": [
+      "名. 充电器；搬运工（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o aço inoxidável",
+    "trans": [
+      "名. 不锈钢（口语简称 inox）"
+    ]
+  },
+  {
+    "name": "o poliéster",
+    "trans": [
+      "名. 涤纶，聚酯纤维"
+    ]
+  },
+  {
+    "name": "a composição do tecido",
+    "trans": [
+      "名. 面料成分"
+    ]
+  },
+  {
+    "name": "a gramatura",
+    "trans": [
+      "名. 克重（纸、布每平方米多少克）"
+    ]
+  },
+  {
+    "name": "a tonalidade",
+    "trans": [
+      "名. 色调，颜色深浅"
+    ]
+  },
+  {
+    "name": "a cartela de cores",
+    "trans": [
+      "名. 色卡"
+    ]
+  },
+  {
+    "name": "a embalagem individual",
+    "trans": [
+      "名. 单个独立包装（复数 -ais）"
+    ]
+  },
+  {
+    "name": "a peça de reposição",
+    "trans": [
+      "名. 备件，配件（葡萄牙说 peça sobressalente）"
+    ]
+  },
+  {
+    "name": "o acessório",
+    "trans": [
+      "名. 配件，附件"
+    ]
+  },
+  {
+    "name": "a vida útil",
+    "trans": [
+      "名. 使用寿命"
+    ]
+  },
+  {
+    "name": "a durabilidade",
+    "trans": [
+      "名. 耐用程度"
+    ]
+  },
+  {
+    "name": "o desempenho do produto",
+    "trans": [
+      "名. 产品性能"
+    ]
+  },
+  {
+    "name": "a vedação de borracha",
+    "trans": [
+      "名. 橡胶密封圈（复数 -ões）"
+    ]
+  },
+  {
+    "name": "à prova d'água",
+    "trans": [
+      "短语. 防水的（葡萄牙不缩合，写 de）"
+    ]
+  },
+  {
+    "name": "o prazo de validade",
+    "trans": [
+      "名. 保质期"
+    ]
+  },
+  {
+    "name": "a qualidade inferior",
+    "trans": [
+      "名. 质量较差，次品质量"
+    ]
+  },
+  {
+    "name": "de primeira linha",
+    "trans": [
+      "短语. 一流的，上等的（夸产品或品牌）"
+    ]
+  },
+  {
+    "name": "o componente",
+    "trans": [
+      "名. 零部件，元件"
+    ]
+  },
+  {
+    "name": "o controle de qualidade",
+    "trans": [
+      "名. 质量控制，品控（葡萄牙第一个词词尾是 -o）"
+    ]
+  },
+  {
+    "name": "a norma técnica",
+    "trans": [
+      "名. 技术标准"
+    ]
+  },
+  {
+    "name": "o Inmetro",
+    "trans": [
+      "名. 巴西国家计量质量技术院（管强制认证、发认证标志）"
+    ]
+  },
+  {
+    "name": "a Anatel",
+    "trans": [
+      "名. 巴西国家电信局（手机、蓝牙等无线产品要先经它批准）"
+    ]
+  },
+  {
+    "name": "a Anvisa",
+    "trans": [
+      "名. 巴西国家卫生监督局（管药品、化妆品、医疗器械、食品）"
+    ]
+  },
+  {
+    "name": "a homologação",
+    "trans": [
+      "名. （产品的）型号核准，正式批准（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a certificação",
+    "trans": [
+      "名. 认证（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o laudo",
+    "trans": [
+      "名. 检测报告，鉴定报告（专家、实验室出具）"
+    ]
+  },
+  {
+    "name": "o selo",
+    "trans": [
+      "名. 认证标志；邮票"
+    ]
+  },
+  {
+    "name": "a conformidade",
+    "trans": [
+      "名. 符合标准，合格"
+    ]
+  },
+  {
+    "name": "o recall",
+    "trans": [
+      "名. （厂家）召回（英语词）"
+    ]
+  },
+  {
+    "name": "o pedido de compra",
+    "trans": [
+      "名. 采购订单"
+    ]
+  },
+  {
+    "name": "fazer um pedido",
+    "trans": [
+      "短语. 下订单（葡萄牙说 fazer uma encomenda）"
+    ]
+  },
+  {
+    "name": "o pedido de teste",
+    "trans": [
+      "名. 试单，第一次小批量订货"
+    ]
+  },
+  {
+    "name": "repetir o pedido",
+    "trans": [
+      "短语. 返单，再订一次同样的货"
+    ]
+  },
+  {
+    "name": "cancelar o pedido",
+    "trans": [
+      "短语. 取消订单"
+    ]
+  },
+  {
+    "name": "a confirmação do pedido",
+    "trans": [
+      "名. 订单确认书（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a fatura proforma",
+    "trans": [
+      "名. 形式发票（正式成交前给客户付款、办手续用；葡萄牙第二个词加重音和连字符）"
+    ]
+  },
+  {
+    "name": "a fatura comercial",
+    "trans": [
+      "名. 商业发票（清关必备，复数 -ais）"
+    ]
+  },
+  {
+    "name": "o contrato de compra e venda",
+    "trans": [
+      "名. 买卖合同"
+    ]
+  },
+  {
+    "name": "o contrato de representação comercial",
+    "trans": [
+      "名. 销售代理合同"
+    ]
+  },
+  {
+    "name": "a minuta",
+    "trans": [
+      "名. （合同的）草稿，草案"
+    ]
+  },
+  {
+    "name": "as partes",
+    "trans": [
+      "名. （合同的）各方，双方"
+    ]
+  },
+  {
+    "name": "o contratante",
+    "trans": [
+      "名. （合同里出钱的）委托方，甲方（女性用 a）"
+    ]
+  },
+  {
+    "name": "o contratado",
+    "trans": [
+      "名. （合同里干活的）受托方，乙方（阴性 -a）"
+    ]
+  },
+  {
+    "name": "os termos e condições",
+    "trans": [
+      "名. 条款和条件"
+    ]
+  },
+  {
+    "name": "o objeto do contrato",
+    "trans": [
+      "名. 合同标的（合同买卖、做的是什么）"
+    ]
+  },
+  {
+    "name": "o anexo",
+    "trans": [
+      "名. 合同或邮件的附件"
+    ]
+  },
+  {
+    "name": "o aditivo contratual",
+    "trans": [
+      "名. 合同补充协议（复数 -ais；葡萄牙说 adenda）"
+    ]
+  },
+  {
+    "name": "o prazo de vigência",
+    "trans": [
+      "名. （合同的）有效期"
+    ]
+  },
+  {
+    "name": "entrar em vigor",
+    "trans": [
+      "短语. 生效"
+    ]
+  },
+  {
+    "name": "renovar o contrato",
+    "trans": [
+      "短语. 续签合同"
+    ]
+  },
+  {
+    "name": "a renovação automática",
+    "trans": [
+      "名. 自动续约（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a quebra de contrato",
+    "trans": [
+      "名. 违约，毁约"
+    ]
+  },
+  {
+    "name": "o inadimplemento",
+    "trans": [
+      "名. 不履行合同，违约（合同正式用语，多指不付款；葡萄牙说 incumprimento）"
+    ]
+  },
+  {
+    "name": "a rescisão",
+    "trans": [
+      "名. 解除（合同），解约（复数 -ões）"
+    ]
+  },
+  {
+    "name": "rescindir",
+    "trans": [
+      "动. 解除（合同）"
+    ]
+  },
+  {
+    "name": "a multa contratual",
+    "trans": [
+      "名. 合同违约金（复数 -ais）"
+    ]
+  },
+  {
+    "name": "o aviso prévio",
+    "trans": [
+      "名. （解约、辞退的）提前通知"
+    ]
+  },
+  {
+    "name": "a confidencialidade",
+    "trans": [
+      "名. 保密"
+    ]
+  },
+  {
+    "name": "o acordo de confidencialidade",
+    "trans": [
+      "名. 保密协议"
+    ]
+  },
+  {
+    "name": "a força maior",
+    "trans": [
+      "名. 不可抗力"
+    ]
+  },
+  {
+    "name": "o foro",
+    "trans": [
+      "名. （合同约定的）管辖法院所在地"
+    ]
+  },
+  {
+    "name": "as letras miúdas",
+    "trans": [
+      "名. （合同里容易漏看的）小字条款"
+    ]
+  },
+  {
+    "name": "a boa-fé",
+    "trans": [
+      "名. 诚信，善意"
+    ]
+  },
+  {
+    "name": "a assinatura",
+    "trans": [
+      "名. 签字，签名；订阅"
+    ]
+  },
+  {
+    "name": "a assinatura digital",
+    "trans": [
+      "名. 数字签名，电子签字（复数 -ais）"
+    ]
+  },
+  {
+    "name": "o certificado digital",
+    "trans": [
+      "名. （公司或个人的）电子证书，用来网上报税、签字（复数 -ais）"
+    ]
+  },
+  {
+    "name": "rubricar",
+    "trans": [
+      "动. （在每页）草签，签缩写名"
+    ]
+  },
+  {
+    "name": "em duas vias",
+    "trans": [
+      "短语. 一式两份（葡萄牙说 em duplicado）"
+    ]
+  },
+  {
+    "name": "o carimbo",
+    "trans": [
+      "名. 印章，公章"
+    ]
+  },
+  {
+    "name": "carimbar",
+    "trans": [
+      "动. 盖章，盖戳"
+    ]
+  },
+  {
+    "name": "o cartório",
+    "trans": [
+      "名. 公证处，登记处（葡萄牙说 notário）"
+    ]
+  },
+  {
+    "name": "reconhecer firma",
+    "trans": [
+      "短语. （在公证处）认证签名是真的（葡萄牙说 reconhecer a assinatura）"
+    ]
+  },
+  {
+    "name": "a firma reconhecida",
+    "trans": [
+      "名. 经公证处认证过的签名"
+    ]
+  },
+  {
+    "name": "autenticar",
+    "trans": [
+      "动. 认证（复印件和原件一致）"
+    ]
+  },
+  {
+    "name": "a procuração",
+    "trans": [
+      "名. 授权委托书（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o procurador",
+    "trans": [
+      "名. （拿委托书的）代理人（阴性 -a）；检察官"
+    ]
+  },
+  {
+    "name": "a tradução juramentada",
+    "trans": [
+      "名. 宣誓翻译，有法律效力的翻译（复数 -ões；葡萄牙说 tradução certificada）"
+    ]
+  },
+  {
+    "name": "o tradutor juramentado",
+    "trans": [
+      "名. 宣誓译员，官方注册翻译（阴性 -a）"
+    ]
+  },
+  {
+    "name": "a apostila de Haia",
+    "trans": [
+      "名. 海牙附加证明书（文件在外国使用的认证）"
+    ]
+  },
+  {
+    "name": "a condição de pagamento",
+    "trans": [
+      "名. 付款条件（定金几成、多久付清；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a forma de pagamento",
+    "trans": [
+      "名. 付款方式（刷卡、转账、现金等）"
+    ]
+  },
+  {
+    "name": "à vista",
+    "trans": [
+      "短语. 一次付清，不分期（葡萄牙说 a pronto）"
+    ]
+  },
+  {
+    "name": "a prazo",
+    "trans": [
+      "短语. 赊账，过一段时间再付"
+    ]
+  },
+  {
+    "name": "parcelar",
+    "trans": [
+      "动. 分期付款（葡萄牙说 pagar em prestações）"
+    ]
+  },
+  {
+    "name": "a parcela",
+    "trans": [
+      "名. 分期中的一期款（葡萄牙说 prestação）"
+    ]
+  },
+  {
+    "name": "a entrada",
+    "trans": [
+      "名. 首付款；入口"
+    ]
+  },
+  {
+    "name": "o sinal",
+    "trans": [
+      "名. 定金（先付一点把货或订单定下来；复数 -ais）"
+    ]
+  },
+  {
+    "name": "o adiantamento",
+    "trans": [
+      "名. 预付款，提前付的钱"
+    ]
+  },
+  {
+    "name": "o saldo restante",
+    "trans": [
+      "名. 尾款，余款"
+    ]
+  },
+  {
+    "name": "contra cópia do BL",
+    "trans": [
+      "短语. 见提单复印件（付款）"
+    ]
+  },
+  {
+    "name": "quitar",
+    "trans": [
+      "动. 付清，还清"
+    ]
+  },
+  {
+    "name": "dar baixa no pagamento",
+    "trans": [
+      "短语. 记账确认款已收到，销账"
+    ]
+  },
+  {
+    "name": "o vencimento",
+    "trans": [
+      "名. （账单、票据）到期日；（常用复数）工资"
+    ]
+  },
+  {
+    "name": "vencer",
+    "trans": [
+      "动. 到期；赢"
+    ]
+  },
+  {
+    "name": "o título",
+    "trans": [
+      "名. 应收应付票据，债权凭证（财务用）；标题"
+    ]
+  },
+  {
+    "name": "a inadimplência",
+    "trans": [
+      "名. 拖欠货款，逾期不付的情况"
+    ]
+  },
+  {
+    "name": "inadimplente",
+    "trans": [
+      "形. 欠款逾期不付的"
+    ]
+  },
+  {
+    "name": "a cobrança",
+    "trans": [
+      "名. 催款，收款"
+    ]
+  },
+  {
+    "name": "cobrar",
+    "trans": [
+      "动. 收费；催款，催促"
+    ]
+  },
+  {
+    "name": "o boleto",
+    "trans": [
+      "名. 带条形码的银行付款单（巴西常用付款方式）"
+    ]
+  },
+  {
+    "name": "gerar o boleto",
+    "trans": [
+      "短语. 开付款单，生成付款条码"
+    ]
+  },
+  {
+    "name": "a segunda via",
+    "trans": [
+      "名. （账单、证件的）补发件，副本"
+    ]
+  },
+  {
+    "name": "o Pix",
+    "trans": [
+      "名. 巴西央行的即时转账系统（全天可用，马上到账）"
+    ]
+  },
+  {
+    "name": "a chave Pix",
+    "trans": [
+      "名. 即时转账收款账号（可以是手机号、邮箱、税号或随机码）"
+    ]
+  },
+  {
+    "name": "a transferência",
+    "trans": [
+      "名. 转账"
+    ]
+  },
+  {
+    "name": "a transferência internacional",
+    "trans": [
+      "名. 国际电汇（复数 -ais）"
+    ]
+  },
+  {
+    "name": "o comprovante de pagamento",
+    "trans": [
+      "名. 付款凭证，水单（葡萄牙第一个词词尾是 -ativo）"
+    ]
+  },
+  {
+    "name": "o código SWIFT",
+    "trans": [
+      "名. 银行国际代码（电汇时填）"
+    ]
+  },
+  {
+    "name": "os dados bancários",
+    "trans": [
+      "名. 银行账户信息，收款资料"
+    ]
+  },
+  {
+    "name": "o titular da conta",
+    "trans": [
+      "名. 账户户主，开户名（女性用 a；复数 -es）"
+    ]
+  },
+  {
+    "name": "a agência",
+    "trans": [
+      "名. （银行）支行，支行号；中介公司"
+    ]
+  },
+  {
+    "name": "a conta corrente",
+    "trans": [
+      "名. 活期账户，往来账户（葡萄牙说 conta à ordem）"
+    ]
+  },
+  {
+    "name": "o banco do beneficiário",
+    "trans": [
+      "名. 收款银行，收款人开户行"
+    ]
+  },
+  {
+    "name": "o beneficiário",
+    "trans": [
+      "名. 收款人，受益人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "a carta de crédito",
+    "trans": [
+      "名. 信用证"
+    ]
+  },
+  {
+    "name": "a carta de crédito à vista",
+    "trans": [
+      "名. 即期信用证"
+    ]
+  },
+  {
+    "name": "irrevogável",
+    "trans": [
+      "形. 不可撤销的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "o banco emissor",
+    "trans": [
+      "名. 开证行（信用证）"
+    ]
+  },
+  {
+    "name": "a discrepância",
+    "trans": [
+      "名. （信用证单据的）不符点"
+    ]
+  },
+  {
+    "name": "a cobrança documentária",
+    "trans": [
+      "名. 跟单托收（D/P、D/A）"
+    ]
+  },
+  {
+    "name": "a remessa",
+    "trans": [
+      "名. 汇款；一批（发出的）货"
+    ]
+  },
+  {
+    "name": "o câmbio",
+    "trans": [
+      "名. 汇率，外汇兑换"
+    ]
+  },
+  {
+    "name": "fechar o câmbio",
+    "trans": [
+      "短语. 锁定汇率、办妥购汇付款"
+    ]
+  },
+  {
+    "name": "a taxa de câmbio",
+    "trans": [
+      "名. 汇率，兑换价"
+    ]
+  },
+  {
+    "name": "o contrato de câmbio",
+    "trans": [
+      "名. 外汇交易合同（和银行签，用来付外国货款）"
+    ]
+  },
+  {
+    "name": "a corretora de câmbio",
+    "trans": [
+      "名. 外汇经纪公司"
+    ]
+  },
+  {
+    "name": "a variação cambial",
+    "trans": [
+      "名. 汇率波动（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a alta do dólar",
+    "trans": [
+      "名. 美元上涨"
+    ]
+  },
+  {
+    "name": "em moeda estrangeira",
+    "trans": [
+      "短语. 用外币（计价、付款）"
+    ]
+  },
+  {
+    "name": "o yuan",
+    "trans": [
+      "名. 人民币，中国的货币单位"
+    ]
+  },
+  {
+    "name": "o IOF",
+    "trans": [
+      "名. 巴西的金融交易税（换汇、贷款、刷外币卡时收）"
+    ]
+  },
+  {
+    "name": "a tarifa bancária",
+    "trans": [
+      "名. 银行手续费"
+    ]
+  },
+  {
+    "name": "por conta de",
+    "trans": [
+      "短语. 由……承担费用"
+    ]
+  },
+  {
+    "name": "os juros",
+    "trans": [
+      "名. 利息"
+    ]
+  },
+  {
+    "name": "a multa por atraso",
+    "trans": [
+      "名. 逾期罚金，滞纳金"
+    ]
+  },
+  {
+    "name": "o limite de crédito",
+    "trans": [
+      "名. 赊账额度，信用额度"
+    ]
+  },
+  {
+    "name": "a análise de crédito",
+    "trans": [
+      "名. 资信审查（决定能不能赊账）"
+    ]
+  },
+  {
+    "name": "estornar",
+    "trans": [
+      "动. 冲回，把已扣的钱退回去"
+    ]
+  },
+  {
+    "name": "o estorno",
+    "trans": [
+      "名. 退款冲回（刷卡、转账的钱退回来）"
+    ]
+  },
+  {
+    "name": "a maquininha",
+    "trans": [
+      "名. （口语）刷卡机，POS 机（葡萄牙说 terminal multibanco）"
+    ]
+  },
+  {
+    "name": "a ordem de produção",
+    "trans": [
+      "名. 生产单（复数 -ens）"
+    ]
+  },
+  {
+    "name": "a linha de produção",
+    "trans": [
+      "名. 生产线"
+    ]
+  },
+  {
+    "name": "a produção em massa",
+    "trans": [
+      "名. 大批量生产，大货生产（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o cronograma",
+    "trans": [
+      "名. （生产、项目的）进度表"
+    ]
+  },
+  {
+    "name": "dentro do prazo",
+    "trans": [
+      "短语. 按期，没超期"
+    ]
+  },
+  {
+    "name": "fora do prazo",
+    "trans": [
+      "短语. 超期，过了期限"
+    ]
+  },
+  {
+    "name": "cumprir o prazo",
+    "trans": [
+      "短语. 按时完成，守交期"
+    ]
+  },
+  {
+    "name": "a mão de obra",
+    "trans": [
+      "名. 劳动力，人工"
+    ]
+  },
+  {
+    "name": "a capacidade de produção",
+    "trans": [
+      "名. 产能（一段时间能做多少）"
+    ]
+  },
+  {
+    "name": "a alta temporada",
+    "trans": [
+      "名. 旺季（葡萄牙说 época alta）"
+    ]
+  },
+  {
+    "name": "o Ano-Novo Chinês",
+    "trans": [
+      "名. 春节，中国农历新年"
+    ]
+  },
+  {
+    "name": "o insumo",
+    "trans": [
+      "名. 生产物料，投入品（原料、辅料）"
+    ]
+  },
+  {
+    "name": "o molde",
+    "trans": [
+      "名. 模具"
+    ]
+  },
+  {
+    "name": "a injeção de plástico",
+    "trans": [
+      "名. 注塑"
+    ]
+  },
+  {
+    "name": "a serigrafia",
+    "trans": [
+      "名. 丝网印刷"
+    ]
+  },
+  {
+    "name": "o bordado",
+    "trans": [
+      "名. 刺绣，绣花"
+    ]
+  },
+  {
+    "name": "a estampa",
+    "trans": [
+      "名. 印花，图案"
+    ]
+  },
+  {
+    "name": "o adesivo",
+    "trans": [
+      "名. 贴纸，不干胶；黏合剂（葡萄牙指贴纸说 autocolante）"
+    ]
+  },
+  {
+    "name": "a terceirização",
+    "trans": [
+      "名. 外包（复数 -ões；葡萄牙说 subcontratação）"
+    ]
+  },
+  {
+    "name": "terceirizar",
+    "trans": [
+      "动. 外包（葡萄牙说 subcontratar）"
+    ]
+  },
+  {
+    "name": "a inspeção",
+    "trans": [
+      "名. 验货，检验（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a inspeção de pré-embarque",
+    "trans": [
+      "名. 装运前检验（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o inspetor de qualidade",
+    "trans": [
+      "名. 验货员，质检员（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o relatório de inspeção",
+    "trans": [
+      "名. 验货报告"
+    ]
+  },
+  {
+    "name": "a amostragem",
+    "trans": [
+      "名. 抽样（检查）"
+    ]
+  },
+  {
+    "name": "o defeito de fabricação",
+    "trans": [
+      "名. 生产缺陷，出厂毛病（葡萄牙最后一个词词尾是 -o）"
+    ]
+  },
+  {
+    "name": "o defeito crítico",
+    "trans": [
+      "名. 致命缺陷（验货分级里最严重的）"
+    ]
+  },
+  {
+    "name": "o índice de defeitos",
+    "trans": [
+      "名. 次品率"
+    ]
+  },
+  {
+    "name": "reprovar",
+    "trans": [
+      "动. 判不合格，不通过"
+    ]
+  },
+  {
+    "name": "o retrabalho",
+    "trans": [
+      "名. 返工"
+    ]
+  },
+  {
+    "name": "o lote",
+    "trans": [
+      "名. 批，批次"
+    ]
+  },
+  {
+    "name": "liberar para embarque",
+    "trans": [
+      "短语. 放行，同意发货"
+    ]
+  },
+  {
+    "name": "a rastreabilidade",
+    "trans": [
+      "名. 可追溯性（能查到每批货从哪来）"
+    ]
+  },
+  {
+    "name": "o número de série",
+    "trans": [
+      "名. 序列号，机身编号"
+    ]
+  },
+  {
+    "name": "a embalagem",
+    "trans": [
+      "名. 包装（复数 -ens）"
+    ]
+  },
+  {
+    "name": "a caixa de papelão",
+    "trans": [
+      "名. 纸箱（葡萄牙说 caixa de cartão）"
+    ]
+  },
+  {
+    "name": "o plástico-bolha",
+    "trans": [
+      "名. 气泡膜"
+    ]
+  },
+  {
+    "name": "o filme stretch",
+    "trans": [
+      "名. 缠绕膜（包托盘用）"
+    ]
+  },
+  {
+    "name": "a fita adesiva",
+    "trans": [
+      "名. 胶带"
+    ]
+  },
+  {
+    "name": "a caixa máster",
+    "trans": [
+      "名. 外箱（里面装若干小盒）"
+    ]
+  },
+  {
+    "name": "o palete",
+    "trans": [
+      "名. 托盘，卡板"
+    ]
+  },
+  {
+    "name": "paletizado",
+    "trans": [
+      "形. 打好托盘的"
+    ]
+  },
+  {
+    "name": "este lado para cima",
+    "trans": [
+      "短语. 此面向上（箱子上印的字）"
+    ]
+  },
+  {
+    "name": "manter em local seco",
+    "trans": [
+      "短语. 请放在干燥处，防潮"
+    ]
+  },
+  {
+    "name": "a marcação da carga",
+    "trans": [
+      "名. 唛头，箱外运输标记（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o metro cúbico",
+    "trans": [
+      "名. 立方米"
+    ]
+  },
+  {
+    "name": "a cubagem",
+    "trans": [
+      "名. 体积（算运费用的立方数）"
+    ]
+  },
+  {
+    "name": "o peso cubado",
+    "trans": [
+      "名. 体积重（按体积折算的重量）"
+    ]
+  },
+  {
+    "name": "o romaneio",
+    "trans": [
+      "名. 装箱单，发货清单（英语说 packing list）"
+    ]
+  },
+  {
+    "name": "carregar",
+    "trans": [
+      "动. 装货；充电"
+    ]
+  },
+  {
+    "name": "descarregar",
+    "trans": [
+      "动. 卸货"
+    ]
+  },
+  {
+    "name": "o contêiner",
+    "trans": [
+      "名. 集装箱，货柜（葡萄牙说 contentor）"
+    ]
+  },
+  {
+    "name": "o contêiner cheio",
+    "trans": [
+      "名. 整柜（英语缩写 FCL）"
+    ]
+  },
+  {
+    "name": "a carga fracionada",
+    "trans": [
+      "名. 拼箱货，零担货（英语缩写 LCL；葡萄牙说 grupagem）"
+    ]
+  },
+  {
+    "name": "consolidar a carga",
+    "trans": [
+      "短语. 拼货，把几家的货拼在一起发"
+    ]
+  },
+  {
+    "name": "a ova",
+    "trans": [
+      "名. 装箱（把货装进集装箱，港口行话）"
+    ]
+  },
+  {
+    "name": "a desova",
+    "trans": [
+      "名. 掏箱，拆柜（把货从集装箱里取出，港口行话）"
+    ]
+  },
+  {
+    "name": "o lacre",
+    "trans": [
+      "名. 封条，铅封"
+    ]
+  },
+  {
+    "name": "o frete",
+    "trans": [
+      "名. 运费；运输"
+    ]
+  },
+  {
+    "name": "o frete marítimo",
+    "trans": [
+      "名. 海运，海运费"
+    ]
+  },
+  {
+    "name": "o frete aéreo",
+    "trans": [
+      "名. 空运，空运费"
+    ]
+  },
+  {
+    "name": "a carga aérea",
+    "trans": [
+      "名. 空运货物"
+    ]
+  },
+  {
+    "name": "o embarque",
+    "trans": [
+      "名. 装运，装船"
+    ]
+  },
+  {
+    "name": "embarcar",
+    "trans": [
+      "动. 装运（货物）；上船，上飞机"
+    ]
+  },
+  {
+    "name": "o desembarque",
+    "trans": [
+      "名. 卸船，到港下货"
+    ]
+  },
+  {
+    "name": "o armador",
+    "trans": [
+      "名. 船公司"
+    ]
+  },
+  {
+    "name": "o agente de carga",
+    "trans": [
+      "名. 货代，货运代理（女性用 a；葡萄牙说 transitário）"
+    ]
+  },
+  {
+    "name": "a reserva de praça",
+    "trans": [
+      "名. 订舱（在船上订舱位，英语说 booking）"
+    ]
+  },
+  {
+    "name": "a rota",
+    "trans": [
+      "名. 航线，路线"
+    ]
+  },
+  {
+    "name": "o transbordo",
+    "trans": [
+      "名. （货物）中转换船"
+    ]
+  },
+  {
+    "name": "o tempo de trânsito",
+    "trans": [
+      "名. 运输时间，航程天数"
+    ]
+  },
+  {
+    "name": "a previsão de chegada",
+    "trans": [
+      "名. 预计到达时间（英语缩写 ETA；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a previsão de saída",
+    "trans": [
+      "名. 预计出发时间（英语缩写 ETD；复数 -ões）"
+    ]
+  },
+  {
+    "name": "o porto de origem",
+    "trans": [
+      "名. 起运港"
+    ]
+  },
+  {
+    "name": "o porto de destino",
+    "trans": [
+      "名. 目的港"
+    ]
+  },
+  {
+    "name": "atracar",
+    "trans": [
+      "动. （船）靠泊，靠岸"
+    ]
+  },
+  {
+    "name": "o terminal de contêineres",
+    "trans": [
+      "名. 集装箱码头（复数 -ais）"
+    ]
+  },
+  {
+    "name": "o porto seco",
+    "trans": [
+      "名. 内陆口岸，无水港（在内地的保税清关仓）"
+    ]
+  },
+  {
+    "name": "a armazenagem",
+    "trans": [
+      "名. 仓储，仓储费"
+    ]
+  },
+  {
+    "name": "a sobrestadia",
+    "trans": [
+      "名. 滞箱费，滞期费（超过免费天数，英语说 demurrage）"
+    ]
+  },
+  {
+    "name": "a livre estadia",
+    "trans": [
+      "名. （用集装箱的）免费天数，免箱期（口语多说英语 free time）"
+    ]
+  },
+  {
+    "name": "a capatazia",
+    "trans": [
+      "名. 港口搬运装卸费（常和 THC 一起或混着说）"
+    ]
+  },
+  {
+    "name": "o conhecimento de embarque",
+    "trans": [
+      "名. 提单（英语缩写 BL）"
+    ]
+  },
+  {
+    "name": "o BL original",
+    "trans": [
+      "名. 正本提单（复数 -ais）"
+    ]
+  },
+  {
+    "name": "o conhecimento aéreo",
+    "trans": [
+      "名. 空运单（英语缩写 AWB）"
+    ]
+  },
+  {
+    "name": "o consignatário",
+    "trans": [
+      "名. 收货人（提单上的，阴性 -a）"
+    ]
+  },
+  {
+    "name": "o manifesto de carga",
+    "trans": [
+      "名. 舱单，载货清单"
+    ]
+  },
+  {
+    "name": "o certificado de origem",
+    "trans": [
+      "名. 原产地证书"
+    ]
+  },
+  {
+    "name": "a transportadora",
+    "trans": [
+      "名. （陆路）货运公司，物流公司"
+    ]
+  },
+  {
+    "name": "a coleta",
+    "trans": [
+      "名. 上门提货，揽收（葡萄牙说 recolha）"
+    ]
+  },
+  {
+    "name": "o galpão",
+    "trans": [
+      "名. 库房，仓库大棚（复数 -ões；葡萄牙说 armazém）"
+    ]
+  },
+  {
+    "name": "o centro de distribuição",
+    "trans": [
+      "名. 配送中心，中心仓"
+    ]
+  },
+  {
+    "name": "a empilhadeira",
+    "trans": [
+      "名. 叉车（葡萄牙用阳性，词尾 -or）"
+    ]
+  },
+  {
+    "name": "a rodovia",
+    "trans": [
+      "名. 公路，高速公路（葡萄牙说 autoestrada）"
+    ]
+  },
+  {
+    "name": "o roubo de carga",
+    "trans": [
+      "名. 抢劫货车（巴西路运常见风险）"
+    ]
+  },
+  {
+    "name": "a escolta",
+    "trans": [
+      "名. （货车的）押运，护送"
+    ]
+  },
+  {
+    "name": "o seguro de carga",
+    "trans": [
+      "名. 货物运输保险"
+    ]
+  },
+  {
+    "name": "o seguro contra todos os riscos",
+    "trans": [
+      "名. 一切险"
+    ]
+  },
+  {
+    "name": "a apólice",
+    "trans": [
+      "名. 保险单，保单"
+    ]
+  },
+  {
+    "name": "o prêmio do seguro",
+    "trans": [
+      "名. 保险费（交给保险公司的钱，葡萄牙的重音符号不同）"
+    ]
+  },
+  {
+    "name": "a cobertura",
+    "trans": [
+      "名. （保险）保障范围；覆盖"
+    ]
+  },
+  {
+    "name": "a franquia",
+    "trans": [
+      "名. （保险）免赔额；加盟店"
+    ]
+  },
+  {
+    "name": "o sinistro",
+    "trans": [
+      "名. （保险）出险，事故"
+    ]
+  },
+  {
+    "name": "acionar o seguro",
+    "trans": [
+      "短语. 报保险，让保险公司赔"
+    ]
+  },
+  {
+    "name": "a avaria",
+    "trans": [
+      "名. （货物运输中的）损坏，货损"
+    ]
+  },
+  {
+    "name": "o extravio",
+    "trans": [
+      "名. 丢件，货物丢失"
+    ]
+  },
+  {
+    "name": "em rota de entrega",
+    "trans": [
+      "短语. 司机已带货上路，正在送来（物流状态）"
+    ]
+  },
+  {
+    "name": "o canhoto",
+    "trans": [
+      "名. 送货单上撕下来的签收联；左撇子（阴性 -a）"
+    ]
+  },
+  {
+    "name": "a alfândega",
+    "trans": [
+      "名. 海关（机构、查验处）"
+    ]
+  },
+  {
+    "name": "a aduana",
+    "trans": [
+      "名. 海关（比较正式，多用在文件和行业名称里）"
+    ]
+  },
+  {
+    "name": "aduaneiro",
+    "trans": [
+      "形. 海关的，关税的"
+    ]
+  },
+  {
+    "name": "a Receita Federal",
+    "trans": [
+      "名. 巴西联邦税务局（也管海关）"
+    ]
+  },
+  {
+    "name": "o auditor fiscal",
+    "trans": [
+      "名. （联邦税务局的）税务稽查官，验关官员（阴性 -a；复数 -ais）"
+    ]
+  },
+  {
+    "name": "o despachante aduaneiro",
+    "trans": [
+      "名. 报关员，清关代理（女性用 a）"
+    ]
+  },
+  {
+    "name": "o desembaraço aduaneiro",
+    "trans": [
+      "名. 清关，海关放行（葡萄牙说 desalfandegamento）"
+    ]
+  },
+  {
+    "name": "desembaraçar",
+    "trans": [
+      "动. 办清关，让货物放行（葡萄牙说 desalfandegar）"
+    ]
+  },
+  {
+    "name": "nacionalizar",
+    "trans": [
+      "动. 办完进口手续并缴税，使货物可在国内销售"
+    ]
+  },
+  {
+    "name": "o comércio exterior",
+    "trans": [
+      "名. 外贸，对外贸易（口语简称 comex）"
+    ]
+  },
+  {
+    "name": "o Siscomex",
+    "trans": [
+      "名. 巴西外贸综合系统（进出口申报用的政府平台）"
+    ]
+  },
+  {
+    "name": "o Radar",
+    "trans": [
+      "名. （口语）进出口经营资格，在海关系统的备案"
+    ]
+  },
+  {
+    "name": "a Duimp",
+    "trans": [
+      "名. 统一进口申报单（新系统的电子报关单，取代旧的 DI）"
+    ]
+  },
+  {
+    "name": "a licença de importação",
+    "trans": [
+      "名. 进口许可证（旧系统简称 LI，新系统改用 LPCO）"
+    ]
+  },
+  {
+    "name": "o órgão anuente",
+    "trans": [
+      "名. （进出口要先经它批准的）主管审批机关"
+    ]
+  },
+  {
+    "name": "o Mapa",
+    "trans": [
+      "名. 巴西农业部的简称（管动植物产品、木质包装检疫）"
+    ]
+  },
+  {
+    "name": "a NCM",
+    "trans": [
+      "名. 南方共同市场税则号（八位数的商品编码，前六位和 HS 编码相同）"
+    ]
+  },
+  {
+    "name": "a classificação fiscal",
+    "trans": [
+      "名. 商品归类（决定按哪个税号交税；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a alíquota",
+    "trans": [
+      "名. 税率"
+    ]
+  },
+  {
+    "name": "o valor aduaneiro",
+    "trans": [
+      "名. 完税价格（算进口税的基数，含国际运费和保险）"
+    ]
+  },
+  {
+    "name": "o Imposto de Importação",
+    "trans": [
+      "名. 进口关税（缩写 II，联邦税）"
+    ]
+  },
+  {
+    "name": "o IPI",
+    "trans": [
+      "名. 工业产品税（联邦税，2027 年起绝大多数产品税率为零）"
+    ]
+  },
+  {
+    "name": "o ICMS",
+    "trans": [
+      "名. 商品流通税（州税，各州税率不同；2029 年起逐年减少，2033 年取消）"
+    ]
+  },
+  {
+    "name": "o PIS",
+    "trans": [
+      "名. 社会一体化计划缴款（旧的联邦税费，2027 年起取消，改交 CBS）"
+    ]
+  },
+  {
+    "name": "a Cofins",
+    "trans": [
+      "名. 社会保障融资税（旧的联邦税费，和 PIS 一起在 2027 年取消）"
+    ]
+  },
+  {
+    "name": "o ISS",
+    "trans": [
+      "名. 服务税（市政府收，2033 年取消）"
+    ]
+  },
+  {
+    "name": "a reforma tributária",
+    "trans": [
+      "名. 税制改革（用新税逐步取代几种旧消费税）"
+    ]
+  },
+  {
+    "name": "a CBS",
+    "trans": [
+      "名. 货物与服务社会贡献税（税改后的联邦新税，2027 年起正式征收）"
+    ]
+  },
+  {
+    "name": "o IBS",
+    "trans": [
+      "名. 货物与服务税（税改后的州市新税）"
+    ]
+  },
+  {
+    "name": "a carga tributária",
+    "trans": [
+      "名. 税负，总的税务负担"
+    ]
+  },
+  {
+    "name": "a substituição tributária",
+    "trans": [
+      "名. 税款代缴制（由厂家或进口商先替下游交州税）"
+    ]
+  },
+  {
+    "name": "o crédito fiscal",
+    "trans": [
+      "名. （企业的）税款抵扣额（复数 -ais）"
+    ]
+  },
+  {
+    "name": "recolher o imposto",
+    "trans": [
+      "短语. 缴税，上缴税款"
+    ]
+  },
+  {
+    "name": "isento de imposto",
+    "trans": [
+      "短语. 免税的"
+    ]
+  },
+  {
+    "name": "sonegar",
+    "trans": [
+      "动. 偷税，漏报"
+    ]
+  },
+  {
+    "name": "o ex-tarifário",
+    "trans": [
+      "名. （巴西）对国内不生产同类产品的进口机器设备临时减免关税"
+    ]
+  },
+  {
+    "name": "o antidumping",
+    "trans": [
+      "名. 反倾销税，反倾销措施（英语词）"
+    ]
+  },
+  {
+    "name": "a parametrização",
+    "trans": [
+      "名. （海关电脑）分通道，决定查不查（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o canal verde",
+    "trans": [
+      "名. 绿色通道（自动放行；复数 -ais）"
+    ]
+  },
+  {
+    "name": "o canal amarelo",
+    "trans": [
+      "名. 黄色通道（查单据；复数 -ais）"
+    ]
+  },
+  {
+    "name": "o canal vermelho",
+    "trans": [
+      "名. 红色通道（查单据还要开箱；复数 -ais）"
+    ]
+  },
+  {
+    "name": "a conferência física",
+    "trans": [
+      "名. 开箱查验"
+    ]
+  },
+  {
+    "name": "reter",
+    "trans": [
+      "动. 扣留（货物、款项）（变位同 ter）"
+    ]
+  },
+  {
+    "name": "o subfaturamento",
+    "trans": [
+      "名. 低报货值，低开发票"
+    ]
+  },
+  {
+    "name": "o perdimento",
+    "trans": [
+      "名. （海关）没收货物的处罚"
+    ]
+  },
+  {
+    "name": "o contrabando",
+    "trans": [
+      "名. 走私，走私货"
+    ]
+  },
+  {
+    "name": "a falsificação",
+    "trans": [
+      "名. 假货，仿冒（复数 -ões；葡萄牙也说 contrafação）"
+    ]
+  },
+  {
+    "name": "a importação por conta e ordem",
+    "trans": [
+      "名. 代理进口（货主出钱，进口公司代办；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a trading",
+    "trans": [
+      "名. 外贸公司，进出口代理公司（英语词）"
+    ]
+  },
+  {
+    "name": "o CNPJ",
+    "trans": [
+      "名. 公司税号（巴西企业在税务局登记的号码）"
+    ]
+  },
+  {
+    "name": "o CPF",
+    "trans": [
+      "名. 个人税号（巴西每人都有，买东西常要报）"
+    ]
+  },
+  {
+    "name": "a inscrição estadual",
+    "trans": [
+      "名. （公司在州税务局的）税务登记号（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a razão social",
+    "trans": [
+      "名. 公司注册全称（法律上的名字；复数 -ões）"
+    ]
+  },
+  {
+    "name": "o nome fantasia",
+    "trans": [
+      "名. 公司对外用的商号，店名（葡萄牙说 nome comercial）"
+    ]
+  },
+  {
+    "name": "a nota fiscal",
+    "trans": [
+      "名. 税务发票（葡萄牙说 fatura）"
+    ]
+  },
+  {
+    "name": "a nota fiscal eletrônica",
+    "trans": [
+      "名. 电子税务发票（缩写 NF-e）"
+    ]
+  },
+  {
+    "name": "emitir nota fiscal",
+    "trans": [
+      "短语. 开发票"
+    ]
+  },
+  {
+    "name": "o DANFE",
+    "trans": [
+      "名. 电子发票的纸质打印版（随货走，上面有条形码）"
+    ]
+  },
+  {
+    "name": "a chave de acesso",
+    "trans": [
+      "名. （电子发票的）44 位查询码"
+    ]
+  },
+  {
+    "name": "a pessoa jurídica",
+    "trans": [
+      "名. 法人，公司身份（缩写 PJ；葡萄牙说 pessoa coletiva）"
+    ]
+  },
+  {
+    "name": "a pessoa física",
+    "trans": [
+      "名. 自然人，个人身份（葡萄牙说 pessoa singular）"
+    ]
+  },
+  {
+    "name": "o pós-venda",
+    "trans": [
+      "名. 售后服务（也有人用 a）"
+    ]
+  },
+  {
+    "name": "a assistência técnica autorizada",
+    "trans": [
+      "名. 厂家授权维修点"
+    ]
+  },
+  {
+    "name": "o suporte técnico",
+    "trans": [
+      "名. 技术支持"
+    ]
+  },
+  {
+    "name": "o termo de garantia",
+    "trans": [
+      "名. 保修卡，保修条款"
+    ]
+  },
+  {
+    "name": "a garantia estendida",
+    "trans": [
+      "名. 延长保修（另外花钱买的）"
+    ]
+  },
+  {
+    "name": "dentro da garantia",
+    "trans": [
+      "短语. 在保修期内"
+    ]
+  },
+  {
+    "name": "o mau uso",
+    "trans": [
+      "名. 使用不当"
+    ]
+  },
+  {
+    "name": "apresentar defeito",
+    "trans": [
+      "短语. 出现故障，出毛病"
+    ]
+  },
+  {
+    "name": "vir com defeito",
+    "trans": [
+      "短语. 到货就是坏的"
+    ]
+  },
+  {
+    "name": "a peça faltante",
+    "trans": [
+      "名. 少发的部件，缺件"
+    ]
+  },
+  {
+    "name": "a divergência",
+    "trans": [
+      "名. （数量、单据）对不上，不一致"
+    ]
+  },
+  {
+    "name": "a falta de mercadoria",
+    "trans": [
+      "名. 短少，少货"
+    ]
+  },
+  {
+    "name": "o recebimento",
+    "trans": [
+      "名. 收货，签收；收款"
+    ]
+  },
+  {
+    "name": "a ressalva",
+    "trans": [
+      "名. （签收时写下的）异议、保留意见"
+    ]
+  },
+  {
+    "name": "amassado",
+    "trans": [
+      "形. 压瘪的，压皱的（葡萄牙说 amolgado）"
+    ]
+  },
+  {
+    "name": "assumir o prejuízo",
+    "trans": [
+      "短语. 承担损失"
+    ]
+  },
+  {
+    "name": "compensar",
+    "trans": [
+      "动. 补偿；划算，值得"
+    ]
+  },
+  {
+    "name": "o abatimento",
+    "trans": [
+      "名. （因质量问题等）减价，扣款"
+    ]
+  },
+  {
+    "name": "descontar do próximo pedido",
+    "trans": [
+      "短语. 从下一单里扣"
+    ]
+  },
+  {
+    "name": "a reposição",
+    "trans": [
+      "名. 补发，补货（复数 -ões）"
+    ]
+  },
+  {
+    "name": "trocar o produto",
+    "trans": [
+      "短语. 换货"
+    ]
+  },
+  {
+    "name": "a carta de reclamação",
+    "trans": [
+      "名. 索赔函，书面投诉"
+    ]
+  },
+  {
+    "name": "o ressarcimento",
+    "trans": [
+      "名. 赔偿，偿还已受的损失或已花的钱"
+    ]
+  },
+  {
+    "name": "a perda total",
+    "trans": [
+      "名. 全损（完全报废；复数 -ais）"
+    ]
+  },
+  {
+    "name": "o litígio",
+    "trans": [
+      "名. （打官司的）诉讼纠纷"
+    ]
+  },
+  {
+    "name": "a disputa comercial",
+    "trans": [
+      "名. 贸易纠纷，商业争端（复数 -ais）"
+    ]
+  },
+  {
+    "name": "o acordo amigável",
+    "trans": [
+      "名. 友好和解，协商解决（复数 -eis）"
+    ]
+  },
+  {
+    "name": "a arbitragem",
+    "trans": [
+      "名. 仲裁"
+    ]
+  },
+  {
+    "name": "entrar na justiça",
+    "trans": [
+      "短语. （口语）去法院告，打官司"
+    ]
+  },
+  {
+    "name": "a notificação extrajudicial",
+    "trans": [
+      "名. （打官司前的）正式书面催告，常由律师发出（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o devedor",
+    "trans": [
+      "名. 欠债方，债务人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o credor",
+    "trans": [
+      "名. 债权人，债主（阴性 -a）"
+    ]
+  },
+  {
+    "name": "protestar o título",
+    "trans": [
+      "短语. 在公证处登记对方欠款不付（会影响对方信用）"
+    ]
+  },
+  {
+    "name": "o nome sujo",
+    "trans": [
+      "名. （口语）信用有污点，上了欠款黑名单"
+    ]
+  },
+  {
+    "name": "a loja virtual",
+    "trans": [
+      "名. 网店（复数 -ais；葡萄牙说 loja online）"
+    ]
+  },
+  {
+    "name": "o comércio eletrônico",
+    "trans": [
+      "名. 电子商务（也说 e-commerce；葡萄牙的重音符号不同）"
+    ]
+  },
+  {
+    "name": "o marketplace",
+    "trans": [
+      "名. 多商家的电商平台（英语词）"
+    ]
+  },
+  {
+    "name": "o lojista",
+    "trans": [
+      "名. 店主，平台商家（女性用 a）"
+    ]
+  },
+  {
+    "name": "cadastrar",
+    "trans": [
+      "动. 登记，录入（客户、产品）（葡萄牙说 registar）"
+    ]
+  },
+  {
+    "name": "o cadastro",
+    "trans": [
+      "名. 注册资料，客户登记（葡萄牙说 registo）"
+    ]
+  },
+  {
+    "name": "o anúncio",
+    "trans": [
+      "名. （平台上的）商品链接，商品页；广告"
+    ]
+  },
+  {
+    "name": "anunciar",
+    "trans": [
+      "动. 挂上网卖，发布商品"
+    ]
+  },
+  {
+    "name": "o título do anúncio",
+    "trans": [
+      "名. 商品标题"
+    ]
+  },
+  {
+    "name": "a descrição do produto",
+    "trans": [
+      "名. 商品描述，详情（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o estoque",
+    "trans": [
+      "名. 库存（葡萄牙说 stock）"
+    ]
+  },
+  {
+    "name": "sem estoque",
+    "trans": [
+      "短语. 没货了，缺货"
+    ]
+  },
+  {
+    "name": "o giro de estoque",
+    "trans": [
+      "名. 库存周转"
+    ]
+  },
+  {
+    "name": "encalhar",
+    "trans": [
+      "动. （货）卖不动，积压；（船）搁浅"
+    ]
+  },
+  {
+    "name": "o carrinho",
+    "trans": [
+      "名. 购物车"
+    ]
+  },
+  {
+    "name": "o carrinho abandonado",
+    "trans": [
+      "名. 加了购物车没付款的订单"
+    ]
+  },
+  {
+    "name": "finalizar a compra",
+    "trans": [
+      "短语. 结账，提交订单"
+    ]
+  },
+  {
+    "name": "o CEP",
+    "trans": [
+      "名. 邮政编码（八位数；葡萄牙说 código postal）"
+    ]
+  },
+  {
+    "name": "o frete grátis",
+    "trans": [
+      "名. 包邮（葡萄牙第一个词是 portes）"
+    ]
+  },
+  {
+    "name": "o cupom de desconto",
+    "trans": [
+      "名. 优惠券，优惠码（复数第一个词 -ns）"
+    ]
+  },
+  {
+    "name": "a oferta",
+    "trans": [
+      "名. 特价；报价，要约"
+    ]
+  },
+  {
+    "name": "a oferta relâmpago",
+    "trans": [
+      "名. 限时抢购，秒杀"
+    ]
+  },
+  {
+    "name": "a queima de estoque",
+    "trans": [
+      "名. 清仓甩卖"
+    ]
+  },
+  {
+    "name": "o frete expresso",
+    "trans": [
+      "名. 快递加急运送"
+    ]
+  },
+  {
+    "name": "a Black Friday",
+    "trans": [
+      "名. 黑色星期五（十一月底的大促销，英语词）"
+    ]
+  },
+  {
+    "name": "o cashback",
+    "trans": [
+      "名. 返现（英语词）"
+    ]
+  },
+  {
+    "name": "o brinde",
+    "trans": [
+      "名. 赠品"
+    ]
+  },
+  {
+    "name": "o combo",
+    "trans": [
+      "名. 套装，组合优惠"
+    ]
+  },
+  {
+    "name": "leve três, pague dois",
+    "trans": [
+      "短语. 买三付二（促销用语）"
+    ]
+  },
+  {
+    "name": "o mais vendido da loja",
+    "trans": [
+      "名. 本店销量第一的"
+    ]
+  },
+  {
+    "name": "a comissão",
+    "trans": [
+      "名. 佣金，提成（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o repasse",
+    "trans": [
+      "名. 平台把货款结给商家，结算款"
+    ]
+  },
+  {
+    "name": "o tráfego pago",
+    "trans": [
+      "名. 付费流量，投广告引来的访客"
+    ]
+  },
+  {
+    "name": "o influenciador",
+    "trans": [
+      "名. 网红，带货博主（阴性 -a）"
+    ]
+  },
+  {
+    "name": "a live",
+    "trans": [
+      "名. 直播（英语词）"
+    ]
+  },
+  {
+    "name": "o seguidor",
+    "trans": [
+      "名. （账号的）粉丝，关注者（阴性 -a）"
+    ]
+  },
+  {
+    "name": "a taxa de conversão",
+    "trans": [
+      "名. 转化率（看了又买的比例）"
+    ]
+  },
+  {
+    "name": "o atendimento ao cliente",
+    "trans": [
+      "名. 客户服务"
+    ]
+  },
+  {
+    "name": "o SAC",
+    "trans": [
+      "名. 消费者服务热线，客服电话（缩写）"
+    ]
+  },
+  {
+    "name": "o chat",
+    "trans": [
+      "名. （网页上的）在线聊天客服；聊天窗口"
+    ]
+  },
+  {
+    "name": "a resposta automática",
+    "trans": [
+      "名. 自动回复"
+    ]
+  },
+  {
+    "name": "o número do pedido",
+    "trans": [
+      "名. 订单号"
+    ]
+  },
+  {
+    "name": "o status do pedido",
+    "trans": [
+      "名. 订单状态（英语词）"
+    ]
+  },
+  {
+    "name": "em separação",
+    "trans": [
+      "短语. 正在配货、拣货（订单状态）"
+    ]
+  },
+  {
+    "name": "despachar",
+    "trans": [
+      "动. （把货）发走，寄出"
+    ]
+  },
+  {
+    "name": "a postagem",
+    "trans": [
+      "名. 交寄，把包裹交给邮局；帖子"
+    ]
+  },
+  {
+    "name": "os Correios",
+    "trans": [
+      "名. 巴西邮政（国营邮局；葡萄牙的邮政叫 CTT）"
+    ]
+  },
+  {
+    "name": "o código de rastreio",
+    "trans": [
+      "名. 物流单号，查件号（也说 código de rastreamento）"
+    ]
+  },
+  {
+    "name": "rastrear",
+    "trans": [
+      "动. 查物流，跟踪（包裹）"
+    ]
+  },
+  {
+    "name": "em trânsito",
+    "trans": [
+      "短语. 运输途中（物流状态）"
+    ]
+  },
+  {
+    "name": "saiu para entrega",
+    "trans": [
+      "短语. 正在派送（物流状态）"
+    ]
+  },
+  {
+    "name": "a tentativa de entrega",
+    "trans": [
+      "名. （快递员）上门派送一次"
+    ]
+  },
+  {
+    "name": "o destinatário ausente",
+    "trans": [
+      "名. 收件人不在家（派送失败的原因）"
+    ]
+  },
+  {
+    "name": "retirar na loja",
+    "trans": [
+      "短语. 到店自取（葡萄牙说 levantar na loja）"
+    ]
+  },
+  {
+    "name": "o ponto de retirada",
+    "trans": [
+      "名. 自提点（葡萄牙说 ponto de recolha）"
+    ]
+  },
+  {
+    "name": "o endereço de entrega",
+    "trans": [
+      "名. 收货地址"
+    ]
+  },
+  {
+    "name": "o complemento",
+    "trans": [
+      "名. （地址里的）楼栋、房号等补充信息"
+    ]
+  },
+  {
+    "name": "extraviado",
+    "trans": [
+      "形. （包裹、货物）寄丢的"
+    ]
+  },
+  {
+    "name": "o entregador",
+    "trans": [
+      "名. 送货员，快递员（阴性 -a；葡萄牙说 estafeta）"
+    ]
+  },
+  {
+    "name": "o produto errado",
+    "trans": [
+      "名. 发错的货"
+    ]
+  },
+  {
+    "name": "não é o que eu pedi",
+    "trans": [
+      "短语. 这不是我订的（客人投诉常说）"
+    ]
+  },
+  {
+    "name": "não chegou até agora",
+    "trans": [
+      "短语. 到现在还没到（客人催件常说）"
+    ]
+  },
+  {
+    "name": "devolver",
+    "trans": [
+      "动. 退（货），还"
+    ]
+  },
+  {
+    "name": "a devolução",
+    "trans": [
+      "名. 退货，退还（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o direito de arrependimento",
+    "trans": [
+      "名. 网购七天内无理由退货的权利"
+    ]
+  },
+  {
+    "name": "a logística reversa",
+    "trans": [
+      "名. 退货物流，把货从客户那里运回来"
+    ]
+  },
+  {
+    "name": "a etiqueta de devolução",
+    "trans": [
+      "名. 退货寄件标签"
+    ]
+  },
+  {
+    "name": "a etiqueta de envio",
+    "trans": [
+      "名. 发货面单（贴在包裹上）"
+    ]
+  },
+  {
+    "name": "o reembolso",
+    "trans": [
+      "名. 退款"
+    ]
+  },
+  {
+    "name": "o vale-compra",
+    "trans": [
+      "名. 代金券，购物抵用券"
+    ]
+  },
+  {
+    "name": "o chargeback",
+    "trans": [
+      "名. （持卡人向银行申请的）信用卡拒付（英语词）"
+    ]
+  },
+  {
+    "name": "a compra não reconhecida",
+    "trans": [
+      "名. 不是本人刷的消费"
+    ]
+  },
+  {
+    "name": "a avaliação",
+    "trans": [
+      "名. （买家）评价，打分（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a avaliação negativa",
+    "trans": [
+      "名. 差评（复数 -ões）"
+    ]
+  },
+  {
+    "name": "cinco estrelas",
+    "trans": [
+      "短语. 五星好评"
+    ]
+  },
+  {
+    "name": "o Reclame Aqui",
+    "trans": [
+      "名. 巴西有名的消费者投诉网站"
+    ]
+  },
+  {
+    "name": "o Procon",
+    "trans": [
+      "名. （各州、市的）消费者保护局"
+    ]
+  },
+  {
+    "name": "o Código de Defesa do Consumidor",
+    "trans": [
+      "名. 消费者保护法"
+    ]
+  },
+  {
+    "name": "a reputação da loja",
+    "trans": [
+      "名. 店铺信誉（平台评级；复数 -ões）"
+    ]
+  },
+  {
+    "name": "o anúncio bloqueado",
+    "trans": [
+      "名. 被下架、封掉的商品链接"
+    ]
+  },
+  {
+    "name": "a propriedade intelectual",
+    "trans": [
+      "名. 知识产权（复数 -ais）"
+    ]
+  },
+  {
+    "name": "a marca registrada",
+    "trans": [
+      "名. 注册商标（葡萄牙第二个词少一个 r）"
+    ]
+  },
+  {
+    "name": "o INPI",
+    "trans": [
+      "名. 巴西国家工业产权局（注册商标、专利的地方）"
+    ]
+  },
+  {
+    "name": "a compra internacional",
+    "trans": [
+      "名. 海淘，从国外网购（复数 -ais）"
+    ]
+  },
+  {
+    "name": "o Remessa Conforme",
+    "trans": [
+      "名. 巴西海关的跨境电商合规计划（加入的平台在付款时代收税）"
+    ]
+  },
+  {
+    "name": "a taxação",
+    "trans": [
+      "名. 被征税（海淘包裹常说；复数 -ões）"
+    ]
+  },
+  {
+    "name": "ser taxado",
+    "trans": [
+      "短语. （包裹）被海关征税"
+    ]
+  },
+  {
+    "name": "prezado",
+    "trans": [
+      "形. 尊敬的（正式邮件开头称呼；对女士用阴性 -a）"
+    ]
+  },
+  {
+    "name": "prezados senhores",
+    "trans": [
+      "短语. 各位先生女士，敬启者（不知道收信人是谁时用）"
+    ]
+  },
+  {
+    "name": "bom dia a todos",
+    "trans": [
+      "短语. 大家早上好（群邮件、工作群开头）"
+    ]
+  },
+  {
+    "name": "espero que esteja bem",
+    "trans": [
+      "短语. 希望您一切都好（邮件开头客气话）"
+    ]
+  },
+  {
+    "name": "tudo bem com você",
+    "trans": [
+      "短语. 你好吗，最近还好吗（聊天开头寒暄）"
+    ]
+  },
+  {
+    "name": "em resposta ao seu e-mail",
+    "trans": [
+      "短语. 现回复您的来信"
+    ]
+  },
+  {
+    "name": "conforme combinado",
+    "trans": [
+      "短语. 按说好的，照约定（邮件常用）"
+    ]
+  },
+  {
+    "name": "conforme conversamos",
+    "trans": [
+      "短语. 照我们刚才谈的，按之前聊的"
+    ]
+  },
+  {
+    "name": "segue em anexo",
+    "trans": [
+      "短语. 随信附上，请见附件"
+    ]
+  },
+  {
+    "name": "segue abaixo",
+    "trans": [
+      "短语. 见下文，如下"
+    ]
+  },
+  {
+    "name": "em cópia",
+    "trans": [
+      "短语. （邮件）抄送"
+    ]
+  },
+  {
+    "name": "com cópia para",
+    "trans": [
+      "短语. 抄送给（某人）"
+    ]
+  },
+  {
+    "name": "encaminhar",
+    "trans": [
+      "动. 转发（邮件、消息）；转交"
+    ]
+  },
+  {
+    "name": "responder a todos",
+    "trans": [
+      "短语. （邮件）回复全部"
+    ]
+  },
+  {
+    "name": "o destinatário",
+    "trans": [
+      "名. 收件人，收信人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o remetente",
+    "trans": [
+      "名. 发件人，寄件人（女性用 a）"
+    ]
+  },
+  {
+    "name": "a caixa de spam",
+    "trans": [
+      "名. 垃圾邮件箱（葡萄牙也说 lixo eletrónico）"
+    ]
+  },
+  {
+    "name": "confirmar o recebimento",
+    "trans": [
+      "短语. 确认收到（邮件、货）"
+    ]
+  },
+  {
+    "name": "favor",
+    "trans": [
+      "短语. 请，烦请（正式书面用，后接动词原形）"
+    ]
+  },
+  {
+    "name": "gentileza",
+    "trans": [
+      "短语. 烦请（写在邮件、通知开头，后接动词原形）；（作名词）客气"
+    ]
+  },
+  {
+    "name": "por gentileza",
+    "trans": [
+      "短语. 麻烦您，劳驾（比 por favor 更客气）"
+    ]
+  },
+  {
+    "name": "gostaria de saber",
+    "trans": [
+      "短语. 我想了解，想请问"
+    ]
+  },
+  {
+    "name": "temos interesse em",
+    "trans": [
+      "短语. 我们对……有兴趣（想买、想合作）"
+    ]
+  },
+  {
+    "name": "venho por meio deste",
+    "trans": [
+      "短语. 特此来函（很正式，投诉或通知开头）"
+    ]
+  },
+  {
+    "name": "informamos que",
+    "trans": [
+      "短语. 现通知（公司发通知用）"
+    ]
+  },
+  {
+    "name": "lembramos que",
+    "trans": [
+      "短语. 提醒您（公司催办用）"
+    ]
+  },
+  {
+    "name": "o lembrete",
+    "trans": [
+      "名. 提醒，提示消息"
+    ]
+  },
+  {
+    "name": "aguardo retorno",
+    "trans": [
+      "短语. 等您回复（邮件结尾）"
+    ]
+  },
+  {
+    "name": "dar um retorno",
+    "trans": [
+      "短语. 给个答复，回话"
+    ]
+  },
+  {
+    "name": "no aguardo",
+    "trans": [
+      "短语. 等候中，静候佳音（邮件结尾，较随便）"
+    ]
+  },
+  {
+    "name": "fico à disposição",
+    "trans": [
+      "短语. 有事随时找我（邮件结尾）"
+    ]
+  },
+  {
+    "name": "qualquer dúvida",
+    "trans": [
+      "短语. 有什么问题的话（后面接“请找我”）"
+    ]
+  },
+  {
+    "name": "desde já agradeço",
+    "trans": [
+      "短语. 先谢谢了，预致谢意"
+    ]
+  },
+  {
+    "name": "atenciosamente",
+    "trans": [
+      "副. 此致敬礼（正式邮件结尾）"
+    ]
+  },
+  {
+    "name": "att.",
+    "trans": [
+      "短语. 此致（邮件结尾的缩写，不太正式）"
+    ]
+  },
+  {
+    "name": "desculpe a demora",
+    "trans": [
+      "短语. 抱歉回晚了，抱歉让您久等"
+    ]
+  },
+  {
+    "name": "pedimos desculpas pelo transtorno",
+    "trans": [
+      "短语. 给您带来不便，我们很抱歉（公司道歉用）"
+    ]
+  },
+  {
+    "name": "o mais breve possível",
+    "trans": [
+      "短语. 尽快（正式）"
+    ]
+  },
+  {
+    "name": "com urgência",
+    "trans": [
+      "短语. 紧急，急需"
+    ]
+  },
+  {
+    "name": "em caráter de urgência",
+    "trans": [
+      "短语. 作为急件，按紧急事项办（文件用语）"
+    ]
+  },
+  {
+    "name": "o quanto antes",
+    "trans": [
+      "短语. 越快越好"
+    ]
+  },
+  {
+    "name": "até o fim do dia",
+    "trans": [
+      "短语. 今天下班前（给期限用；葡萄牙多加一个介词 a）"
+    ]
+  },
+  {
+    "name": "o dia útil",
+    "trans": [
+      "名. 工作日，办公日（复数两部分都变，-s、-eis）"
+    ]
+  },
+  {
+    "name": "desconsiderar",
+    "trans": [
+      "动. 当作没有，不用理会（发错或作废时说）"
+    ]
+  },
+  {
+    "name": "segue o contato",
+    "trans": [
+      "短语. 联系方式如下（转发名片时说）"
+    ]
+  },
+  {
+    "name": "o grupo do WhatsApp",
+    "trans": [
+      "名. （聊天软件上的）工作群"
+    ]
+  },
+  {
+    "name": "o print",
+    "trans": [
+      "名. （口语）截图（英语词）"
+    ]
+  },
+  {
+    "name": "visualizar",
+    "trans": [
+      "动. （消息）已读；查看"
+    ]
+  },
+  {
+    "name": "me chama no WhatsApp",
+    "trans": [
+      "短语. 在 WhatsApp 上找我（口语）"
+    ]
+  },
+  {
+    "name": "te mando já",
+    "trans": [
+      "短语. 我马上发你（口语，葡萄牙把代词放在动词后面）"
+    ]
+  },
+  {
+    "name": "só um minutinho",
+    "trans": [
+      "短语. 稍等一下（口语）"
+    ]
+  },
+  {
+    "name": "vou verificar",
+    "trans": [
+      "短语. 我去查一下，核实一下"
+    ]
+  },
+  {
+    "name": "já te retorno",
+    "trans": [
+      "短语. 一会儿回你（口语，常见于工作聊天）"
+    ]
+  },
+  {
+    "name": "alguma novidade",
+    "trans": [
+      "短语. 有消息了吗（委婉地催）"
+    ]
+  },
+  {
+    "name": "conseguiu ver",
+    "trans": [
+      "短语. 您看了吗（委婉地催对方看文件）"
+    ]
+  },
+  {
+    "name": "pode ser",
+    "trans": [
+      "短语. 可以，行吧"
+    ]
+  },
+  {
+    "name": "combinado",
+    "trans": [
+      "短语. 说定了，就这么办"
+    ]
+  },
+  {
+    "name": "a ligação caiu",
+    "trans": [
+      "短语. 电话断了（葡萄牙说 a chamada caiu）"
+    ]
+  },
+  {
+    "name": "a chamada de vídeo",
+    "trans": [
+      "名. 视频通话（葡萄牙说 videochamada）"
+    ]
+  },
+  {
+    "name": "o fuso horário",
+    "trans": [
+      "名. 时区，时差"
+    ]
+  },
+  {
+    "name": "o horário de Brasília",
+    "trans": [
+      "名. 巴西利亚时间（巴西标准时间，比北京晚十一小时）"
+    ]
+  },
+  {
+    "name": "a emenda de feriado",
+    "trans": [
+      "名. 节假日前后连休，搭桥放假（葡萄牙说 ponte）"
+    ]
+  },
+  {
+    "name": "o recesso",
+    "trans": [
+      "名. （年底）停工休假，休会"
+    ]
+  },
+  {
+    "name": "fora do escritório",
+    "trans": [
+      "短语. 不在办公室（自动回复用）"
+    ]
+  },
+  {
+    "name": "agendar uma reunião",
+    "trans": [
+      "短语. 约个会，安排会议"
+    ]
+  },
+  {
+    "name": "remarcar",
+    "trans": [
+      "动. 改期，另约时间"
+    ]
+  },
+  {
+    "name": "o compromisso",
+    "trans": [
+      "名. 约好的事，安排；承诺"
+    ]
+  },
+  {
+    "name": "a pauta",
+    "trans": [
+      "名. 会议议程，讨论事项（葡萄牙说 ordem de trabalhos）"
+    ]
+  },
+  {
+    "name": "a ata",
+    "trans": [
+      "名. 会议纪要"
+    ]
+  },
+  {
+    "name": "a reunião on-line",
+    "trans": [
+      "名. 网上会议（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a sala de reunião",
+    "trans": [
+      "名. 会议室"
+    ]
+  },
+  {
+    "name": "compartilhar a tela",
+    "trans": [
+      "短语. 共享屏幕（葡萄牙把屏幕说成 ecrã）"
+    ]
+  },
+  {
+    "name": "no mudo",
+    "trans": [
+      "短语. （开网会时）麦克风静音，没开声音"
+    ]
+  },
+  {
+    "name": "dar início",
+    "trans": [
+      "短语. 开始（会议、活动，正式；后接 a）"
+    ]
+  },
+  {
+    "name": "o participante",
+    "trans": [
+      "名. 与会者（女性用 a）"
+    ]
+  },
+  {
+    "name": "tirar uma dúvida",
+    "trans": [
+      "短语. 问清楚一个问题，解疑"
+    ]
+  },
+  {
+    "name": "resumindo",
+    "trans": [
+      "短语. 总的来说，概括一下"
+    ]
+  },
+  {
+    "name": "os próximos passos",
+    "trans": [
+      "名. 下一步要做的事"
+    ]
+  },
+  {
+    "name": "a pendência",
+    "trans": [
+      "名. 待办事项，没解决的问题"
+    ]
+  },
+  {
+    "name": "o acompanhamento",
+    "trans": [
+      "名. 跟进，跟踪"
+    ]
+  },
+  {
+    "name": "o ponto de vista",
+    "trans": [
+      "名. 看法，角度"
+    ]
+  },
+  {
+    "name": "a mesa de negociação",
+    "trans": [
+      "名. 谈判桌"
+    ]
+  },
+  {
+    "name": "chegar a um acordo",
+    "trans": [
+      "短语. 达成一致"
+    ]
+  },
+  {
+    "name": "o meio-termo",
+    "trans": [
+      "名. 折中办法，双方各退一步"
+    ]
+  },
+  {
+    "name": "abrir mão de",
+    "trans": [
+      "短语. 放弃，让出（要求、权利）"
+    ]
+  },
+  {
+    "name": "ceder",
+    "trans": [
+      "动. 让步，松口"
+    ]
+  },
+  {
+    "name": "a concessão",
+    "trans": [
+      "名. 让步；特许经营权（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a proposta final",
+    "trans": [
+      "名. 最终报价，最后的条件（复数 -ais）"
+    ]
+  },
+  {
+    "name": "bater o martelo",
+    "trans": [
+      "短语. （口语）拍板，最后敲定"
+    ]
+  },
+  {
+    "name": "ficar de pensar",
+    "trans": [
+      "短语. 说要考虑考虑（还没答应）"
+    ]
+  },
+  {
+    "name": "levar ao diretor",
+    "trans": [
+      "短语. 拿去请示老总"
+    ]
+  },
+  {
+    "name": "bom para os dois lados",
+    "trans": [
+      "短语. 对双方都有好处，双赢"
+    ]
+  },
+  {
+    "name": "a parceria de longo prazo",
+    "trans": [
+      "名. 长期合作关系"
+    ]
+  },
+  {
+    "name": "a recepção",
+    "trans": [
+      "名. 前台，接待处；招待会（复数 -ões；葡萄牙少一个 p）"
+    ]
+  },
+  {
+    "name": "tenho hora marcada",
+    "trans": [
+      "短语. 我约好了时间（到前台时说）"
+    ]
+  },
+  {
+    "name": "aguarde um instante",
+    "trans": [
+      "短语. 请稍候（前台用语）"
+    ]
+  },
+  {
+    "name": "aceita um café",
+    "trans": [
+      "短语. 您喝杯咖啡吗（巴西公司待客常说）"
+    ]
+  },
+  {
+    "name": "fique à vontade",
+    "trans": [
+      "短语. 请随便坐，别拘束（葡萄牙说 esteja à vontade）"
+    ]
+  },
+  {
+    "name": "prazer em conhecê-lo",
+    "trans": [
+      "短语. 很高兴认识您（对女士词尾用 -la）"
+    ]
+  },
+  {
+    "name": "buscar no aeroporto",
+    "trans": [
+      "短语. 去机场接（人）"
+    ]
+  },
+  {
+    "name": "a carta-convite",
+    "trans": [
+      "名. （办签证用的）邀请函"
+    ]
+  },
+  {
+    "name": "o visto de negócios",
+    "trans": [
+      "名. 商务签证"
+    ]
+  },
+  {
+    "name": "o almoço de negócios",
+    "trans": [
+      "名. 商务午餐"
+    ]
+  },
+  {
+    "name": "de pequeno porte",
+    "trans": [
+      "短语. 小规模的（企业分类用）"
+    ]
+  },
+  {
+    "name": "a matriz",
+    "trans": [
+      "名. 总公司，总部（葡萄牙说 sede）"
+    ]
+  },
+  {
+    "name": "a filial",
+    "trans": [
+      "名. 分公司，分店（复数 -ais）"
+    ]
+  },
+  {
+    "name": "a subsidiária",
+    "trans": [
+      "名. 子公司"
+    ]
+  },
+  {
+    "name": "a sede",
+    "trans": [
+      "名. （公司）所在地，办公总部"
+    ]
+  },
+  {
+    "name": "a Ltda.",
+    "trans": [
+      "名. 有限责任公司（公司名后面的缩写；葡萄牙少一个 t）"
+    ]
+  },
+  {
+    "name": "a sociedade anônima",
+    "trans": [
+      "名. 股份公司（缩写 S.A.；葡萄牙的重音符号不同）"
+    ]
+  },
+  {
+    "name": "a microempresa",
+    "trans": [
+      "名. 微型企业"
+    ]
+  },
+  {
+    "name": "o MEI",
+    "trans": [
+      "名. 个体微型经营者（年收入有上限的简易登记）"
+    ]
+  },
+  {
+    "name": "o Simples Nacional",
+    "trans": [
+      "名. 小企业统一简易计税制度（多种税合成一张单交）"
+    ]
+  },
+  {
+    "name": "abrir uma empresa",
+    "trans": [
+      "短语. 开公司，注册公司"
+    ]
+  },
+  {
+    "name": "a junta comercial",
+    "trans": [
+      "名. （州的）工商登记局（复数 -ais；葡萄牙说 conservatória do registo comercial）"
+    ]
+  },
+  {
+    "name": "o contrato social",
+    "trans": [
+      "名. 公司章程，股东出资协议（复数 -ais；葡萄牙说 pacto social）"
+    ]
+  },
+  {
+    "name": "o alvará de funcionamento",
+    "trans": [
+      "名. 营业许可证（市政府发）"
+    ]
+  },
+  {
+    "name": "o sócio",
+    "trans": [
+      "名. 股东，合伙人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o sócio-administrador",
+    "trans": [
+      "名. 负责经营的股东，有签字权的股东（阴性 -a；复数 -es）"
+    ]
+  },
+  {
+    "name": "o acionista",
+    "trans": [
+      "名. （股份公司的）股东，持股人（女性用 a）"
+    ]
+  },
+  {
+    "name": "a cota",
+    "trans": [
+      "名. （有限公司的）股份，出资份额；配额（葡萄牙开头写 qu）"
+    ]
+  },
+  {
+    "name": "o capital social",
+    "trans": [
+      "名. 注册资本（复数 -ais）"
+    ]
+  },
+  {
+    "name": "o capital de giro",
+    "trans": [
+      "名. 流动资金，周转资金（复数 -ais；葡萄牙说 fundo de maneio）"
+    ]
+  },
+  {
+    "name": "o representante legal",
+    "trans": [
+      "名. 法定代表人（女性用 a；复数 -ais）"
+    ]
+  },
+  {
+    "name": "o diretor comercial",
+    "trans": [
+      "名. 销售总监，商务总监（阴性 -a；复数 -ais）"
+    ]
+  },
+  {
+    "name": "o gerente de vendas",
+    "trans": [
+      "名. 销售经理（女性用 a）"
+    ]
+  },
+  {
+    "name": "o financeiro",
+    "trans": [
+      "名. （口语）财务部，财务上的人"
+    ]
+  },
+  {
+    "name": "o departamento jurídico",
+    "trans": [
+      "名. 法务部"
+    ]
+  },
+  {
+    "name": "o contador",
+    "trans": [
+      "名. 会计，会计师（阴性 -a；葡萄牙说 contabilista）"
+    ]
+  },
+  {
+    "name": "o faturamento",
+    "trans": [
+      "名. 营业额；开票（葡萄牙指营业额时词尾是 -ação）"
+    ]
+  },
+  {
+    "name": "a receita",
+    "trans": [
+      "名. 收入，营收"
+    ]
+  },
+  {
+    "name": "o custo fixo",
+    "trans": [
+      "名. 固定成本"
+    ]
+  },
+  {
+    "name": "o lucro líquido",
+    "trans": [
+      "名. 净利润"
+    ]
+  },
+  {
+    "name": "o prejuízo",
+    "trans": [
+      "名. 亏损，赔钱；损失"
+    ]
+  },
+  {
+    "name": "estar no vermelho",
+    "trans": [
+      "短语. （口语）亏钱，入不敷出"
+    ]
+  },
+  {
+    "name": "o fluxo de caixa",
+    "trans": [
+      "名. 现金流（葡萄牙也说 cash flow）"
+    ]
+  },
+  {
+    "name": "o balanço",
+    "trans": [
+      "名. 资产负债表，年度结算"
+    ]
+  },
+  {
+    "name": "as contas a pagar",
+    "trans": [
+      "名. 应付账款"
+    ]
+  },
+  {
+    "name": "as contas a receber",
+    "trans": [
+      "名. 应收账款"
+    ]
+  },
+  {
+    "name": "a planilha",
+    "trans": [
+      "名. 电子表格（葡萄牙说 folha de cálculo）"
+    ]
+  },
+  {
+    "name": "a meta de vendas",
+    "trans": [
+      "名. 销售目标，业绩指标"
+    ]
+  },
+  {
+    "name": "bater a meta",
+    "trans": [
+      "短语. 完成指标，达到业绩目标"
+    ]
+  },
+  {
+    "name": "a joint venture",
+    "trans": [
+      "名. 合资企业（英语词）"
+    ]
+  },
+  {
+    "name": "a concorrência",
+    "trans": [
+      "名. 竞争对手（总称）；竞争"
+    ]
+  },
+  {
+    "name": "a fatia de mercado",
+    "trans": [
+      "名. 市场份额"
+    ]
+  },
+  {
+    "name": "a licitação",
+    "trans": [
+      "名. （政府）招标（复数 -ões；葡萄牙说 concurso público）"
+    ]
+  }
+]
