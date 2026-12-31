@@ -81,7 +81,7 @@ export function WordDetail({ word, dictId, language, fallback }: WordDetailProps
   const { note } = useDictNote(dictId, word?.name, word?.notation, Boolean(word))
   const soundRef = useRef<WordPronunciationIconRef>(null)
   const sentence = example?.en || (hasSentenceVoice(language) ? example?.text : undefined)
-  const exampleSound = useExampleReader(sentence, soundRef, language)
+  const exampleSound = useExampleReader(sentence, soundRef, language, dictId)
   const playWord = () => {
     exampleSound.stop()
     soundRef.current?.play()
@@ -97,6 +97,7 @@ export function WordDetail({ word, dictId, language, fallback }: WordDetailProps
             <span onClickCapture={exampleSound.stop}>
               <WordPronunciationIcon
                 lang={language}
+                dictId={dictId}
                 word={word}
                 label={t('common.playPronunciation')}
                 className={ICON_BUTTON}

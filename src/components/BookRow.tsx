@@ -5,7 +5,7 @@ import { useIsPhone } from '@/hooks/useIsPhone'
 import { generateWordSoundSrc, getTwinSoundSrc, prepareVoice, speakWord } from '@/hooks/usePronunciation'
 import { LANG_PRON_MAP } from '@/resources/soundResource'
 import { pronunciationConfigAtom } from '@/store'
-import type { LanguageType } from '@/typings'
+import type { LanguageType, PronunciationType } from '@/typings'
 import { stopSpeaking } from '@/utils/systemVoice'
 import { getPlainWord } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
@@ -20,7 +20,7 @@ type BookRowProps = {
   /** How the word is written, when that is not how it is typed. */
   notation?: string
   /** What to read aloud, and in which language. Romaji alone does not tell every Japanese reading. */
-  sound: { text: string; language: LanguageType; notation?: string }
+  sound: { text: string; language: LanguageType; accent?: PronunciationType; notation?: string }
   meaning: ReactNode
   /** The column before the last: the dictionary, or something else about the word. */
   note: ReactNode
@@ -59,7 +59,7 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
   const play = () => {
     // The setting follows the dictionary in practice, which can be another language.
     const { pronunciation, defaultPronIndex } = LANG_PRON_MAP[sound.language]
-    const pron = pronunciation.some((item) => item.pron === type) ? type : pronunciation[defaultPronIndex].pron
+    const pron = sound.accent ?? (pronunciation.some((item) => item.pron === type) ? type : pronunciation[defaultPronIndex].pron)
     // Youdao has らけっと but not ラケット.
     const twin = getTwinSoundSrc(pron, sound.notation)
     const sources = twin ? [twin] : [generateWordSoundSrc(sound.text, pron, sound.notation), generateWordSoundSrc(sound.text, pron)]

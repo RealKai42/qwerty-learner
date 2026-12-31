@@ -30,6 +30,14 @@ test('the sounds of Italian, Portuguese and Indonesian words are on this site', 
   expect(existsSync(`public/sounds/id/${toSoundFile('selamat siang')}`)).toBe(true)
 })
 
+test('every word of the dictionaries of Brazil has a sound with the accent of Brazil', () => {
+  for (const name of ['Brazil', 'Trade_Brazil', 'Power_Cars_Brazil']) {
+    const words: { name: string }[] = JSON.parse(readFileSync(`public/dicts/Portuguese_${name}.json`, 'utf8'))
+    const missing = words.filter(({ name }) => !existsSync(`public/sounds/pt-br/${toSoundFile(toSpoken(name, 'pt-br'))}`))
+    expect(missing.map(({ name }) => name)).toEqual([])
+  }
+})
+
 test('an Italian word is read without the short one before it', () => {
   expect(getSpokenWords("Dov'è", 'it')).toEqual(['è'])
   expect(getSpokenWords("dell'acqua.", 'it')).toEqual(['acqua'])

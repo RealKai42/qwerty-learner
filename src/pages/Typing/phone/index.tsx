@@ -34,6 +34,7 @@ import { defaultFontSizeConfig } from '@/constants'
 import useKeySounds from '@/hooks/useKeySounds'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
+import { getOwnDict } from '@/hooks/useWordAccent'
 import {
   activeDictationConfigAtom,
   chapterReviewAtom,
@@ -439,7 +440,9 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   // The word that has been painted. Its sound, and the one of the next word, come after it.
   const settledWord = words[index]
   const nextWord = words[index + 1]
-  usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, language), nextWord?.notation, isTyping)
+  usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, language), nextWord?.notation, isTyping, {
+    dict: getOwnDict(nextWord),
+  })
 
   const { word, typing } = attemptRef.current
   const written = getWrittenWord(word, language)

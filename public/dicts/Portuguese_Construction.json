@@ -1,0 +1,4148 @@
+[
+  {
+    "name": "a empreitada",
+    "trans": [
+      "名. 承包工程，整项承包的活"
+    ]
+  },
+  {
+    "name": "o empreiteiro",
+    "trans": [
+      "名. 承包商，施工单位"
+    ]
+  },
+  {
+    "name": "o subempreiteiro",
+    "trans": [
+      "名. 分包商（巴西多说 subcontratado）"
+    ]
+  },
+  {
+    "name": "a subempreitada",
+    "trans": [
+      "名. 分包工程"
+    ]
+  },
+  {
+    "name": "o dono da obra",
+    "trans": [
+      "名. 业主，建设单位"
+    ]
+  },
+  {
+    "name": "a fiscalização",
+    "trans": [
+      "名. 监理，监理方（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o fiscal",
+    "trans": [
+      "名. 现场监理员（阴阳同形，复数 -ais）"
+    ]
+  },
+  {
+    "name": "o projetista",
+    "trans": [
+      "名. 设计师，设计方"
+    ]
+  },
+  {
+    "name": "o concurso público",
+    "trans": [
+      "名. 公开招标"
+    ]
+  },
+  {
+    "name": "a proposta",
+    "trans": [
+      "名. 投标书；报价方案"
+    ]
+  },
+  {
+    "name": "adjudicar",
+    "trans": [
+      "动. 授标，把工程判给"
+    ]
+  },
+  {
+    "name": "o caderno de encargos",
+    "trans": [
+      "名. 招标技术和合同要求文件"
+    ]
+  },
+  {
+    "name": "a adenda",
+    "trans": [
+      "名. 合同补充协议，附录"
+    ]
+  },
+  {
+    "name": "a consignação",
+    "trans": [
+      "名. 移交施工场地（开工日从这天算）"
+    ]
+  },
+  {
+    "name": "a caução",
+    "trans": [
+      "名. 履约保证金（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o adiantamento",
+    "trans": [
+      "名. 预付款；预支"
+    ]
+  },
+  {
+    "name": "o auto de medição",
+    "trans": [
+      "名. 工程计量单（按它付款）"
+    ]
+  },
+  {
+    "name": "o mapa de quantidades",
+    "trans": [
+      "名. 工程量清单"
+    ]
+  },
+  {
+    "name": "o preço unitário",
+    "trans": [
+      "名. 单价"
+    ]
+  },
+  {
+    "name": "os trabalhos a mais",
+    "trans": [
+      "名. 合同外增加的工程"
+    ]
+  },
+  {
+    "name": "o plano de trabalhos",
+    "trans": [
+      "名. 施工进度计划"
+    ]
+  },
+  {
+    "name": "o cronograma",
+    "trans": [
+      "名. 进度表，时间表"
+    ]
+  },
+  {
+    "name": "o prazo de execução",
+    "trans": [
+      "名. 工期，施工期限"
+    ]
+  },
+  {
+    "name": "a prorrogação do prazo",
+    "trans": [
+      "名. 延长工期"
+    ]
+  },
+  {
+    "name": "a multa por atraso",
+    "trans": [
+      "名. 误工罚款，逾期罚金"
+    ]
+  },
+  {
+    "name": "estar atrasado",
+    "trans": [
+      "短语. 进度落后，拖期"
+    ]
+  },
+  {
+    "name": "estar adiantado",
+    "trans": [
+      "短语. 进度提前"
+    ]
+  },
+  {
+    "name": "recuperar o atraso",
+    "trans": [
+      "短语. 赶进度，把耽误的补回来"
+    ]
+  },
+  {
+    "name": "o avanço da obra",
+    "trans": [
+      "名. 工程进展"
+    ]
+  },
+  {
+    "name": "a paragem",
+    "trans": [
+      "名. 停工；停机"
+    ]
+  },
+  {
+    "name": "o relatório diário",
+    "trans": [
+      "名. 日报，每日施工报告"
+    ]
+  },
+  {
+    "name": "o livro de obra",
+    "trans": [
+      "名. 施工日志簿（正式存档）"
+    ]
+  },
+  {
+    "name": "a ata da reunião",
+    "trans": [
+      "名. 会议纪要"
+    ]
+  },
+  {
+    "name": "a reunião de obra",
+    "trans": [
+      "名. 工地例会"
+    ]
+  },
+  {
+    "name": "por escrito",
+    "trans": [
+      "短语. 以书面形式"
+    ]
+  },
+  {
+    "name": "a não conformidade",
+    "trans": [
+      "名. 不合格项，不符合要求的地方"
+    ]
+  },
+  {
+    "name": "retificar",
+    "trans": [
+      "动. 整改，改正"
+    ]
+  },
+  {
+    "name": "a vistoria",
+    "trans": [
+      "名. 现场查验"
+    ]
+  },
+  {
+    "name": "a receção provisória",
+    "trans": [
+      "名. 初步验收（巴西说 recebimento provisório）"
+    ]
+  },
+  {
+    "name": "a receção definitiva",
+    "trans": [
+      "名. 最终验收（巴西说 recebimento definitivo）"
+    ]
+  },
+  {
+    "name": "o prazo de garantia",
+    "trans": [
+      "名. 质保期"
+    ]
+  },
+  {
+    "name": "as telas finais",
+    "trans": [
+      "名. 竣工图"
+    ]
+  },
+  {
+    "name": "a licença de construção",
+    "trans": [
+      "名. 施工许可证"
+    ]
+  },
+  {
+    "name": "o estudo de impacto ambiental",
+    "trans": [
+      "名. 环境影响评估报告"
+    ]
+  },
+  {
+    "name": "a expropriação",
+    "trans": [
+      "名. 征地，征收（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a indemnização",
+    "trans": [
+      "名. 赔偿金（巴西少一个 m）"
+    ]
+  },
+  {
+    "name": "o estaleiro",
+    "trans": [
+      "名. 工地（含办公、仓库的施工场地）（巴西说 canteiro de obras）"
+    ]
+  },
+  {
+    "name": "a frente de trabalho",
+    "trans": [
+      "名. 作业面，施工点"
+    ]
+  },
+  {
+    "name": "a montagem do estaleiro",
+    "trans": [
+      "名. 建工地临时设施，进场准备"
+    ]
+  },
+  {
+    "name": "a mobilização",
+    "trans": [
+      "名. 人员设备进场；动员"
+    ]
+  },
+  {
+    "name": "o diretor de obra",
+    "trans": [
+      "名. 项目经理，施工负责人"
+    ]
+  },
+  {
+    "name": "o encarregado",
+    "trans": [
+      "名. 工长，工地领班"
+    ]
+  },
+  {
+    "name": "o capataz",
+    "trans": [
+      "名. 工头，班长（管一组人）"
+    ]
+  },
+  {
+    "name": "o chefe de equipa",
+    "trans": [
+      "名. 小组长（巴西第三个词词尾是 -e）"
+    ]
+  },
+  {
+    "name": "o pedreiro",
+    "trans": [
+      "名. 泥瓦工，砌墙工"
+    ]
+  },
+  {
+    "name": "o servente",
+    "trans": [
+      "名. 小工，杂工（阴阳同形）"
+    ]
+  },
+  {
+    "name": "o armador de ferro",
+    "trans": [
+      "名. 钢筋工（巴西也说 ferreiro armador）"
+    ]
+  },
+  {
+    "name": "o carpinteiro de cofragem",
+    "trans": [
+      "名. 模板工（巴西第三个词是 fôrmas）"
+    ]
+  },
+  {
+    "name": "o ladrilhador",
+    "trans": [
+      "名. 贴砖工（巴西说 azulejista）"
+    ]
+  },
+  {
+    "name": "o serralheiro",
+    "trans": [
+      "名. 铁件加工工，钢构工"
+    ]
+  },
+  {
+    "name": "o soldador",
+    "trans": [
+      "名. 焊工"
+    ]
+  },
+  {
+    "name": "o manobrador",
+    "trans": [
+      "名. 工程机械操作手（巴西说 operador de máquinas）"
+    ]
+  },
+  {
+    "name": "o topógrafo",
+    "trans": [
+      "名. 测量员"
+    ]
+  },
+  {
+    "name": "o apontador",
+    "trans": [
+      "名. 考勤记工员"
+    ]
+  },
+  {
+    "name": "o fiel de armazém",
+    "trans": [
+      "名. 仓库保管员（复数 -éis，巴西说 almoxarife）"
+    ]
+  },
+  {
+    "name": "o segurança",
+    "trans": [
+      "名. 保安（阴阳同形）"
+    ]
+  },
+  {
+    "name": "o intérprete",
+    "trans": [
+      "名. 口译员，翻译（阴阳同形）"
+    ]
+  },
+  {
+    "name": "a mão de obra",
+    "trans": [
+      "名. 劳动力，人工"
+    ]
+  },
+  {
+    "name": "o projeto de execução",
+    "trans": [
+      "名. 施工图设计"
+    ]
+  },
+  {
+    "name": "as peças desenhadas",
+    "trans": [
+      "名. 图纸部分（和文字说明相对）"
+    ]
+  },
+  {
+    "name": "a memória descritiva",
+    "trans": [
+      "名. 设计说明书"
+    ]
+  },
+  {
+    "name": "o desenho",
+    "trans": [
+      "名. 图纸"
+    ]
+  },
+  {
+    "name": "a planta",
+    "trans": [
+      "名. 平面图；楼层图"
+    ]
+  },
+  {
+    "name": "o corte",
+    "trans": [
+      "名. 剖面图"
+    ]
+  },
+  {
+    "name": "o alçado",
+    "trans": [
+      "名. 立面图（巴西说 elevação）"
+    ]
+  },
+  {
+    "name": "o pormenor construtivo",
+    "trans": [
+      "名. 节点大样图（巴西说 detalhe construtivo）"
+    ]
+  },
+  {
+    "name": "a escala",
+    "trans": [
+      "名. 比例尺"
+    ]
+  },
+  {
+    "name": "a cota",
+    "trans": [
+      "名. 标高；尺寸标注"
+    ]
+  },
+  {
+    "name": "o eixo",
+    "trans": [
+      "名. 轴线，中线"
+    ]
+  },
+  {
+    "name": "o levantamento topográfico",
+    "trans": [
+      "名. 地形测量"
+    ]
+  },
+  {
+    "name": "a estação total",
+    "trans": [
+      "名. 全站仪（复数 -ões、-ais）"
+    ]
+  },
+  {
+    "name": "o tripé",
+    "trans": [
+      "名. 三脚架"
+    ]
+  },
+  {
+    "name": "o nível de bolha",
+    "trans": [
+      "名. 水平尺"
+    ]
+  },
+  {
+    "name": "o nível laser",
+    "trans": [
+      "名. 激光水平仪"
+    ]
+  },
+  {
+    "name": "a mira",
+    "trans": [
+      "名. 水准尺，塔尺"
+    ]
+  },
+  {
+    "name": "o piquete",
+    "trans": [
+      "名. 小木桩（测量放线用）"
+    ]
+  },
+  {
+    "name": "o ponto de referência",
+    "trans": [
+      "名. 基准点；参照物"
+    ]
+  },
+  {
+    "name": "a implantação",
+    "trans": [
+      "名. 放线，定位"
+    ]
+  },
+  {
+    "name": "o alinhamento",
+    "trans": [
+      "名. 走向线，成一直线"
+    ]
+  },
+  {
+    "name": "estar a prumo",
+    "trans": [
+      "短语. 垂直，不歪"
+    ]
+  },
+  {
+    "name": "estar desnivelado",
+    "trans": [
+      "短语. 不平，高低不一"
+    ]
+  },
+  {
+    "name": "a inclinação",
+    "trans": [
+      "名. 坡度，倾斜（复数 -ões）"
+    ]
+  },
+  {
+    "name": "medir",
+    "trans": [
+      "动. 量，测量（不规则）"
+    ]
+  },
+  {
+    "name": "a largura",
+    "trans": [
+      "名. 宽度"
+    ]
+  },
+  {
+    "name": "o comprimento",
+    "trans": [
+      "名. 长度"
+    ]
+  },
+  {
+    "name": "a espessura",
+    "trans": [
+      "名. 厚度"
+    ]
+  },
+  {
+    "name": "o diâmetro",
+    "trans": [
+      "名. 直径"
+    ]
+  },
+  {
+    "name": "o metro quadrado",
+    "trans": [
+      "名. 平方米"
+    ]
+  },
+  {
+    "name": "o metro cúbico",
+    "trans": [
+      "名. 立方米，方（土、混凝土）"
+    ]
+  },
+  {
+    "name": "a terraplenagem",
+    "trans": [
+      "名. 土方工程（巴西把第二个 e 换成 a）"
+    ]
+  },
+  {
+    "name": "a desmatação",
+    "trans": [
+      "名. 清除地表植被，砍灌木"
+    ]
+  },
+  {
+    "name": "derrubar",
+    "trans": [
+      "动. 推倒，放倒"
+    ]
+  },
+  {
+    "name": "a demolição",
+    "trans": [
+      "名. 拆除（复数 -ões）"
+    ]
+  },
+  {
+    "name": "demolir",
+    "trans": [
+      "动. 拆掉，拆毁"
+    ]
+  },
+  {
+    "name": "o entulho",
+    "trans": [
+      "名. 建筑垃圾，碎砖烂瓦"
+    ]
+  },
+  {
+    "name": "o vazadouro",
+    "trans": [
+      "名. 弃土场，倾倒场（巴西说 bota-fora）"
+    ]
+  },
+  {
+    "name": "a decapagem",
+    "trans": [
+      "名. 清表土，剥离表层"
+    ]
+  },
+  {
+    "name": "a terra vegetal",
+    "trans": [
+      "名. 腐殖土，种植土"
+    ]
+  },
+  {
+    "name": "escavar",
+    "trans": [
+      "动. 挖，开挖"
+    ]
+  },
+  {
+    "name": "a escavação",
+    "trans": [
+      "名. 开挖；基坑（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o aterro",
+    "trans": [
+      "名. 填方，填土"
+    ]
+  },
+  {
+    "name": "a zona de empréstimo",
+    "trans": [
+      "名. 取土场（巴西第一个词是 área）"
+    ]
+  },
+  {
+    "name": "o talude",
+    "trans": [
+      "名. 边坡"
+    ]
+  },
+  {
+    "name": "a vala",
+    "trans": [
+      "名. 沟，管沟"
+    ]
+  },
+  {
+    "name": "o aluimento",
+    "trans": [
+      "名. 塌方，土方坍塌（巴西说 desmoronamento）"
+    ]
+  },
+  {
+    "name": "a entivação",
+    "trans": [
+      "名. 沟槽支护，挡土支撑（巴西说 escoramento de valas）"
+    ]
+  },
+  {
+    "name": "o muro de suporte",
+    "trans": [
+      "名. 挡土墙（巴西说 muro de arrimo）"
+    ]
+  },
+  {
+    "name": "espalhar",
+    "trans": [
+      "动. 摊铺，摊开"
+    ]
+  },
+  {
+    "name": "nivelar",
+    "trans": [
+      "动. 整平，找平"
+    ]
+  },
+  {
+    "name": "compactar",
+    "trans": [
+      "动. 压实，夯实"
+    ]
+  },
+  {
+    "name": "a compactação",
+    "trans": [
+      "名. 压实度，夯实作业"
+    ]
+  },
+  {
+    "name": "humedecer",
+    "trans": [
+      "动. 洒水润湿（巴西少一个 h）"
+    ]
+  },
+  {
+    "name": "a camada",
+    "trans": [
+      "名. 层，铺层"
+    ]
+  },
+  {
+    "name": "o solo",
+    "trans": [
+      "名. 土，土壤"
+    ]
+  },
+  {
+    "name": "a argila",
+    "trans": [
+      "名. 黏土"
+    ]
+  },
+  {
+    "name": "o saibro",
+    "trans": [
+      "名. 风化砂砾土（铺路用）"
+    ]
+  },
+  {
+    "name": "a lama",
+    "trans": [
+      "名. 泥，烂泥"
+    ]
+  },
+  {
+    "name": "a rocha",
+    "trans": [
+      "名. 岩石，岩层"
+    ]
+  },
+  {
+    "name": "o pó",
+    "trans": [
+      "名. 粉尘，灰尘（巴西多说 poeira）"
+    ]
+  },
+  {
+    "name": "o nível freático",
+    "trans": [
+      "名. 地下水位（巴西说 lençol freático）"
+    ]
+  },
+  {
+    "name": "bombear",
+    "trans": [
+      "动. 用泵抽；泵送"
+    ]
+  },
+  {
+    "name": "a sondagem",
+    "trans": [
+      "名. 钻探，打探孔"
+    ]
+  },
+  {
+    "name": "o geotêxtil",
+    "trans": [
+      "名. 土工布（复数 -eis）"
+    ]
+  },
+  {
+    "name": "as fundações",
+    "trans": [
+      "名. 基础，地基"
+    ]
+  },
+  {
+    "name": "a sapata",
+    "trans": [
+      "名. 独立基础，扩大基础"
+    ]
+  },
+  {
+    "name": "o ensoleiramento geral",
+    "trans": [
+      "名. 筏板基础（复数 -ais，巴西说 radier）"
+    ]
+  },
+  {
+    "name": "a estaca",
+    "trans": [
+      "名. 桩，基桩"
+    ]
+  },
+  {
+    "name": "cravar",
+    "trans": [
+      "动. 打入，打（桩）"
+    ]
+  },
+  {
+    "name": "o maciço de encabeçamento",
+    "trans": [
+      "名. 承台（巴西说 bloco de coroamento）"
+    ]
+  },
+  {
+    "name": "o betão",
+    "trans": [
+      "名. 混凝土（巴西说 concreto）"
+    ]
+  },
+  {
+    "name": "o betão armado",
+    "trans": [
+      "名. 钢筋混凝土（巴西说 concreto armado）"
+    ]
+  },
+  {
+    "name": "o betão de limpeza",
+    "trans": [
+      "名. 垫层混凝土（巴西说 concreto magro）"
+    ]
+  },
+  {
+    "name": "o betão pronto",
+    "trans": [
+      "名. 商品混凝土（巴西说 concreto usinado）"
+    ]
+  },
+  {
+    "name": "o cimento",
+    "trans": [
+      "名. 水泥"
+    ]
+  },
+  {
+    "name": "a brita",
+    "trans": [
+      "名. 碎石"
+    ]
+  },
+  {
+    "name": "a areia lavada",
+    "trans": [
+      "名. 水洗砂"
+    ]
+  },
+  {
+    "name": "o agregado",
+    "trans": [
+      "名. 骨料（砂石的总称）"
+    ]
+  },
+  {
+    "name": "o adjuvante",
+    "trans": [
+      "名. 外加剂（巴西说 aditivo）"
+    ]
+  },
+  {
+    "name": "a água de amassadura",
+    "trans": [
+      "名. 拌合用水"
+    ]
+  },
+  {
+    "name": "o traço",
+    "trans": [
+      "名. 配合比"
+    ]
+  },
+  {
+    "name": "a dosagem",
+    "trans": [
+      "名. 用量，掺量"
+    ]
+  },
+  {
+    "name": "a betoneira",
+    "trans": [
+      "名. 混凝土搅拌机"
+    ]
+  },
+  {
+    "name": "a autobetoneira",
+    "trans": [
+      "名. 混凝土搅拌车（巴西说 caminhão-betoneira）"
+    ]
+  },
+  {
+    "name": "a central de betão",
+    "trans": [
+      "名. 混凝土搅拌站（巴西第三个词是 concreto）"
+    ]
+  },
+  {
+    "name": "a autobomba",
+    "trans": [
+      "名. 混凝土泵车（巴西说 bomba-lança）"
+    ]
+  },
+  {
+    "name": "amassar",
+    "trans": [
+      "动. 搅拌，拌和"
+    ]
+  },
+  {
+    "name": "a betonagem",
+    "trans": [
+      "名. 浇筑混凝土（巴西说 concretagem）"
+    ]
+  },
+  {
+    "name": "betonar",
+    "trans": [
+      "动. 浇混凝土（巴西说 concretar）"
+    ]
+  },
+  {
+    "name": "a cofragem",
+    "trans": [
+      "名. 模板（巴西说 fôrma）"
+    ]
+  },
+  {
+    "name": "cofrar",
+    "trans": [
+      "动. 支模板"
+    ]
+  },
+  {
+    "name": "a descofragem",
+    "trans": [
+      "名. 拆模（巴西说 desforma）"
+    ]
+  },
+  {
+    "name": "descofrar",
+    "trans": [
+      "动. 把模板拆下来（巴西说 desformar）"
+    ]
+  },
+  {
+    "name": "o óleo descofrante",
+    "trans": [
+      "名. 脱模剂（巴西说 desmoldante）"
+    ]
+  },
+  {
+    "name": "o escoramento",
+    "trans": [
+      "名. 支撑架，满堂支撑"
+    ]
+  },
+  {
+    "name": "a escora",
+    "trans": [
+      "名. 顶撑，支柱（单根）"
+    ]
+  },
+  {
+    "name": "a tábua",
+    "trans": [
+      "名. 木板"
+    ]
+  },
+  {
+    "name": "o barrote",
+    "trans": [
+      "名. 方木，木方（巴西说 caibro）"
+    ]
+  },
+  {
+    "name": "o contraplacado",
+    "trans": [
+      "名. 胶合板（巴西说 compensado）"
+    ]
+  },
+  {
+    "name": "a cunha",
+    "trans": [
+      "名. 楔子，木楔"
+    ]
+  },
+  {
+    "name": "a armadura",
+    "trans": [
+      "名. 配筋，钢筋骨架"
+    ]
+  },
+  {
+    "name": "o varão",
+    "trans": [
+      "名. 钢筋（单根）（复数 -ões，巴西说 vergalhão）"
+    ]
+  },
+  {
+    "name": "o estribo",
+    "trans": [
+      "名. 箍筋"
+    ]
+  },
+  {
+    "name": "a malha eletrossoldada",
+    "trans": [
+      "名. 焊接钢筋网片（巴西说 tela soldada）"
+    ]
+  },
+  {
+    "name": "o arame",
+    "trans": [
+      "名. 铁丝，扎丝"
+    ]
+  },
+  {
+    "name": "atar o ferro",
+    "trans": [
+      "短语. 绑钢筋"
+    ]
+  },
+  {
+    "name": "dobrar",
+    "trans": [
+      "动. 弯，弯折"
+    ]
+  },
+  {
+    "name": "o ferro de espera",
+    "trans": [
+      "名. 预留插筋（巴西说 arranque）"
+    ]
+  },
+  {
+    "name": "a sobreposição",
+    "trans": [
+      "名. 搭接，搭接长度（复数 -ões，巴西说 transpasse）"
+    ]
+  },
+  {
+    "name": "o recobrimento",
+    "trans": [
+      "名. 保护层（钢筋外面的混凝土厚度）（巴西少 re）"
+    ]
+  },
+  {
+    "name": "o espaçador",
+    "trans": [
+      "名. 垫块，间隔件"
+    ]
+  },
+  {
+    "name": "o vibrador",
+    "trans": [
+      "名. 振捣棒"
+    ]
+  },
+  {
+    "name": "vibrar",
+    "trans": [
+      "动. 振捣；震动"
+    ]
+  },
+  {
+    "name": "a cura",
+    "trans": [
+      "名. 养护（混凝土）"
+    ]
+  },
+  {
+    "name": "a presa",
+    "trans": [
+      "名. 凝结（水泥）（巴西说 pega）"
+    ]
+  },
+  {
+    "name": "endurecer",
+    "trans": [
+      "动. 变硬，硬化"
+    ]
+  },
+  {
+    "name": "o provete",
+    "trans": [
+      "名. 试块，试件（巴西说 corpo de prova）"
+    ]
+  },
+  {
+    "name": "o ensaio de abaixamento",
+    "trans": [
+      "名. 坍落度试验（巴西说 slump test）"
+    ]
+  },
+  {
+    "name": "a resistência à compressão",
+    "trans": [
+      "名. 抗压强度"
+    ]
+  },
+  {
+    "name": "o ninho de brita",
+    "trans": [
+      "名. 蜂窝（混凝土表面缺陷）（巴西说 bicheira）"
+    ]
+  },
+  {
+    "name": "a fissura",
+    "trans": [
+      "名. 裂缝，细裂纹"
+    ]
+  },
+  {
+    "name": "a junta de betonagem",
+    "trans": [
+      "名. 施工缝（巴西说 junta de concretagem）"
+    ]
+  },
+  {
+    "name": "a junta de dilatação",
+    "trans": [
+      "名. 伸缩缝"
+    ]
+  },
+  {
+    "name": "o pilar",
+    "trans": [
+      "名. 柱子；桥墩"
+    ]
+  },
+  {
+    "name": "a viga",
+    "trans": [
+      "名. 梁"
+    ]
+  },
+  {
+    "name": "a laje",
+    "trans": [
+      "名. 楼板，现浇板"
+    ]
+  },
+  {
+    "name": "a cinta",
+    "trans": [
+      "名. 圈梁；吊装带"
+    ]
+  },
+  {
+    "name": "pré-fabricado",
+    "trans": [
+      "形. 预制的（巴西也说 pré-moldado）"
+    ]
+  },
+  {
+    "name": "a alvenaria",
+    "trans": [
+      "名. 砌体，砌砖砌石活"
+    ]
+  },
+  {
+    "name": "o tijolo furado",
+    "trans": [
+      "名. 空心砖"
+    ]
+  },
+  {
+    "name": "o bloco de cimento",
+    "trans": [
+      "名. 水泥砌块"
+    ]
+  },
+  {
+    "name": "assentar",
+    "trans": [
+      "动. 砌（砖），铺（砖）"
+    ]
+  },
+  {
+    "name": "a fiada",
+    "trans": [
+      "名. 一皮砖，一层砖"
+    ]
+  },
+  {
+    "name": "a argamassa",
+    "trans": [
+      "名. 砂浆"
+    ]
+  },
+  {
+    "name": "a parede mestra",
+    "trans": [
+      "名. 承重墙"
+    ]
+  },
+  {
+    "name": "a divisória",
+    "trans": [
+      "名. 隔墙，隔断"
+    ]
+  },
+  {
+    "name": "o vão",
+    "trans": [
+      "名. 门窗洞口；（桥、梁的）跨度"
+    ]
+  },
+  {
+    "name": "a verga",
+    "trans": [
+      "名. 过梁（门窗洞口上方）"
+    ]
+  },
+  {
+    "name": "o peitoril",
+    "trans": [
+      "名. 窗台（复数 -is）"
+    ]
+  },
+  {
+    "name": "a soleira",
+    "trans": [
+      "名. 门槛石，门下的石板"
+    ]
+  },
+  {
+    "name": "o roço",
+    "trans": [
+      "名. 墙槽（走管线用的凹槽）（巴西说 rasgo）"
+    ]
+  },
+  {
+    "name": "o chapisco",
+    "trans": [
+      "名. 甩浆层，拉毛打底"
+    ]
+  },
+  {
+    "name": "o reboco",
+    "trans": [
+      "名. 抹灰层"
+    ]
+  },
+  {
+    "name": "rebocar",
+    "trans": [
+      "动. 抹灰；拖（车）"
+    ]
+  },
+  {
+    "name": "a betonilha",
+    "trans": [
+      "名. 地面找平层（巴西说 contrapiso）"
+    ]
+  },
+  {
+    "name": "o estuque",
+    "trans": [
+      "名. 石膏抹面，内墙灰浆"
+    ]
+  },
+  {
+    "name": "o gesso cartonado",
+    "trans": [
+      "名. 石膏板（巴西说 drywall）"
+    ]
+  },
+  {
+    "name": "o teto falso",
+    "trans": [
+      "名. 吊顶（巴西说 forro）"
+    ]
+  },
+  {
+    "name": "o azulejo",
+    "trans": [
+      "名. 墙面瓷砖"
+    ]
+  },
+  {
+    "name": "o mosaico",
+    "trans": [
+      "名. 地砖（巴西说 piso）"
+    ]
+  },
+  {
+    "name": "o cimento-cola",
+    "trans": [
+      "名. 瓷砖胶（巴西说 argamassa colante）"
+    ]
+  },
+  {
+    "name": "as juntas",
+    "trans": [
+      "名. 砖缝，接缝"
+    ]
+  },
+  {
+    "name": "o rodapé",
+    "trans": [
+      "名. 踢脚线；（脚手架）挡脚板"
+    ]
+  },
+  {
+    "name": "o acabamento",
+    "trans": [
+      "名. 饰面，收尾做工"
+    ]
+  },
+  {
+    "name": "o primário",
+    "trans": [
+      "名. 底漆（巴西说 primer）"
+    ]
+  },
+  {
+    "name": "a demão",
+    "trans": [
+      "名. 一遍（漆、涂料）"
+    ]
+  },
+  {
+    "name": "lixar",
+    "trans": [
+      "动. 用砂纸打磨"
+    ]
+  },
+  {
+    "name": "a massa de barrar",
+    "trans": [
+      "名. 腻子（巴西说 massa corrida）"
+    ]
+  },
+  {
+    "name": "a impermeabilização",
+    "trans": [
+      "名. 防水层，防水处理（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a tela asfáltica",
+    "trans": [
+      "名. 沥青防水卷材（巴西第一个词是 manta）"
+    ]
+  },
+  {
+    "name": "a infiltração",
+    "trans": [
+      "名. 渗水，漏水（从墙、顶渗进来）（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a cobertura",
+    "trans": [
+      "名. 屋面，屋顶结构"
+    ]
+  },
+  {
+    "name": "a telha",
+    "trans": [
+      "名. 瓦"
+    ]
+  },
+  {
+    "name": "a chapa de zinco",
+    "trans": [
+      "名. 铁皮瓦，镀锌瓦楞板"
+    ]
+  },
+  {
+    "name": "a caleira",
+    "trans": [
+      "名. 屋檐排水槽（巴西说 calha）"
+    ]
+  },
+  {
+    "name": "o tubo de queda",
+    "trans": [
+      "名. 雨水立管，落水管"
+    ]
+  },
+  {
+    "name": "a caixilharia",
+    "trans": [
+      "名. 门窗框（总称）（巴西说 esquadrias）"
+    ]
+  },
+  {
+    "name": "a dobradiça",
+    "trans": [
+      "名. 合页，铰链"
+    ]
+  },
+  {
+    "name": "a fechadura",
+    "trans": [
+      "名. 门锁"
+    ]
+  },
+  {
+    "name": "o corrimão",
+    "trans": [
+      "名. 楼梯扶手（复数 -ãos 或 -ões）"
+    ]
+  },
+  {
+    "name": "o silicone",
+    "trans": [
+      "名. 硅胶，玻璃胶"
+    ]
+  },
+  {
+    "name": "a argamassa de reparação",
+    "trans": [
+      "名. 混凝土修补砂浆"
+    ]
+  },
+  {
+    "name": "rachar",
+    "trans": [
+      "动. 开裂，裂开"
+    ]
+  },
+  {
+    "name": "descascar",
+    "trans": [
+      "动. （漆、皮）起皮，剥落"
+    ]
+  },
+  {
+    "name": "o defeito",
+    "trans": [
+      "名. 缺陷，毛病"
+    ]
+  },
+  {
+    "name": "a estrutura metálica",
+    "trans": [
+      "名. 钢结构"
+    ]
+  },
+  {
+    "name": "a serralharia",
+    "trans": [
+      "名. 铁件加工厂，铁艺车间"
+    ]
+  },
+  {
+    "name": "o perfil metálico",
+    "trans": [
+      "名. 型钢"
+    ]
+  },
+  {
+    "name": "a chapa",
+    "trans": [
+      "名. 钢板，薄板"
+    ]
+  },
+  {
+    "name": "o tubo quadrado",
+    "trans": [
+      "名. 方管"
+    ]
+  },
+  {
+    "name": "a cantoneira",
+    "trans": [
+      "名. 角钢，角铁"
+    ]
+  },
+  {
+    "name": "a asna",
+    "trans": [
+      "名. 屋架，桁架（巴西说 tesoura）"
+    ]
+  },
+  {
+    "name": "a madre",
+    "trans": [
+      "名. 檩条（巴西说 terça）"
+    ]
+  },
+  {
+    "name": "o contraventamento",
+    "trans": [
+      "名. 斜撑，支撑体系"
+    ]
+  },
+  {
+    "name": "o chumbadouro",
+    "trans": [
+      "名. 地脚螺栓（巴西词尾是 -r）"
+    ]
+  },
+  {
+    "name": "a montagem",
+    "trans": [
+      "名. 安装，拼装"
+    ]
+  },
+  {
+    "name": "o pavilhão",
+    "trans": [
+      "名. 厂房，大棚（复数 -ões，巴西说 galpão）"
+    ]
+  },
+  {
+    "name": "aparafusar",
+    "trans": [
+      "动. 拧螺丝固定（巴西少第一个 a）"
+    ]
+  },
+  {
+    "name": "apertar",
+    "trans": [
+      "动. 拧紧"
+    ]
+  },
+  {
+    "name": "desapertar",
+    "trans": [
+      "动. 拧松，松开"
+    ]
+  },
+  {
+    "name": "o parafuso",
+    "trans": [
+      "名. 螺栓；螺丝"
+    ]
+  },
+  {
+    "name": "a porca",
+    "trans": [
+      "名. 螺母（也指母猪）"
+    ]
+  },
+  {
+    "name": "a anilha",
+    "trans": [
+      "名. 垫圈（巴西说 arruela）"
+    ]
+  },
+  {
+    "name": "o furo",
+    "trans": [
+      "名. 钻孔，孔；（轮胎）扎破的洞"
+    ]
+  },
+  {
+    "name": "o binário de aperto",
+    "trans": [
+      "名. 拧紧力矩（巴西说 torque）"
+    ]
+  },
+  {
+    "name": "a chave dinamométrica",
+    "trans": [
+      "名. 扭力扳手（巴西说 torquímetro）"
+    ]
+  },
+  {
+    "name": "galvanizado",
+    "trans": [
+      "形. 镀锌的"
+    ]
+  },
+  {
+    "name": "a ferrugem",
+    "trans": [
+      "名. 铁锈"
+    ]
+  },
+  {
+    "name": "enferrujado",
+    "trans": [
+      "形. 生锈的"
+    ]
+  },
+  {
+    "name": "a soldadura",
+    "trans": [
+      "名. 焊接；焊缝（巴西说 solda）"
+    ]
+  },
+  {
+    "name": "soldar",
+    "trans": [
+      "动. 焊接，焊上"
+    ]
+  },
+  {
+    "name": "a máquina de soldar",
+    "trans": [
+      "名. 电焊机"
+    ]
+  },
+  {
+    "name": "o elétrodo",
+    "trans": [
+      "名. 焊条；电极（巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "o cordão de soldadura",
+    "trans": [
+      "名. 焊道，焊缝（一条）（巴西第三个词是 solda）"
+    ]
+  },
+  {
+    "name": "a escória",
+    "trans": [
+      "名. 焊渣；炉渣"
+    ]
+  },
+  {
+    "name": "os salpicos",
+    "trans": [
+      "名. 焊接飞溅；溅出的点"
+    ]
+  },
+  {
+    "name": "o maçarico",
+    "trans": [
+      "名. 焊枪，割炬"
+    ]
+  },
+  {
+    "name": "a botija",
+    "trans": [
+      "名. 气瓶，煤气罐（煤气罐巴西词尾是 -ão）"
+    ]
+  },
+  {
+    "name": "a máscara de soldar",
+    "trans": [
+      "名. 电焊面罩"
+    ]
+  },
+  {
+    "name": "o ensaio não destrutivo",
+    "trans": [
+      "名. 无损检测"
+    ]
+  },
+  {
+    "name": "empenar",
+    "trans": [
+      "动. 变形，翘曲"
+    ]
+  },
+  {
+    "name": "içar",
+    "trans": [
+      "动. 吊起，起吊"
+    ]
+  },
+  {
+    "name": "a picada",
+    "trans": [
+      "名. 丛林土路（安哥拉、莫桑比克常用）；蚊虫叮咬"
+    ]
+  },
+  {
+    "name": "a estrada de terra batida",
+    "trans": [
+      "名. 土路，未铺面的路"
+    ]
+  },
+  {
+    "name": "o troço",
+    "trans": [
+      "名. 路段，管段（巴西说 trecho）"
+    ]
+  },
+  {
+    "name": "a faixa de rodagem",
+    "trans": [
+      "名. 行车道，车行部分"
+    ]
+  },
+  {
+    "name": "a via",
+    "trans": [
+      "名. 车道；线路，轨道"
+    ]
+  },
+  {
+    "name": "a berma",
+    "trans": [
+      "名. 路肩（巴西说 acostamento）"
+    ]
+  },
+  {
+    "name": "a valeta",
+    "trans": [
+      "名. 路边排水沟"
+    ]
+  },
+  {
+    "name": "o lancil",
+    "trans": [
+      "名. 路缘石（复数 -is，巴西说 meio-fio）"
+    ]
+  },
+  {
+    "name": "o pavimento",
+    "trans": [
+      "名. 路面；楼面"
+    ]
+  },
+  {
+    "name": "a pavimentação",
+    "trans": [
+      "名. 铺路面"
+    ]
+  },
+  {
+    "name": "a sub-base",
+    "trans": [
+      "名. 底基层"
+    ]
+  },
+  {
+    "name": "a camada de base",
+    "trans": [
+      "名. （路面）基层"
+    ]
+  },
+  {
+    "name": "o tout-venant",
+    "trans": [
+      "名. 级配碎石（巴西说 brita graduada）"
+    ]
+  },
+  {
+    "name": "o betão betuminoso",
+    "trans": [
+      "名. 沥青混凝土（巴西说 concreto asfáltico）"
+    ]
+  },
+  {
+    "name": "o betume",
+    "trans": [
+      "名. 沥青（粘结料）"
+    ]
+  },
+  {
+    "name": "o alcatrão",
+    "trans": [
+      "名. 柏油（口语里也指柏油路）"
+    ]
+  },
+  {
+    "name": "a rega de colagem",
+    "trans": [
+      "名. 粘层油（巴西说 pintura de ligação）"
+    ]
+  },
+  {
+    "name": "a camada de desgaste",
+    "trans": [
+      "名. （路面）磨耗层，面层"
+    ]
+  },
+  {
+    "name": "a central de asfalto",
+    "trans": [
+      "名. 沥青拌合站（巴西说 usina de asfalto）"
+    ]
+  },
+  {
+    "name": "a pavimentadora",
+    "trans": [
+      "名. 沥青摊铺机（巴西说 vibroacabadora）"
+    ]
+  },
+  {
+    "name": "fresar",
+    "trans": [
+      "动. 铣刨（路面）"
+    ]
+  },
+  {
+    "name": "o buraco",
+    "trans": [
+      "名. 坑，坑洞"
+    ]
+  },
+  {
+    "name": "a lomba",
+    "trans": [
+      "名. 减速带；坡顶（巴西词尾是 -da）"
+    ]
+  },
+  {
+    "name": "o desvio",
+    "trans": [
+      "名. 绕行路，便道"
+    ]
+  },
+  {
+    "name": "a sinalização",
+    "trans": [
+      "名. 标志标线，警示标牌"
+    ]
+  },
+  {
+    "name": "o cone",
+    "trans": [
+      "名. 路锥"
+    ]
+  },
+  {
+    "name": "o sinaleiro",
+    "trans": [
+      "名. 指挥手（指挥车辆或吊车）"
+    ]
+  },
+  {
+    "name": "as marcas rodoviárias",
+    "trans": [
+      "名. 路面标线"
+    ]
+  },
+  {
+    "name": "a guarda de segurança",
+    "trans": [
+      "名. 波形护栏（巴西说 defensa metálica）"
+    ]
+  },
+  {
+    "name": "a passagem hidráulica",
+    "trans": [
+      "名. 涵洞（巴西说 bueiro）"
+    ]
+  },
+  {
+    "name": "a manilha",
+    "trans": [
+      "名. 混凝土管；卸扣（吊装用）"
+    ]
+  },
+  {
+    "name": "o gabião",
+    "trans": [
+      "名. 石笼（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o enrocamento",
+    "trans": [
+      "名. 抛石，堆石护坡"
+    ]
+  },
+  {
+    "name": "a portagem",
+    "trans": [
+      "名. 收费站；过路费（巴西说 pedágio）"
+    ]
+  },
+  {
+    "name": "o tabuleiro",
+    "trans": [
+      "名. 桥面板，桥面结构（也指托盘）"
+    ]
+  },
+  {
+    "name": "o encontro",
+    "trans": [
+      "名. 桥台（也指见面）"
+    ]
+  },
+  {
+    "name": "o aparelho de apoio",
+    "trans": [
+      "名. 桥梁支座"
+    ]
+  },
+  {
+    "name": "o pré-esforço",
+    "trans": [
+      "名. 预应力（巴西说 protensão）"
+    ]
+  },
+  {
+    "name": "o cimbre",
+    "trans": [
+      "名. 支架，拱架（浇筑桥梁用）（巴西说 cimbramento）"
+    ]
+  },
+  {
+    "name": "o guarda-corpos",
+    "trans": [
+      "名. 防护栏杆（桥边、高处）（单复数相同）"
+    ]
+  },
+  {
+    "name": "o viaduto",
+    "trans": [
+      "名. 高架桥，跨线桥"
+    ]
+  },
+  {
+    "name": "a via férrea",
+    "trans": [
+      "名. 铁路线，轨道"
+    ]
+  },
+  {
+    "name": "o carril",
+    "trans": [
+      "名. 钢轨（复数 -is，巴西说 trilho）"
+    ]
+  },
+  {
+    "name": "a travessa",
+    "trans": [
+      "名. 轨枕（巴西说 dormente）"
+    ]
+  },
+  {
+    "name": "o balastro",
+    "trans": [
+      "名. 道砟（巴西少 ba）"
+    ]
+  },
+  {
+    "name": "a bitola",
+    "trans": [
+      "名. 轨距；尺寸规格"
+    ]
+  },
+  {
+    "name": "o aparelho de mudança de via",
+    "trans": [
+      "名. 道岔（缩写 AMV）"
+    ]
+  },
+  {
+    "name": "a catenária",
+    "trans": [
+      "名. 接触网"
+    ]
+  },
+  {
+    "name": "a passagem de nível",
+    "trans": [
+      "名. 平交道口"
+    ]
+  },
+  {
+    "name": "a conduta",
+    "trans": [
+      "名. 输水主管道（巴西说 adutora）"
+    ]
+  },
+  {
+    "name": "a tubagem",
+    "trans": [
+      "名. 管道（总称）（巴西说 tubulação）"
+    ]
+  },
+  {
+    "name": "o ramal",
+    "trans": [
+      "名. 支管，支线（复数 -ais）"
+    ]
+  },
+  {
+    "name": "a almofada de areia",
+    "trans": [
+      "名. 砂垫层（管道下面）"
+    ]
+  },
+  {
+    "name": "a válvula",
+    "trans": [
+      "名. 阀门"
+    ]
+  },
+  {
+    "name": "a união",
+    "trans": [
+      "名. 管接头，活接头（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o tê",
+    "trans": [
+      "名. 三通"
+    ]
+  },
+  {
+    "name": "o joelho",
+    "trans": [
+      "名. 弯头（管件）"
+    ]
+  },
+  {
+    "name": "a abraçadeira",
+    "trans": [
+      "名. 管卡，扎带"
+    ]
+  },
+  {
+    "name": "a caixa de visita",
+    "trans": [
+      "名. 检查井（巴西说 poço de visita）"
+    ]
+  },
+  {
+    "name": "o coletor",
+    "trans": [
+      "名. 污水主管，总管"
+    ]
+  },
+  {
+    "name": "o sumidouro",
+    "trans": [
+      "名. 雨水口；渗水井（巴西说 boca de lobo）"
+    ]
+  },
+  {
+    "name": "a fossa sética",
+    "trans": [
+      "名. 化粪池（巴西第二个词在 t 前多一个 p）"
+    ]
+  },
+  {
+    "name": "a estação de tratamento",
+    "trans": [
+      "名. 水处理厂"
+    ]
+  },
+  {
+    "name": "o furo de água",
+    "trans": [
+      "名. 机井，钻的水井（巴西说 poço artesiano）"
+    ]
+  },
+  {
+    "name": "a eletrobomba",
+    "trans": [
+      "名. 电动水泵"
+    ]
+  },
+  {
+    "name": "o caudal",
+    "trans": [
+      "名. 流量（复数 -ais，巴西说 vazão）"
+    ]
+  },
+  {
+    "name": "o ensaio de pressão",
+    "trans": [
+      "名. 打压试验"
+    ]
+  },
+  {
+    "name": "a fuga",
+    "trans": [
+      "名. 泄漏（巴西说 vazamento）"
+    ]
+  },
+  {
+    "name": "entupir",
+    "trans": [
+      "动. 堵塞"
+    ]
+  },
+  {
+    "name": "o reservatório elevado",
+    "trans": [
+      "名. 水塔（巴西说 caixa-d'água elevada）"
+    ]
+  },
+  {
+    "name": "o marco de incêndio",
+    "trans": [
+      "名. 室外消火栓（巴西说 hidrante）"
+    ]
+  },
+  {
+    "name": "o contador",
+    "trans": [
+      "名. 水表，电表（巴西说 medidor）"
+    ]
+  },
+  {
+    "name": "a barragem",
+    "trans": [
+      "名. 水坝"
+    ]
+  },
+  {
+    "name": "o açude",
+    "trans": [
+      "名. 小型拦水坝，蓄水塘"
+    ]
+  },
+  {
+    "name": "o canal de rega",
+    "trans": [
+      "名. 灌溉渠（巴西说 canal de irrigação）"
+    ]
+  },
+  {
+    "name": "a instalação elétrica",
+    "trans": [
+      "名. 电气安装，线路"
+    ]
+  },
+  {
+    "name": "o quadro elétrico",
+    "trans": [
+      "名. 配电箱"
+    ]
+  },
+  {
+    "name": "o posto de transformação",
+    "trans": [
+      "名. 变电室，配电站"
+    ]
+  },
+  {
+    "name": "o transformador",
+    "trans": [
+      "名. 变压器"
+    ]
+  },
+  {
+    "name": "a rede elétrica",
+    "trans": [
+      "名. 电网"
+    ]
+  },
+  {
+    "name": "a linha de alta tensão",
+    "trans": [
+      "名. 高压线"
+    ]
+  },
+  {
+    "name": "a tensão",
+    "trans": [
+      "名. 电压"
+    ]
+  },
+  {
+    "name": "a corrente elétrica",
+    "trans": [
+      "名. 电流"
+    ]
+  },
+  {
+    "name": "trifásico",
+    "trans": [
+      "形. 三相的"
+    ]
+  },
+  {
+    "name": "o cabo elétrico",
+    "trans": [
+      "名. 电缆"
+    ]
+  },
+  {
+    "name": "o caminho de cabos",
+    "trans": [
+      "名. 电缆桥架（巴西说 eletrocalha）"
+    ]
+  },
+  {
+    "name": "o tubo corrugado",
+    "trans": [
+      "名. 波纹管（穿电线用）（巴西说 conduíte）"
+    ]
+  },
+  {
+    "name": "a caixa de derivação",
+    "trans": [
+      "名. 接线盒（巴西说 caixa de passagem）"
+    ]
+  },
+  {
+    "name": "a fase",
+    "trans": [
+      "名. 火线，相线；阶段"
+    ]
+  },
+  {
+    "name": "o neutro",
+    "trans": [
+      "名. 零线"
+    ]
+  },
+  {
+    "name": "a ligação à terra",
+    "trans": [
+      "名. 接地（巴西说 aterramento）"
+    ]
+  },
+  {
+    "name": "o disjuntor",
+    "trans": [
+      "名. 断路器，空气开关"
+    ]
+  },
+  {
+    "name": "o interruptor diferencial",
+    "trans": [
+      "名. 漏电保护器（复数 -ais）"
+    ]
+  },
+  {
+    "name": "o para-raios",
+    "trans": [
+      "名. 避雷针（单复数相同）"
+    ]
+  },
+  {
+    "name": "o curto-circuito",
+    "trans": [
+      "名. 短路"
+    ]
+  },
+  {
+    "name": "o choque elétrico",
+    "trans": [
+      "名. 触电，电击"
+    ]
+  },
+  {
+    "name": "cortar a corrente",
+    "trans": [
+      "短语. 断电，拉闸"
+    ]
+  },
+  {
+    "name": "isolar",
+    "trans": [
+      "动. 做绝缘；隔开，封锁"
+    ]
+  },
+  {
+    "name": "descarnado",
+    "trans": [
+      "形. （电线）破皮露铜的"
+    ]
+  },
+  {
+    "name": "o projetor",
+    "trans": [
+      "名. 投光灯，大功率照明灯（巴西说 refletor）"
+    ]
+  },
+  {
+    "name": "o grupo gerador",
+    "trans": [
+      "名. 发电机组"
+    ]
+  },
+  {
+    "name": "o autómato",
+    "trans": [
+      "名. PLC 控制器（巴西说 CLP）"
+    ]
+  },
+  {
+    "name": "o ar comprimido",
+    "trans": [
+      "名. 压缩空气"
+    ]
+  },
+  {
+    "name": "a conduta de ar",
+    "trans": [
+      "名. 风管"
+    ]
+  },
+  {
+    "name": "a rede de incêndio",
+    "trans": [
+      "名. 消防管网"
+    ]
+  },
+  {
+    "name": "a máquina",
+    "trans": [
+      "名. 机械，机器"
+    ]
+  },
+  {
+    "name": "a giratória",
+    "trans": [
+      "名. 履带挖掘机（葡萄牙工地的叫法）"
+    ]
+  },
+  {
+    "name": "a escavadora",
+    "trans": [
+      "名. 挖掘机（巴西把 o 换成 ei）"
+    ]
+  },
+  {
+    "name": "a retroescavadora",
+    "trans": [
+      "名. 挖掘装载机，两头忙（巴西把第二个 o 换成 ei）"
+    ]
+  },
+  {
+    "name": "a pá carregadora",
+    "trans": [
+      "名. 装载机，铲车（巴西说法略有不同）"
+    ]
+  },
+  {
+    "name": "o buldózer",
+    "trans": [
+      "名. 推土机（巴西说 trator de esteira）"
+    ]
+  },
+  {
+    "name": "a motoniveladora",
+    "trans": [
+      "名. 平地机"
+    ]
+  },
+  {
+    "name": "o cilindro",
+    "trans": [
+      "名. 压路机；圆柱"
+    ]
+  },
+  {
+    "name": "a placa vibratória",
+    "trans": [
+      "名. 平板夯"
+    ]
+  },
+  {
+    "name": "o saltitão",
+    "trans": [
+      "名. 冲击夯，跳夯（复数 -ões，巴西说 sapo）"
+    ]
+  },
+  {
+    "name": "o camião basculante",
+    "trans": [
+      "名. 自卸车（巴西第一个词在 ã 前多一个 nh）"
+    ]
+  },
+  {
+    "name": "o camião-cisterna",
+    "trans": [
+      "名. 水罐车，油罐车（巴西说 caminhão-pipa）"
+    ]
+  },
+  {
+    "name": "o porta-máquinas",
+    "trans": [
+      "名. 拖板车，运机械的平板车（单复数相同）"
+    ]
+  },
+  {
+    "name": "a grua",
+    "trans": [
+      "名. 吊车，起重机（巴西说 guindaste）"
+    ]
+  },
+  {
+    "name": "a grua torre",
+    "trans": [
+      "名. 塔吊"
+    ]
+  },
+  {
+    "name": "a autogrua",
+    "trans": [
+      "名. 汽车吊"
+    ]
+  },
+  {
+    "name": "o empilhador",
+    "trans": [
+      "名. 叉车（巴西词尾是 -eira）"
+    ]
+  },
+  {
+    "name": "a plataforma elevatória",
+    "trans": [
+      "名. 升降平台车"
+    ]
+  },
+  {
+    "name": "o martelo pneumático",
+    "trans": [
+      "名. 风镐"
+    ]
+  },
+  {
+    "name": "o martelo hidráulico",
+    "trans": [
+      "名. 液压破碎锤（装在挖掘机上）"
+    ]
+  },
+  {
+    "name": "o compressor",
+    "trans": [
+      "名. 空压机"
+    ]
+  },
+  {
+    "name": "a lança",
+    "trans": [
+      "名. 吊臂，大臂"
+    ]
+  },
+  {
+    "name": "o balde",
+    "trans": [
+      "名. 铲斗（挖掘机）；桶"
+    ]
+  },
+  {
+    "name": "os dentes do balde",
+    "trans": [
+      "名. 斗齿"
+    ]
+  },
+  {
+    "name": "o rasto",
+    "trans": [
+      "名. 履带（巴西说 esteira）"
+    ]
+  },
+  {
+    "name": "a cabina",
+    "trans": [
+      "名. 驾驶室（巴西词尾是 -e）"
+    ]
+  },
+  {
+    "name": "o atrelado",
+    "trans": [
+      "名. 拖车，挂车（巴西说 reboque）"
+    ]
+  },
+  {
+    "name": "a báscula",
+    "trans": [
+      "名. 地磅（巴西说 balança rodoviária）"
+    ]
+  },
+  {
+    "name": "a matrícula",
+    "trans": [
+      "名. 车牌号（巴西说 placa）"
+    ]
+  },
+  {
+    "name": "a carga máxima",
+    "trans": [
+      "名. 最大载重，额定起重量"
+    ]
+  },
+  {
+    "name": "o conta-horas",
+    "trans": [
+      "名. 工作小时表（机械上的）（单复数相同，巴西说 horímetro）"
+    ]
+  },
+  {
+    "name": "o aluguer",
+    "trans": [
+      "名. 租赁，租金（复数 -es，巴西词尾是 -l）"
+    ]
+  },
+  {
+    "name": "o combustível",
+    "trans": [
+      "名. 燃料（复数 -eis）"
+    ]
+  },
+  {
+    "name": "o gasóleo",
+    "trans": [
+      "名. 柴油（巴西说 diesel）"
+    ]
+  },
+  {
+    "name": "abastecer",
+    "trans": [
+      "动. 加油；供应"
+    ]
+  },
+  {
+    "name": "atestar",
+    "trans": [
+      "动. 加满（油、水）"
+    ]
+  },
+  {
+    "name": "o depósito",
+    "trans": [
+      "名. 油箱，水箱（巴西说 tanque）"
+    ]
+  },
+  {
+    "name": "o óleo hidráulico",
+    "trans": [
+      "名. 液压油"
+    ]
+  },
+  {
+    "name": "a massa lubrificante",
+    "trans": [
+      "名. 黄油，润滑脂（巴西说 graxa）"
+    ]
+  },
+  {
+    "name": "lubrificar",
+    "trans": [
+      "动. 上油，打黄油"
+    ]
+  },
+  {
+    "name": "o filtro de ar",
+    "trans": [
+      "名. 空气滤芯"
+    ]
+  },
+  {
+    "name": "o filtro de óleo",
+    "trans": [
+      "名. 机油滤芯"
+    ]
+  },
+  {
+    "name": "o nível do óleo",
+    "trans": [
+      "名. 油位"
+    ]
+  },
+  {
+    "name": "o líquido de refrigeração",
+    "trans": [
+      "名. 冷却液（巴西说 fluido de arrefecimento）"
+    ]
+  },
+  {
+    "name": "o radiador",
+    "trans": [
+      "名. 散热器，水箱"
+    ]
+  },
+  {
+    "name": "a correia",
+    "trans": [
+      "名. 皮带（机器上的）"
+    ]
+  },
+  {
+    "name": "a mangueira",
+    "trans": [
+      "名. 软管，胶管"
+    ]
+  },
+  {
+    "name": "a bomba hidráulica",
+    "trans": [
+      "名. 液压泵"
+    ]
+  },
+  {
+    "name": "o cilindro hidráulico",
+    "trans": [
+      "名. 液压缸，油缸"
+    ]
+  },
+  {
+    "name": "o vedante",
+    "trans": [
+      "名. 密封圈，密封件（巴西说 vedação）"
+    ]
+  },
+  {
+    "name": "o rolamento",
+    "trans": [
+      "名. 轴承"
+    ]
+  },
+  {
+    "name": "o veio de transmissão",
+    "trans": [
+      "名. 传动轴（巴西说 cardã）"
+    ]
+  },
+  {
+    "name": "a embraiagem",
+    "trans": [
+      "名. 离合器（巴西把第一个 ai 换成 e）"
+    ]
+  },
+  {
+    "name": "a caixa de velocidades",
+    "trans": [
+      "名. 变速箱（巴西说 câmbio）"
+    ]
+  },
+  {
+    "name": "o travão",
+    "trans": [
+      "名. 刹车，制动器（复数 -ões，巴西说 freio）"
+    ]
+  },
+  {
+    "name": "as pastilhas",
+    "trans": [
+      "名. 刹车片（盘式）"
+    ]
+  },
+  {
+    "name": "o travão de mão",
+    "trans": [
+      "名. 手刹，驻车制动"
+    ]
+  },
+  {
+    "name": "o pneu furado",
+    "trans": [
+      "名. 扎破的轮胎，爆胎"
+    ]
+  },
+  {
+    "name": "a jante",
+    "trans": [
+      "名. 轮辋，钢圈（巴西说 roda）"
+    ]
+  },
+  {
+    "name": "a suspensão",
+    "trans": [
+      "名. 悬架，减震（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a mola",
+    "trans": [
+      "名. 弹簧，钢板弹簧"
+    ]
+  },
+  {
+    "name": "o motor de arranque",
+    "trans": [
+      "名. 起动马达"
+    ]
+  },
+  {
+    "name": "o alternador",
+    "trans": [
+      "名. （车上的）发电机"
+    ]
+  },
+  {
+    "name": "o injetor",
+    "trans": [
+      "名. 喷油嘴"
+    ]
+  },
+  {
+    "name": "a junta da cabeça",
+    "trans": [
+      "名. 气缸垫（巴西说法略有不同）"
+    ]
+  },
+  {
+    "name": "o turbo",
+    "trans": [
+      "名. 涡轮增压器"
+    ]
+  },
+  {
+    "name": "o tubo de escape",
+    "trans": [
+      "名. 排气管（巴西说 escapamento）"
+    ]
+  },
+  {
+    "name": "a avaria",
+    "trans": [
+      "名. 故障（巴西说 pane）"
+    ]
+  },
+  {
+    "name": "avariado",
+    "trans": [
+      "形. 坏了的，出故障的"
+    ]
+  },
+  {
+    "name": "não pega",
+    "trans": [
+      "短语. 发动不起来，打不着火"
+    ]
+  },
+  {
+    "name": "aquecer demais",
+    "trans": [
+      "短语. 过热"
+    ]
+  },
+  {
+    "name": "ir abaixo",
+    "trans": [
+      "短语. （发动机）熄火；跳电"
+    ]
+  },
+  {
+    "name": "verter",
+    "trans": [
+      "动. 漏（液体），渗出"
+    ]
+  },
+  {
+    "name": "gasto",
+    "trans": [
+      "形. 磨损的，用旧的"
+    ]
+  },
+  {
+    "name": "rebentar",
+    "trans": [
+      "动. 爆裂；引爆"
+    ]
+  },
+  {
+    "name": "a peça de substituição",
+    "trans": [
+      "名. 备件（巴西说 peça de reposição）"
+    ]
+  },
+  {
+    "name": "desmontar",
+    "trans": [
+      "动. 拆开，拆卸"
+    ]
+  },
+  {
+    "name": "desgastar-se",
+    "trans": [
+      "动. 磨损，磨薄"
+    ]
+  },
+  {
+    "name": "desenrascar",
+    "trans": [
+      "动. 临时凑合解决，想办法应付"
+    ]
+  },
+  {
+    "name": "a manutenção preventiva",
+    "trans": [
+      "名. 定期保养，预防性维护"
+    ]
+  },
+  {
+    "name": "a oficina",
+    "trans": [
+      "名. 修理车间"
+    ]
+  },
+  {
+    "name": "o bate-chapas",
+    "trans": [
+      "名. 钣金工（单复数相同，巴西说 funileiro）"
+    ]
+  },
+  {
+    "name": "o macaco hidráulico",
+    "trans": [
+      "名. 千斤顶"
+    ]
+  },
+  {
+    "name": "a carrinha de caixa aberta",
+    "trans": [
+      "名. 皮卡（巴西说 picape）"
+    ]
+  },
+  {
+    "name": "a ferramenta",
+    "trans": [
+      "名. 工具"
+    ]
+  },
+  {
+    "name": "a colher de pedreiro",
+    "trans": [
+      "名. 瓦刀，砌砖抹子"
+    ]
+  },
+  {
+    "name": "a talocha",
+    "trans": [
+      "名. 抹灰板，抹子（巴西说 desempenadeira）"
+    ]
+  },
+  {
+    "name": "a régua",
+    "trans": [
+      "名. 刮尺；直尺"
+    ]
+  },
+  {
+    "name": "o fio de prumo",
+    "trans": [
+      "名. 铅垂线"
+    ]
+  },
+  {
+    "name": "o esquadro",
+    "trans": [
+      "名. 直角尺"
+    ]
+  },
+  {
+    "name": "a fita métrica",
+    "trans": [
+      "名. 卷尺"
+    ]
+  },
+  {
+    "name": "a maceta",
+    "trans": [
+      "名. 手锤，短柄大锤（巴西说 marreta）"
+    ]
+  },
+  {
+    "name": "o escopro",
+    "trans": [
+      "名. 凿子，錾子（巴西说 talhadeira）"
+    ]
+  },
+  {
+    "name": "o pé de cabra",
+    "trans": [
+      "名. 撬棍"
+    ]
+  },
+  {
+    "name": "a turquês",
+    "trans": [
+      "名. 扎丝钳，胡桃钳（巴西把第一个 u 换成 o）"
+    ]
+  },
+  {
+    "name": "a tesoura de ferro",
+    "trans": [
+      "名. 钢筋剪，断线钳"
+    ]
+  },
+  {
+    "name": "a máquina de dobrar ferro",
+    "trans": [
+      "名. 钢筋弯曲机"
+    ]
+  },
+  {
+    "name": "a chave de bocas",
+    "trans": [
+      "名. 开口扳手（巴西说 chave fixa）"
+    ]
+  },
+  {
+    "name": "a chave de roquete",
+    "trans": [
+      "名. 棘轮扳手（巴西说 catraca）"
+    ]
+  },
+  {
+    "name": "a rebarbadora",
+    "trans": [
+      "名. 角磨机（巴西说 esmerilhadeira）"
+    ]
+  },
+  {
+    "name": "o disco de corte",
+    "trans": [
+      "名. 切割片"
+    ]
+  },
+  {
+    "name": "o berbequim",
+    "trans": [
+      "名. 电钻（巴西说 furadeira）"
+    ]
+  },
+  {
+    "name": "a broca",
+    "trans": [
+      "名. 钻头"
+    ]
+  },
+  {
+    "name": "a serra circular",
+    "trans": [
+      "名. 圆锯"
+    ]
+  },
+  {
+    "name": "a motosserra",
+    "trans": [
+      "名. 油锯，链锯"
+    ]
+  },
+  {
+    "name": "o carrinho de mão",
+    "trans": [
+      "名. 手推车"
+    ]
+  },
+  {
+    "name": "o escadote",
+    "trans": [
+      "名. 人字梯"
+    ]
+  },
+  {
+    "name": "a extensão",
+    "trans": [
+      "名. 延长线，接线板（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a lona",
+    "trans": [
+      "名. 篷布，防雨布"
+    ]
+  },
+  {
+    "name": "o cabo de aço",
+    "trans": [
+      "名. 钢丝绳"
+    ]
+  },
+  {
+    "name": "a linga",
+    "trans": [
+      "名. 吊索，吊链"
+    ]
+  },
+  {
+    "name": "o gancho",
+    "trans": [
+      "名. 吊钩"
+    ]
+  },
+  {
+    "name": "o diferencial de corrente",
+    "trans": [
+      "名. 手拉葫芦（复数 -ais，巴西说 talha）"
+    ]
+  },
+  {
+    "name": "a roldana",
+    "trans": [
+      "名. 滑轮"
+    ]
+  },
+  {
+    "name": "a bucha",
+    "trans": [
+      "名. 膨胀管，胀塞"
+    ]
+  },
+  {
+    "name": "o prego",
+    "trans": [
+      "名. 钉子"
+    ]
+  },
+  {
+    "name": "a escova de aço",
+    "trans": [
+      "名. 钢丝刷"
+    ]
+  },
+  {
+    "name": "a palete",
+    "trans": [
+      "名. 托盘，栈板"
+    ]
+  },
+  {
+    "name": "o contentor",
+    "trans": [
+      "名. 集装箱（巴西说 contêiner）"
+    ]
+  },
+  {
+    "name": "o armazém",
+    "trans": [
+      "名. 仓库"
+    ]
+  },
+  {
+    "name": "a requisição de material",
+    "trans": [
+      "名. 领料单，材料申请单"
+    ]
+  },
+  {
+    "name": "a guia de remessa",
+    "trans": [
+      "名. 送货单（巴西说 romaneio）"
+    ]
+  },
+  {
+    "name": "o desperdício",
+    "trans": [
+      "名. 浪费；（多为复数）擦机器的棉纱"
+    ]
+  },
+  {
+    "name": "arrumar",
+    "trans": [
+      "动. 收拾，归置"
+    ]
+  },
+  {
+    "name": "a segurança no trabalho",
+    "trans": [
+      "名. 劳动安全"
+    ]
+  },
+  {
+    "name": "o técnico de segurança",
+    "trans": [
+      "名. 安全员"
+    ]
+  },
+  {
+    "name": "o EPI",
+    "trans": [
+      "名. 个人防护用品，劳保用品（缩写，单复数写法相同）"
+    ]
+  },
+  {
+    "name": "o capacete",
+    "trans": [
+      "名. 安全帽"
+    ]
+  },
+  {
+    "name": "as botas de biqueira de aço",
+    "trans": [
+      "名. 钢头劳保鞋"
+    ]
+  },
+  {
+    "name": "o colete refletor",
+    "trans": [
+      "名. 反光背心"
+    ]
+  },
+  {
+    "name": "as luvas de couro",
+    "trans": [
+      "名. 皮手套，焊工手套"
+    ]
+  },
+  {
+    "name": "os óculos de proteção",
+    "trans": [
+      "名. 护目镜"
+    ]
+  },
+  {
+    "name": "a máscara contra o pó",
+    "trans": [
+      "名. 防尘口罩"
+    ]
+  },
+  {
+    "name": "os protetores auriculares",
+    "trans": [
+      "名. 耳塞，护耳"
+    ]
+  },
+  {
+    "name": "o arnês",
+    "trans": [
+      "名. 安全带（高空全身式）（复数 -eses，巴西说 cinto de segurança）"
+    ]
+  },
+  {
+    "name": "a linha de vida",
+    "trans": [
+      "名. 生命线，安全绳（挂安全带用）"
+    ]
+  },
+  {
+    "name": "o trabalho em altura",
+    "trans": [
+      "名. 高空作业"
+    ]
+  },
+  {
+    "name": "o andaime",
+    "trans": [
+      "名. 脚手架"
+    ]
+  },
+  {
+    "name": "o prumo do andaime",
+    "trans": [
+      "名. 脚手架立杆"
+    ]
+  },
+  {
+    "name": "a rede de segurança",
+    "trans": [
+      "名. 安全网"
+    ]
+  },
+  {
+    "name": "a vedação",
+    "trans": [
+      "名. 围栏，围挡"
+    ]
+  },
+  {
+    "name": "o portão",
+    "trans": [
+      "名. （工地、院子的）大门（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a fita sinalizadora",
+    "trans": [
+      "名. 警戒带"
+    ]
+  },
+  {
+    "name": "o extintor",
+    "trans": [
+      "名. 灭火器"
+    ]
+  },
+  {
+    "name": "o ponto de encontro",
+    "trans": [
+      "名. 紧急集合点"
+    ]
+  },
+  {
+    "name": "o simulacro",
+    "trans": [
+      "名. 演习，演练（消防、疏散）（巴西词尾是 -do）"
+    ]
+  },
+  {
+    "name": "a autorização de trabalho",
+    "trans": [
+      "名. 作业许可证（动火、受限空间等）；工作许可"
+    ]
+  },
+  {
+    "name": "o espaço confinado",
+    "trans": [
+      "名. 受限空间，密闭空间"
+    ]
+  },
+  {
+    "name": "o risco de queda",
+    "trans": [
+      "名. 坠落危险"
+    ]
+  },
+  {
+    "name": "perigo de morte",
+    "trans": [
+      "短语. 有生命危险（警示牌用语）"
+    ]
+  },
+  {
+    "name": "inflamável",
+    "trans": [
+      "形. 易燃的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "cair de",
+    "trans": [
+      "短语. 从……掉下"
+    ]
+  },
+  {
+    "name": "o soterramento",
+    "trans": [
+      "名. 被土埋，掩埋事故"
+    ]
+  },
+  {
+    "name": "o atropelamento",
+    "trans": [
+      "名. 车辆撞人、轧人事故"
+    ]
+  },
+  {
+    "name": "ficar entalado",
+    "trans": [
+      "短语. 被夹住，卡住"
+    ]
+  },
+  {
+    "name": "o acidente de trabalho",
+    "trans": [
+      "名. 工伤事故"
+    ]
+  },
+  {
+    "name": "o ferido",
+    "trans": [
+      "名. 伤者（阴性 -a）"
+    ]
+  },
+  {
+    "name": "os primeiros socorros",
+    "trans": [
+      "名. 急救"
+    ]
+  },
+  {
+    "name": "a caixa de primeiros socorros",
+    "trans": [
+      "名. 急救箱"
+    ]
+  },
+  {
+    "name": "estancar o sangue",
+    "trans": [
+      "短语. 止血"
+    ]
+  },
+  {
+    "name": "partir a perna",
+    "trans": [
+      "短语. 腿骨折，摔断腿"
+    ]
+  },
+  {
+    "name": "levar pontos",
+    "trans": [
+      "短语. 缝针"
+    ]
+  },
+  {
+    "name": "a insolação",
+    "trans": [
+      "名. 中暑，日射病（复数 -ões）"
+    ]
+  },
+  {
+    "name": "desmaiar",
+    "trans": [
+      "动. 晕倒，昏过去"
+    ]
+  },
+  {
+    "name": "a mordedura de cobra",
+    "trans": [
+      "名. 蛇咬伤（巴西说 picada de cobra）"
+    ]
+  },
+  {
+    "name": "a ambulância",
+    "trans": [
+      "名. 急救车，救护车"
+    ]
+  },
+  {
+    "name": "a maca",
+    "trans": [
+      "名. 担架"
+    ]
+  },
+  {
+    "name": "o seguro de acidentes",
+    "trans": [
+      "名. 工伤保险，意外险"
+    ]
+  },
+  {
+    "name": "o relatório do acidente",
+    "trans": [
+      "名. 事故报告"
+    ]
+  },
+  {
+    "name": "cuidado aí",
+    "trans": [
+      "短语. 小心，当心（喊人）"
+    ]
+  },
+  {
+    "name": "saia daí",
+    "trans": [
+      "短语. 离开那儿，躲开"
+    ]
+  },
+  {
+    "name": "afaste-se",
+    "trans": [
+      "短语. 往后退，离远点"
+    ]
+  },
+  {
+    "name": "pare tudo",
+    "trans": [
+      "短语. 全部停下"
+    ]
+  },
+  {
+    "name": "devagar",
+    "trans": [
+      "副. 慢点，慢慢地"
+    ]
+  },
+  {
+    "name": "mais para cima",
+    "trans": [
+      "短语. 再高一点，往上"
+    ]
+  },
+  {
+    "name": "mais para a esquerda",
+    "trans": [
+      "短语. 再往左一点"
+    ]
+  },
+  {
+    "name": "aguente aí",
+    "trans": [
+      "短语. 顶住，扶住别放手"
+    ]
+  },
+  {
+    "name": "segure aqui",
+    "trans": [
+      "短语. 扶着这里，抓住这头"
+    ]
+  },
+  {
+    "name": "puxar",
+    "trans": [
+      "动. 拉，拽"
+    ]
+  },
+  {
+    "name": "empurrar",
+    "trans": [
+      "动. 推"
+    ]
+  },
+  {
+    "name": "recuar",
+    "trans": [
+      "动. 倒车；后退"
+    ]
+  },
+  {
+    "name": "despejar",
+    "trans": [
+      "动. 倒，倾卸"
+    ]
+  },
+  {
+    "name": "descarregar",
+    "trans": [
+      "动. 卸货，卸下"
+    ]
+  },
+  {
+    "name": "tapar",
+    "trans": [
+      "动. 盖住；填上"
+    ]
+  },
+  {
+    "name": "faça assim",
+    "trans": [
+      "短语. 照这样做"
+    ]
+  },
+  {
+    "name": "mais uma vez",
+    "trans": [
+      "短语. 再来一次"
+    ]
+  },
+  {
+    "name": "está torto",
+    "trans": [
+      "短语. 歪了，不直"
+    ]
+  },
+  {
+    "name": "está mal feito",
+    "trans": [
+      "短语. 做得不合格，没做好"
+    ]
+  },
+  {
+    "name": "refazer",
+    "trans": [
+      "动. 返工，重做（不规则）"
+    ]
+  },
+  {
+    "name": "assim está bom",
+    "trans": [
+      "短语. 这样就行了"
+    ]
+  },
+  {
+    "name": "percebeu",
+    "trans": [
+      "短语. 听明白了吗（巴西说 entendeu）"
+    ]
+  },
+  {
+    "name": "não mexa nisso",
+    "trans": [
+      "短语. 别碰那个"
+    ]
+  },
+  {
+    "name": "falta gente",
+    "trans": [
+      "短语. 人手不够"
+    ]
+  },
+  {
+    "name": "quantos são",
+    "trans": [
+      "短语. 你们几个人"
+    ]
+  },
+  {
+    "name": "o turno da noite",
+    "trans": [
+      "名. 夜班"
+    ]
+  },
+  {
+    "name": "a mudança de turno",
+    "trans": [
+      "名. 换班，交接班"
+    ]
+  },
+  {
+    "name": "largar",
+    "trans": [
+      "动. 收工，下班；放手"
+    ]
+  },
+  {
+    "name": "pegar ao serviço",
+    "trans": [
+      "短语. 上工，开始上班"
+    ]
+  },
+  {
+    "name": "a pausa",
+    "trans": [
+      "名. 工间休息"
+    ]
+  },
+  {
+    "name": "a folha de ponto",
+    "trans": [
+      "名. 考勤表"
+    ]
+  },
+  {
+    "name": "as horas extraordinárias",
+    "trans": [
+      "名. 加班时间，加班（正式说法）"
+    ]
+  },
+  {
+    "name": "trabalhar ao domingo",
+    "trans": [
+      "短语. 星期天上班"
+    ]
+  },
+  {
+    "name": "o dia de pagamento",
+    "trans": [
+      "名. 发工资的日子"
+    ]
+  },
+  {
+    "name": "o salário-base",
+    "trans": [
+      "名. 基本工资"
+    ]
+  },
+  {
+    "name": "o subsídio de transporte",
+    "trans": [
+      "名. 交通补贴（巴西说 vale-transporte）"
+    ]
+  },
+  {
+    "name": "o recibo de vencimento",
+    "trans": [
+      "名. 工资单（巴西说 holerite）"
+    ]
+  },
+  {
+    "name": "o desconto",
+    "trans": [
+      "名. （工资里的）扣款"
+    ]
+  },
+  {
+    "name": "receber à diária",
+    "trans": [
+      "短语. 按天拿钱，做日工"
+    ]
+  },
+  {
+    "name": "o biscate",
+    "trans": [
+      "名. 零活，临时活（巴西说 bico）"
+    ]
+  },
+  {
+    "name": "o contrato a termo",
+    "trans": [
+      "名. 定期合同"
+    ]
+  },
+  {
+    "name": "a falta injustificada",
+    "trans": [
+      "名. 旷工，无故缺勤"
+    ]
+  },
+  {
+    "name": "o atestado médico",
+    "trans": [
+      "名. 病假证明"
+    ]
+  },
+  {
+    "name": "dispensar",
+    "trans": [
+      "动. 解雇，遣散；准许离开"
+    ]
+  },
+  {
+    "name": "o aumento",
+    "trans": [
+      "名. 涨工资；增加"
+    ]
+  },
+  {
+    "name": "a greve",
+    "trans": [
+      "名. 罢工"
+    ]
+  },
+  {
+    "name": "o soba",
+    "trans": [
+      "名. 村长，传统头人（安哥拉说法）"
+    ]
+  },
+  {
+    "name": "o acampamento",
+    "trans": [
+      "名. 营地，驻地"
+    ]
+  },
+  {
+    "name": "o dormitório",
+    "trans": [
+      "名. 集体宿舍"
+    ]
+  },
+  {
+    "name": "o beliche",
+    "trans": [
+      "名. 上下铺"
+    ]
+  },
+  {
+    "name": "o contentor-escritório",
+    "trans": [
+      "名. 集装箱办公室"
+    ]
+  },
+  {
+    "name": "o refeitório",
+    "trans": [
+      "名. 食堂，员工餐厅"
+    ]
+  },
+  {
+    "name": "a marmita",
+    "trans": [
+      "名. 饭盒，自带的饭"
+    ]
+  },
+  {
+    "name": "o cozinheiro",
+    "trans": [
+      "名. 厨师（阴性 -a）"
+    ]
+  },
+  {
+    "name": "o balneário",
+    "trans": [
+      "名. 工地浴室更衣室（巴西说 vestiário）"
+    ]
+  },
+  {
+    "name": "a rede mosquiteira",
+    "trans": [
+      "名. 蚊帐"
+    ]
+  },
+  {
+    "name": "o paludismo",
+    "trans": [
+      "名. 疟疾（跟 malária 一样，安哥拉常说）"
+    ]
+  },
+  {
+    "name": "a água potável",
+    "trans": [
+      "名. 饮用水"
+    ]
+  },
+  {
+    "name": "o garrafão",
+    "trans": [
+      "名. 大水桶（复数 -ões，巴西说 galão）"
+    ]
+  },
+  {
+    "name": "racionar",
+    "trans": [
+      "动. 限量使用，定量分配"
+    ]
+  },
+  {
+    "name": "a falta de luz",
+    "trans": [
+      "名. 停电（口语）"
+    ]
+  },
+  {
+    "name": "o posto médico",
+    "trans": [
+      "名. 医务室"
+    ]
+  },
+  {
+    "name": "o enfermeiro",
+    "trans": [
+      "名. 护士（阴性 -a）"
+    ]
+  },
+  {
+    "name": "desinfestar",
+    "trans": [
+      "动. 杀虫，喷药除虫"
+    ]
+  },
+  {
+    "name": "a época das chuvas",
+    "trans": [
+      "名. 雨季"
+    ]
+  },
+  {
+    "name": "o cacimbo",
+    "trans": [
+      "名. 旱季，凉季（安哥拉说法，约五月到九月）"
+    ]
+  },
+  {
+    "name": "o abate de árvores",
+    "trans": [
+      "名. 砍树，伐木"
+    ]
+  },
+  {
+    "name": "a mina terrestre",
+    "trans": [
+      "名. 地雷"
+    ]
+  },
+  {
+    "name": "a desminagem",
+    "trans": [
+      "名. 排雷，扫雷"
+    ]
+  },
+  {
+    "name": "a ronda",
+    "trans": [
+      "名. 巡逻"
+    ]
+  },
+  {
+    "name": "o roubo de gasóleo",
+    "trans": [
+      "名. 偷柴油"
+    ]
+  },
+  {
+    "name": "o posto de controlo",
+    "trans": [
+      "名. 检查站，关卡"
+    ]
+  },
+  {
+    "name": "a mina",
+    "trans": [
+      "名. 矿，矿山；地雷"
+    ]
+  },
+  {
+    "name": "a mina a céu aberto",
+    "trans": [
+      "名. 露天矿"
+    ]
+  },
+  {
+    "name": "a mina subterrânea",
+    "trans": [
+      "名. 地下矿"
+    ]
+  },
+  {
+    "name": "a pedreira",
+    "trans": [
+      "名. 采石场"
+    ]
+  },
+  {
+    "name": "o mineiro",
+    "trans": [
+      "名. 矿工（阴性 -a）"
+    ]
+  },
+  {
+    "name": "a concessão mineira",
+    "trans": [
+      "名. 采矿特许权，采矿权"
+    ]
+  },
+  {
+    "name": "o jazigo",
+    "trans": [
+      "名. 矿床，矿体（也指墓穴，巴西说 jazida）"
+    ]
+  },
+  {
+    "name": "a prospeção",
+    "trans": [
+      "名. 勘探，找矿（复数 -ões，巴西在 ç 前多一个 c）"
+    ]
+  },
+  {
+    "name": "o tarolo",
+    "trans": [
+      "名. 岩芯（巴西说 testemunho）"
+    ]
+  },
+  {
+    "name": "o minério",
+    "trans": [
+      "名. 矿石"
+    ]
+  },
+  {
+    "name": "o estéril",
+    "trans": [
+      "名. 废石，剥离的岩土（复数 -eis）"
+    ]
+  },
+  {
+    "name": "o teor",
+    "trans": [
+      "名. 品位；含量"
+    ]
+  },
+  {
+    "name": "o cobre",
+    "trans": [
+      "名. 铜"
+    ]
+  },
+  {
+    "name": "o carvão",
+    "trans": [
+      "名. 煤（也指木炭）"
+    ]
+  },
+  {
+    "name": "o minério de ferro",
+    "trans": [
+      "名. 铁矿石"
+    ]
+  },
+  {
+    "name": "o diamante",
+    "trans": [
+      "名. 钻石，金刚石"
+    ]
+  },
+  {
+    "name": "o kimberlito",
+    "trans": [
+      "名. 金伯利岩（含钻石的岩石）"
+    ]
+  },
+  {
+    "name": "o cascalho",
+    "trans": [
+      "名. 砾石，含矿砂砾"
+    ]
+  },
+  {
+    "name": "o garimpeiro",
+    "trans": [
+      "名. 个体淘金者、挖钻者（多为非法）（阴性 -a）"
+    ]
+  },
+  {
+    "name": "a lavra",
+    "trans": [
+      "名. 开采，采矿"
+    ]
+  },
+  {
+    "name": "a bancada",
+    "trans": [
+      "名. 采矿台阶；工作台"
+    ]
+  },
+  {
+    "name": "a rampa",
+    "trans": [
+      "名. 坡道，斜坡道"
+    ]
+  },
+  {
+    "name": "a frente de desmonte",
+    "trans": [
+      "名. 采掘面，爆破面"
+    ]
+  },
+  {
+    "name": "o desmonte",
+    "trans": [
+      "名. 爆破落矿，崩落岩石"
+    ]
+  },
+  {
+    "name": "a escombreira",
+    "trans": [
+      "名. 排土场，废石堆（巴西说 pilha de estéril）"
+    ]
+  },
+  {
+    "name": "a pega de fogo",
+    "trans": [
+      "名. 一次爆破，放炮（巴西说 detonação）"
+    ]
+  },
+  {
+    "name": "a perfuradora",
+    "trans": [
+      "名. 钻机（巴西说 perfuratriz）"
+    ]
+  },
+  {
+    "name": "a malha de furação",
+    "trans": [
+      "名. 孔网，炮孔布置"
+    ]
+  },
+  {
+    "name": "o explosivo",
+    "trans": [
+      "名. 炸药"
+    ]
+  },
+  {
+    "name": "o detonador",
+    "trans": [
+      "名. 雷管"
+    ]
+  },
+  {
+    "name": "o cordão detonante",
+    "trans": [
+      "名. 导爆索"
+    ]
+  },
+  {
+    "name": "o tamponamento",
+    "trans": [
+      "名. 炮孔堵塞（巴西说 tampão）"
+    ]
+  },
+  {
+    "name": "carregar os furos",
+    "trans": [
+      "短语. 往炮孔里装药"
+    ]
+  },
+  {
+    "name": "a projeção de pedras",
+    "trans": [
+      "名. 飞石"
+    ]
+  },
+  {
+    "name": "o tiro falhado",
+    "trans": [
+      "名. 哑炮，瞎炮"
+    ]
+  },
+  {
+    "name": "o paiol",
+    "trans": [
+      "名. 炸药库（复数 -óis）"
+    ]
+  },
+  {
+    "name": "a sirene",
+    "trans": [
+      "名. 警报器，汽笛"
+    ]
+  },
+  {
+    "name": "o taqueio",
+    "trans": [
+      "名. 大块二次破碎"
+    ]
+  },
+  {
+    "name": "sanear a frente",
+    "trans": [
+      "短语. 撬掉松石，清理作业面"
+    ]
+  },
+  {
+    "name": "o sustimento",
+    "trans": [
+      "名. 巷道支护"
+    ]
+  },
+  {
+    "name": "o betão projetado",
+    "trans": [
+      "名. 喷射混凝土（巴西说 concreto projetado）"
+    ]
+  },
+  {
+    "name": "a galeria",
+    "trans": [
+      "名. 巷道，坑道"
+    ]
+  },
+  {
+    "name": "o poço",
+    "trans": [
+      "名. 竖井；水井"
+    ]
+  },
+  {
+    "name": "a ventilação",
+    "trans": [
+      "名. 通风"
+    ]
+  },
+  {
+    "name": "o camião fora de estrada",
+    "trans": [
+      "名. 矿用自卸车"
+    ]
+  },
+  {
+    "name": "o dumper",
+    "trans": [
+      "名. 自卸翻斗车"
+    ]
+  },
+  {
+    "name": "o carregamento",
+    "trans": [
+      "名. 装车"
+    ]
+  },
+  {
+    "name": "o tapete transportador",
+    "trans": [
+      "名. 皮带输送机（巴西说 correia transportadora）"
+    ]
+  },
+  {
+    "name": "o britador",
+    "trans": [
+      "名. 破碎机"
+    ]
+  },
+  {
+    "name": "a britagem",
+    "trans": [
+      "名. 破碎，碎石工序"
+    ]
+  },
+  {
+    "name": "a tremonha",
+    "trans": [
+      "名. 料斗，进料斗（巴西说 moega）"
+    ]
+  },
+  {
+    "name": "o crivo",
+    "trans": [
+      "名. 振动筛，筛子（巴西说 peneira）"
+    ]
+  },
+  {
+    "name": "a moagem",
+    "trans": [
+      "名. 磨矿"
+    ]
+  },
+  {
+    "name": "o moinho de bolas",
+    "trans": [
+      "名. 球磨机"
+    ]
+  },
+  {
+    "name": "a lavaria",
+    "trans": [
+      "名. 选矿厂，洗选厂（巴西说 usina de beneficiamento）"
+    ]
+  },
+  {
+    "name": "a flutuação",
+    "trans": [
+      "名. 浮选（复数 -ões，巴西写法略有不同）"
+    ]
+  },
+  {
+    "name": "o concentrado",
+    "trans": [
+      "名. 精矿"
+    ]
+  },
+  {
+    "name": "os rejeitados",
+    "trans": [
+      "名. 尾矿（巴西少 ad）"
+    ]
+  },
+  {
+    "name": "a barragem de rejeitados",
+    "trans": [
+      "名. 尾矿坝（巴西第三个词少 ad）"
+    ]
+  },
+  {
+    "name": "o laboratório",
+    "trans": [
+      "名. 化验室"
+    ]
+  },
+  {
+    "name": "a amostra",
+    "trans": [
+      "名. 样品"
+    ]
+  },
+  {
+    "name": "a tonelada",
+    "trans": [
+      "名. 吨"
+    ]
+  },
+  {
+    "name": "a pilha",
+    "trans": [
+      "名. 料堆；电池"
+    ]
+  },
+  {
+    "name": "a recuperação ambiental",
+    "trans": [
+      "名. 矿区生态恢复，复垦"
+    ]
+  }
+]

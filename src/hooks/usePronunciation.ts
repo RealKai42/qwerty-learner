@@ -1,7 +1,7 @@
 import { useStableCallback } from './useStableCallback'
+import { type WordSource, useWordAccent } from './useWordAccent'
 import { pronunciationConfigAtom, pronunciationIsOpenAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
-import { toEnglishAccent } from '@/utils/englishAccent'
 import { kanaReading } from '@/utils/kana'
 import { SITE_SOUND_LANGUAGES, toSoundFile, toSpoken, toTwin } from '@/utils/spokenWord'
 import { hasVoice, speakText, stopSpeaking, unlockVoice } from '@/utils/systemVoice'
@@ -19,6 +19,7 @@ const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> 
   it: 'it-IT',
   // The dictionary has the spelling of Portugal. The voices of Brazil sound different.
   pt: 'pt-PT',
+  'pt-br': 'pt-BR',
   id: 'id-ID',
   ko: 'ko-KR',
   ru: 'ru-RU',
@@ -42,6 +43,9 @@ export function speakWord(word: string, type: PronunciationType, options: VoiceO
   speakText(toSpoken(word, type), { ...options, locale })
   return true
 }
+
+/** The address of a sound that is on this site. */
+const getOwnSound = (spoken: string, type: string) => `${import.meta.env.BASE_URL}sounds/${type}/${toSoundFile(spoken)}`
 
 export function generateWordSoundSrc(word: string, pronunciation: Exclude<PronunciationType, false>, notation?: string): string {
   const cleaned = toSpoken(word, pronunciation)
@@ -69,6 +73,9 @@ export function generateWordSoundSrc(word: string, pronunciation: Exclude<Pronun
       return `${pronunciationApi}${spoken}&le=it`
     case 'pt':
       return `${pronunciationApi}${spoken}&le=pt`
+    // Youdao only has the accent of Portugal.
+    case 'pt-br':
+      return getOwnSound(spoken, 'pt-br')
     case 'hapin':
     case 'kk':
       return `${pronunciationApi}${spoken}&le=ru` // 有道不支持哈萨克语, 暂时用俄语发音兜底
@@ -122,7 +129,7 @@ type Sounds = { src: string; fallback: string; replaced?: string; isTwin?: boole
 /** The sound of this site for a word whose letters can be read in two ways, or nothing for other words. */
 export function getTwinSoundSrc(type: PronunciationType, notation?: string): string {
   const twin = toTwin(type, notation)
-  return twin ? `${import.meta.env.BASE_URL}sounds/${type}/${toSoundFile(twin)}` : ''
+  return twin ? getOwnSound(twin, 'ru') : ''
 }
 
 /** The sound to begin with, and the one to try when Youdao does not have it. */
@@ -132,7 +139,7 @@ function chooseSounds(word: string, type: PronunciationType, notation?: string):
   if (twin) return { src: twin, fallback: '', isTwin: true }
   const src = generateWordSoundSrc(word, type, notation)
   if (type && SITE_SOUND_LANGUAGES.has(type) && src) {
-    const own = `${import.meta.env.BASE_URL}sounds/${type}/${toSoundFile(toSpoken(word, type))}`
+    const own = getOwnSound(toSpoken(word, type), type)
     return missingSounds.has(src) ? { src: own, fallback: '', replaced: src } : { src, fallback: own, replaced: src }
   }
   // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
@@ -186,7 +193,7 @@ function takePreloadedSound(src: string): Howl | null {
 
 /**
  * `canUsePreloaded` is for the word in practice only. Elsewhere, it would take the sound away from that word.
- * `isEnglish` is for words that may be on show while another language is practiced.
+ * `source` is for words that may be on show while another dictionary is practiced, or that come from several ones.
  * `isPaused` is for a break in the practice of the word. It ends a reading, also one that still waits for its sound. A user
  * who asks for the word during the break hears it once, even when words are repeated.
  */
@@ -195,11 +202,11 @@ export default function usePronunciationSound(
   isLoop?: boolean,
   notation?: string,
   canUsePreloaded = false,
-  isEnglish = false,
+  source?: WordSource,
   isPaused = false,
 ) {
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
-  const type = isEnglish ? toEnglishAccent(pronunciationConfig.type) : pronunciationConfig.type
+  const type = useWordAccent(source)
   const loop = !isPaused && (typeof isLoop === 'boolean' ? isLoop : pronunciationConfig.isLoop)
   const loopRef = useRef(loop)
   loopRef.current = loop
@@ -423,22 +430,26 @@ export default function usePronunciationSound(
  * Pass `isTyping` as false until practice starts: at the first key, Howler loads every existing
  * sound again to unlock it, which would be a second request. A pause keeps the loaded sound.
  */
-export function usePreloadPronunciationSound(word: string | undefined, notation: string | undefined, isTyping: boolean) {
-  const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
+export function usePreloadPronunciationSound(
+  word: string | undefined,
+  notation: string | undefined,
+  isTyping: boolean,
+  source?: WordSource,
+) {
+  const type = useWordAccent(source)
   const isOpen = useAtomValue(pronunciationIsOpenAtom)
-  const { type } = pronunciationConfig
   const src = word && isOpen ? getTwinSoundSrc(type, notation) || generateWordSoundSrc(word, type, notation) : ''
   const getSounds = useStableCallback(() => {
-    const sounds = chooseSounds(word ?? '', pronunciationConfig.type, notation)
+    const sounds = chooseSounds(word ?? '', type, notation)
     // The romaji of a Japanese word is only seldom needed.
-    return pronunciationConfig.type === 'romaji' ? { ...sounds, fallback: '' } : sounds
+    return type === 'romaji' ? { ...sounds, fallback: '' } : sounds
   })
 
   // When the word changes, the word itself takes its sound first: effects of children run before this one.
   useEffect(() => {
     if (!src) discardPreloadedSound()
-    else if (isTyping) preloadSound(getSounds(), getVoiceLocale(pronunciationConfig.type) !== undefined)
-  }, [src, isTyping, pronunciationConfig.type, getSounds])
+    else if (isTyping) preloadSound(getSounds(), getVoiceLocale(type) !== undefined)
+  }, [src, isTyping, type, getSounds])
 
   useEffect(() => discardPreloadedSound, [])
 }

@@ -1,0 +1,1892 @@
+[
+  {
+    "name": "puxar",
+    "trans": [
+      "动. 拉，拽（不是英语 push 的推，推是 empurrar）"
+    ]
+  },
+  {
+    "name": "empurrar",
+    "trans": [
+      "动. 推（方向和 puxar 相反）"
+    ]
+  },
+  {
+    "name": "pretender",
+    "trans": [
+      "动. 打算，想要（不是英语 pretend 的假装，假装是 fingir）"
+    ]
+  },
+  {
+    "name": "fingir",
+    "trans": [
+      "动. 假装（对应英语 pretend；打算是 pretender）"
+    ]
+  },
+  {
+    "name": "assistir a",
+    "trans": [
+      "短语. 观看，出席（不是英语 assist 的协助，协助是 ajudar）"
+    ]
+  },
+  {
+    "name": "atender",
+    "trans": [
+      "动. 接（电话）；接待（不是英语 attend 的出席，出席是 assistir a）"
+    ]
+  },
+  {
+    "name": "constipado",
+    "trans": [
+      "形. 感冒了，鼻塞的（不是英语 constipated 的便秘；巴西说 resfriado）"
+    ]
+  },
+  {
+    "name": "a prisão de ventre",
+    "trans": [
+      "名. 便秘（英语 constipation；别说成 constipado，那是感冒）"
+    ]
+  },
+  {
+    "name": "esquisito",
+    "trans": [
+      "形. 奇怪的；挑剔的（不是英语 exquisite 的精美，精美是 requintado）"
+    ]
+  },
+  {
+    "name": "requintado",
+    "trans": [
+      "形. 精致的，讲究的（英语 exquisite；别用 esquisito，那是奇怪）"
+    ]
+  },
+  {
+    "name": "atualmente",
+    "trans": [
+      "副. 目前，如今（不是英语 actually 的其实，其实是 na verdade）"
+    ]
+  },
+  {
+    "name": "na verdade",
+    "trans": [
+      "短语. 其实，实际上（英语 actually；目前是 atualmente）"
+    ]
+  },
+  {
+    "name": "eventualmente",
+    "trans": [
+      "副. 可能，必要时（不是英语 eventually 的最终，最终是 finalmente）"
+    ]
+  },
+  {
+    "name": "finalmente",
+    "trans": [
+      "副. 终于，最终（英语 eventually；eventualmente 只是也许）"
+    ]
+  },
+  {
+    "name": "a livraria",
+    "trans": [
+      "名. 书店（不是英语 library 的图书馆，图书馆是 biblioteca）"
+    ]
+  },
+  {
+    "name": "a biblioteca",
+    "trans": [
+      "名. 图书馆（借书的地方；买书去 livraria）"
+    ]
+  },
+  {
+    "name": "os parentes",
+    "trans": [
+      "名. 亲戚（不是英语 parents 的父母，父母是 pais）"
+    ]
+  },
+  {
+    "name": "os pais",
+    "trans": [
+      "名. 父母（英语 parents；parentes 是各种亲戚）"
+    ]
+  },
+  {
+    "name": "o êxito",
+    "trans": [
+      "名. 成功（不是英语 exit 的出口，出口是 saída）"
+    ]
+  },
+  {
+    "name": "a saída",
+    "trans": [
+      "名. 出口；出去（英语 exit；êxito 是成功）"
+    ]
+  },
+  {
+    "name": "o costume",
+    "trans": [
+      "名. 习惯，风俗（长得像英语的“戏服”，但不是；装扮用的服装是 fato）"
+    ]
+  },
+  {
+    "name": "o fato",
+    "trans": [
+      "名. 西装，套装；（扮装的）服装（不是英语 fact；巴西写成这样是“事实”，西装说 terno）"
+    ]
+  },
+  {
+    "name": "o facto",
+    "trans": [
+      "名. 事实（带 c，和西装 fato 只差一个字母；巴西写 fato）"
+    ]
+  },
+  {
+    "name": "a pasta",
+    "trans": [
+      "名. 公文包，文件夹；膏（长得像英语的“意大利面”，但不是；意大利面是 massa）"
+    ]
+  },
+  {
+    "name": "a massa",
+    "trans": [
+      "名. 意大利面，面食；面团（英语 pasta；葡语里叫 pasta 的是文件夹）"
+    ]
+  },
+  {
+    "name": "realizar",
+    "trans": [
+      "动. 举行，实现（不是英语 realize 的意识到，意识到是 aperceber-se）"
+    ]
+  },
+  {
+    "name": "aperceber-se",
+    "trans": [
+      "动. 意识到，发觉（英语 realize；realizar 是举行、实现）"
+    ]
+  },
+  {
+    "name": "sensível",
+    "trans": [
+      "形. 敏感的（不是英语 sensible 的明智，明智是 sensato；复数 -eis）"
+    ]
+  },
+  {
+    "name": "sensato",
+    "trans": [
+      "形. 明智的，理智的（英语 sensible；sensível 是敏感）"
+    ]
+  },
+  {
+    "name": "educado",
+    "trans": [
+      "形. 有礼貌的（多不指受过教育，受过教育是 instruído）"
+    ]
+  },
+  {
+    "name": "instruído",
+    "trans": [
+      "形. 有文化的，受过教育的（讲学识；讲礼貌用 educado）"
+    ]
+  },
+  {
+    "name": "a educação",
+    "trans": [
+      "名. 教养，礼貌；教育（复数 -ões；说人没有它，是指没礼貌，不是没上过学）"
+    ]
+  },
+  {
+    "name": "o ensino",
+    "trans": [
+      "名. 教学，教育（学校体系；个人的教养是 educação）"
+    ]
+  },
+  {
+    "name": "a leitura",
+    "trans": [
+      "名. 阅读（不是英语 lecture 的讲座，讲座是 palestra）"
+    ]
+  },
+  {
+    "name": "a palestra",
+    "trans": [
+      "名. 讲座（英语 lecture；leitura 是阅读）"
+    ]
+  },
+  {
+    "name": "o colégio",
+    "trans": [
+      "名. 私立中小学（不是英语 college 的大学，大学的学院是 faculdade）"
+    ]
+  },
+  {
+    "name": "a faculdade",
+    "trans": [
+      "名. 大学里的学院（不是英语 faculty 的全体教师；中小学才说 colégio）"
+    ]
+  },
+  {
+    "name": "a novela",
+    "trans": [
+      "名. 电视连续剧；中篇小说（不是英语 novel 的长篇小说，那是 romance）"
+    ]
+  },
+  {
+    "name": "o romance",
+    "trans": [
+      "名. 长篇小说；恋情（英语 novel；novela 多指电视剧）"
+    ]
+  },
+  {
+    "name": "o jornal",
+    "trans": [
+      "名. 报纸（不是英语 journal 的期刊，期刊是 revista；复数 -ais）"
+    ]
+  },
+  {
+    "name": "a revista",
+    "trans": [
+      "名. 杂志，期刊（天天出的报纸是 jornal）"
+    ]
+  },
+  {
+    "name": "a notícia",
+    "trans": [
+      "名. 新闻，消息（不是英语 notice 的通知，通知是 aviso）"
+    ]
+  },
+  {
+    "name": "o aviso",
+    "trans": [
+      "名. 通知，告示；提醒（英语 notice；新闻报道是 notícia）"
+    ]
+  },
+  {
+    "name": "o anúncio",
+    "trans": [
+      "名. 广告；宣布（登出来招人、卖东西的；贴出来提醒人的是 aviso）"
+    ]
+  },
+  {
+    "name": "a carta",
+    "trans": [
+      "名. 信；牌；驾照（不是英语 card 的卡片，卡片是 cartão）"
+    ]
+  },
+  {
+    "name": "o cartão",
+    "trans": [
+      "名. 卡，卡片；硬纸板（复数 -ões；寄的信是 carta）"
+    ]
+  },
+  {
+    "name": "a ementa",
+    "trans": [
+      "名. 菜单（葡萄牙说法；巴西说 cardápio；一口价的套餐是 menu）"
+    ]
+  },
+  {
+    "name": "o menu",
+    "trans": [
+      "名. 套餐（汤、主菜、饮料一口价；也指菜单，但看菜单多说 ementa）"
+    ]
+  },
+  {
+    "name": "o balcão",
+    "trans": [
+      "名. 柜台，吧台（多不指英语 balcony 的阳台，阳台是 varanda；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a varanda",
+    "trans": [
+      "名. 阳台（英语 balcony；balcão 是柜台）"
+    ]
+  },
+  {
+    "name": "a fábrica",
+    "trans": [
+      "名. 工厂（不是英语 fabric 的布料，布料是 tecido）"
+    ]
+  },
+  {
+    "name": "o tecido",
+    "trans": [
+      "名. 布料，面料（英语 fabric；fábrica 是工厂）"
+    ]
+  },
+  {
+    "name": "a lâmpada",
+    "trans": [
+      "名. 灯泡（不是英语 lamp 的台灯，台灯是 candeeiro）"
+    ]
+  },
+  {
+    "name": "o candeeiro",
+    "trans": [
+      "名. 台灯，灯具（英语 lamp；里面拧的灯泡是 lâmpada；巴西说 luminária）"
+    ]
+  },
+  {
+    "name": "a secretária",
+    "trans": [
+      "名. 书桌；女秘书（指家具时，和英语 secretary 不同；吃饭的桌子是 mesa）"
+    ]
+  },
+  {
+    "name": "a mesa",
+    "trans": [
+      "名. 桌子，餐桌（写字、办公的那种是 secretária）"
+    ]
+  },
+  {
+    "name": "a data",
+    "trans": [
+      "名. 日期（长得像英语的“数据”，但不是；数据是 dados）"
+    ]
+  },
+  {
+    "name": "os dados",
+    "trans": [
+      "名. 数据，资料；骰子（英语 data；data 在葡语是日期）"
+    ]
+  },
+  {
+    "name": "o prazo",
+    "trans": [
+      "名. 期限（一段时间，如十天内；价格是 preço，两个词容易看混）"
+    ]
+  },
+  {
+    "name": "o preço",
+    "trans": [
+      "名. 价格（别和 prazo 期限看混）"
+    ]
+  },
+  {
+    "name": "suportar",
+    "trans": [
+      "动. 忍受；支撑（一般不是英语 support 的支持人，支持是 apoiar）"
+    ]
+  },
+  {
+    "name": "apoiar",
+    "trans": [
+      "动. 支持，资助（英语 support；suportar 是忍受）"
+    ]
+  },
+  {
+    "name": "resumir",
+    "trans": [
+      "动. 概括，总结（不是英语 resume 的继续，继续是 retomar）"
+    ]
+  },
+  {
+    "name": "retomar",
+    "trans": [
+      "动. 重新开始，继续（中断后；英语 resume；resumir 是概括）"
+    ]
+  },
+  {
+    "name": "recordar",
+    "trans": [
+      "动. 回忆，记起（不是英语 record 的录音，录音是 gravar）"
+    ]
+  },
+  {
+    "name": "gravar",
+    "trans": [
+      "动. 录音，录像；刻（英语 record；recordar 是回忆）"
+    ]
+  },
+  {
+    "name": "advertir",
+    "trans": [
+      "动. 警告，提醒（不是英语 advertise 的做广告，那是 anunciar；不规则）"
+    ]
+  },
+  {
+    "name": "anunciar",
+    "trans": [
+      "动. 宣布；登广告（英语 announce、advertise；警告是 advertir）"
+    ]
+  },
+  {
+    "name": "contestar",
+    "trans": [
+      "动. 质疑，提出异议（表示不服；一般的回答是 responder）"
+    ]
+  },
+  {
+    "name": "responder",
+    "trans": [
+      "动. 回答，回复（表示反对、不服才用 contestar）"
+    ]
+  },
+  {
+    "name": "discutir",
+    "trans": [
+      "动. 争吵；讨论（比英语 discuss 常带火气；平和地聊是 conversar）"
+    ]
+  },
+  {
+    "name": "conversar",
+    "trans": [
+      "动. 聊天，谈话（心平气和；吵起来就是 discutir）"
+    ]
+  },
+  {
+    "name": "o argumento",
+    "trans": [
+      "名. 论点，理由；剧本（一般不是英语 argument 的争吵，争吵是 discussão）"
+    ]
+  },
+  {
+    "name": "a discussão",
+    "trans": [
+      "名. 争吵；讨论（复数 -ões；说服人的理由是 argumento）"
+    ]
+  },
+  {
+    "name": "injuriar",
+    "trans": [
+      "动. 辱骂（不是英语 injure 的弄伤，弄伤是 ferir）"
+    ]
+  },
+  {
+    "name": "ferir",
+    "trans": [
+      "动. 弄伤，伤害（英语 injure；用话骂人是 injuriar；不规则）"
+    ]
+  },
+  {
+    "name": "compreensivo",
+    "trans": [
+      "形. 体谅人的（不是英语 comprehensive 的全面，全面是 abrangente）"
+    ]
+  },
+  {
+    "name": "abrangente",
+    "trans": [
+      "形. 全面的，涵盖广的（英语 comprehensive；compreensivo 是体谅人）"
+    ]
+  },
+  {
+    "name": "compreensível",
+    "trans": [
+      "形. 可以理解的（说事情；说人体谅别人是 compreensivo；复数 -eis）"
+    ]
+  },
+  {
+    "name": "simpático",
+    "trans": [
+      "形. 亲切的，讨人喜欢的（不是英语 sympathetic 的同情，那是 compassivo）"
+    ]
+  },
+  {
+    "name": "antipático",
+    "trans": [
+      "形. 冷淡的，不讨喜的（和 simpático 相反；只是话少叫 calado）"
+    ]
+  },
+  {
+    "name": "a deceção",
+    "trans": [
+      "名. 失望（不是英语 deception 的欺骗，骗钱骗人是 burla；巴西写法在 ç 前多一个 p；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a burla",
+    "trans": [
+      "名. 诈骗（英语 deception、fraud；deceção 是失望）"
+    ]
+  },
+  {
+    "name": "o apontamento",
+    "trans": [
+      "名. 笔记（多用复数；不是英语 appointment 的预约，预约是 marcação）"
+    ]
+  },
+  {
+    "name": "a marcação",
+    "trans": [
+      "名. 预约（英语 appointment；复数 -ões；apontamento 是笔记）"
+    ]
+  },
+  {
+    "name": "o cargo",
+    "trans": [
+      "名. 职位，职务（长得像英语的“货物”，但不是；货物是 carga）"
+    ]
+  },
+  {
+    "name": "a carga",
+    "trans": [
+      "名. 货物，负载（英语 cargo；cargo 以 o 结尾的是职位）"
+    ]
+  },
+  {
+    "name": "o prejuízo",
+    "trans": [
+      "名. 损失，亏损（不是英语 prejudice 的偏见，偏见是 preconceito）"
+    ]
+  },
+  {
+    "name": "o preconceito",
+    "trans": [
+      "名. 偏见（英语 prejudice；prejuízo 是损失）"
+    ]
+  },
+  {
+    "name": "o desgosto",
+    "trans": [
+      "名. 伤心事，悲痛（不是英语 disgust 的恶心，恶心是 nojo）"
+    ]
+  },
+  {
+    "name": "o nojo",
+    "trans": [
+      "名. 恶心，厌恶（英语 disgust；desgosto 是伤心）"
+    ]
+  },
+  {
+    "name": "o idioma",
+    "trans": [
+      "名. 语言（不是英语 idiom 的习语，习语是 expressão idiomática）"
+    ]
+  },
+  {
+    "name": "a expressão idiomática",
+    "trans": [
+      "名. 习语，惯用语（英语 idiom；idioma 是语言）"
+    ]
+  },
+  {
+    "name": "a pilha",
+    "trans": [
+      "名. 干电池（圆的、可更换；手机、汽车里的是 bateria）"
+    ]
+  },
+  {
+    "name": "a bateria",
+    "trans": [
+      "名. 蓄电池（手机、汽车的）；架子鼓（遥控器里的干电池是 pilha）"
+    ]
+  },
+  {
+    "name": "casual",
+    "trans": [
+      "形. 偶然的（和英语不同，主要不指随便；穿着随便多说 informal；复数 -ais）"
+    ]
+  },
+  {
+    "name": "informal",
+    "trans": [
+      "形. 非正式的，随便的（衣着、场合；偶然发生用 casual；复数 -ais）"
+    ]
+  },
+  {
+    "name": "ingénuo",
+    "trans": [
+      "形. 天真的（巴西重音符号不同；不是英语 ingenious 的巧妙，巧妙是 engenhoso）"
+    ]
+  },
+  {
+    "name": "engenhoso",
+    "trans": [
+      "形. 巧妙的，有创意的（英语 ingenious；ingénuo 是天真）"
+    ]
+  },
+  {
+    "name": "ordinário",
+    "trans": [
+      "形. 粗俗的，下流的（葡萄牙口语；平平常常用 comum，不太用这个词）"
+    ]
+  },
+  {
+    "name": "comum",
+    "trans": [
+      "形. 普通的，常见的；共同的（英语 ordinary；ordinário 在葡萄牙多是骂人粗俗；复数 -ns）"
+    ]
+  },
+  {
+    "name": "inscrever-se",
+    "trans": [
+      "动. 报名，注册（英语 enroll；enrolar 是卷起来）"
+    ]
+  },
+  {
+    "name": "enrolar",
+    "trans": [
+      "动. 卷，缠；拖拖拉拉糊弄人（不是英语 enroll 的报名，报名是 inscrever-se）"
+    ]
+  },
+  {
+    "name": "trazer",
+    "trans": [
+      "动. 带来（朝说话人这边；带走、带去是 levar；不规则）"
+    ]
+  },
+  {
+    "name": "levar",
+    "trans": [
+      "动. 带走，带去（离开说话人；带来是 trazer）"
+    ]
+  },
+  {
+    "name": "buscar",
+    "trans": [
+      "动. 去取，去接（前面常加 ir；去了再回来；只是带去用 levar）"
+    ]
+  },
+  {
+    "name": "vir",
+    "trans": [
+      "动. 来（到说话人这里；往别处去是 ir；不规则）"
+    ]
+  },
+  {
+    "name": "ir",
+    "trans": [
+      "动. 去（离开说话人在的地方；对方来找我才用 vir；不规则）"
+    ]
+  },
+  {
+    "name": "saber",
+    "trans": [
+      "动. 知道（事情）；会（技能）；不能用来说认识人，那是 conhecer（不规则）"
+    ]
+  },
+  {
+    "name": "conhecer",
+    "trans": [
+      "动. 认识（人），去过、熟悉（地方）；知道一件事用 saber"
+    ]
+  },
+  {
+    "name": "poder",
+    "trans": [
+      "动. 能，可以（条件允许）；学会的本事用 saber（不规则）"
+    ]
+  },
+  {
+    "name": "conseguir",
+    "trans": [
+      "动. 做得到，办得成（努力后）；只说允许不允许用 poder（不规则）"
+    ]
+  },
+  {
+    "name": "ouvir",
+    "trans": [
+      "动. 听见（声音传进耳朵）；专心听是 escutar（不规则）"
+    ]
+  },
+  {
+    "name": "escutar",
+    "trans": [
+      "动. 用心听，听取（主动的；只是听到用 ouvir）"
+    ]
+  },
+  {
+    "name": "ver",
+    "trans": [
+      "动. 看见，看（电影、电视）；把目光转过去是 olhar（不规则）"
+    ]
+  },
+  {
+    "name": "olhar",
+    "trans": [
+      "动. 朝……看，注视（后常接 para；看没看到用 ver）"
+    ]
+  },
+  {
+    "name": "reparar",
+    "trans": [
+      "动. 注意到（后接 em）；修理（日常说修东西多用 arranjar）"
+    ]
+  },
+  {
+    "name": "arranjar",
+    "trans": [
+      "动. 修好；弄到；整理（口语常用；reparar 也有注意到的意思）"
+    ]
+  },
+  {
+    "name": "o comprimento",
+    "trans": [
+      "名. 长度（中间是 o，讲尺寸；问候是 cumprimento）"
+    ]
+  },
+  {
+    "name": "o cumprimento",
+    "trans": [
+      "名. 问候；遵守（中间是 u；量尺寸的是 comprimento）"
+    ]
+  },
+  {
+    "name": "comprido",
+    "trans": [
+      "形. 长的（讲尺寸；和“履行了”cumprido 只差一个字母）"
+    ]
+  },
+  {
+    "name": "cumprido",
+    "trans": [
+      "形. 已履行的，已完成的（来自 cumprir；讲长短是 comprido）"
+    ]
+  },
+  {
+    "name": "o tráfego",
+    "trans": [
+      "名. 交通流量，车流（带 e；非法买卖是 tráfico）"
+    ]
+  },
+  {
+    "name": "o tráfico",
+    "trans": [
+      "名. 走私，非法买卖（带 i；路上的车流是 tráfego）"
+    ]
+  },
+  {
+    "name": "a sela",
+    "trans": [
+      "名. 马鞍（s 开头；牢房是 cela，读音一样）"
+    ]
+  },
+  {
+    "name": "a cela",
+    "trans": [
+      "名. 牢房，单人小室（c 开头；马鞍是 sela，读音一样）"
+    ]
+  },
+  {
+    "name": "mal",
+    "trans": [
+      "副. 不好地，糟（修饰动词；和 bem 相对；修饰名词用 mau）"
+    ]
+  },
+  {
+    "name": "mau",
+    "trans": [
+      "形. 坏的，不好的（修饰名词；和 bom 相对；修饰动词用 mal；阴性不规则）"
+    ]
+  },
+  {
+    "name": "há",
+    "trans": [
+      "动. 有，存在；（时间）以前（h 开头；表示方向、钟点的是 à）"
+    ]
+  },
+  {
+    "name": "à",
+    "trans": [
+      "缩. 到，在（介词 a 加冠词 a；“有”和“多久以前”是 há）"
+    ]
+  },
+  {
+    "name": "a",
+    "trans": [
+      "介. 到；在（几点）；给（没有重音符；后面合并了阴性冠词才写 à）"
+    ]
+  },
+  {
+    "name": "mas",
+    "trans": [
+      "连. 但是（没有 i；“更多”是 mais）"
+    ]
+  },
+  {
+    "name": "mais",
+    "trans": [
+      "副. 更，再，更多（有 i；“但是”是 mas）"
+    ]
+  },
+  {
+    "name": "más",
+    "trans": [
+      "形. 坏的（mau 的阴性复数，有重音符；“但是”是 mas）"
+    ]
+  },
+  {
+    "name": "onde",
+    "trans": [
+      "副. 在哪里（停在某处；问去哪里用 aonde）"
+    ]
+  },
+  {
+    "name": "aonde",
+    "trans": [
+      "副. 去哪里（配 ir、chegar 这类表示去向的动词；问位置用 onde）"
+    ]
+  },
+  {
+    "name": "donde",
+    "trans": [
+      "副. 从哪里（也写成两个词 de onde；问位置用 onde，问去向用 aonde）"
+    ]
+  },
+  {
+    "name": "porque",
+    "trans": [
+      "连. 因为；为什么（放在问句开头，葡萄牙写法；单独问“为什么”写 porquê）"
+    ]
+  },
+  {
+    "name": "por que",
+    "trans": [
+      "短语. 哪个，什么（分写，后面跟名词；“因为”是连写的 porque）"
+    ]
+  },
+  {
+    "name": "porquê",
+    "trans": [
+      "副. 为什么（单独问或放在句末；加冠词 o 指“原因”；后面接句子时写 porque）"
+    ]
+  },
+  {
+    "name": "a gente",
+    "trans": [
+      "短语. 我们（口语，动词用单数；分写；“警员、代理人”是 agente）"
+    ]
+  },
+  {
+    "name": "o agente",
+    "trans": [
+      "名. 警员；代理人（连写；“我们”是分写的 a gente）"
+    ]
+  },
+  {
+    "name": "nós",
+    "trans": [
+      "代. 我们（动词用复数；口语也说 a gente；没重音的宾格是 nos）"
+    ]
+  },
+  {
+    "name": "nos",
+    "trans": [
+      "代. 我们（宾格，没重音符；做主语是 nós）"
+    ]
+  },
+  {
+    "name": "a noz",
+    "trans": [
+      "名. 核桃（z 结尾；人称“我们”是 nós；复数 -es）"
+    ]
+  },
+  {
+    "name": "demais",
+    "trans": [
+      "副. 太，过分（连写，跟在形容词、动词后；多出来的数量是分写的 de mais）"
+    ]
+  },
+  {
+    "name": "de mais",
+    "trans": [
+      "短语. 多出来的，过量的（分写，跟在名词后；和 de menos 相对）"
+    ]
+  },
+  {
+    "name": "tão",
+    "trans": [
+      "副. 这么，那么（后接形容词、副词；后接名词用 tanto）"
+    ]
+  },
+  {
+    "name": "tanto",
+    "trans": [
+      "形. 这么多（后接名词；形容词前用 tão）"
+    ]
+  },
+  {
+    "name": "muito",
+    "trans": [
+      "副. 很，非常；形. 很多（和名词连用时随性数变；嫌过头了用 demais）"
+    ]
+  },
+  {
+    "name": "bastante",
+    "trans": [
+      "副. 相当，挺；足够地（程度比 muito 低一点）"
+    ]
+  },
+  {
+    "name": "bem",
+    "trans": [
+      "副. 好好地（修饰动词；修饰名词用 bom）"
+    ]
+  },
+  {
+    "name": "bom",
+    "trans": [
+      "形. 好的（修饰名词；修饰动词用 bem；阴性不规则）"
+    ]
+  },
+  {
+    "name": "senão",
+    "trans": [
+      "连. 否则，不然（连写；“如果不”是分写的 se não）"
+    ]
+  },
+  {
+    "name": "se não",
+    "trans": [
+      "短语. 如果不（分写，后接动词；“否则”是 senão）"
+    ]
+  },
+  {
+    "name": "afim",
+    "trans": [
+      "形. 相近的，同类的（连写，少用；“为了”是分写的 a fim de；复数 -ns）"
+    ]
+  },
+  {
+    "name": "a fim de",
+    "trans": [
+      "短语. 为了（分写，后接动词原形，比 para 正式；连写的 afim 是相近）"
+    ]
+  },
+  {
+    "name": "acerca de",
+    "trans": [
+      "短语. 关于（连写；“大约多久以前”是 há cerca de）"
+    ]
+  },
+  {
+    "name": "cerca de",
+    "trans": [
+      "短语. 大约（后接数字；“关于”是 acerca de）"
+    ]
+  },
+  {
+    "name": "há cerca de",
+    "trans": [
+      "短语. 大约……以前（后接一段时间；“关于”是 acerca de）"
+    ]
+  },
+  {
+    "name": "em vez de",
+    "trans": [
+      "短语. 代替，而不做（换一个；两件事正好相反用 ao invés de）"
+    ]
+  },
+  {
+    "name": "ao invés de",
+    "trans": [
+      "短语. 与……相反（两者对立；只是换一个用 em vez de）"
+    ]
+  },
+  {
+    "name": "ao encontro de",
+    "trans": [
+      "短语. 迎向；符合（愿望）；和意见相反是 de encontro a"
+    ]
+  },
+  {
+    "name": "de encontro a",
+    "trans": [
+      "短语. 撞上；和……相抵触（意思和 ao encontro de 正好相反）"
+    ]
+  },
+  {
+    "name": "a par de",
+    "trans": [
+      "短语. 知道，了解（最新情况）；汇率、票面相等才说 ao par"
+    ]
+  },
+  {
+    "name": "ao par",
+    "trans": [
+      "短语. （货币、股票）与面值相等（了解情况是 a par de）"
+    ]
+  },
+  {
+    "name": "a despensa",
+    "trans": [
+      "名. 储藏室，食品间（des- 开头；免除、休假是 dispensa）"
+    ]
+  },
+  {
+    "name": "a dispensa",
+    "trans": [
+      "名. 免除，准许不参加（dis- 开头；放食物的是 despensa）"
+    ]
+  },
+  {
+    "name": "a descrição",
+    "trans": [
+      "名. 描述（des- 开头；低调谨慎是 discrição；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a discrição",
+    "trans": [
+      "名. 谨慎，低调（dis- 开头；描述是 descrição；复数 -ões）"
+    ]
+  },
+  {
+    "name": "descriminar",
+    "trans": [
+      "动. 使不再算犯罪（des- 开头，法律用词；区别对待是 discriminar）"
+    ]
+  },
+  {
+    "name": "discriminar",
+    "trans": [
+      "动. 歧视；逐项列出（dis- 开头；不再定罪是 descriminar）"
+    ]
+  },
+  {
+    "name": "emigrar",
+    "trans": [
+      "动. 移居国外（从本国出去；从外国进来是 imigrar）"
+    ]
+  },
+  {
+    "name": "imigrar",
+    "trans": [
+      "动. （从外国）移入，移居进来（出国定居是 emigrar）"
+    ]
+  },
+  {
+    "name": "o emigrante",
+    "trans": [
+      "名. 移居国外的人（从本国出去的；外来的是 imigrante）"
+    ]
+  },
+  {
+    "name": "o imigrante",
+    "trans": [
+      "名. 外来移民（从外国进来的；出国的是 emigrante）"
+    ]
+  },
+  {
+    "name": "iminente",
+    "trans": [
+      "形. 马上要发生的（i 开头；杰出的是 eminente）"
+    ]
+  },
+  {
+    "name": "eminente",
+    "trans": [
+      "形. 杰出的，有名望的（e 开头；马上要发生是 iminente）"
+    ]
+  },
+  {
+    "name": "retificar",
+    "trans": [
+      "动. 改正（错误）（带 e；批准条约是 ratificar）"
+    ]
+  },
+  {
+    "name": "ratificar",
+    "trans": [
+      "动. 批准，正式认可（带 a；改错是 retificar）"
+    ]
+  },
+  {
+    "name": "infligir",
+    "trans": [
+      "动. 施加（惩罚、损失）（l 在 f 后；违反规定是 infringir）"
+    ]
+  },
+  {
+    "name": "infringir",
+    "trans": [
+      "动. 违反（法规）（r 在 f 后；施加惩罚是 infligir）"
+    ]
+  },
+  {
+    "name": "o mandado",
+    "trans": [
+      "名. （法院的）令状（d 结尾；任期是 mandato）"
+    ]
+  },
+  {
+    "name": "o mandato",
+    "trans": [
+      "名. 任期；委任（t 结尾；法院的令状是 mandado）"
+    ]
+  },
+  {
+    "name": "a estada",
+    "trans": [
+      "名. （人）停留，逗留（车船停放是 estadia，但口语里人也常用 estadia）"
+    ]
+  },
+  {
+    "name": "a estadia",
+    "trans": [
+      "名. （船、车）停放期；住宿（口语也说人；严格讲人逗留是 estada）"
+    ]
+  },
+  {
+    "name": "a estrada",
+    "trans": [
+      "名. 公路（城外；中间有 r；逗留是 estada；城里的街是 rua）"
+    ]
+  },
+  {
+    "name": "a rua",
+    "trans": [
+      "名. 街道（城里、村里两边有房子；城外的公路是 estrada）"
+    ]
+  },
+  {
+    "name": "o acento",
+    "trans": [
+      "名. 重音符号；口音（c 拼写；座位是 assento，读音一样）"
+    ]
+  },
+  {
+    "name": "o assento",
+    "trans": [
+      "名. 座位（ss 拼写；重音符号是 acento）"
+    ]
+  },
+  {
+    "name": "o concerto",
+    "trans": [
+      "名. 音乐会（c 拼写；修理是 conserto，读音一样）"
+    ]
+  },
+  {
+    "name": "o conserto",
+    "trans": [
+      "名. 修理，修补（s 拼写；音乐会是 concerto；葡萄牙口语多说 arranjo）"
+    ]
+  },
+  {
+    "name": "coser",
+    "trans": [
+      "动. 缝（s 拼写；煮是 cozer，读音一样）"
+    ]
+  },
+  {
+    "name": "cozer",
+    "trans": [
+      "动. 煮（z 拼写；缝是 coser，读音一样）"
+    ]
+  },
+  {
+    "name": "caçar",
+    "trans": [
+      "动. 打猎，捕捉（ç 拼写；吊销是 cassar，读音一样）"
+    ]
+  },
+  {
+    "name": "cassar",
+    "trans": [
+      "动. 吊销，取消（执照、权利）（ss 拼写；打猎是 caçar）"
+    ]
+  },
+  {
+    "name": "o conselho",
+    "trans": [
+      "名. 建议；委员会（s 拼写；市级行政区是 concelho，读音一样）"
+    ]
+  },
+  {
+    "name": "o concelho",
+    "trans": [
+      "名. 市（葡萄牙行政区，c 拼写；建议是 conselho；巴西说 município）"
+    ]
+  },
+  {
+    "name": "cem",
+    "trans": [
+      "数. 一百（c 拼写；没有是 sem，读音一样）"
+    ]
+  },
+  {
+    "name": "sem",
+    "trans": [
+      "介. 没有，不带（s 拼写；数字一百是 cem）"
+    ]
+  },
+  {
+    "name": "o cinto",
+    "trans": [
+      "名. 腰带；安全带（c 拼写；动词“我觉得”是 sinto，读音一样）"
+    ]
+  },
+  {
+    "name": "sentir",
+    "trans": [
+      "动. 感觉到（“我觉得”是 sinto，和腰带 cinto 读音一样；不规则）"
+    ]
+  },
+  {
+    "name": "a hora",
+    "trans": [
+      "名. 小时，钟点（h 开头；“哎，那么”是 ora，读音一样）"
+    ]
+  },
+  {
+    "name": "ora",
+    "trans": [
+      "感. 哎，那么；副. 时而（没有 h；钟点是 hora）"
+    ]
+  },
+  {
+    "name": "houve",
+    "trans": [
+      "动. 有过，发生过（h 开头，来自 haver；“他听见”是 ouve，读音一样）"
+    ]
+  },
+  {
+    "name": "ouve",
+    "trans": [
+      "动. 他听见；你听（没有 h，来自 ouvir；“发生过”是 houve）"
+    ]
+  },
+  {
+    "name": "o avô",
+    "trans": [
+      "名. 爷爷，外公（ô 闭口音；奶奶是 avó）"
+    ]
+  },
+  {
+    "name": "a avó",
+    "trans": [
+      "名. 奶奶，外婆（ó 开口音；爷爷是 avô）"
+    ]
+  },
+  {
+    "name": "pode",
+    "trans": [
+      "动. 他能，可以（现在时，开口音；过去时是 pôde）"
+    ]
+  },
+  {
+    "name": "pôde",
+    "trans": [
+      "动. 他当时能（过去时，带 ^；现在时是 pode）"
+    ]
+  },
+  {
+    "name": "pôr",
+    "trans": [
+      "动. 放（带 ^；介词“通过、为了”是 por；不规则）"
+    ]
+  },
+  {
+    "name": "por",
+    "trans": [
+      "介. 经过；为了；以（价钱）（没有 ^；动词“放”是 pôr）"
+    ]
+  },
+  {
+    "name": "o país",
+    "trans": [
+      "名. 国家（带 í，读两个音节；父母是 pais；复数 -es）"
+    ]
+  },
+  {
+    "name": "a sessão",
+    "trans": [
+      "名. 一场，一次会议（ss 拼写；部门、区域是 secção；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a secção",
+    "trans": [
+      "名. 部门，专区（cç 拼写；电影场次是 sessão；巴西写法少一个 c；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a cessão",
+    "trans": [
+      "名. 转让，让出（c 开头，法律用词；会议、场次是 sessão；复数 -ões）"
+    ]
+  },
+  {
+    "name": "perfeito",
+    "trans": [
+      "形. 完美的（per- 开头；巴西的市长是 prefeito）"
+    ]
+  },
+  {
+    "name": "o prefeito",
+    "trans": [
+      "名. （巴西的）市长（pre- 开头；葡萄牙说 presidente da câmara；完美是 perfeito）"
+    ]
+  },
+  {
+    "name": "despercebido",
+    "trans": [
+      "形. 没被注意到的（中间没有 a；没有准备是 desapercebido）"
+    ]
+  },
+  {
+    "name": "desapercebido",
+    "trans": [
+      "形. 没有准备的；缺乏（必需品）的（多一个 a；没被注意到是 despercebido）"
+    ]
+  },
+  {
+    "name": "absolver",
+    "trans": [
+      "动. 宣告无罪，赦免（l 拼写；吸水是 absorver）"
+    ]
+  },
+  {
+    "name": "absorver",
+    "trans": [
+      "动. 吸收（r 拼写；判无罪是 absolver）"
+    ]
+  },
+  {
+    "name": "o cavaleiro",
+    "trans": [
+      "名. 骑手，骑士（没有 h，跟马有关；有风度的男士是 cavalheiro）"
+    ]
+  },
+  {
+    "name": "o cavalheiro",
+    "trans": [
+      "名. 绅士，先生（有 h；骑马的是 cavaleiro）"
+    ]
+  },
+  {
+    "name": "soar",
+    "trans": [
+      "动. 响，听起来（o 拼写；出汗是 suar）"
+    ]
+  },
+  {
+    "name": "suar",
+    "trans": [
+      "动. 出汗（u 拼写；发出声音是 soar）"
+    ]
+  },
+  {
+    "name": "deferir",
+    "trans": [
+      "动. 批准（申请）（de- 开头，公文用词；不同、推迟是 diferir；不规则）"
+    ]
+  },
+  {
+    "name": "diferir",
+    "trans": [
+      "动. 不同；推迟（di- 开头；批准申请是 deferir；不规则）"
+    ]
+  },
+  {
+    "name": "aprender",
+    "trans": [
+      "动. 学，学会（一个 e；没收、扣押是 apreender）"
+    ]
+  },
+  {
+    "name": "apreender",
+    "trans": [
+      "动. 没收，扣押；领会（两个 e；学习是 aprender）"
+    ]
+  },
+  {
+    "name": "casado",
+    "trans": [
+      "形. 已婚的（没有 n；累了是 cansado）"
+    ]
+  },
+  {
+    "name": "cansado",
+    "trans": [
+      "形. 累的（有 n；结了婚的是 casado）"
+    ]
+  },
+  {
+    "name": "a dúvida",
+    "trans": [
+      "名. 疑问（u 拼写；欠的钱是 dívida）"
+    ]
+  },
+  {
+    "name": "a dívida",
+    "trans": [
+      "名. 债（i 拼写；疑问是 dúvida）"
+    ]
+  },
+  {
+    "name": "o pão",
+    "trans": [
+      "名. 面包（带鼻音；棍子是 pau；复数 -ães）"
+    ]
+  },
+  {
+    "name": "o pau",
+    "trans": [
+      "名. 棍子，木头（没有鼻音；面包是 pão）"
+    ]
+  },
+  {
+    "name": "traz",
+    "trans": [
+      "动. （你）拿来；他带来（z 结尾，来自 trazer；“在后面”是 atrás）"
+    ]
+  },
+  {
+    "name": "atrás",
+    "trans": [
+      "副. 在后面；（多久）以前（s 结尾；“带来”是 traz）"
+    ]
+  },
+  {
+    "name": "acordar",
+    "trans": [
+      "动. 醒来，叫醒（不是英语 accord 的一致，同意是 concordar）"
+    ]
+  },
+  {
+    "name": "concordar",
+    "trans": [
+      "动. 同意（后接 com；醒来是 acordar）"
+    ]
+  },
+  {
+    "name": "este",
+    "trans": [
+      "代. 这个（在我这边；在你那边用 esse，离两人都远用 aquele）"
+    ]
+  },
+  {
+    "name": "esse",
+    "trans": [
+      "代. 那个（在你那边；在我手边用 este）"
+    ]
+  },
+  {
+    "name": "aquele",
+    "trans": [
+      "代. 那个（离你我都远；在你身边的用 esse）"
+    ]
+  },
+  {
+    "name": "isto",
+    "trans": [
+      "代. 这，这个东西（在我这边，不指人；后接名词用 este）"
+    ]
+  },
+  {
+    "name": "isso",
+    "trans": [
+      "代. 那，那个东西（你那边的，或你刚说的；我这边的用 isto）"
+    ]
+  },
+  {
+    "name": "aquilo",
+    "trans": [
+      "代. 那，那个东西（离两人都远；你那边的用 isso）"
+    ]
+  },
+  {
+    "name": "tudo",
+    "trans": [
+      "代. 一切（单独用，不变形；后接名词用 todo）"
+    ]
+  },
+  {
+    "name": "todo",
+    "trans": [
+      "形. 整个的，所有的（跟着名词变性数；单独说“一切”用 tudo）"
+    ]
+  },
+  {
+    "name": "alguém",
+    "trans": [
+      "代. 有人，某人（只指人，单独用；后接名词用 algum）"
+    ]
+  },
+  {
+    "name": "algum",
+    "trans": [
+      "形. 某个，一些（后接名词；单独指“有人”用 alguém；复数 -ns）"
+    ]
+  },
+  {
+    "name": "ninguém",
+    "trans": [
+      "代. 没有人（只指人，单独用；后接名词用 nenhum）"
+    ]
+  },
+  {
+    "name": "nenhum",
+    "trans": [
+      "形. 没有一个（后接名词，人和物都行；单独指人用 ninguém）"
+    ]
+  },
+  {
+    "name": "pedir",
+    "trans": [
+      "动. 要，请求（要东西、点菜；问问题是 perguntar；不规则）"
+    ]
+  },
+  {
+    "name": "perguntar",
+    "trans": [
+      "动. 问（想知道答案；想要东西用 pedir）"
+    ]
+  },
+  {
+    "name": "dizer",
+    "trans": [
+      "动. 说出（内容，后面接话）；会不会某种语言用 falar（不规则）"
+    ]
+  },
+  {
+    "name": "falar",
+    "trans": [
+      "动. 说话，讲（语言）；说出一句具体的话用 dizer"
+    ]
+  },
+  {
+    "name": "jogar",
+    "trans": [
+      "动. 玩（有规则的球、牌）；弹乐器用 tocar，小孩玩耍用 brincar"
+    ]
+  },
+  {
+    "name": "tocar",
+    "trans": [
+      "动. 演奏；碰，响（玩球玩牌是 jogar）"
+    ]
+  },
+  {
+    "name": "brincar",
+    "trans": [
+      "动. （小孩）玩耍；开玩笑（有规则的比赛用 jogar）"
+    ]
+  },
+  {
+    "name": "procurar",
+    "trans": [
+      "动. 找，寻找（还没找到；找到了是 encontrar）"
+    ]
+  },
+  {
+    "name": "encontrar",
+    "trans": [
+      "动. 找到；遇见（有结果；正在找是 procurar）"
+    ]
+  },
+  {
+    "name": "achar",
+    "trans": [
+      "动. 觉得，认为（后接 que）；找到（说找到东西，葡萄牙更常用 encontrar）"
+    ]
+  },
+  {
+    "name": "emprestar",
+    "trans": [
+      "动. 借给（别人）；向人借来是 pedir emprestado"
+    ]
+  },
+  {
+    "name": "pedir emprestado",
+    "trans": [
+      "短语. （向人）借来（和 emprestar 方向相反；东西是阴性就用 -a）"
+    ]
+  },
+  {
+    "name": "velho",
+    "trans": [
+      "形. 老的，旧的（说人年纪大、东西用旧；说历史久、从前的用 antigo）"
+    ]
+  },
+  {
+    "name": "antigo",
+    "trans": [
+      "形. 古老的；（放名词前）以前的（用旧了的说 velho）"
+    ]
+  },
+  {
+    "name": "grande",
+    "trans": [
+      "形. 大的（指体积、面积；说宽用 largo）"
+    ]
+  },
+  {
+    "name": "largo",
+    "trans": [
+      "形. 宽的；名. 小广场（不是英语 large 的大，大是 grande）"
+    ]
+  },
+  {
+    "name": "quente",
+    "trans": [
+      "形. 热的，烫的（形容东西；说“我热”用名词 calor）"
+    ]
+  },
+  {
+    "name": "o calor",
+    "trans": [
+      "名. 热，炎热（说人觉得热、天热：ter、estar；说东西烫用 quente）"
+    ]
+  },
+  {
+    "name": "rápido",
+    "trans": [
+      "形. 快的（形容东西；说动作“快点”用副词 depressa）"
+    ]
+  },
+  {
+    "name": "depressa",
+    "trans": [
+      "副. 快，赶快（修饰动作；形容人和物用 rápido）"
+    ]
+  },
+  {
+    "name": "durante",
+    "trans": [
+      "介. 在……期间（后接名词；后接句子用 enquanto）"
+    ]
+  },
+  {
+    "name": "enquanto",
+    "trans": [
+      "连. 在……的时候，一边（后接句子；后接名词用 durante）"
+    ]
+  },
+  {
+    "name": "a propina",
+    "trans": [
+      "名. 大学学费（多用复数；巴西指贿赂，葡萄牙说贿赂是 suborno）"
+    ]
+  },
+  {
+    "name": "o suborno",
+    "trans": [
+      "名. 贿赂（在巴西口语里叫 propina，那词在葡萄牙是学费）"
+    ]
+  },
+  {
+    "name": "a rapariga",
+    "trans": [
+      "名. 女孩，姑娘（葡萄牙的普通说法；巴西有贬义，那边说 moça 或 garota）"
+    ]
+  },
+  {
+    "name": "a moça",
+    "trans": [
+      "名. 姑娘（巴西常用；葡萄牙平时说 rapariga）"
+    ]
+  },
+  {
+    "name": "o apelido",
+    "trans": [
+      "名. 姓，姓氏（巴西指外号，巴西说姓是 sobrenome）"
+    ]
+  },
+  {
+    "name": "a alcunha",
+    "trans": [
+      "名. 外号，绰号（葡萄牙说法；巴西说 apelido，那词在葡萄牙是姓）"
+    ]
+  },
+  {
+    "name": "o sobrenome",
+    "trans": [
+      "名. 姓（巴西说法；葡萄牙说 apelido）"
+    ]
+  },
+  {
+    "name": "a bicha",
+    "trans": [
+      "名. （排的）长队（葡萄牙老说法；巴西是骂人话，现在两国都说 fila）"
+    ]
+  },
+  {
+    "name": "a fila",
+    "trans": [
+      "名. 队，行列（两国通用，最稳妥；葡萄牙老一辈也说 bicha）"
+    ]
+  },
+  {
+    "name": "o durex",
+    "trans": [
+      "名. （巴西）透明胶带（在葡萄牙会让人想到避孕套牌子，那边说 fita-cola）"
+    ]
+  },
+  {
+    "name": "a fita-cola",
+    "trans": [
+      "名. 透明胶带（葡萄牙说法；巴西说 durex 或 fita adesiva）"
+    ]
+  },
+  {
+    "name": "a camisola",
+    "trans": [
+      "名. 套头毛衣；球衣（巴西指女式睡裙，那边毛衣说 suéter）"
+    ]
+  },
+  {
+    "name": "a camisa",
+    "trans": [
+      "名. 衬衫（有领有扣；套头的是 camisola）"
+    ]
+  },
+  {
+    "name": "a T-shirt",
+    "trans": [
+      "名. T 恤（短袖无扣；巴西说 camiseta；有领有扣的是 camisa）"
+    ]
+  },
+  {
+    "name": "a esquadra",
+    "trans": [
+      "名. 派出所（巴西说 delegacia；在巴西这个词指舰队）"
+    ]
+  },
+  {
+    "name": "a delegacia",
+    "trans": [
+      "名. （巴西）派出所，警察局（葡萄牙说 esquadra）"
+    ]
+  },
+  {
+    "name": "a reforma",
+    "trans": [
+      "名. 退休；养老金；改革（巴西还指房子装修，葡萄牙说装修是 obras）"
+    ]
+  },
+  {
+    "name": "as obras",
+    "trans": [
+      "名. 施工，装修（葡萄牙说法；巴西说房子装修是 reforma）"
+    ]
+  },
+  {
+    "name": "a renda",
+    "trans": [
+      "名. 房租；花边（巴西说房租是 aluguel；在巴西这个词多指收入）"
+    ]
+  },
+  {
+    "name": "o rendimento",
+    "trans": [
+      "名. 收入（报税、领补助时用；巴西多说 renda，那词在葡萄牙是房租）"
+    ]
+  },
+  {
+    "name": "o presunto",
+    "trans": [
+      "名. 生火腿（风干的；巴西指熟火腿，葡萄牙说熟的是 fiambre）"
+    ]
+  },
+  {
+    "name": "o fiambre",
+    "trans": [
+      "名. 熟火腿（粉色软片，夹三明治；风干的生火腿是 presunto）"
+    ]
+  },
+  {
+    "name": "a tela",
+    "trans": [
+      "名. 画布，油画；银幕（巴西也指手机、电脑屏幕，葡萄牙说 ecrã）"
+    ]
+  },
+  {
+    "name": "o ecrã",
+    "trans": [
+      "名. 屏幕（手机、电脑、电视；巴西说 tela，那词在葡萄牙指画布）"
+    ]
+  },
+  {
+    "name": "o passeio",
+    "trans": [
+      "名. 人行道；散步（巴西说人行道是 calçada，这个词那边多指出游）"
+    ]
+  },
+  {
+    "name": "a calçada",
+    "trans": [
+      "名. 石块铺的路面；石板坡道（巴西指人行道，葡萄牙说人行道是 passeio）"
+    ]
+  },
+  {
+    "name": "o cachorro",
+    "trans": [
+      "名. 小狗；热狗（巴西泛指狗，葡萄牙说成年的狗是 cão）"
+    ]
+  },
+  {
+    "name": "o cão",
+    "trans": [
+      "名. 狗（葡萄牙的普通说法；巴西多说 cachorro；复数 -ães）"
+    ]
+  },
+  {
+    "name": "o comboio",
+    "trans": [
+      "名. 火车（巴西说 trem；在巴西这个词指车队）"
+    ]
+  },
+  {
+    "name": "o trem",
+    "trans": [
+      "名. （巴西）火车（葡萄牙说 comboio）"
+    ]
+  },
+  {
+    "name": "a bolsa",
+    "trans": [
+      "名. 奖学金；证券交易所（巴西也指女式手提包，葡萄牙说 mala）"
+    ]
+  },
+  {
+    "name": "a mala",
+    "trans": [
+      "名. 手提包；行李箱（巴西只指行李箱，那边的手提包是 bolsa）"
+    ]
+  },
+  {
+    "name": "o prego",
+    "trans": [
+      "名. 牛排三明治；钉子（葡萄牙餐馆里是吃的；拧进去的螺丝是 parafuso）"
+    ]
+  },
+  {
+    "name": "o parafuso",
+    "trans": [
+      "名. 螺丝（用螺丝刀拧；用锤子敲的钉子是 prego）"
+    ]
+  },
+  {
+    "name": "a paragem",
+    "trans": [
+      "名. 车站（公交站；巴西说 ponto 或 parada；复数 -ns）"
+    ]
+  },
+  {
+    "name": "a parada",
+    "trans": [
+      "名. 阅兵，游行（巴西也指公交站，葡萄牙说 paragem）"
+    ]
+  },
+  {
+    "name": "a cueca",
+    "trans": [
+      "名. 内裤（葡萄牙男女都用，常用复数；巴西只指男式，女式叫 calcinha）"
+    ]
+  },
+  {
+    "name": "a calcinha",
+    "trans": [
+      "名. （巴西）女式内裤（葡萄牙说 cueca）"
+    ]
+  },
+  {
+    "name": "o banheiro",
+    "trans": [
+      "名. （巴西）洗手间（葡萄牙说 casa de banho；在葡萄牙这个词旧时指海滩救生员）"
+    ]
+  },
+  {
+    "name": "a casa de banho",
+    "trans": [
+      "名. 洗手间，浴室（葡萄牙说法；巴西说 banheiro）"
+    ]
+  },
+  {
+    "name": "chumbar",
+    "trans": [
+      "动. 考试不及格，挂科（葡萄牙口语；巴西说 reprovar，这个词那边指用铅、水泥固定）"
+    ]
+  }
+]

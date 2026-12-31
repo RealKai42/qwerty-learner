@@ -2,6 +2,7 @@ import { getPronunciationText } from '@/components/WordPronunciationIcon'
 import { SoundPicture } from '@/components/WordPronunciationIcon/SoundIcon'
 import { FOCUS_RING } from '@/components/ui/styles'
 import usePronunciationSound from '@/hooks/usePronunciation'
+import { getOwnDict } from '@/hooks/useWordAccent'
 import { currentDictInfoAtom, phoneticConfigAtom, pronunciationIsOpenAtom } from '@/store'
 import type { Word } from '@/typings'
 import { stripPhoneticMarks } from '@/utils/phonetic'
@@ -44,7 +45,7 @@ const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(
       undefined,
       word.notation,
       true,
-      language === 'en',
+      { dict: getOwnDict(word) },
       isPaused,
     )
 

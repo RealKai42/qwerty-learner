@@ -6,17 +6,21 @@ import { useEffect } from 'react'
 
 /** Keeps the accent one that the language of the dictionary has, and the phonetic the one of the accent. */
 export function useCorrectAccent() {
-  const { language, defaultPronIndex } = useAtomValue(currentDictInfoAtom)
+  const { language, defaultPronIndex, accent } = useAtomValue(currentDictInfoAtom)
   const [{ type }, setPronunciationConfig] = useAtom(pronunciationConfigAtom)
   const setPhoneticConfig = useSetAtom(phoneticConfigAtom)
 
   useEffect(() => {
     const { pronunciation, defaultPronIndex: defaultIndex } = LANG_PRON_MAP[language]
+    if (accent) {
+      if (type !== accent) setPronunciationConfig((old) => ({ ...old, type: accent, name: accent }))
+      return
+    }
     if (pronunciation.some(({ pron }) => pron === type)) return
     const { pron, name } = pronunciation[defaultPronIndex || defaultIndex]
     // only change the type and name, keep the isOpen state
     setPronunciationConfig((old) => ({ ...old, type: pron, name }))
-  }, [defaultPronIndex, language, setPronunciationConfig, type])
+  }, [accent, defaultPronIndex, language, setPronunciationConfig, type])
 
   useEffect(() => {
     const phoneticType = PRONUNCIATION_PHONETIC_MAP[type]
