@@ -1,11 +1,11 @@
 import type { Article } from '../../article'
 import { saveEditedArticle } from '../../article'
-import { findClutter, toDraft } from '../../draft'
 import { usePaste } from '../../usePaste'
 import { saveDictionary } from '../dictionary'
 import type { DictRows } from '../dictionary'
 import { getMeaning, loadMeanings } from '../loadWords'
-import { getPasteNote } from '../paste'
+import { findMenuLines } from '../pageRows'
+import { getPasteNote, guessName } from '../paste'
 import { splitSections } from '../split'
 import { changeWords, getResult, getSections, startLearning, startReading } from '../study'
 import type { ArticleWords } from '../useWords'
@@ -21,9 +21,10 @@ import Tooltip from '@/components/Tooltip'
 import Sheet from '@/components/phone/Sheet'
 import { PHONE_BUTTON, PHONE_ICON_BUTTON } from '@/components/phone/styles'
 import { Menu, MenuContent, MenuRadioGroup, MenuRadioItem, MenuTrigger } from '@/components/ui/menu'
+import { isComposing } from '@/components/ui/search-field'
 import { Segmented } from '@/components/ui/segmented'
 import { FOCUS_RING, ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
-import { runWhenClosed } from '@/hooks/useCloseOnBack'
+import { runWhenClosed, useCloseOnBack } from '@/hooks/useCloseOnBack'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { useIsJustShown } from '@/hooks/useIsJustShown'
 import { useIsPhone } from '@/hooks/useIsPhone'
@@ -31,7 +32,6 @@ import { useEnter } from '@/pages/Memorize/useEnter'
 import { showNotice } from '@/store/noticeAtom'
 import { STUDY_LEVELS, studyConfigAtom } from '@/store/studyAtom'
 import type { ArticleLine, IArticleText } from '@/utils/db/articles'
-import { saveArticleText } from '@/utils/db/articles'
 import { isKnownWord, useAreKnownWordsReady } from '@/utils/db/known-words'
 import type { IStudy } from '@/utils/db/study'
 import { useAtom } from 'jotai'
@@ -64,6 +64,7 @@ type ChoosePageProps = {
   words: ArticleWords
   rows: DictRows | null
   onSave: (study: IStudy) => void
+  onRename: (name: string) => void
   /** After the words or the text have changed. */
   onDone: () => void
   onLeave: () => void
@@ -78,14 +79,14 @@ const textsBefore = new Map<string, { lines: ArticleLine[]; count: number }>()
 
 /** The first look at a pasted article: the words that the user may not know are marked. A press takes one out, or adds another. */
 export default function ChoosePage(props: ChoosePageProps) {
-  const { article, study, words, rows, onSave, onDone, onLeave, onReload, onEditText, onPaste } = props
+  const { article, study, words, rows, onSave, onRename, onDone, onReload, onEditText, onPaste } = props
   const { index, analysis, isTech } = words
   const { lines, text } = article
   const { t } = useTranslation()
   const isPhone = useIsPhone()
   const isNew = study.step === 'new'
   useDocumentTitle(t('sentence.switch.articles'))
-  useAreKnownWordsReady()
+  const areKnownWordsReady = useAreKnownWordsReady()
 
   const [config, setConfig] = useAtom(studyConfigAtom)
   const { level } = config
@@ -103,6 +104,14 @@ export default function ChoosePage(props: ChoosePageProps) {
   const [tip, setTip] = useState<{ key: string; element: Element; note?: string; isPressed: boolean }>()
   const [lit, setLit] = useState<string>()
   const [isListOpen, setIsListOpen] = useState(false)
+  useCloseOnBack(isPhone && isListOpen, () => setIsListOpen(false))
+  /** The open list has a place in the history, which has to be gone first. */
+  const leave = (action: () => void) => {
+    if (!isPhone || !isListOpen) return action()
+    setIsListOpen(false)
+    runWhenClosed(action)
+  }
+  const onLeave = () => leave(props.onLeave)
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const textRef = useRef<HTMLDivElement>(null)
 
@@ -119,7 +128,9 @@ export default function ChoosePage(props: ChoosePageProps) {
       return touched.has(key) || (old && getResult({ results }, old.name))
     })
     return pickWords(analysis, { level, isKnown, added: new Set(kept), removed })
-  }, [added, analysis, isLevelSet, isNew, known, level, oldWords, removed, results, touched])
+    // `isKnownWord` knows more as soon as they are ready.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [areKnownWordsReady, added, analysis, isLevelSet, isNew, known, level, oldWords, removed, results, touched])
   const pickedKeys = picked.map(({ key }) => key)
   const version = useMeanings(index, pickedKeys)
   const chosen = useMemo(() => new Set(picked.map(({ key }) => key)), [picked])
@@ -180,7 +191,7 @@ export default function ChoosePage(props: ChoosePageProps) {
   const rename = () => {
     const next = name.trim()
     if (!next) return setName(text.name)
-    if (next !== text.name) saveArticleText({ ...text, name: next })
+    if (next !== text.name) onRename(next)
   }
 
   const toggle = (key: string, isRemoving: boolean) => {
@@ -205,20 +216,20 @@ export default function ChoosePage(props: ChoosePageProps) {
       const title = name.trim() || text.name
       if (isTextOnly && isNew) {
         onSave(startReading(lines, pickedKeys))
-        return onDone()
+        return leave(onDone)
       }
       await loadMeanings(index, pickedKeys)
       const words = pickedKeys.map((key) => toWordRef.current(key))
       const startIds = starts.map((start) => lines[start]?.id ?? null)
       const studyWords = words.map(({ name, line, at, form }) => ({ name, line, at, form }))
       const next = { ...study, starts: startIds, words: studyWords }
-      const dict = words.length > 0 || study.dict ? await saveDictionary(next, title, lines, words) : undefined
+      const dict = words.length > 0 || study.dict ? await saveDictionary(next, title, lines, words, study.words) : undefined
       onSave(
         isNew
           ? startLearning({ starts: startIds, words: studyWords, dict }, lines)
           : { ...changeWords(study, lines, { starts: startIds, words: studyWords }), dict },
       )
-      onDone()
+      leave(onDone)
     } catch (error) {
       console.error('保存生词时出错：', error)
       showNotice(t('ownDict.saveFailed'))
@@ -231,18 +242,12 @@ export default function ChoosePage(props: ChoosePageProps) {
   usePaste((text) => isNew && onPaste(text))
 
   // The rows of the text that look like the menus of a page.
-  const clutter = useMemo(() => {
-    if (!isNew) return []
-    const draftRows = toDraft(lines).split('\n')
-    let line = -1
-    const lineByRow = draftRows.map((row) => (row ? ++line : -1))
-    return Array.from(findClutter(draftRows.join('\n')))
-      .map((row) => lineByRow[row])
-      .filter((line) => line >= 0 && lines[line].code === undefined)
-  }, [isNew, lines])
+  const clutter = useMemo(() => (isNew ? findMenuLines(lines) : []), [isNew, lines])
   const [beforeClutter] = useState(() => (isNew ? textsBefore.get(article.id) : undefined))
   const setLines = async (next: typeof lines) => {
-    await saveEditedArticle(article, name.trim() || text.name, next)
+    const title = name.trim() || text.name
+    // A name that is the start of the text changes with it.
+    await saveEditedArticle(article, title === guessName(lines) ? guessName(next) : title, next)
     onReload()
   }
 
@@ -327,7 +332,7 @@ export default function ChoosePage(props: ChoosePageProps) {
       onChange={(event) => setName(event.target.value)}
       onBlur={rename}
       onKeyDown={(event) => {
-        if (event.nativeEvent.isComposing || (event.key !== 'Enter' && event.key !== 'Escape')) return
+        if (isComposing(event) || (event.key !== 'Enter' && event.key !== 'Escape')) return
         event.stopPropagation()
         event.preventDefault()
         event.currentTarget.blur()

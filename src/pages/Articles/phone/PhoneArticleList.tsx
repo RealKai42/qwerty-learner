@@ -282,7 +282,7 @@ function List({ data }: { data: ArticleListData }) {
           const opened = await openPastedText(text)
           if (!opened) return false
           setIsPasting(false)
-          runWhenClosed(() => open(opened.id, opened.isOld ? 'pastedBefore' : 'resumed'))
+          runWhenClosed(() => open(opened.id, opened.isOld ? 'pastedBefore' : 'resumed', opened.way))
           return true
         }}
         onStart={(name, lines, isCode, sameId) => {

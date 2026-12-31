@@ -1,5 +1,6 @@
 import { analyse, isTechText } from '../../src/pages/Articles/study/analyse'
 import { orderMeanings } from '../../src/pages/Articles/study/meanings'
+import { findMenuLines, isPageRow, withoutPageRows } from '../../src/pages/Articles/study/pageRows'
 import { parseText } from '../../src/pages/Articles/study/parseText'
 import { resolve } from '../../src/pages/Articles/study/resolve'
 import { splitSections } from '../../src/pages/Articles/study/split'
@@ -36,6 +37,11 @@ test.describe('the word that belongs to what is written', () => {
     ['happiest', 'happy'],
     ["Gatsby's", undefined],
     ['violated', 'violate'],
+    // "slat" makes "slatted".
+    ['slated', 'slate'],
+    ['naïve', 'naive'],
+    ['smelt', 'smelt'],
+    ['rung', 'rung'],
     ['plagiaristic', undefined],
     // It means something else than the word in it.
     ['unsought', undefined],
@@ -86,6 +92,7 @@ test('the meaning that fits the sentence comes first', () => {
   const line = 'They record a song.'
   expect(orderMeanings(rows, line, { at: 5, text: 'record' })[0]).toBe('v. 记下')
   expect(orderMeanings(rows, 'It is the record of the year.', { at: 10, text: 'record' })[0]).toBe('n. 记录')
+  expect(orderMeanings(rows, 'Machines record in the night.', { at: 9, text: 'record' })[0]).toBe('v. 记下')
   const verbs = ['vi. 商谈', 'vt. 授予']
   expect(orderMeanings(verbs, 'They conferred the title on him.', { at: 5, text: 'conferred' })[0]).toBe('vt. 授予')
 })
@@ -162,4 +169,63 @@ test.describe('the sections of a long text', () => {
   test('are one when the text is short', () => {
     expect(splitSections(lines.slice(0, 8), [1, 2, 3])).toEqual([0])
   })
+})
+
+test.describe('a page that was pasted as a whole', () => {
+  const PAGE = [
+    ...['Skip to main content', 'Home', 'News', 'Science', 'Subscribe', ''],
+    ...['A frozen world may be hiding next door', 'By Laura Whitfield', 'January 28, 2026 · 5 min read', ''],
+    ...['Credit: Observatory handout', ''],
+    'Astronomers who looked through a trove of old telescope data have found a rocky planet that is a bit larger than Earth.',
+    '',
+    'The planet circles a star that is slightly cooler than our sun, and it takes almost a whole year to come around.',
+    '',
+    'Nobody knows yet whether there is any water on it, because the surface is probably much colder than the one of Mars.',
+  ].join('\n')
+
+  test('has the name of its article, not of its menu', () => {
+    const { lines } = parseText(PAGE)
+    expect(withoutPageRows(lines)[0].text).toBe('A frozen world may be hiding next door')
+    expect(findMenuLines(lines).map((line) => lines[line].text)).toContain('Skip to main content')
+  })
+
+  test('has no new words in the rows about its author', () => {
+    const picked = pick(PAGE)
+    expect(picked).toContain('trove')
+    for (const word of ['min', 'handout', 'whitfield']) expect(picked).not.toContain(word)
+  })
+
+  test('keeps the sentences that only look like such a row', () => {
+    for (const text of [
+      'By the time we arrived, the torrent had subsided.',
+      'Source code is plaintext.',
+      'By moonlight the crag looked gaunt.',
+    ])
+      expect(isPageRow(text), text).toBe(false)
+    for (const text of [
+      'by O. Henry',
+      'Written by Jane Doe and John Smith',
+      'Photo: Jane Doe/AP',
+      '12-minute read',
+      'Updated March 3, 2025',
+    ])
+      expect(isPageRow(text), text).toBe(true)
+  })
+})
+
+test('plain English is no code', () => {
+  const texts = [
+    '  "I don\'t know," she said; it was late and the rain had not stopped.\n  He looked at the ledger; nothing in it made sense to him.',
+    'Please do this today:\n1. Check the budget (see Table 2);\n2. Review the plan (see page 4);\n3. Send it.',
+    'He wanted to\nreturn to the town (the old one); but nobody\nlet him go (they were afraid);',
+  ]
+  for (const text of texts) expect(parseText(text).lines.filter(({ code }) => code !== undefined)).toEqual([])
+  const { lines } = parseText('It looks like this:\n\nuse std::io;\nlet x = 5;\nreturn x;\n\nThat is all.')
+  expect(lines.flatMap(({ code }) => code ?? []).map((code) => code.trim())).toEqual(['use std::io;', 'let x = 5;', 'return x;'])
+})
+
+test('words with an accent, in capital letters or beside an initial', () => {
+  expect(pick('It was naïve, a cliché behind the façade.')).toEqual(['naive', 'cliche', 'facade'])
+  expect(pick('THE HEDGEHOG WAS TANTALIZING THE SKEPTICS. NASA SAID SO.')).toEqual(['hedgehog', 'tantalizing', 'skeptic'])
+  expect(pick('It was written by H. W. Fowler. Daisy was there.')).toEqual([])
 })

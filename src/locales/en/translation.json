@@ -2031,6 +2031,12 @@
       "clutter_other": "{{count}} lines look like the menus of a web page.",
       "cutEnd": "Recommendations and comments at the end were removed, {{total}} words."
     },
+    "edited": {
+      "added_one": "The new sentences have {{count}} new word, which is added",
+      "added_other": "The new sentences have {{count}} new words, which are added",
+      "marked_one": "The new sentences have {{count}} word that may be new. It is marked",
+      "marked_other": "The new sentences have {{count}} words that may be new. They are marked"
+    },
     "words": {
       "show": "Show it",
       "copy": "Round 1, type what you see",
@@ -2051,8 +2057,9 @@
       "titleLooked": "Looked up words done",
       "allRight_one": "{{count}} word, right the first time.",
       "allRight_other": "{{count}} words, all right the first time.",
-      "some_one": "{{right}} of {{total}} right the first time. This one goes to today’s review.",
-      "some_other": "{{right}} of {{total}} right the first time. These {{count}} go to today’s review.",
+      "some_one": "{{right}} of {{total}} right the first time. This one did not come at once.",
+      "some_other": "{{right}} of {{total}} right the first time. These {{count}} did not come at once.",
+      "tomorrow": "All of them come up in tomorrow’s review.",
       "read": "Read the article",
       "goOnReading": "Go on reading",
       "nextWords_one": "Learn {{count}} word of the next part",

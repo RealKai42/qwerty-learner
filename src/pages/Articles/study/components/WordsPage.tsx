@@ -10,6 +10,7 @@ import { useIsPhone } from '@/hooks/useIsPhone'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import PhoneKeys from '@/pages/Memorize/PhoneKeys'
+import { getCharacter } from '@/pages/Sentence/keys'
 import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
 import PhoneWord from '@/pages/Typing/phone/PhoneWord'
 import { isLetterCountShownAtom, phoneticConfigAtom, pronunciationConfigAtom } from '@/store'
@@ -46,13 +47,15 @@ export default function WordsPage({ page }: { page: Study }) {
   usePreloadPronunciationSound(nextInfo && getPronunciationText(nextInfo, 'en'), undefined, true, { language: 'en' })
 
   const onKeyDown = useStableCallback((event: KeyboardEvent) => {
-    if (event.isComposing || isKeyTaken(event) || isKeyForControl(event)) return
+    if (isKeyTaken(event) || isKeyForControl(event)) return
     if (event.metaKey || event.ctrlKey || event.altKey) return
-    const key = event.key.toLowerCase()
+    const isHidden = pass === 2 && !typing.isShown
     // They would scroll the page, or take the focus away from the word.
-    if (key === 'enter' || key === ' ' || key === 'tab') event.preventDefault()
+    if (event.key === 'Enter' || event.key === ' ' || (event.key === 'Tab' && isHidden)) event.preventDefault()
     if (event.repeat) return
-    if (key === 'tab') giveUp()
+    // Also while a Chinese input method takes the keys.
+    const key = getCharacter(event).toLowerCase()
+    if (event.key === 'Tab' && isHidden) giveUp()
     // The keys on the screen of a phone listen to the letters themselves.
     else if (!isPhone && /^[a-z]$/.test(key)) {
       playKeySound()

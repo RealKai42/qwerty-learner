@@ -1,3 +1,4 @@
+import { isPageRow } from './pageRows'
 import { resolve } from './resolve'
 import type { WordIndex } from './wordIndex'
 
@@ -30,6 +31,15 @@ const TYPES = new Set(
   'bool char int str len mut fn struct enum vec const var func impl src std args argv stdin stdout num ptr ref'.split(' '),
 )
 const MAX_ACRONYM_LENGTH = 6
+/** First names that are words too. With a small letter anywhere in the text, they are not names. */
+const FIRST_NAMES = new Set(
+  (
+    'amber april art basil bill bob brandy buck candy carter chase chuck clay cliff colt cooper crystal daisy dale dawn dean dick drew ' +
+    'duke earl eve faith frank gene ginger glen grace grant harmony harry hazel heather henry herb holly hope hunter iris ivy jack jade ' +
+    'jasmine jerry jimmy josh lance lily mark mason max melody miles nick olive opal parker pat patience pearl penny peter pierce ' +
+    'poppy prudence ray robin rocky rose ruby rusty sandy stew tom tucker victor viola violet wade'
+  ).split(' '),
+)
 
 type Written = Place & {
   lower: string
@@ -38,11 +48,15 @@ type Written = Place & {
   isInTitle: boolean
   /** A line with nothing but the names of people. */
   isInNames: boolean
+  /** The whole line has capital letters. */
+  isLoud: boolean
+  /** After the first letter of another name, as in "O. Henry". */
+  isAfterInitial: boolean
 }
 
 function readWords(lines: TextLine[]): Written[] {
   return lines.flatMap(({ text: line, code }, number) => {
-    if (code !== undefined) return []
+    if (code !== undefined || isPageRow(line)) return []
     const matches = Array.from(line.matchAll(WORD))
     const capitalCount = matches.filter(([text]) => /^[A-Z]/.test(text)).length
     const isInTitle = matches.length > 1 && capitalCount / matches.length > 0.6
@@ -54,7 +68,8 @@ function readWords(lines: TextLine[]): Written[] {
       const before = line.slice(0, at).replace(/\b(Mr|Mrs|Ms|Dr|St|Prof|vs|etc|e\.g|i\.e)\./g, '$1')
       const isAfterEnd = /[.!?:]["')\]]*\s+["'([]*$/.test(before) || /["([]$/.test(before)
       return {
-        ...{ line: number, at, text, lower: text.toLowerCase(), isInTitle, isInNames },
+        ...{ line: number, at, text, lower: text.toLowerCase(), isInTitle, isInNames, isLoud },
+        isAfterInitial: /(^|[^A-Za-z'’])[A-HJ-Z]\. ?$/.test(line.slice(0, at)),
         isStart: index === 0 || isAfterEnd || isInTitle || isLoud,
       }
     })
@@ -89,23 +104,30 @@ export function analyse(index: WordIndex, lines: TextLine[]): Analysis {
   })
   return { tokens, items }
 
-  function classify({ text, lower, isStart, isInTitle, isInNames }: Written): { kind: Token['kind']; key?: string; level?: number } {
+  function classify({ text, lower, isStart, isInTitle, isInNames, isLoud, isAfterInitial }: Written): {
+    kind: Token['kind']
+    key?: string
+    level?: number
+  } {
     if (lower === 'al' || (lower.length === 1 && lower !== 'a' && lower !== 'i') || !VOWEL.test(lower)) return { kind: 'skip' }
     const isSmallElsewhere = small.has(lower)
     const own = index.find(lower)
-    const isAcronym = /^[A-Z][A-Z0-9]+s?$/.test(text) && text.length <= MAX_ACRONYM_LENGTH && !(isStart && isSmallElsewhere)
     const isMixed = /[a-z][A-Z]/.test(text)
     const isAlwaysCapital = /^[A-Z]/.test(text) && !isSmallElsewhere
     const isOftenCapital = (capitals.get(lower) ?? 0) > 1 && !!own?.isNoun && !own.isParticle
     const isLikeName = !isSmallElsewhere && (capitalsInside.has(lower) || isOftenCapital)
     const resolved = resolve(index, text)
+    const isAcronym =
+      /^[A-Z][A-Z0-9]+s?$/.test(text) && text.length <= MAX_ACRONYM_LENGTH && !(isStart && isSmallElsewhere) && !(isLoud && resolved)
     const isName =
       isAcronym ||
       isMixed ||
       (isAlwaysCapital &&
         (isInNames ||
+          isAfterInitial ||
+          FIRST_NAMES.has(lower) ||
           lower.length < 3 ||
-          (isInTitle && !!resolved && resolved.key !== lower && resolved.level > 2) ||
+          (isInTitle && !isLoud && !!resolved && resolved.key !== lower && resolved.level > 2 && !/(ed|ing)$/.test(lower)) ||
           !resolved ||
           !!index.find(resolved.key)?.isName)) ||
       (isLikeName && !(resolved && resolved.level <= 1))

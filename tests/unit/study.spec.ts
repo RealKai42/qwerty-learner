@@ -140,3 +140,26 @@ test('the words follow what the user changes in the dictionary', () => {
   expect(namesOf(next.words)).not.toContain('constructor')
   expect(followDictionary(study, lines, new Set(namesOf(words)), () => undefined)).toBe(study)
 })
+
+test.describe('in the middle of the practice', () => {
+  const practice: IStudy = { ...start(), play: { pass: 2, queue: ['riotous'], missed: ['privy'] } }
+  const follow = (names: string[], getNewName: (name: string) => string | undefined = () => undefined) =>
+    followDictionary(practice, lines, new Set(names), getNewName)
+
+  test('a word that is deleted or renamed in the dictionary does not stop it', () => {
+    const renamed = follow(['privy', 'riot', 'foul', 'flabby', 'constructor'], (name) => (name === 'riotous' ? 'riot' : undefined))
+    expect(renamed.play).toEqual({ pass: 2, queue: ['riot'], missed: ['privy'] })
+    // It was the last one.
+    const done = follow(['privy', 'foul', 'flabby', 'constructor'])
+    expect(done).toMatchObject({ step: 'result', results: { privy: 'missed' } })
+  })
+
+  test('another sentence elsewhere keeps the place, and its new word is copied too', () => {
+    const copying: IStudy = { ...start(), play: { pass: 1, queue: ['riotous'], missed: [] } }
+    const edited = [{ id: 95, text: 'The very privy man.' }, ...lines.slice(1)]
+    expect(moveToText(copying, lines, edited).play).toEqual(copying.play)
+    const more = changeWords(copying, lines, { words: [toWord('man', 0), ...words], starts: copying.starts })
+    expect(more.play).toEqual({ pass: 1, queue: ['riotous', 'man'], missed: [] })
+    expect(changeWords(practice, lines, { words: [toWord('man', 0), ...words], starts: practice.starts }).play).toBeUndefined()
+  })
+})

@@ -1,5 +1,5 @@
 import type { Article, LineScoreInMode, Results } from '../article'
-import { findUntyped, placeAt, startOver, touch } from '../article'
+import { findUntyped, placeAt, renameArticle, startOver, touch } from '../article'
 import { finishRound, recordFinishedArticle } from '../rounds'
 import type { TypedLine } from '../useArticlePage'
 import { saveDictionary, useDictRows } from './dictionary'
@@ -25,8 +25,9 @@ import { useLatestState } from '@/hooks/useLatestState'
 import { getCorrectedName } from '@/resources/customDictionaryIndex'
 import type { IArticleProgress, IArticleText } from '@/utils/db/articles'
 import { saveArticleRecord, saveProgress } from '@/utils/db/articles'
+import { updateCustomDict } from '@/utils/db/custom-dicts'
 import type { IStudy, StudyWord } from '@/utils/db/study'
-import { useEffect, useRef } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 export type OwnArticle = Article & { text: IArticleText }
 export type LoadedStudy = { article: OwnArticle; progress: IArticleProgress; results: Results }
@@ -36,7 +37,8 @@ export type StudyWordInfo = { name: string; trans: string[]; usphone: string; uk
 
 /** The way through one article. Every step is saved at once, so that the user can close the page at any time. */
 export function useStudy(loaded: LoadedStudy) {
-  const { article } = loaded
+  const [name, setName] = useState(loaded.article.text.name)
+  const article = useMemo(() => ({ ...loaded.article, text: { ...loaded.article.text, name } }), [loaded.article, name])
   const { lines } = article
   const [state = loaded, setState, stateRef] = useLatestState<Pick<LoadedStudy, 'progress' | 'results'>>()
   const getState = () => stateRef.current ?? loaded
@@ -64,15 +66,17 @@ export function useStudy(loaded: LoadedStudy) {
   const updateRef = useRef(update)
   updateRef.current = update
   const { dict } = study
+  const [followed, setFollowed] = useState<string>()
   useEffect(() => {
     if (!rows || !dict) return
+    setFollowed(dict)
     updateRef.current((study) =>
       study.dict === dict ? followDictionary(study, lines, new Set(rows.keys()), (name) => getCorrectedName(dict, name)) : study,
     )
   }, [rows, dict, lines])
 
-  // For the words that the dictionary could not be made for.
-  const without = rows === null ? study.words : []
+  // For the words that the dictionary does not have, because it could not be saved.
+  const without = rows === undefined ? [] : study.words.filter(({ name }) => !rows?.has(name))
   useMeanings(index, index ? without.map(({ form }) => toKey(index, form)) : [])
   const find = (word: StudyWord): FoundWord | undefined => {
     const line = lines.findIndex(({ id }) => id === word.line)
@@ -94,13 +98,21 @@ export function useStudy(loaded: LoadedStudy) {
     words,
     rows,
     isIndexMissing: hasFailed,
+    /** Until the dictionary is read, the words have no meanings, and the user can have deleted some of them. */
+    isWaiting: rows === undefined || (!!rows && !!dict && followed === undefined),
     retry,
     save,
+    getUsedAt: () => getState().progress.usedAt,
     getInfo,
     currentWords: getCurrentWords(study, lines),
     unitOf: getUnits(study, lines),
     sections: getSections(study, lines),
 
+    rename: async (name: string) => {
+      setName(name)
+      await renameArticle(article.id, name)
+      if (dict && rows) await updateCustomDict(dict, { name }).catch((error) => console.error('保存词典的名字时出错：', error))
+    },
     setPlay: (play: IStudy['play']) => update((study) => ({ ...study, play })),
     finishWords: (missed: string[], rest?: string[]) => update((study) => finishWords(study, lines, missed, rest)),
     repeatWords: () => update((study) => ({ ...study, step: 'words', play: undefined })),
@@ -142,6 +154,7 @@ export function useStudy(loaded: LoadedStudy) {
         article.text.name,
         lines,
         [...known.map(({ name }) => getInfo(name)), ...looked].sort(byOrder(next)),
+        study.words,
       )
       save({ ...next, dict })
     },

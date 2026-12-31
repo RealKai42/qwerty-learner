@@ -121,6 +121,9 @@ export function leaveResult(study: IStudy, lines: Line[]): IStudy {
   return { ...study, step: 'text', play: undefined, seen: undefined }
 }
 
+/** In the order of the text. */
+export const sortWords = (words: StudyWord[], lines: Line[]) => [...words].sort(byPlace(lines))
+
 const byPlace = (lines: Line[]) => {
   const places = new Map(lines.map(({ id }, index) => [id, index]))
   return (a: StudyWord, b: StudyWord) => (places.get(a.line) ?? 0) - (places.get(b.line) ?? 0) || a.at - b.at
@@ -133,7 +136,7 @@ export function learnLooked(study: IStudy, lines: Line[]): IStudy {
   return {
     ...study,
     step: 'words',
-    words: [...study.words, ...looked.filter(({ name }) => !known.has(name))].sort(byPlace(lines)),
+    words: sortWords([...study.words, ...looked.filter(({ name }) => !known.has(name))], lines),
     extra: looked.slice(0, MAX_AT_ONCE).map(({ name }) => name),
     looked: looked.slice(MAX_AT_ONCE),
     isPaused: true,
@@ -153,17 +156,35 @@ export const readAgain = (study: IStudy): IStudy => ({ ...clear(study), unit: 0,
 export const restartStudy = (study: IStudy, lines: Line[]): IStudy =>
   study.step === 'new' || study.step === 'typing' ? study : enter({ ...clear(study), unit: 0, results: {} }, lines)
 
-/** The user has changed the words in the middle. */
-export function changeWords(study: IStudy, lines: Line[], { words, starts }: Pick<IStudy, 'words' | 'starts'>): IStudy {
+/** The user has changed the words in the middle, or the text: `before` has the sentences until then. */
+export function changeWords(
+  study: IStudy,
+  lines: Line[],
+  { words, starts }: Pick<IStudy, 'words' | 'starts'>,
+  before: Line[] = lines,
+): IStudy {
   const names = new Set(words.map(({ name }) => name))
   const isLeft = (name: string) => names.has(name)
   const next: IStudy = { ...study, words, starts, play: undefined, extra: study.extra?.filter(isLeft) }
-  const isEmpty = getCurrentWords(next, lines).length === 0
+  const current = getCurrentWords(next, lines).map(({ name }) => name)
+  const isEmpty = current.length === 0
   if (next.step === 'result') return isEmpty ? leaveResult(next, lines) : next
   if (next.step !== 'words') return next
   // Nothing is left to learn here.
   const isDone = next.extra ? isEmpty : getUnlearned(next, getSectionWords(next, lines)).length === 0
-  return isDone ? leaveResult(next, lines) : next
+  if (isDone) return leaveResult(next, lines)
+  return study.play ? keepPlay(next, lines, study.play, current, new Set(getCurrentWords(study, before).map(({ name }) => name))) : next
+}
+
+/** The practice goes on where it was. New words come at the end, but they have to be copied first. */
+function keepPlay(study: IStudy, lines: Line[], play: NonNullable<IStudy['play']>, current: string[], before: ReadonlySet<string>): IStudy {
+  const isCurrent = (name: string) => current.includes(name)
+  const added = current.filter((name) => !before.has(name))
+  if (added.length > 0 && play.pass === 2) return study
+  const missed = play.missed.filter(isCurrent)
+  const queue = [...play.queue.filter(isCurrent), ...added]
+  if (queue.length > 0) return { ...study, play: { pass: play.pass, queue, missed } }
+  return play.pass === 1 ? { ...study, play: { pass: 2, queue: current, missed } } : finishWords(study, lines, missed)
 }
 
 const escape = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
@@ -189,7 +210,7 @@ export function moveToText(study: IStudy, before: Line[], after: Line[]): IStudy
   })
   const words = study.words.flatMap(move)
   const seen = study.seen !== undefined && lineById.has(study.seen) ? study.seen : undefined
-  return changeWords({ ...study, looked: study.looked?.flatMap(move), seen }, after, { words, starts })
+  return changeWords({ ...study, looked: study.looked?.flatMap(move), seen }, after, { words, starts }, before)
 }
 
 /** The user can correct or delete the words on the page of the dictionary too. */
@@ -201,7 +222,15 @@ export function followDictionary(
 ): IStudy {
   if (study.words.every(({ name }) => names.has(name))) return study
   const rename = (name: string) => (names.has(name) ? name : (getNewName(name) ?? name))
-  const words = study.words.map((word) => ({ ...word, name: rename(word.name) })).filter(({ name }) => names.has(name))
+  const words = study.words.map((word) => ({ ...word, name: rename(word.name) }))
+  const { play } = study
   const results = Object.fromEntries(Object.entries(study.results).map(([name, result]) => [rename(name), result]))
-  return changeWords({ ...study, results, extra: study.extra?.map(rename) }, lines, { words, starts: study.starts })
+  const renamed: IStudy = {
+    ...study,
+    words,
+    results,
+    extra: study.extra?.map(rename),
+    play: play && { ...play, queue: play.queue.map(rename), missed: play.missed.map(rename) },
+  }
+  return changeWords(renamed, lines, { words: words.filter(({ name }) => names.has(name)), starts: study.starts })
 }

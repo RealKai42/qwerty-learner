@@ -35,7 +35,7 @@ export type WordPracticeOptions = {
   getInfo: (name: string) => StudyWordInfo
   getUnit: (name: string) => number
   onProgress: (play: IStudy['play']) => void
-  /** `rest` has the words that were not copied yet, when the user goes on without them. */
+  /** `rest` has the words that were not learned yet, when the user goes on without them. */
   onDone: (missed: string[], rest?: string[]) => void
 }
 
@@ -178,10 +178,15 @@ export function useWordPractice(options: WordPracticeOptions) {
     draw()
   }
 
-  /** Goes on to the text. A word that was only copied is not remembered yet. */
+  /** Goes on to the text. The words that did not come yet are still to be learned. */
   const skip = () => {
     const { pass = 1, queue = names, missed = [] } = ref.current ?? {}
-    if (pass === 2) return onDone(Array.from(new Set([...missed, ...queue])), [])
+    if (pass === 2)
+      return onDone(
+        missed,
+        queue.filter((name) => !missed.includes(name)),
+      )
+    // A word that was only copied is not remembered yet.
     onDone(
       names.filter((name) => !queue.includes(name)),
       queue,

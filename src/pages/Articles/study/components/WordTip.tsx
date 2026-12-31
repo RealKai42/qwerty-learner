@@ -25,7 +25,8 @@ export default function WordTip({ tip, onClose }: WordTipProps) {
   const [place, setPlace] = useState<{ left: number; top: number }>()
   const onCloseRef = useRef(onClose)
   onCloseRef.current = onClose
-  const isPressable = !!sound || !!action
+  const hasAction = !!action
+  const isPressable = !!sound || hasAction
 
   useLayoutEffect(() => {
     const box = ref.current?.getBoundingClientRect()
@@ -35,7 +36,7 @@ export default function WordTip({ tip, onClose }: WordTipProps) {
     const above = word.top - box.height - GAP
     const left = Math.min(Math.max(GAP, word.left + word.width / 2 - box.width / 2), window.innerWidth - box.width - GAP)
     setPlace({ left, top: above > GAP ? above : word.bottom + GAP })
-  }, [element, name, text, isPressable])
+  }, [element, name, text, isPressable, hasAction])
 
   useEffect(() => {
     const close = (event: Event) => {
@@ -64,7 +65,8 @@ export default function WordTip({ tip, onClose }: WordTipProps) {
       ref={ref}
       role="status"
       data-testid="word-tip"
-      className={`fixed z-50 max-w-[min(340px,calc(100vw-16px))] rounded-lg bg-tip px-3 py-2 text-[13px] leading-5 text-tip-foreground shadow-lg ${isPressable ? '' : 'pointer-events-none'}`}
+      // Its width must not depend on the place that it had before, near the edge of a phone.
+      className={`fixed z-50 w-max max-w-[min(340px,calc(100vw-16px))] rounded-lg bg-tip px-3 py-2 text-[13px] leading-5 text-tip-foreground shadow-lg ${isPressable ? '' : 'pointer-events-none'}`}
       style={place ?? { visibility: 'hidden', left: 0, top: 0 }}
     >
       <span className="flex items-center gap-1.5">

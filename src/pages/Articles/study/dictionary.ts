@@ -7,35 +7,54 @@ import type { ICustomWord } from '@/utils/db/custom-dict-db'
 import type { NewWord } from '@/utils/db/custom-dicts'
 import {
   createCustomDict,
+  deleteCustomDict,
   getCustomDictsVersion,
   readCustomRows,
   setCustomWords,
   subscribeToCustomDicts,
   updateCustomDict,
 } from '@/utils/db/custom-dicts'
-import type { IStudy } from '@/utils/db/study'
+import type { IStudy, StudyWord } from '@/utils/db/study'
 import { useEffect, useState, useSyncExternalStore } from 'react'
 
 /**
- * Makes the dictionary have the words of the study, or creates it. Returns its id. Without space in the browser there is
- * none, and the user can learn the words all the same.
+ * Makes the dictionary have the words of the study, or creates it. Returns its id. `before` has the words until now: the
+ * dictionary can have others, which the user has added there. Fails when the browser cannot save it.
  */
-export async function saveDictionary(study: IStudy, name: string, lines: ArticleLine[], words: Omit<NewWord, 'chapter'>[]) {
+export async function saveDictionary(
+  study: IStudy,
+  name: string,
+  lines: ArticleLine[],
+  words: Omit<NewWord, 'chapter'>[],
+  before: StudyWord[],
+): Promise<string | undefined> {
   const chapterNames =
     study.starts.length > 1
       ? Object.fromEntries(study.starts.map((_, unit) => [unit, i18n.t('article.part', { number: unit + 1 })]))
       : undefined
   const rows = toDictWords(study, lines, words)
-  try {
-    if (!study.dict || isDeletedDict(study.dict) || !idDictionaryMap[study.dict])
-      return await createCustomDict({ name, description: i18n.t('study.dict'), language: 'en', languageCategory: 'en', chapterNames }, rows)
-    await setCustomWords(study.dict, rows)
-    await updateCustomDict(study.dict, { name, chapterNames })
-    return study.dict
-  } catch (error) {
-    console.error('保存文章的生词时出错：', error)
-    return study.dict
+  const { dict } = study
+  if (!dict || isDeletedDict(dict) || !idDictionaryMap[dict]) {
+    if (rows.length === 0) return dict
+    return createCustomDict({ name, description: i18n.t('study.dict'), language: 'en', languageCategory: 'en', chapterNames }, rows)
   }
+  const names = new Set(rows.map(({ name }) => name))
+  await setCustomWords(dict, rows, new Set(before.map(({ name }) => name).filter((name) => !names.has(name))))
+  if (rows.length === 0 && (await readCustomRows(dict)).length === 0) {
+    await deleteCustomDict(dict)
+    return undefined
+  }
+  await updateCustomDict(dict, { name, chapterNames })
+  return dict
+}
+
+/** After the text was edited: words can be gone or in another section, and the article can have another name. */
+export async function moveDictionary(study: IStudy, name: string, lines: ArticleLine[], before: StudyWord[], added: NewWord[] = []) {
+  if (!study.dict && added.length === 0) return undefined
+  const rows = new Map((study.dict ? await readCustomRows(study.dict) : []).map((row) => [row.name, row]))
+  const addedByName = new Map(added.map((word) => [word.name, word]))
+  const words = study.words.flatMap(({ name }) => rows.get(name) ?? addedByName.get(name) ?? [])
+  return saveDictionary(study, name, lines, words, before)
 }
 
 export type DictRows = ReadonlyMap<string, ICustomWord>

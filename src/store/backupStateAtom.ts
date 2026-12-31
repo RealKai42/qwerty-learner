@@ -141,10 +141,15 @@ export function parseBackupState(content: Json, ownDictIds: ReadonlySet<string> 
 
 /** The saved value in the shape of the current one, or `undefined` when it does not fit. */
 function fitSetting(saved: unknown, current: unknown): unknown {
+  // A list of words that the user has marked here or there.
+  if (Array.isArray(current)) {
+    if (!Array.isArray(saved) || !saved.every((item) => typeof item === 'string')) return undefined
+    return Array.from(new Set([...current, ...saved]))
+  }
   if (!isObject(current)) return typeof saved === typeof current && !Array.isArray(saved) ? saved : undefined
   if (!isObject(saved)) return undefined
-  const isFitting = Object.entries(saved).every(([key, value]) => !(key in current) || fitSetting(value, current[key]) !== undefined)
-  return isFitting ? { ...current, ...saved } : undefined
+  const fitted = Object.entries(saved).map(([key, value]) => [key, key in current ? fitSetting(value, current[key]) : value] as const)
+  return fitted.some(([key, value]) => key in current && value === undefined) ? undefined : { ...current, ...Object.fromEntries(fitted) }
 }
 
 /** Increases when the place in the current chapter is replaced, so that the chapter is set up again. */

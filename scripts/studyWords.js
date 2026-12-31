@@ -31,10 +31,14 @@ const MORE_TECH = {
   deploy: 'v. 部署，上线',
   deployment: 'n. 部署，上线',
   engine: 'n. 引擎；发动机',
+  flag: 'n. 标志(位)；(命令行)选项；旗帜\nv. 标记；标出(问题)',
   framework: 'n. 框架；构架',
+  hash: 'n. 哈希值，散列\nv. 做哈希运算',
   immutable: 'adj. 不可变的',
   instance: 'n. 实例；例子',
   iterate: 'v. 迭代；反复做',
+  legacy: 'adj. 遗留的，旧版的\nn. 遗产',
+  loader: 'n. 加载器；装载机',
   merge: 'v. 合并；融合',
   mutable: 'adj. 可变的',
   mutate: 'v. 修改(数据的值)；变化，变异',
@@ -44,9 +48,39 @@ const MORE_TECH = {
   refactor: 'v. 重构(代码)',
   runtime: 'n. 运行时；运行时环境',
   script: 'n. 脚本；剧本',
+  splice: 'v. 剪接(数组)；拼接\nn. 接合',
   thread: 'n. 线程；(讨论)帖子；线',
   token: 'n. 令牌；词元，标记；象征',
+  vector: 'n. 向量；矢量',
+  yarn: 'n. Yarn(JavaScript 的包管理工具)；纱线',
 }
+/** The most common meaning is not the first one in the dictionaries, or is missing. */
+const BETTER = new Map(
+  Object.entries({
+    cellular: 'adj. 细胞的；蜂窝移动通信的',
+    courtesy: 'n. 礼貌；礼节；(courtesy of) 由…提供，承蒙',
+    declension: 'n. (名词、代词的)变格；衰退',
+    den: 'n. 兽穴，窝；贼窝；私室，小书房',
+    detachment: 'n. 分离；超然，冷漠；分遣队',
+    disc: 'n. 圆盘，盘状物；唱片，光盘；椎间盘',
+    earmark: 'vt. 指定(款项等)作特定用途\nn. 特征；耳上记号',
+    fizzle: 'vi. 渐渐消失，不了了之；发嘶嘶声\nn. 嘶嘶声；失败',
+    flag: 'v. 标出(问题)，提醒注意；衰退，减弱\nn. 旗；旗帜',
+    flop: 'v. 扑通倒下，瘫坐；彻底失败\nn. 失败',
+    glide: 'v. 滑行，滑翔\nn. 滑行；滑翔',
+    handout: 'n. (发给记者的)新闻稿；讲义；传单；救济品',
+    mantle: 'n. 斗篷；覆盖物；地幔；(传承的)职责\nv. 覆盖',
+    mint: 'n. 薄荷；薄荷糖；铸币厂\nv. 铸造(硬币)',
+    morph: 'v. (使)变形，渐变\nn. 词态；语素',
+    outlier: 'n. 离群值，异常值；与众不同的人或事物',
+    pastoral: 'adj. 田园的，乡村的；牧师的\nn. 田园诗；牧歌',
+    plasma: 'n. 血浆；等离子体',
+    prep: 'n. 准备；预备\nv. 做准备，预备',
+    slate: 'vt. (常用被动)安排，预定\nn. 石板；板岩\nadj. 石板色的',
+    spank: 'vt. 打(小孩)屁股\nadv. (spanking new) 崭新的',
+    sucker: 'n. 容易上当的人；吸盘；(sucker for) 对…着迷的人\nv. 欺骗，诱骗',
+  }),
+)
 const PARTS = [/(^|[^a-z])(v|vt|vi)\b/i, /(^|[^a-z])n\b/i, /(^|[^a-z])(adj|a|adv)\b/i, /(^|[^a-z])pl\b/i, /(^|[^a-z])(adv|conj|prep)\b/i]
 const DIGITS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'
 
@@ -133,7 +167,7 @@ const collectStudyWords = () => {
     Object.entries(entries).forEach(([key, [name, trans, usphone, ukphone]]) => {
       if (!isWord(key)) return
       const level = getLevel(key)
-      const text = trans.join('\n')
+      const text = BETTER.get(key) ?? trans.join('\n')
       const flags = [...PARTS.map((part) => part.test(text)), /^[A-Z]/.test(name), levels.has(key), ranks.has(key)]
       const code = flags.reduce((sum, flag, index) => sum + (flag ? 1 << (index + 3) : 0), level)
       words.push(key)
@@ -142,7 +176,12 @@ const collectStudyWords = () => {
       // The difficult ones are many, and a text has only some of them.
       const part = level < 5 ? String(level) : `${level}${key[0]}`
       if (!parts.has(part)) parts.set(part, {})
-      const entry = [name === key ? 0 : name, toRows(senses.get(key) ?? trans).join('\n'), usphone, ukphone === usphone ? 0 : ukphone]
+      const entry = [
+        name === key ? 0 : name,
+        toRows(BETTER.has(key) ? [BETTER.get(key)] : (senses.get(key) ?? trans)).join('\n'),
+        usphone,
+        ukphone === usphone ? 0 : ukphone,
+      ]
       parts.get(part)[key] = tech.has(key) ? [...entry, tech.get(key)] : entry
     })
   }

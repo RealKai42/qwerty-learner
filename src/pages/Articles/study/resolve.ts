@@ -9,13 +9,16 @@ const CONTRACTION = /(n't|^cannot|'(re|ll|ve|d|m))$/
 /** As difficult as a word that nobody has heard of. */
 const UNKNOWN_LEVEL = 9
 
+/** These are words of their own more often than forms of "smell" and "ring". */
+const NO_FORMS = new Set(['smelt', 'rung'])
+
 const isVerb = (entry: WordEntry) => entry.isVerb
 const isAdjective = (entry: WordEntry) => entry.isAdjective
 const takesS = (entry: WordEntry) => entry.isVerb || entry.isNoun || entry.isPlural
 
 /** The words that this can be a regular or irregular form of, the likely ones first. */
 export function findLemmas(index: WordIndex, word: string): string[] {
-  const found = index.getIrregular(word).filter((key) => index.has(key))
+  const found = NO_FORMS.has(word) ? [] : index.getIrregular(word).filter((key) => index.has(key))
   const add = (key: string, isRight: (entry: WordEntry) => boolean) => {
     const entry = key.length > 1 && key !== word && !found.includes(key) ? index.find(key) : undefined
     if (!entry) return
@@ -33,8 +36,16 @@ export function findLemmas(index: WordIndex, word: string): string[] {
     if (ending === 'ed' && stem.endsWith('i')) add(`${stem.slice(0, -1)}y`, isVerb)
     if (ending === 'ing' && stem.endsWith('y')) add(`${stem.slice(0, -1)}ie`, isVerb)
     const isShort = /[^aeiou][aeiou][bdgmnprt]$/.test(stem) && stem.length < 5
+    // "slated" is only from "slate", because "slat" makes "slatted".
+    const isOnlyLong = isShort && /^[^aeiou]*[aeiou][^aeiou]$/.test(stem) && index.has(`${stem}e`)
     // "stopped" is from "stop", "hoping" from "hope", and "filled" from "fill".
-    const candidates = /([bdfgklmnprtvz])\1$/.test(stem) ? [stem, stem.slice(0, -1)] : isShort ? [`${stem}e`, stem] : [stem, `${stem}e`]
+    const candidates = /([bdfgklmnprtvz])\1$/.test(stem)
+      ? [stem, stem.slice(0, -1)]
+      : isOnlyLong
+        ? [`${stem}e`]
+        : isShort
+          ? [`${stem}e`, stem]
+          : [stem, `${stem}e`]
     candidates.forEach((key) => add(key, isVerb))
   }
 
@@ -81,7 +92,14 @@ const byLevel = (index: WordIndex, keys: string[]) => [...keys].sort((a, b) => g
 
 /** Nothing for what no dictionary has. */
 export function resolve(index: WordIndex, written: string): Resolved | undefined {
-  const word = written.toLowerCase().replace(/’/g, "'").replace(/'s$/, '').replace(/s'$/, 's')
+  // The dictionaries have "naive" and "cliche" without their accents.
+  const word = written
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/’/g, "'")
+    .replace(/'s$/, '')
+    .replace(/s'$/, 's')
   if (CONTRACTION.test(word) || word === "let's") return { key: word, level: 0 }
   const lemmas = findLemmas(index, word)
   const parts = word.split('-').filter(Boolean)

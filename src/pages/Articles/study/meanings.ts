@@ -18,6 +18,12 @@ const NOT_NOUN =
   /^(of|in|on|at|to|for|with|and|or|but|is|was|are|were|had|has|have|that|which|who|from|by|as|he|she|it|they|i|you|we|the|a|an|his|her|their|into|upon|than|when|while|will|would|could|can|if)$/
 const OBJECT = /^(the|a|an|this|that|his|her|its|their|my|your|our|him|them|it|me|us|you)$/
 
+const PARTICLE = /^(out|up|off|away|down|over|into|through)$/
+const PLURAL_BEFORE = /[a-z]s\s+$/i
+const NOT_PLURAL =
+  /(ss|us|is|'s)$|^(as|was|has|does|always|perhaps|sometimes|besides|towards|afterwards|across|yes|less|plus|its|ours|yours|theirs|hers|whereas|unless)$/
+const AFTER_VERB = /^(in|on|at|to|over|into|under|across|through|along|around|above|below|behind|by|like|and|when|while|as|with|\w+ly)$/
+
 const getWordBefore = (line: string, at: number) => /[a-z']+(?=[^a-z']*$)/.exec(line.slice(0, at).toLowerCase())?.[0] ?? ''
 
 /** Guesses the part of speech from the words around it. */
@@ -26,6 +32,10 @@ export function guessPart(line: string, { at, text }: Pick<Place, 'at' | 'text'>
   const before = getWordBefore(line, at)
   const after = /^\s+([a-z']+)/.exec(line.slice(at + text.length).toLowerCase())?.[1] ?? ''
   if (/ly$/.test(word)) return 'adverb'
+  if (/ed$/.test(word) && PARTICLE.test(after)) return 'verb'
+  // "Seagulls glide over the pier."
+  if (PLURAL_BEFORE.test(line.slice(0, at)) && !NOT_PLURAL.test(before) && !/(s|ed|ing)$/.test(word) && (!after || AFTER_VERB.test(after)))
+    return 'verb'
   if (/(ed|ing)$/.test(word) && !DETERMINER.test(before)) return 'verb'
   if (BEFORE_VERB.test(before) && !/ing$/.test(word)) return 'verb'
   const isBeforeNoun = after !== '' && !NOT_NOUN.test(after)

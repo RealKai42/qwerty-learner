@@ -21,6 +21,7 @@ import useKeySounds from '@/hooks/useKeySounds'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { SentenceTyper } from '@/pages/Sentence/SentenceTyper'
 import { getCharacter } from '@/pages/Sentence/keys'
+import { showNotice } from '@/store/noticeAtom'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { getArticleUrl } from '@/utils/articleUrl'
 import type { StudyWord } from '@/utils/db/study'
@@ -200,7 +201,14 @@ export default function ReadingPage({ page }: { page: Study }) {
   const learn = async () => {
     if (isLeavingRef.current) return
     isLeavingRef.current = true
-    await page.learnLooked().finally(() => (isLeavingRef.current = false))
+    try {
+      await page.learnLooked()
+    } catch (error) {
+      console.error('保存点过的词时出错：', error)
+      showNotice(t('ownDict.saveFailed'))
+    } finally {
+      isLeavingRef.current = false
+    }
   }
   const onward = isLast
     ? t('study.reading.done')

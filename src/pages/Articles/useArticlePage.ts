@@ -20,6 +20,8 @@ import { createPastedArticle } from './pasteArticle'
 import { savePasteDraft } from './pasteDraft'
 import { pickBlanks } from './pickBlanks'
 import { finishRound, recordFinishedArticle } from './rounds'
+import { moveDictionary } from './study/dictionary'
+import type { Opened } from './study/paste'
 import { createStudy } from './study/study'
 import { useArticleSaving } from './useArticleSaving'
 import { useArticleInvite } from '@/components/Donation'
@@ -243,9 +245,9 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
   }
 
   /** Goes to the text that was pasted over this one. It can be this one. */
-  const openText = (opened: { id: string; isOld: boolean }) => {
+  const openText = (opened: Opened) => {
     if (opened.id === id) return showNotice({ kind: 'pastedBefore' })
-    navigate(getArticleUrl(opened.id), { replace: true, state: { isFromList } })
+    navigate(getArticleUrl(opened.id), { replace: true, state: { isFromList, way: opened.way } })
   }
 
   /** Changes the text of an article that the user has pasted. */
@@ -258,6 +260,10 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
     const place = placeAt(edited, results, same < 0 ? Math.min(round.progress.index, edited.lines.length - 1) : same)
     const progress = touch({ ...round.progress, ...place, ...moveStudy(round.progress, article, edited) })
     savePastedArticle(edited.text, edited.lines, progress)
+    if (progress.study && round.progress.study)
+      moveDictionary(progress.study, edited.text.name, edited.lines, round.progress.study.words).catch((error) =>
+        console.error('更新文章的词典时出错：', error),
+      )
     setArticle(edited)
     setRound({ progress, results })
     setIndex(progress.index)

@@ -17,10 +17,13 @@ import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import { PageLoading } from '@/components/PageShell'
 import { Button } from '@/components/ui/button'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
+import { useStableCallback } from '@/hooks/useStableCallback'
 import { showNotice } from '@/store/noticeAtom'
 import { getArticleUrl } from '@/utils/articleUrl'
+import { readSavedProgress } from '@/utils/db/articles'
+import type { IStudy } from '@/utils/db/study'
 import { useSetAtom } from 'jotai'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useLocation, useNavigate } from 'react-router-dom'
 
@@ -44,12 +47,28 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
   const [session, setSession] = useState<PasteSession>()
   useLeaveOnEscape(onLeave)
 
+  const save = (next: IStudy) => {
+    page.save(next)
+    if (next.step === 'typing') onReload()
+  }
+
+  // Another tab can have gone on with the article, or changed it.
+  const readAgain = useStableCallback(async () => {
+    if (document.visibilityState !== 'visible') return
+    const saved = await readSavedProgress(article.id)
+    if (saved && saved.usedAt > page.getUsedAt()) onReload()
+  })
+  useEffect(() => {
+    document.addEventListener('visibilitychange', readAgain)
+    return () => document.removeEventListener('visibilitychange', readAgain)
+  }, [readAgain])
+
   const openText = async (text: string) => {
     const opened = await openPastedText(text)
     if (!opened) return showNotice(t('article.paste.noEnglish'))
     if (opened.id === article.id) return
     if (opened.isOld) setNotice({ id: opened.id, notice: { kind: 'pastedBefore' } })
-    navigate(getArticleUrl(opened.id), { replace: true, state })
+    navigate(getArticleUrl(opened.id), { replace: true, state: { ...state, way: opened.way } })
   }
 
   const failed = hasSaveFailed && <SaveFailed text={t('article.saveFailed')} onRetry={saveAgain} />
@@ -71,7 +90,7 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
                   {t('common.retry')}
                 </Button>
                 {study.step === 'new' && (
-                  <Button type="button" variant="outline" onClick={() => page.save({ ...study, step: 'typing' })}>
+                  <Button type="button" variant="outline" onClick={() => save({ ...study, step: 'typing' })}>
                     {t('study.choose.type')}
                   </Button>
                 )}
@@ -90,10 +109,8 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
           study={study}
           words={words}
           rows={rows}
-          onSave={(next) => {
-            page.save(next)
-            if (next.step === 'typing') onReload()
-          }}
+          onSave={save}
+          onRename={(name) => void page.rename(name)}
           onDone={() => isChanging && onLeave()}
           onLeave={onLeave}
           onReload={onReload}
@@ -121,8 +138,7 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
   const filled = sections.filter(([from, to]) => to > from).length
   const number = sections.slice(0, study.unit + 1).filter(([from, to]) => to > from).length
   const isInSection = filled > 1 && study.step !== 'end' && !(study.extra && !study.isPaused)
-  // Until the dictionary is read, the words have no meanings.
-  const isWaiting = rows === undefined && study.step !== 'text'
+  const isWaiting = page.isWaiting && study.step !== 'text'
   return (
     <>
       {failed}
@@ -136,7 +152,7 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
         {isWaiting ? (
           <PageLoading />
         ) : study.step === 'words' ? (
-          <WordsPage key={`${study.unit}/${study.extra?.join() ?? ''}`} page={page} />
+          <WordsPage key={`${study.unit}/${page.currentWords.map(({ name }) => name).join()}`} page={page} />
         ) : study.step === 'result' ? (
           <ResultPage page={page} />
         ) : study.step === 'end' ? (

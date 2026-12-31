@@ -334,10 +334,16 @@ export async function addCustomWord(dictId: string, word: NewWord, now = Date.no
 }
 
 /**
- * Makes the dictionary have these words and no others, in this order. A word that stays keeps its row, so that its records
- * and its former spellings stay with it, and one that comes back gets its old row.
+ * Gives the dictionary these words in this order, and takes out the `removed` ones. Other words are from the user and stay.
+ * A word that stays keeps its row, so that its records and its former spellings stay with it, and one that comes back gets
+ * its old row.
  */
-export async function setCustomWords(dictId: string, words: (NewWord & { chapter: number })[], now = Date.now()) {
+export async function setCustomWords(
+  dictId: string,
+  words: (NewWord & { chapter: number })[],
+  removed: ReadonlySet<string>,
+  now = Date.now(),
+) {
   await changeCustomDicts(async () => {
     const rows = await wordsOf(dictId).toArray()
     const rowByKey = new Map<string, ICustomWord>()
@@ -362,8 +368,12 @@ export async function setCustomWords(dictId: string, words: (NewWord & { chapter
         old.order === order
       if (!isSame) changed.push({ ...old, ...next, deleted: undefined, updatedAt: timeAfter(old, now) })
     })
+    const lastChapter = Math.max(0, ...words.map(({ chapter }) => chapter))
     rows.forEach((row) => {
-      if (!row.deleted && !kept.has(row.id)) changed.push({ ...row, deleted: true, updatedAt: timeAfter(row, now) })
+      if (row.deleted || kept.has(row.id)) return
+      if (removed.has(row.name)) changed.push({ ...row, deleted: true, updatedAt: timeAfter(row, now) })
+      // The user has added it.
+      else if (row.chapter > lastChapter) changed.push({ ...row, chapter: lastChapter, updatedAt: timeAfter(row, now) })
     })
     await customDictDB.words.bulkPut(changed)
   })

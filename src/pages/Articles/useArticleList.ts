@@ -1,4 +1,4 @@
-import { isStarted, isTypedToTheEnd } from './article'
+import { isStarted, isTypedBefore, isTypedToTheEnd } from './article'
 import { articleKinds, readKind, saveKind } from './articleState'
 import type { ArticlePick } from './pickArticles'
 import { readArticlePicks } from './readArticlePicks'
@@ -28,6 +28,9 @@ export type ArticleListData = {
   picks: ArticlePick[]
 }
 
+/** Who types along while reading finishes the article with its last section. */
+const isUnfinished = (progress: IArticleProgress) => isTypedToTheEnd(progress) && !getActiveStudy(progress)
+
 /** What the list needs, or nothing until it is read. */
 export function useArticleListData(): ArticleListData | undefined {
   const { version } = useArticleSaving()
@@ -48,7 +51,7 @@ export function useArticleListData(): ArticleListData | undefined {
   }, [progress])
 
   // The page was closed after the last letter, but before the results.
-  const unfinished = data && Array.from(data.progress.values()).filter(isTypedToTheEnd)
+  const unfinished = data && Array.from(data.progress.values()).filter(isUnfinished)
   const unfinishedKey = unfinished?.map(({ round }) => round).join()
   const unfinishedRef = useRef(unfinished)
   unfinishedRef.current = unfinished
@@ -69,10 +72,15 @@ export type ArticleItem = {
 }
 
 /** For someone who learns the words of an article before it is read. */
-export const getActiveStudy = (progress?: IArticleProgress) => (progress?.study?.step === 'typing' ? undefined : progress?.study)
+export function getActiveStudy(progress?: IArticleProgress) {
+  if (!progress) return undefined
+  const { study } = progress
+  // A look at the words does not take the place of what was typed.
+  const isOnlyTyped = study?.step === 'typing' || (study?.step === 'new' && isTypedBefore(progress))
+  return isOnlyTyped ? undefined : study
+}
 
-/** An article that was only opened has a place too, at its start. */
-export const hasPlace = (progress?: IArticleProgress) => !!progress && (isStarted(progress) || progress.finishCount > 0)
+export const hasPlace = (progress?: IArticleProgress) => !!progress && isTypedBefore(progress)
 export const isDone = ({ progress }: ArticleItem) => {
   const study = getActiveStudy(progress)
   return study ? study.step === 'end' : !!progress && progress.finishCount > 0 && !isStarted(progress)

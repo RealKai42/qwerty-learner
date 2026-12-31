@@ -6,7 +6,7 @@ import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
 import { fetchChapterText, isChapterTextId } from '@/utils/chapterTexts'
 import type { ArticleLine, ArticleScore, IArticleProgress, IArticleRecord, IArticleText } from '@/utils/db/articles'
-import { createRoundId, readPastedArticle, readProgress, readRound, savePastedArticle } from '@/utils/db/articles'
+import { createRoundId, readPastedArticle, readProgress, readRound, saveArticleText, savePastedArticle } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
 import { fetchJson } from '@/utils/wordListFetcher'
 
@@ -134,6 +134,8 @@ export const startOver = (article: Article, progress: IArticleProgress, mode?: S
 
 /** Whether the user is somewhere in the middle. */
 export const isStarted = ({ index, typedCount }: IArticleProgress) => index > 0 || typedCount > 0
+/** An article that was only opened has a place too, at its start. */
+export const isTypedBefore = (progress: IArticleProgress) => isStarted(progress) || progress.finishCount > 0
 /** Whether the last sentence is typed, but the page was closed before the space after it. */
 export const isTypedToTheEnd = ({ lineCount, typedCount }: IArticleProgress) => lineCount > 0 && typedCount >= lineCount
 
@@ -150,6 +152,12 @@ export type Outcome = {
 /** The words to learn go with the text that has changed. */
 export const moveStudy = ({ study }: IArticleProgress, before: Article, after: Article) =>
   study && { study: moveToText(study, before.lines, after.lines) }
+
+/** Another tab can have deleted the article since. Then there is nothing to name. */
+export async function renameArticle(id: string, name: string) {
+  const pasted = await readPastedArticle(id)
+  if (pasted) await saveArticleText({ ...pasted.text, name })
+}
 
 const withoutCode = (lines: ArticleLine[]) => {
   const text = lines.filter(({ code }) => code === undefined)

@@ -2031,6 +2031,12 @@
       "clutter_other": "有 {{count}} 行像网页里的菜单或按钮。",
       "cutEnd": "结尾的推荐和评论已去掉，共 {{total}} 词。"
     },
+    "edited": {
+      "added_one": "新句子里有 {{count}} 个生词，已经加上",
+      "added_other": "新句子里有 {{count}} 个生词，已经加上",
+      "marked_one": "新句子里有 {{count}} 个词可能不认识，已经标出来",
+      "marked_other": "新句子里有 {{count}} 个词可能不认识，已经标出来"
+    },
     "words": {
       "show": "看答案",
       "copy": "第 1 遍，照着打",
@@ -2051,8 +2057,9 @@
       "titleLooked": "点过的词背完了",
       "allRight_one": "{{count}} 个词，全部一次默对。",
       "allRight_other": "{{count}} 个词，全部一次默对。",
-      "some_one": "{{total}} 个词，{{right}} 个一次默对。下面 {{count}} 个会进「今日复习」。",
-      "some_other": "{{total}} 个词，{{right}} 个一次默对。下面 {{count}} 个会进「今日复习」。",
+      "some_one": "{{total}} 个词，{{right}} 个一次默对，下面 {{count}} 个没有。",
+      "some_other": "{{total}} 个词，{{right}} 个一次默对，下面 {{count}} 个没有。",
+      "tomorrow": "明天它们都会进「今日复习」。",
       "read": "读这篇文章",
       "goOnReading": "接着读",
       "nextWords_one": "背下一段的 {{count}} 个",

@@ -1,9 +1,10 @@
 import SaveFailed from '../../Sentence/components/SaveFailed'
-import { loadArticle, preloadArticle, saveEditedArticle } from '../article'
+import { loadArticle, preloadArticle } from '../article'
 import type { ArticleLocationState } from '../articleState'
 import { articleNoticeAtom } from '../articleState'
 import { createPastedArticle } from '../pasteArticle'
 import { EMPTY_DRAFT, readPasteDraft, savePasteDraft } from '../pasteDraft'
+import { saveOwnText } from '../study/editText'
 import { chooseWordsOf, deleteOwn, restartOwn } from '../study/list'
 import { openPastedText } from '../study/paste'
 import { createStudy } from '../study/study'
@@ -109,7 +110,7 @@ function List({ data, onOpen }: ListProps) {
   const saveEdit = async ({ name, lines }: PasteResult) => {
     const article = session?.article
     setSession(undefined)
-    if (article) await saveEditedArticle(article, name, lines)
+    if (article) await saveOwnText(article, name, lines)
   }
   const openText = async (text: string) => {
     const opened = await openPastedText(text)
@@ -117,7 +118,7 @@ function List({ data, onOpen }: ListProps) {
     setSession(undefined)
     leftFrom = undefined
     setNotice(opened.isOld ? { id: opened.id, notice: { kind: 'pastedBefore' } } : undefined)
-    onOpen(opened.id)
+    onOpen(opened.id, { way: opened.way })
     return true
   }
   usePaste(async (text) => {

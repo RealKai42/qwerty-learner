@@ -4,16 +4,39 @@ import { parseDraft, toDraft } from '../draft'
 import type { TextLine } from './analyse'
 
 const CODE_SIGNS = /^\s*(\$ |\/\/|#!|#\[|\/\*|--> |\|\s|\d+\s*\||error(\[|:)|warning: |= (note|help):|[}\])]+[;,)]*\s*($|\/\/))/
-const CODE_START = /^\s*(let|const|var|fn|def|use|pub|struct|impl|import|return|println!|console\.|async|await)\b.*[(){}=;:]/
+const CODE_START = /^\s*(let|const|var|fn|def|use|pub|struct|impl|import|return|println!|console\.|async|await)\b/
 const CODE_CALL = /^\s*[\w.:]+!?\([^)]*\);?\s*(\/\/.*)?$/
+/** No sentence has these. */
+const CODE_MARKS = /[{}]|\(\)|::|->|=>|[!=<>]==?\s|\w!\(|\w\[\w*\]/
+const PLAIN_WORD = /(?:^|\s)["'(]*[A-Za-z][a-z']*(?=["')]*(?:[\s,.!?;:]|$))/g
+/** With so many words, a row is a sentence, unless it has a sign that only a program has. */
+const MIN_PLAIN_WORDS = 5
 
 /** A row that is to be looked at, and not to be read as English. */
-const isCodeRow = (row: string) =>
-  CODE_SIGNS.test(row) ||
-  CODE_START.test(row) ||
-  CODE_CALL.test(row) ||
-  (/[;{]\s*$/.test(row) && /[(=){}]|::|->/.test(row)) ||
-  (/^(\s{2,}|\t)\S/.test(row) && /[{}=;|^]|\(\)|::|->/.test(row))
+function isCodeRow(row: string): boolean {
+  if (CODE_SIGNS.test(row) || CODE_CALL.test(row)) return true
+  if (!CODE_MARKS.test(row) && (row.match(PLAIN_WORD)?.length ?? 0) >= MIN_PLAIN_WORDS) return false
+  return (
+    (CODE_START.test(row) && (CODE_MARKS.test(row) || /=/.test(row))) ||
+    (/[;{]\s*$/.test(row) && (CODE_MARKS.test(row) || /=/.test(row))) ||
+    (/^(\s{2,}|\t)\S/.test(row) && (CODE_MARKS.test(row) || /[=|^]/.test(row)))
+  )
+}
+
+/** A row that can be of a program, but also of a text: "use std;" or "return to me;". It is code only next to some. */
+const isLikeCode = (row: string) => (CODE_START.test(row) && /[(){}=;:]/.test(row)) || (/;\s*$/.test(row) && /^(\s{2,}|\t)|\(/.test(row))
+
+function findCodeRows(rows: string[]): boolean[] {
+  const isCode = rows.map(isCodeRow)
+  const filled = rows.flatMap((row, index) => (row.trim() ? index : []))
+  const spread = (order: number[]) =>
+    order.forEach((index, at) => {
+      if (at > 0 && isCode[order[at - 1]] && isLikeCode(rows[index])) isCode[index] = true
+    })
+  spread(filled)
+  spread([...filled].reverse())
+  return isCode
+}
 
 const FENCE = /^\s*(?:```|~~~)/
 /** What comes after an article on a page: other articles, comments, a form to sign up. */
@@ -96,15 +119,16 @@ export type ParsedText = {
 export function parseText(input: string): ParsedText {
   const { rows, cutCount } = cutFooter(input.replace(/\r\n?/g, '\n').split('\n'))
   const blocks: { isCode: boolean; rows: string[] }[] = []
+  const isCodeAt = findCodeRows(rows)
   let isFenced = false
-  rows.forEach((row) => {
+  rows.forEach((row, index) => {
     if (FENCE.test(row)) {
       isFenced = !isFenced
       return
     }
     const last = blocks[blocks.length - 1]
     // An empty row belongs to what is before it, so that it does not divide a program.
-    const isCode = isFenced || (row.trim() ? isCodeRow(row) : !!last?.isCode)
+    const isCode = isFenced || (row.trim() ? isCodeAt[index] : !!last?.isCode)
     if (last?.isCode === isCode) last.rows.push(row)
     else blocks.push({ isCode, rows: [row] })
   })

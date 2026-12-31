@@ -478,6 +478,7 @@ test.describe('places and settings', () => {
       somethingNew: 1,
       interfaceLanguage: 'fr',
       hotkeyConfig: [],
+      studyConfig: { level: 3, known: ['torrent', 'crag'] },
     }
     const page = await openDevice(browser)
     const before = await readStorage(page)
@@ -488,6 +489,7 @@ test.describe('places and settings', () => {
     const after = await readStorage(page)
     expect(JSON.parse(after.dictPlaces)).toEqual({ gre3000: { chapter: 2, progress: null, leftAt: 1 } })
     expect(JSON.parse(after.loopWordConfig)).toMatchObject({ times: 3 })
+    expect(JSON.parse(after.studyConfig)).toEqual({ level: 3, known: ['torrent', 'crag'] })
     for (const key of ['fontsize', 'pronunciation', 'interfaceLanguage', 'hotkeyConfig', 'somethingNew'])
       expect(after[key]).toBe(before[key])
     await page.reload()

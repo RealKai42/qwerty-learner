@@ -15,14 +15,14 @@ export async function restartOwn({ id, progress }: ArticleItem) {
   await saveProgress({ ...startOver(article, progress), ...(study && { study: restartStudy(study, article.lines) }) })
 }
 
-/** Without words so far, the user chooses them as after the paste. Otherwise, returns the way to change them in the middle. */
+/** Without words so far, the user chooses them as after the paste, and otherwise changes them in the middle. Returns the way there. */
 export async function chooseWordsOf({ id, progress }: ArticleItem): Promise<ArticleLocationState['way']> {
   const study = progress?.study
-  if (study?.step === 'new') return undefined
+  if (study?.step === 'new') return 'pick'
   if (study && study.step !== 'typing' && study.words.length > 0) return 'choose'
   const article = await loadArticle(id)
   if (article) await saveProgress(touch({ ...createProgress(article), ...progress, study: { ...(study ?? createStudy()), step: 'new' } }))
-  return undefined
+  return 'pick'
 }
 
 /** Its dictionary goes with it. Returns what brings both back. */

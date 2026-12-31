@@ -1,4 +1,5 @@
 import type { FoundWord } from '../words'
+import { isComposing } from '@/components/ui/search-field'
 import { FIELD, FOCUS_RING, ICON_BUTTON } from '@/components/ui/styles'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -73,7 +74,7 @@ export default function ChosenWords({
                       setEditing(undefined)
                     }}
                     onKeyDown={(event) => {
-                      if (event.nativeEvent.isComposing || (event.key !== 'Enter' && event.key !== 'Escape')) return
+                      if (isComposing(event) || (event.key !== 'Enter' && event.key !== 'Escape')) return
                       // Neither starts the practice nor leaves the page.
                       event.stopPropagation()
                       event.preventDefault()

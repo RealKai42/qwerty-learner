@@ -56,7 +56,10 @@ export default function ResultPage({ page }: { page: Study }) {
         </>
       }
     >
-      <p className="mt-2 text-[15px] leading-relaxed text-secondary-foreground tabular-nums">{detail}</p>
+      <p className="mt-2 text-[15px] leading-relaxed text-secondary-foreground tabular-nums">
+        {detail}
+        {study.dict && ` ${t('study.result.tomorrow')}`}
+      </p>
       {missed.length > 0 && (
         <ul className="mt-5 divide-y divide-border border-y border-border">
           {missed.map(({ name }) => (
