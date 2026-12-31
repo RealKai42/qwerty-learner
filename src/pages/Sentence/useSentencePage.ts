@@ -93,6 +93,7 @@ export function useSentencePage() {
     setResult((old) => (old?.session === finished ? { ...old, dueTomorrow } : old))
   }
 
+  const isOtherLanguage = !['en', 'code'].includes(dictionary.language)
   const openGallery = () => navigate('/gallery', { state: nextPageState })
 
   const group = state && book && state.group < book.groups.length ? state.group : undefined
@@ -131,7 +132,9 @@ export function useSentencePage() {
     saveAgain: () => track(saveUnsavedSentences()),
     isEmpty,
     // A dictionary of another language may have sentences, which are shown with its words only.
-    emptyTitle: ['en', 'code'].includes(dictionary.language) ? 'sentence.empty' : 'sentence.notEnglish',
+    isOtherLanguage,
+    openWords: () => navigate('/'),
+    emptyTitle: isOtherLanguage ? 'sentence.notEnglish' : 'sentence.empty',
     isFinished,
     isLoading,
     isTyping,

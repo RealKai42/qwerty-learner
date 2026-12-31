@@ -13,6 +13,7 @@ import { Segmented } from '@/components/ui/segmented'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
+import { currentDictInfoAtom } from '@/store'
 import { clueGuessRoundsAtom, clueGuessTierAtom, readRounds } from '@/store/clueGuessAtom'
 import type { Tier } from '@/utils/clueGuess/game'
 import { TIERS } from '@/utils/clueGuess/game'
@@ -63,6 +64,8 @@ function Rounds({ bank, onClose }: { bank: Bank; onClose: () => void }) {
   const isPhone = useIsPhone()
   const today = useToday()
   const rounds = useAtomValue(clueGuessRoundsAtom)
+  // Those who learn another language see at once what this is about.
+  const isEnglish = ['en', 'code'].includes(useAtomValue(currentDictInfoAtom).language)
   const [tier, setTier] = useAtom(clueGuessTierAtom)
 
   const [round, setRound] = useState<Round>(() => getDailyRound(bank, today))
@@ -89,7 +92,7 @@ function Rounds({ bank, onClose }: { bank: Bank; onClose: () => void }) {
   const isShowingWords = isPlaying && index < total
   const content = (
     <PageFrame
-      title={round.isDaily ? t('dailyWords.title') : t('dailyWords.more')}
+      title={round.isDaily ? (isEnglish ? t('dailyWords.title') : t('dailyWords.titleEnglish')) : t('dailyWords.more')}
       tabTitle={t('dailyWords.title')}
       meta={isShowingWords ? `${index + 1} / ${total}` : undefined}
       actions={

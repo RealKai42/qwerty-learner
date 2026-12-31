@@ -5,6 +5,7 @@ import ListButton from '@/components/ListButton'
 import Tooltip from '@/components/Tooltip'
 import { Select } from '@/components/ui/select'
 import { TOOL_BUTTON } from '@/components/ui/styles'
+import { useIsAfterChapter } from '@/hooks/useLeaveArticle'
 import { useTranslation } from 'react-i18next'
 import IconChevronDown from '~icons/tabler/chevron-down'
 
@@ -14,9 +15,10 @@ const CHIP = `${TOOL_BUTTON} text-foreground`
 export function ArticleNameButton({ article, onLeave }: { article: Article; onLeave: () => void }) {
   const { t, i18n } = useTranslation()
   const { library, text } = article
+  const isAfterChapter = useIsAfterChapter()
   const name = library ? (i18n.language === 'en' ? library.title : library.titleZh) : text?.name
   return (
-    <Tooltip content={t(library?.chapterText ? 'chapterText.leave' : 'article.others')} hotkey="esc" placement="bottom" className="min-w-0">
+    <Tooltip content={t(isAfterChapter ? 'chapterText.leave' : 'article.others')} hotkey="esc" placement="bottom" className="min-w-0">
       <button
         type="button"
         className={`${CHIP} min-w-0`}

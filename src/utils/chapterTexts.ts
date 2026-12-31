@@ -4,6 +4,7 @@ import i18n from '@/i18n'
 import { getDictionaryName } from '@/i18n/dictionary'
 import type { LibraryArticle } from '@/resources/articles'
 import { idDictionaryMap } from '@/resources/dictionary'
+import { useMemo } from 'react'
 import useSWR, { preload } from 'swr'
 
 /** A short text with words of a chapter, as the results of the chapter offer it. */
@@ -58,6 +59,27 @@ export function useChapterText(dict: string, chapter: number): (ChapterText & { 
   })
   const text = data?.[chapter]
   return text && { ...text, articleId: toArticleId(dict, chapter, text.id) }
+}
+
+export type ListedChapterText = ChapterText & { articleId: string; chapter: number }
+
+/** Every text of a dictionary, in the order of its chapters. Empty without one, and `undefined` until the list is here. */
+export function useChapterTexts(dict: string): ListedChapterText[] | undefined {
+  const hasTexts = CHAPTER_TEXTS.dicts.includes(dict)
+  const { data, error } = useSWR(hasTexts ? getUrl('dict', dict) : null, fetchTexts, {
+    revalidateOnFocus: false,
+    revalidateIfStale: false,
+  })
+  return useMemo(() => {
+    if (!hasTexts || error) return []
+    return (
+      data &&
+      Object.entries(data).flatMap(([key, text]) => {
+        const chapter = Number(key)
+        return text ? [{ ...text, chapter, articleId: toArticleId(dict, chapter, text.id) }] : []
+      })
+    )
+  }, [data, dict, error, hasTexts])
 }
 
 /** The text as an article, or nothing when the id is none of a chapter. */

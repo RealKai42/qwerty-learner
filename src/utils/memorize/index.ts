@@ -194,6 +194,10 @@ export async function countToday(settings: PlanSettings): Promise<TodayCount> {
   return freshCount === words.length ? { total: 0, freshCount: 0 } : { total: words.length, freshCount }
 }
 
+/** How many English words are left to review, for a user of the cards who practices another language now. */
+export const countBesideLanguage = async (settings: PlanSettings): Promise<number> =>
+  (await readCards()).length > 0 ? (await countToday(settings)).total : 0
+
 export type CardWord = PracticeWord & Pick<PlanWord, 'kind' | 'state' | 'again'>
 export type Session = Omit<Plan, 'words'> & { words: CardWord[]; today: number; isMore: boolean }
 
