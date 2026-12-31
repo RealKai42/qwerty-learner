@@ -185,8 +185,14 @@ async function readPlan({ newPerDay, source, place, hasFresh }: PlanSettings, is
   return { ...makePlan({ studied: marked, fresh, today, newPerDay, isMore }), today }
 }
 
-/** How many words are left for today. */
-export const countToday = async (settings: PlanSettings): Promise<number> => (await readPlan(settings)).words.length
+export type TodayCount = { total: number; freshCount: number }
+
+/** How many words are left to review today, with the new ones that come along. With new words only, there is nothing to review. */
+export async function countToday(settings: PlanSettings): Promise<TodayCount> {
+  const { words } = await readPlan(settings)
+  const freshCount = words.filter(({ kind }) => kind === 'fresh').length
+  return freshCount === words.length ? { total: 0, freshCount: 0 } : { total: words.length, freshCount }
+}
 
 export type CardWord = PracticeWord & Pick<PlanWord, 'kind' | 'state' | 'again'>
 export type Session = Omit<Plan, 'words'> & { words: CardWord[]; today: number; isMore: boolean }

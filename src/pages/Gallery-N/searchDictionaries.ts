@@ -9,7 +9,7 @@ import { isCustomDictId } from '@/utils/db/custom-dict-db'
 /** Text without case, spaces and punctuation. `starts` marks where a word may start or end. */
 type SearchText = { text: string; starts: boolean[] }
 /** An alias matches from its start only, so that the 高考 in 美国高考 does not. */
-type SearchField = SearchText & { weight: number; isAlias: boolean }
+type SearchField = SearchText & { weight: number; isAlias: boolean; isVolume?: boolean }
 type IndexedDictionary = { dictionary: Dictionary; fields: SearchField[] }
 
 const CHINESE_DIGITS = '零一二三四五六七八九'
@@ -17,6 +17,8 @@ const CHINESE_DIGITS = '零一二三四五六七八九'
 const FILLERS = new Set(['英语', '单词', '词汇', '词库', '词典', '词书', '课本', '教材', '的', '书', '词', '本', '版'])
 /** 英语 can be left out for these only: who looks for 高级英语 does not want the advanced list of another language. */
 const ENGLISH_CATEGORIES = new Set(['en', 'code'])
+
+const NEW_EDITION = '（新教材）'
 
 /** A name that has the words of the query in one piece comes before one that has them apart. */
 const CUT_PENALTY = 1
@@ -58,15 +60,26 @@ function createIndex(): IndexedDictionary[] {
   return unique.map((dictionary) => {
     const { id, name, description, category, tags } = dictionary
     const fields: SearchField[] = []
-    const add = (source: string | undefined, weight: number) => {
-      if (source) fields.push({ ...toSearchText(source), weight, isAlias: false })
+    const add = (source: string | undefined, weight: number, isVolume = false) => {
+      if (!source) return
+      // Some textbooks say 「七年级上」, and others 「七年级上册」. Each is found by both.
+      const short = source.replace(/(年级[上下])册/g, '$1')
+      new Set([source, short, short.replace(/年级[上下]/g, '$&册')]).forEach((text) =>
+        fields.push({ ...toSearchText(text), weight, isAlias: false, isVolume }),
+      )
     }
 
     add(name, 4)
+    if (name.endsWith(NEW_EDITION)) {
+      // The new edition of a textbook has the name of the old one too, 「译林版四年级下」, so that both match it as a whole.
+      const oldName = name.slice(0, -NEW_EDITION.length)
+      add(oldName, 4)
+      add(oldName.replace(/([^版]) /, '$1版'), 4)
+    }
     add(getSearchName(id), 4)
     add(englishTexts[id]?.name, 4)
     // 「三年级起点七年级上」 is a book for grade 7.
-    add(description.replace('三年级起点', '三起点'), 2)
+    add(description.replace('三年级起点', '三起点'), 2, /年级[上下]册$/.test(description))
     add(englishTexts[id]?.description, 2)
     add(category, 1)
     tags.forEach((tag) => {
@@ -102,13 +115,15 @@ export function prepareSearch() {
 function scorePiece(piece: string, fields: SearchField[], isWholeWordOfQuery: boolean): number {
   const isSingleDigit = /^\d$/.test(piece)
   let best = 0
-  fields.forEach(({ text, starts, weight, isAlias }) => {
+  fields.forEach(({ text, starts, weight, isAlias, isVolume }) => {
     for (let at = text.indexOf(piece); at >= 0; at = text.indexOf(piece, at + 1)) {
       const end = at + piece.length
       const isWholeWord = end === text.length || starts[end]
       // The 2 in 「新概念 2」 is not the start of 2024.
       if (!starts[at] || (isAlias && at > 0) || (isSingleDigit && !isWholeWord)) continue
-      best = Math.max(best, weight + (isWholeWord ? 0.5 : 0) + (isWholeWordOfQuery && piece === text ? 2 : 0))
+      // The old edition of a textbook says only 「人教版四年级上册」, and the new one adds since when it is used. That makes it no worse.
+      const isWholeName = isWholeWordOfQuery && !isVolume && piece === text
+      best = Math.max(best, weight + (isWholeWord ? 0.5 : 0) + (isWholeName ? 2 : 0))
     }
   })
   return best

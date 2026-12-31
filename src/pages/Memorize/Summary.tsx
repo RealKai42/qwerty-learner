@@ -11,6 +11,8 @@ import { Kbd } from '@/components/ui/kbd'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
+import BackupReminder from '@/pages/Typing/components/ResultScreen/BackupReminder'
+import HomeScreenTip from '@/pages/Typing/phone/HomeScreenTip'
 import { memorizeConfigAtom } from '@/store/memorizeAtom'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { DaySummary, PlanSettings } from '@/utils/memorize'
@@ -24,6 +26,8 @@ import IconChevronRight from '~icons/tabler/chevron-right'
 type SummaryProps = {
   summary: DaySummary
   settings: PlanSettings
+  /** Whether the user has just done the last card, and does not only come back to the page. */
+  hasFinished: boolean
   /** Returns whether there were more words. */
   onMore: () => Promise<boolean>
   /** The last word, when it was marked as known. */
@@ -34,7 +38,7 @@ type SummaryProps = {
 }
 
 /** All of today is done, or there was nothing to do. */
-export default function Summary({ summary, settings, known, onMore, onUndo, onClose }: SummaryProps) {
+export default function Summary({ summary, settings, hasFinished, known, onMore, onUndo, onClose }: SummaryProps) {
   const { t, i18n } = useTranslation()
   const isPhone = useIsPhone()
   const setConfig = useSetAtom(memorizeConfigAtom)
@@ -171,6 +175,12 @@ export default function Summary({ summary, settings, known, onMore, onUndo, onCl
             )}
             {summary.hasLearned && <LearnedLink className="mt-2 text-[15px]" />}
             {buttons}
+            {hasFinished && (
+              <>
+                {isPhone && <HomeScreenTip />}
+                <BackupReminder className={isPhone ? 'mt-4' : 'mt-7'} />
+              </>
+            )}
           </div>
         )}
       </div>

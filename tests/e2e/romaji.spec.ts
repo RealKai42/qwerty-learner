@@ -54,3 +54,10 @@ test('the keys of a Japanese input method count: a minus for ー, di for ぢ, an
   await page.keyboard.type('mizu', { delay: 40 })
   await expect.poll(() => readWord(page)).toBe('yama')
 })
+
+test('the sound of a Japanese word is called Japanese, not by how it is typed', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('japanese001')))
+  await page.goto('/')
+  const sound = page.locator('header').getByRole('button', { name: '发音及音标切换' })
+  await expect(sound).toHaveText('日语')
+})

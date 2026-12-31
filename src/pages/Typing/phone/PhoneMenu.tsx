@@ -78,7 +78,7 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
   const [isAutoReview, setIsAutoReview] = useAtom(isAutoReviewAtom)
   const canAutoReview = useAtomValue(canAutoReviewAtom)
   const isInReview = useAtomValue(chapterReviewAtom) !== null
-  const reviewCount = useReviewCount(`${currentDictId}/${status?.isFinished}`)
+  const { total: reviewCount } = useReviewCount(`${currentDictId}/${status?.isFinished}`)
   // English words come on cards, and the page has more to do than what is due.
   const isEnglish = useAtomValue(currentDictInfoAtom).language === 'en'
   const openComputerPage = useComputerPage()

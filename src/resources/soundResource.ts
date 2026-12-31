@@ -113,7 +113,7 @@ export const LANG_PRON_MAP: LanguagePronunciationMap = {
     defaultPronIndex: 0,
     pronunciation: [
       {
-        name: '罗马音',
+        name: '日语',
         pron: 'romaji',
       },
     ],

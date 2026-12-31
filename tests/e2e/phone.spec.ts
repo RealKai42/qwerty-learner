@@ -1175,7 +1175,7 @@ test('a phone without records says why, and leads to the import', async ({ page 
     await expect(page.getByText('电脑或其他浏览器里的记录不会自动过来')).toBeVisible()
   }
   await page.getByRole('button', { name: '导入备份' }).click()
-  await expect(page.getByRole('button', { name: '选择文件' })).toBeInViewport()
+  await expect(page.getByRole('button', { name: '选择文件', exact: true })).toBeInViewport()
 })
 
 test('a backup of a computer brings its records, and leaves the settings and the chapter of the phone', async ({ page, browser }) => {
