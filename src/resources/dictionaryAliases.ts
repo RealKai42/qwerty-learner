@@ -22,6 +22,18 @@ export type DictionaryAlias = {
   wasDescription?: boolean
 }
 
+/** How people ask for the first book of a language. */
+const forBeginners = (...names: string[]) =>
+  names.flatMap((name) => [
+    `${name}入门`,
+    `入门${name}`,
+    `${name}零基础`,
+    `零基础${name}`,
+    `零基础学${name}`,
+    `${name}初学者`,
+    `初学${name}`,
+  ])
+
 const GRADES = '一二三四五六七八九'.split('')
 
 export const dictionaryAliases: DictionaryAlias[] = [
@@ -289,7 +301,18 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['德国预科', 'Studienkolleg', 'FSP', 'TestAS'], ids: ['german-studienkolleg'] },
   { words: ['高考德语', '德语高考', '德语课标'], ids: ['german-gaozhong'] },
   { words: ['高考法语', '法语高考', '法语课标'], ids: ['french-gaozhong'] },
-  { words: ['法语入门', '基础法语', '法语高频词'], ids: ['french-common'] },
+  // 从零开始学，先学的排前面
+  { words: forBeginners('日语', '日文'), ids: ['japanese-hiragana', 'japanese-katakana', 'biaori-chuji-1', 'japanese002-zh'] },
+  { words: forBeginners('韩语', '韩文', '韩国语'), ids: ['yonsei-korean-1', 'topik-1'] },
+  { words: forBeginners('德语', '德文'), ids: ['goethe-a1'] },
+  { words: forBeginners('法语', '法文'), ids: ['french-common'] },
+  { words: forBeginners('西语', '西班牙语'), ids: ['spanish-common'] },
+  { words: forBeginners('俄语', '俄文'), ids: ['russian-chuzhong', 'russian-a1'] },
+  { words: forBeginners('葡语', '葡萄牙语'), ids: ['portuguese-basic'] },
+  { words: forBeginners('巴葡', '巴西葡语', '巴西葡萄牙语'), ids: ['portuguese-brazil'] },
+  { words: forBeginners('意大利语', '意语'), ids: ['italian-basic'] },
+  { words: forBeginners('印尼语', '印度尼西亚语'), ids: ['indonesian-basic'] },
+  { words: ['基础法语', '法语高频词'], ids: ['french-common'] },
   // The makers of these exams publish no lists of words. These cover most of the themes and the grammar of A2 to B2.
   {
     words: ['TCF', 'DELF', 'TEF', '法语考试', '法语 B1', '法语 B2'],
@@ -326,7 +349,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['法语论文', '学术法语', '法语学术'], ids: ['french-university'] },
   { words: ['法语家居', '法语家务'], ids: ['french-home'] },
   { words: ['法语新闻', '法语时事'], ids: ['french-news'] },
-  { words: ['西语入门', '西班牙语入门', '西语常用词', '西语高频词', '西班牙语高频词'], ids: ['spanish-common'] },
+  { words: ['西语常用词', '西语高频词', '西班牙语高频词'], ids: ['spanish-common'] },
   { words: ['西语进阶词'], ids: ['spanish-advanced-1', 'spanish-advanced-2'] },
   { words: ['西语中级词汇'], ids: ['spanish-advanced-1'] },
   { words: ['西语高级词汇'], ids: ['spanish-advanced-2'] },
@@ -348,7 +371,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['西语新闻', '西语时事'], ids: ['spanish-news'] },
   { words: ['高考西班牙语', '高考西语', '西语高考', '高中西语', '西语课标'], ids: ['spanish-gaozhong'] },
   { words: ['高考俄语', '俄语高考', '俄语课标'], ids: ['russian-gaozhong'] },
-  { words: ['初中俄语', '俄语入门', '俄语零基础'], ids: ['russian-chuzhong'] },
+  { words: ['初中俄语'], ids: ['russian-chuzhong'] },
   { words: ['俄语A1', 'ТЭУ'], ids: ['russian-a1'] },
   { words: ['俄语等级考试', '对外俄语考试', 'ТРКИ', 'TORFL'], ids: ['russian-a1', 'russian-a2', 'russian-b1'] },
   { words: ['俄语A2', 'ТБУ'], ids: ['russian-a2'] },

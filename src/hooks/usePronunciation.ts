@@ -47,7 +47,7 @@ export function speakWord(word: string, type: PronunciationType, options: VoiceO
 /** The address of a sound that is on this site. */
 const getOwnSound = (spoken: string, type: string) => `${import.meta.env.BASE_URL}sounds/${type}/${toSoundFile(spoken)}`
 
-export function generateWordSoundSrc(word: string, pronunciation: Exclude<PronunciationType, false>, notation?: string): string {
+function generateWordSoundSrc(word: string, pronunciation: Exclude<PronunciationType, false>, notation?: string): string {
   const cleaned = toSpoken(word, pronunciation)
   if (!cleaned) return ''
   const spoken = pronunciation === 'romaji' ? kanaReading(cleaned, notation) : cleaned
@@ -127,7 +127,7 @@ const missingSounds = new Set<string>()
 type Sounds = { src: string; fallback: string; replaced?: string; isTwin?: boolean }
 
 /** The sound of this site for a word whose letters can be read in two ways, or nothing for other words. */
-export function getTwinSoundSrc(type: PronunciationType, notation?: string): string {
+function getTwinSoundSrc(type: PronunciationType, notation?: string): string {
   const twin = toTwin(type, notation)
   return twin ? getOwnSound(twin, 'ru') : ''
 }
@@ -145,6 +145,13 @@ function chooseSounds(word: string, type: PronunciationType, notation?: string):
   // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
   const romaji = generateWordSoundSrc(word, type)
   return { src, fallback: romaji === src ? '' : romaji }
+}
+
+/** The addresses of the sound, the best one first, for a list that plays a word by itself. */
+export function getSoundSources(word: string, type: PronunciationType, notation?: string): string[] {
+  const { src, fallback, replaced = '' } = chooseSounds(word, type, notation)
+  // What Youdao did not have a moment ago may only have failed for once.
+  return Array.from(new Set([src, fallback, replaced])).filter(Boolean)
 }
 
 function createSound(src: string, isMissing = false): Howl {

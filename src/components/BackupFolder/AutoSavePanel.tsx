@@ -142,7 +142,7 @@ function FolderPanel({ isRestoring }: { isRestoring: boolean }) {
   return (
     <>
       <SettingRow label={label} description={description}>
-        <div className="flex shrink-0 gap-2">
+        <div className="flex shrink-0 gap-2 phone:flex-col">
           {status === 'paused' && (
             <Button type="button" onClick={onResume} disabled={isBusy}>
               {t('autoSave.resume')}

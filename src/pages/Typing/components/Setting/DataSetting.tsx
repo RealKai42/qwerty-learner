@@ -85,6 +85,12 @@ export default function DataSetting() {
   const backupDays = backupAt === undefined ? undefined : dayjs().startOf('day').diff(dayjs(backupAt).startOf('day'), 'day')
   const StatusIcon = backupDays === undefined && folder.status !== 'on' ? IconDatabase : IconCircleCheck
 
+  const autoSave = (
+    <SettingGroup title={t('autoSave.title')}>
+      <AutoSavePanel />
+    </SettingGroup>
+  )
+
   return (
     <SettingScroll>
       <div className="flex w-full items-center gap-3 rounded-xl bg-muted/60 px-4 py-3 text-left">
@@ -106,11 +112,7 @@ export default function DataSetting() {
           </p>
         </div>
       </div>
-      {!isPhone && (
-        <SettingGroup title={t('autoSave.title')}>
-          <AutoSavePanel />
-        </SettingGroup>
-      )}
+      {!isPhone && autoSave}
       <SettingGroup title={t('settings.data.backup')}>
         <SettingRow label={t('settings.data.exportLabel')} description={t('settings.data.exportDescription')}>
           <Button type="button" variant="outline" className="shrink-0" onClick={onClickExport} disabled={isBusy}>
@@ -133,6 +135,8 @@ export default function DataSetting() {
           {message.text}
         </p>
       )}
+      {/* A new phone comes here for a backup, which has to be in view. */}
+      {isPhone && autoSave}
     </SettingScroll>
   )
 }

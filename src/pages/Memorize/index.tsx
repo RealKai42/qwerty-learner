@@ -49,7 +49,9 @@ export default function MemorizePage() {
 
   const takeBack = useTakeBack()
   const [lastStep, setLastStep] = useState<LastStep>()
+  const [hasFinished, setHasFinished] = useState(false)
   const finish = (step?: LastStep) => {
+    setHasFinished(true)
     setLastStep(step)
     clear()
     setIsPlaying(false)
@@ -114,6 +116,7 @@ export default function MemorizePage() {
         <Summary
           summary={session.summary}
           settings={settings}
+          hasFinished={hasFinished}
           onMore={more}
           known={lastStep?.known?.name}
           onUndo={lastStep && undoLast}
