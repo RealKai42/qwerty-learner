@@ -99,7 +99,7 @@ test('a phone has a row of digits, and takes every spelling with its letters and
   }
   const failed = words.flatMap((entry) => {
     // Without its sign, 2/1 would be the beginning of 21.
-    const spellings = getAnswerSpellings(entry).filter((text) => !/^\d\/\d(\/|$)/.test(text))
+    const spellings = getAnswerSpellings(entry).filter((text) => !['1/2', '2/1', '2/9'].includes(text))
     const keys = spellings.map((text) => text.toLowerCase().replace(/[^a-z\d]/g, ''))
     // "St" can still become "Street".
     return keys.filter((text) => {
@@ -112,4 +112,5 @@ test('a phone has a row of digits, and takes every spelling with its letters and
   const january = { ...word('2 January', 'the second of January'), trans: [] }
   expect(type(january, '21').isDone).toBe(false)
   expect(type(january, '0201').isDone).toBe(true)
+  expect(type({ ...word('3 May', 'the third of May'), trans: [] }, '35').isDone).toBe(true)
 })

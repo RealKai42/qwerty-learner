@@ -133,10 +133,14 @@ export function matchAnswer(word: Pick<Word, 'name' | 'notation'>, input: string
 const toKeys = (text: string) => text.replace(/[^a-z\d]/gi, '').toLowerCase()
 
 /**
- * What can be typed on a phone, whose keys have letters and digits only. The signs come by themselves. Without the sign, 2/1 would be
- * the beginning of 21.
+ * What can be typed on a phone, whose keys have letters and digits only. The signs come by themselves. Without the sign, 2/1 is what
+ * others have meant as the 21st.
  */
-const getKeySpellings = (word: Pick<Word, 'name' | 'notation'>) => getAnswerSpellings(word).filter((text) => !/^\d\/\d(?:\/|$)/.test(text))
+const getKeySpellings = (word: Pick<Word, 'name' | 'notation'>) =>
+  getAnswerSpellings(word).filter((text) => {
+    const [, first, second] = /^(\d)\/(\d)$/.exec(text) ?? []
+    return !first || Number(first + second) > 31
+  })
 
 /** The same as `matchAnswer` for a phone. */
 export function matchAnswerKeys(word: Pick<Word, 'name' | 'notation'>, input: string): string | null {
@@ -154,9 +158,6 @@ export const getAnswerEndings = (word: Pick<Word, 'name' | 'notation'>, typed: s
 /** The same for the keys of a phone. */
 export const getKeyEndings = (word: Pick<Word, 'name' | 'notation'>, typed: string): string[] =>
   getAnswerEndings(word, typed).map(toKeys).filter(Boolean)
-
-/** How long after an answer they may begin, and may come one after the other, in milliseconds. */
-export const ENDING_TIME = 700
 
 /** The sign of the money. It is often printed on the answer sheet, and some keyboards do not have a £, so it may be left out. */
 export const getMoneySign = (text: string) => text.match(/^[£$](?=\d)/)?.[0] ?? ''

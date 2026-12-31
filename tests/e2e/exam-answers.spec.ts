@@ -138,6 +138,59 @@ test.describe('on a computer', () => {
     await expect.poll(() => readRecords(page)).toEqual([JUNE, SEPTEMBER, NAME].map(([name]) => [name, 0]))
   })
 
+  test('a key that was held back comes to the next one after a moment', async ({ page }) => {
+    await openAnswers(page, [STREET, ['Rennison', 'Rennison'], NAME], 'recall')
+    await start(page)
+    await page.keyboard.type('27 Bridge St', { delay: 25 })
+    await expect.poll(() => readRecords(page)).toHaveLength(1)
+    // They could be those of "Street".
+    await page.keyboard.type('re', { delay: 25 })
+    await expect.poll(() => readWord(page)).toBe('Re______')
+    await page.keyboard.type('nnison', { delay: 25 })
+    await expect.poll(() => readRecords(page)).toEqual([STREET, ['Rennison']].map(([name]) => [name, 0]))
+  })
+
+  test('a letter that was deleted again takes none of the next one', async ({ page }) => {
+    await openAnswers(page, [JUNE, ['Thackray', 'Thackray'], NAME], 'recall')
+    await start(page)
+    await page.keyboard.type('June 21s', { delay: 25 })
+    await page.keyboard.press('Backspace')
+    await page.keyboard.type('Thackray', { delay: 25 })
+    await expect.poll(() => readRecords(page)).toEqual([JUNE, ['Thackray']].map(([name]) => [name, 0]))
+  })
+
+  test('a held letter stays behind when another word is chosen', async ({ page }) => {
+    await openAnswers(page, [JUNE, ['Marsh', 'Marsh'], ['Stone', 'Stone'], NAME], 'recall')
+    await start(page)
+    await page.keyboard.type('June 21s', { delay: 25 })
+    await page.keyboard.press('Control+Shift+ArrowRight')
+    await expect.poll(() => readWord(page)).toBe('_____')
+    await page.waitForTimeout(1000)
+    expect(await readWord(page)).toBe('_____')
+    await page.keyboard.type('Stone', { delay: 25 })
+    await expect.poll(() => readRecords(page)).toEqual([JUNE, ['Stone']].map(([name]) => [name, 0]))
+  })
+
+  for (const [mode, typed, answer] of [
+    ['listen', '45.50 pounds', PRICE],
+    ['recall', 'June 21st', JUNE],
+  ] as const)
+    test(`"${typed}" is right each time in a loop`, async ({ page }) => {
+      await setBefore(page, { loopWordConfig: { times: 3 } })
+      await openAnswers(page, [answer, NAME], mode)
+      await start(page)
+      await page.keyboard.type(typed, { delay: 25 })
+      await expect.poll(() => readRecords(page)).toHaveLength(1)
+      await page.waitForTimeout(1500)
+      await page.keyboard.type(typed, { delay: 25 })
+      await expect
+        .poll(() => readRecords(page))
+        .toEqual([
+          [answer[0], 0],
+          [answer[0], 0],
+        ])
+    })
+
   test('an answer on show is typed as it is', async ({ page }) => {
     await openAnswers(page, [TIME, NAME], 'copy')
     await expect.poll(() => readWord(page)).toBe('9:30')
@@ -184,6 +237,35 @@ test.describe('on a phone', () => {
     await touchKeys(page, 'reet')
     await touchKeys(page, 'june21september12marlowe')
     await expect.poll(() => readRecords(page)).toEqual([DATE, PRICE, STREET, JUNE, SEPTEMBER, NAME].map(([name]) => [name, 0]))
+  })
+
+  test('what is read is no hint before the first key either', async ({ page }) => {
+    await emulatePhone(page)
+    await setBefore(page, { hasStartedOnPhone: true })
+    await openAnswers(page, [TIME, NAME], 'recall')
+    await expect(page.getByText('提示', { exact: true }).filter({ visible: true })).not.toHaveCount(0)
+    await expect(page.getByText(/half past nine/)).toHaveCount(0)
+  })
+
+  test('what is read is shown when there is no sound', async ({ page }) => {
+    await emulatePhone(page)
+    await setBefore(page, { hasStartedOnPhone: true, pronunciation: { isOpen: false } })
+    await openAnswers(page, [TIME, NAME], 'recall')
+    await expect(page.getByText(/half past nine/).filter({ visible: true })).not.toHaveCount(0)
+  })
+
+  test('held keys come to the next one after a moment', async ({ page }) => {
+    await emulatePhone(page)
+    await setBefore(page, { hasStartedOnPhone: true })
+    await openAnswers(page, [['£15', 'fifteen pounds'], ['pound', 'pound'], NAME], 'recall')
+    await expect(getKey(page, '1')).toBeVisible()
+    await touchKeys(page, '15pound')
+    await expect
+      .poll(() => readRecords(page))
+      .toEqual([
+        ['£15', 0],
+        ['pound', 0],
+      ])
   })
 
   test('a digit that a word shows by itself is no mistake on a keyboard', async ({ page }) => {

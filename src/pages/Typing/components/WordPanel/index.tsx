@@ -1,3 +1,4 @@
+import { AnswerEnding } from '../../answerEnding'
 import { UNDO_DURATION, useMarkedWord } from '../../hooks/useMarkedWord'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import ReviewNote from '../DailyReview/ReviewNote'
@@ -92,6 +93,13 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   })
 
   const typeLetterRef = useRef<(action: WordUpdateAction) => void>()
+  const [answerEnding] = useState(() => new AnswerEnding<WordUpdateAction>())
+  const isGoingOnRef = useRef(false)
+  // The word was chosen, and does not come after the one that was typed.
+  useLayoutEffect(() => {
+    if (!isGoingOnRef.current) answerEnding.clear()
+    isGoingOnRef.current = false
+  }, [answerEnding, words, index])
   const reloadCurrentWordComponent = useCallback(() => {
     setWordComponentKey((old) => old + 1)
   }, [])
@@ -105,6 +113,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
         reloadCurrentWordComponent()
       } else {
         setCurrentWordExerciseCount(0)
+        isGoingOnRef.current = true
         dispatch({ type: TypingStateActionType.NEXT_WORD })
       }
     } else {
@@ -182,6 +191,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   const [explainedWord, setExplainedWord] = useState<Word>()
   useLayoutEffect(() => setExplainedWord(undefined), [index, wordComponentKey, isListening])
   const isSoundOpen = useAtomValue(pronunciationIsOpenAtom)
+  useLayoutEffect(() => () => answerEnding.clear(), [answerEnding, isListening, isDictation])
   const [answeredWord, setAnsweredWord] = useState<Word>()
   useLayoutEffect(() => setAnsweredWord(undefined), [index, wordComponentKey, isListening])
   const isAnswerHidden = isDictation && answeredWord !== currentWord && isSoundOpen
@@ -224,6 +234,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
                   willRepeat={currentWordExerciseCount < loopWordTimes - 1}
                   onFinish={onFinish}
                   typeLetterRef={typeLetterRef}
+                  answerEnding={answerEnding}
                   onMarkedKnown={onMarkedKnown}
                   onMeaningDue={setExplainedWord}
                   onAnswerShown={setAnsweredWord}

@@ -1,3 +1,4 @@
+import { AnswerEnding } from '../answerEnding'
 import { canBeExtraLetter, noteWordEnd, takeExtraLetter } from '../extraLetters'
 import { useSkippedChapters } from '../hooks/useKnownChapters'
 import { useMarkedWord } from '../hooks/useMarkedWord'
@@ -46,11 +47,12 @@ import {
   loopWordConfigAtom,
   missedPracticeAtom,
   pronunciationConfigAtom,
+  pronunciationIsOpenAtom,
 } from '@/store'
 import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import type { Word } from '@/typings'
-import { ENDING_TIME, SHORT_ANSWER_BREAK, findAnswer, getKeyEndings, isExamAnswer } from '@/utils/examAnswers'
+import { SHORT_ANSWER_BREAK, findAnswer, getKeyEndings, isExamAnswer } from '@/utils/examAnswers'
 import { HANGUL_KEYS } from '@/utils/hangul'
 import { hasLatinAccents } from '@/utils/letterKeys'
 import { getPlainWord, getWrittenWord, hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
@@ -98,6 +100,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const { isOpen: isKeySoundOpen, isOpenClickSound } = useAtomValue(keySoundsConfigAtom)
   const [playKeySound, playWrongSound, playRightSound] = useKeySounds()
   const { foreignFont, translateFont } = useAtomValue(fontSizeConfigAtom)
+  const isSoundOpen = useAtomValue(pronunciationIsOpenAtom)
   const canPlaySound = useCanPlaySound()
   const canAutoPlay = isTyping && canPlaySound && (isListening || isAutoPlayInDictation || !isDictation)
   const isLetterCountHidden = useAtomValue(isLetterCountHiddenAtom)
@@ -189,6 +192,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     if (!later.isEmpty || !attempt || isFinished || !words[index]) return
     if (attempt.practiceId === practiceId && attempt.word === words[index]) return
     const isSameChapter = attempt.practiceId === practiceId && attempt.word === words[placeRef.current]
+    answerEnding.clear()
     attempts.leave(attempt, isSameChapter ? placeRef.current : undefined)
     loopCountRef.current = 0
     showWord(index)
@@ -262,29 +266,25 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   }, [settle, attempts, dispatch])
 
   const lastWordRef = useRef<WordAttempt>()
-  /** What can still belong to the answer before. `held` has the keys that were taken for that. */
-  const endingsRef = useRef<{ texts: string[]; time: number; held: { press: Press; now: number }[] }>({ texts: [], time: 0, held: [] })
+  const [answerEnding] = useState(() => new AnswerEnding<{ press: Press; now: number }>())
+  useEffect(() => () => answerEnding.clear(), [answerEnding, isListening, isDictation])
+  const typeHeld = useStableCallback((letter?: string) => {
+    const typing = attemptRef.current?.typing
+    const isWaiting = typing && !typing.isDone && typing.times.length === 0
+    answerEnding.release((letters) => !!isWaiting && typing.canBeginWith(letters), letter).forEach(({ press, now }) => onPress(press, now))
+  })
   /** The answer is right, and its writer goes on with the rest of a longer spelling. */
   const takeEnding = (press: Press, now: number, { typing }: WordAttempt) => {
-    const { texts, time, held } = endingsRef.current
-    if (texts.length === 0 || !press.letter || typing.isDone) return false
-    const rest = texts.filter((text) => text[0] === press.letter?.toLowerCase()).map((text) => text.slice(1))
-    if (rest.length > 0 && now - time < ENDING_TIME && typing.times.length === 0) {
-      endingsRef.current = { texts: rest, time: now, held: [...held, { press, now }] }
-      return true
-    }
-    endingsRef.current = { texts: [], time: 0, held: [] }
-    // They were the first letters of this word.
-    if (held.length === 0 || !typing.canBeginWith(held.map(({ press }) => press.letter).join('') + press.letter)) return false
-    held.forEach((key) => onPress(key.press, key.now))
+    if (!answerEnding.isOpen || !press.letter || (typing.times.length > 0 && !typing.isDone)) return false
+    if (answerEnding.take(press.letter, { press, now }, typing.isDone ? undefined : () => typeHeld())) return true
+    typeHeld(press.letter)
     return false
   }
-  const finishWord = (attempt: WordAttempt, extraTime = 0) => {
-    endingsRef.current = {
-      texts: attempt.dictation && isExamAnswer(attempt.word, language) ? getKeyEndings(attempt.word, attempt.typing.text) : [],
-      time: performance.now() + extraTime,
-      held: [],
-    }
+  const finishWord = (attempt: WordAttempt, isLate = false) => {
+    answerEnding.begin(
+      attempt.dictation && isExamAnswer(attempt.word, language) ? getKeyEndings(attempt.word, attempt.typing.text) : [],
+      isLate,
+    )
     lastWordRef.current = attempt
     noteWordEnd(attempt.word)
     const isLoop = loopCountRef.current < loopTimes - 1
@@ -347,7 +347,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     shortAnswerTimerRef.current = window.setTimeout(() => {
       if (attemptRef.current !== attempt || typing.isDone) return
       typing.finishAs(text)
-      finishWord(attempt, SHORT_ANSWER_BREAK)
+      finishWord(attempt, true)
     }, SHORT_ANSWER_BREAK)
   }
 
@@ -627,7 +627,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             isDictation={isDictation}
             isListening={isListening}
             isTransVisible={isListening ? isExplained : isTransVisible}
-            isAnswerHidden={isDictation && canAutoPlay && !hasNoSound && !typing.isShown && !typing.isDone && !isPeeking}
+            isAnswerHidden={isDictation && isSoundOpen && silentWord !== word && !typing.isShown && !typing.isDone && !isPeeking}
             scale={textScale}
           />
         </div>
