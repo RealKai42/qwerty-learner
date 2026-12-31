@@ -1,6 +1,6 @@
 import type { BackupFile, Row } from './backup-helpers'
 import { START, wordRecord, writeData } from './backup-helpers'
-import { type Page, expect, readWord } from './setup'
+import { type Page, expect, readWord, showMistakes } from './setup'
 
 export const FOLDER = 'QwertyLearner'
 
@@ -127,6 +127,7 @@ export async function seed(page: Page, count: number, storage: Record<string, un
 
 /** Opens the practice of the two mistakes. */
 export async function openMistakes(page: Page) {
+  await showMistakes(page)
   await page.goto('/error-book')
   await page.getByRole('button', { name: '开始练习' }).click()
   await expect.poll(() => readWord(page)).not.toBe('')

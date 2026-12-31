@@ -1,4 +1,4 @@
-import { type Page, expect, readWord, test } from './setup'
+import { type Page, expect, readWord, showMistakes, test } from './setup'
 
 async function setStorage(page: Page, values: Record<string, unknown>) {
   await page.addInitScript((entries) => {
@@ -120,6 +120,7 @@ test.describe('error book', () => {
 })
 
 test('a review of mistakes goes back to the chapter from before it', async ({ page }) => {
+  await showMistakes(page)
   await makeMistakes(page, [1])
   // The mistake is saved in the background.
   await page.waitForTimeout(300)
@@ -141,6 +142,7 @@ test('a review of mistakes goes back to the chapter from before it', async ({ pa
 })
 
 test('a review that continues after a refresh still goes back to the chapter from before it', async ({ page }) => {
+  await showMistakes(page)
   await makeMistakes(page, [1])
   // The mistake is saved in the background.
   await page.waitForTimeout(300)
@@ -438,6 +440,7 @@ test.describe('a review that goes on after a refresh', () => {
 
   /** Starts a review of the first words of the chapter, and refreshes after one of them. */
   async function continueReview(page: Page, wordCount: number) {
+    await showMistakes(page)
     await makeMistakes(page, Array(wordCount).fill(1))
     // The mistake is saved in the background.
     await page.waitForTimeout(300)

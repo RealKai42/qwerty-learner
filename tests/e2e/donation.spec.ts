@@ -1,4 +1,4 @@
-import { type Page, expect, readWord, test } from './setup'
+import { type Page, expect, readWord, showMistakes, test } from './setup'
 import { readFile } from 'node:fs/promises'
 
 test('thanks with a picture, which supporters can open again', async ({ page }) => {
@@ -158,6 +158,7 @@ for (const [width, height] of [
 
 /** Finishes a chapter with two mistakes from the error book, after five chapters and some more words. */
 async function finishErrorBook(page: Page, moreWords = 0) {
+  await showMistakes(page)
   // This visit creates the database.
   await page.goto('/error-book')
   await expect(page.getByText('还没有错词')).toBeVisible()

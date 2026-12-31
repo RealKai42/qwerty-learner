@@ -8,7 +8,7 @@ import { memorizeConfigAtom } from '@/store/memorizeAtom'
 import { showNotice } from '@/store/noticeAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import type { LanguageType } from '@/typings'
-import type { PlanSettings, TodayCount } from '@/utils/memorize'
+import type { PlanSettings } from '@/utils/memorize'
 import { countToday } from '@/utils/memorize'
 import { countTodaysReview, startTodaysReview } from '@/utils/review'
 import { useAtomValue } from 'jotai'
@@ -16,16 +16,15 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 
-/** What the cards need to know to choose the words of today. `isOnPage` is false for the review that the practice offers. */
+/** What the cards need to know to choose the words of today. `isOnPage` is false for the review of today, which has only words from the practice. */
 export function usePlanSettings(isOnPage = false): PlanSettings {
-  const { newPerDay, source, hasStarted } = useAtomValue(memorizeConfigAtom)
+  const { newPerDay, source } = useAtomValue(memorizeConfigAtom)
   const place = useAtomValue(currentPlaceAtom)
   const dictId = place?.dictId
   const chapter = place?.chapter ?? 0
-  const hasFresh = isOnPage || hasStarted
   return useMemo(
-    () => ({ newPerDay, source, hasFresh, place: dictId === undefined ? undefined : { dictId, chapter } }),
-    [newPerDay, source, hasFresh, dictId, chapter],
+    () => ({ newPerDay, source, hasFresh: isOnPage, place: dictId === undefined ? undefined : { dictId, chapter } }),
+    [newPerDay, source, isOnPage, dictId, chapter],
   )
 }
 
@@ -33,15 +32,15 @@ export function usePlanSettings(isOnPage = false): PlanSettings {
 export const START_CARDS_PATH = '/memorize?review'
 
 /** English words are reviewed on cards. */
-const countReviews = async (language: LanguageType, settings: PlanSettings): Promise<TodayCount> =>
-  language === 'en' ? countToday(settings) : { total: await countTodaysReview(language), freshCount: 0 }
+const countReviews = async (language: LanguageType, settings: PlanSettings): Promise<number> =>
+  language === 'en' ? countToday(settings) : countTodaysReview(language)
 
-/** How many words are left to review today, and how many new ones are among them. Pass something that changes when there may be new records. */
+/** How many words are left to review today. Pass something that changes when there may be new records. */
 export function useReviewCount(revision: unknown) {
   const { language } = useAtomValue(currentDictInfoAtom)
   // The user may have taken a word out of a dictionary of their own.
   const dictsVersion = useAtomValue(customDictsVersionAtom)
-  const [count, setCount] = useState<TodayCount>({ total: 0, freshCount: 0 })
+  const [count, setCount] = useState(0)
   const settings = usePlanSettings()
 
   useEffect(() => {
@@ -76,8 +75,8 @@ export function useLeftReviewCount(isReady: boolean): number | undefined {
     if (!isReady) return
     let isStale = false
     countReviews(language, settings)
-      .then(({ total }) => {
-        if (!isStale) setCount(total)
+      .then((count) => {
+        if (!isStale) setCount(count)
       })
       .catch((error) => console.error('读取今日复习时出错：', error))
     return () => {

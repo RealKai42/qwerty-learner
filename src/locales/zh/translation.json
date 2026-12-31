@@ -1162,7 +1162,6 @@
     "start": "今日复习 {{total}} 词",
     "back": "返回章节",
     "tooltip": "练过的词，今天该复习 {{total}} 个",
-    "tooltipNew": "今天要记 {{total}} 个，其中新词 {{news}} 个",
     "note": "看释义默写。想不起来就按住 {{key}} 看答案，这个词明天会再来",
     "noteWithoutHotkey": "看释义默写。想不起来就把鼠标移到单词上看答案，这个词明天会再来",
     "noteOnPhone": "看释义默写。想不起来，按住横线看一眼，这个词明天会再来",
@@ -1938,6 +1937,7 @@
     "settings": {
       "title": "记单词设置",
       "newPerDay": "每天新词",
+      "load0": "不学新词，只复习练过的词。",
       "load5": "每天坚持的话，两个月后每天复习 30 个左右，约 6 分钟。到期的词多了，新词会自动减少。",
       "load10": "每天坚持的话，两个月后每天复习 60 个左右，约 12 分钟。到期的词多了，新词会自动减少。",
       "load20": "每天坚持的话，两个月后每天复习 120 个左右，约 24 分钟。到期的词多了，新词会自动减少。",
@@ -1956,19 +1956,14 @@
       "soundDetail": "先读单词，翻开答案后再读例句。和练习页是同一个设置。"
     },
     "pace": {
-      "learned": "「{{name}}」共 {{total}} 个词，用卡片或默写记过 {{learned}}\u00a0个",
-      "measured": "照现在的速度，大约还要 {{time}}",
-      "planned": "每天 {{count}} 个，大约要 {{time}}",
-      "finished": "全部记过了",
-      "days_one": "{{count}} 天",
-      "days_other": "{{count}} 天",
-      "months_one": "{{count}} 个月",
-      "months_other": "{{count}} 个月",
-      "learnedOnly": "共 {{total}} 个词，用卡片或默写记过 {{learned}}\u00a0个",
-      "known": "熟词 {{total}} 个"
+      "practiced": "「{{name}}」共 {{total}} 个词，练过 {{practiced}}\u00a0个",
+      "practicedOnly": "共 {{total}} 个词，练过 {{practiced}}\u00a0个",
+      "finished": "全部练过了",
+      "known": "其中熟词 {{total}} 个",
+      "otherKnown": "另有没练过的熟词 {{total}} 个"
     },
     "list": {
-      "title": "背过的词",
+      "title": "考过的词",
       "sorted": "按下次复习的时间排列",
       "search": "搜索单词或释义",
       "clear": "清除搜索",
@@ -1980,7 +1975,7 @@
       "inDays_one": "{{count}} 天后",
       "inDays_other": "{{count}} 天后",
       "next": "下次复习：{{date}}",
-      "empty": "还没有背过的词",
+      "empty": "还没有考过的词",
       "emptyDetail": "在「记单词」里考过的词会排在这里，能看到每个词下次什么时候复习。",
       "begin": "去记单词",
       "back": "返回记单词",
