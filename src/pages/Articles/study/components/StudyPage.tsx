@@ -6,24 +6,21 @@ import type { PasteSession } from '../../components/PasteDialog'
 import PasteDialog, { createEditSession } from '../../components/PasteDialog'
 import { useArticleSaving } from '../../useArticleSaving'
 import { openPastedText } from '../paste'
+import { startText } from '../study'
+import { useCatchUp } from '../useCatchUp'
 import type { LoadedStudy } from '../useStudy'
 import { useStudy } from '../useStudy'
 import ChoosePage from './ChoosePage'
-import EndPage from './EndPage'
-import ReadingPage from './ReadingPage'
 import ResultPage from './ResultPage'
 import WordsPage from './WordsPage'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import { PageLoading } from '@/components/PageShell'
 import { Button } from '@/components/ui/button'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
-import { useStableCallback } from '@/hooks/useStableCallback'
 import { showNotice } from '@/store/noticeAtom'
 import { getArticleUrl } from '@/utils/articleUrl'
-import { readSavedProgress } from '@/utils/db/articles'
-import type { IStudy } from '@/utils/db/study'
 import { useSetAtom } from 'jotai'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useLocation, useNavigate } from 'react-router-dom'
 
@@ -32,11 +29,13 @@ type StudyPageProps = {
   /** Whether the user has come to change the words of an article that is begun. */
   isChanging: boolean
   onReload: () => void
+  /** After the words are changed. */
+  onChanged: () => void
   onLeave: () => void
 }
 
 /** An article whose new words are learned before it is read: one step at a time. */
-export default function StudyPage({ loaded, isChanging, onReload, onLeave }: StudyPageProps) {
+export default function StudyPage({ loaded, isChanging, onReload, onChanged, onLeave }: StudyPageProps) {
   const { t } = useTranslation()
   const navigate = useNavigate()
   const { state } = useLocation()
@@ -47,23 +46,15 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
   const [session, setSession] = useState<PasteSession>()
   useLeaveOnEscape(onLeave)
 
-  const save = (next: IStudy) => {
-    page.save(next)
-    if (next.step === 'typing') onReload()
-  }
-
-  // Another tab can have gone on with the article, or changed it.
-  const readAgain = useStableCallback(async () => {
-    if (document.visibilityState !== 'visible') return
-    // What the user has changed about the words is not saved yet.
-    if (isChanging) return (await page.catchUp()) ? undefined : onReload()
-    const saved = await readSavedProgress(article.id)
-    if (saved && saved.usedAt > page.getUsedAt()) onReload()
-  })
+  // The text and the end have pages of their own.
+  const isHere = isChanging || ['new', 'words', 'result'].includes(study.step)
+  const onReloadRef = useRef(onReload)
+  onReloadRef.current = onReload
   useEffect(() => {
-    document.addEventListener('visibilitychange', readAgain)
-    return () => document.removeEventListener('visibilitychange', readAgain)
-  }, [readAgain])
+    if (!isHere) onReloadRef.current()
+  }, [isHere])
+
+  useCatchUp(page, onReload, isChanging)
 
   const openText = async (text: string) => {
     const opened = await openPastedText(text)
@@ -75,8 +66,7 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
 
   const failed = hasSaveFailed && <SaveFailed text={t('article.saveFailed')} onRetry={saveAgain} />
 
-  // The page that types the sentences is on its way.
-  if (study.step === 'typing') return <PageLoading />
+  if (!isHere) return <PageLoading />
 
   if (study.step === 'new' || isChanging) {
     if (page.isIndexMissing || !words || rows === undefined || page.isWaiting)
@@ -92,8 +82,21 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
                   {t('common.retry')}
                 </Button>
                 {study.step === 'new' && (
-                  <Button type="button" variant="outline" onClick={() => save({ ...study, step: 'typing' })}>
-                    {t('study.choose.type')}
+                  <Button
+                    type="button"
+                    variant="outline"
+                    onClick={() =>
+                      page.save(
+                        startText(
+                          article.starts.map((start) => article.lines[start].id),
+                          article.lines,
+                          [],
+                          'type',
+                        ),
+                      )
+                    }
+                  >
+                    {t('study.choose.text')}
                   </Button>
                 )}
               </div>
@@ -111,9 +114,10 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
           study={study}
           words={words}
           rows={rows}
-          onSave={save}
+          index={page.progress.index}
+          onSave={page.save}
           onRename={(name) => void page.rename(name)}
-          onDone={() => isChanging && onLeave()}
+          onDone={() => isChanging && onChanged()}
           onLeave={onLeave}
           onReload={onReload}
           onEditText={async () => {
@@ -139,8 +143,7 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
 
   const filled = sections.filter(([from, to]) => to > from).length
   const number = sections.slice(0, study.unit + 1).filter(([from, to]) => to > from).length
-  const isInSection = filled > 1 && study.step !== 'end' && !(study.extra && !study.isPaused)
-  const isWaiting = page.isWaiting && study.step !== 'text'
+  const isInSection = filled > 1 && !(study.extra && !study.isPaused)
   return (
     <>
       {failed}
@@ -151,16 +154,12 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
         onClose={onLeave}
         closeText={t('article.back')}
       >
-        {isWaiting ? (
+        {page.isWaiting ? (
           <PageLoading />
         ) : study.step === 'words' ? (
           <WordsPage key={`${study.unit}/${page.currentWords.map(({ name }) => name).join()}`} page={page} />
-        ) : study.step === 'result' ? (
-          <ResultPage page={page} />
-        ) : study.step === 'end' ? (
-          <EndPage page={page} onLeave={onLeave} />
         ) : (
-          <ReadingPage key={study.unit} page={page} />
+          <ResultPage page={page} />
         )}
       </PageFrame>
     </>

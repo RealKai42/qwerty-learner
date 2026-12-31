@@ -1,51 +1,48 @@
-import HintSwitcher from '../../Sentence/components/HintSwitcher'
-import ReadAloudButton from '../../Sentence/components/ReadAloudButton'
 import SaveFailed from '../../Sentence/components/SaveFailed'
-import SentenceSetting from '../../Sentence/components/SentenceSetting'
 import VoiceNotice from '../../Sentence/components/VoiceNotice'
 import { TextLanguageProvider } from '../../Sentence/textLanguage'
+import type { OwnArticleActions } from '../study/components/ArticleEntry'
 import { openPastedText } from '../study/paste'
 import { useArticlePage } from '../useArticlePage'
+import type { ArticleResultsProps } from '../useArticleResults'
 import { usePaste } from '../usePaste'
-import { ArticleNameButton, PartButton } from './ArticleButtons'
+import ArticleHeader from './ArticleHeader'
 import ArticlePractice from './ArticlePractice'
-import ArticleResults from './ArticleResults'
+import ArticleResults, { OwnArticleResults } from './ArticleResults'
 import Notice from './Notice'
 import type { PasteSession } from './PasteDialog'
 import PasteDialog, { createEditSession, createPasteSession } from './PasteDialog'
 import PageContent from '@/components/PageContent'
-import { PageLoading, ShellHeader, ShellNotices } from '@/components/PageShell'
-import Tooltip from '@/components/Tooltip'
+import { PageLoading, ShellNotices } from '@/components/PageShell'
 import { Button } from '@/components/ui/button'
-import { SettingSwitch } from '@/components/ui/setting-row'
-import { TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
-import MoreMenu from '@/pages/Typing/components/MoreMenu'
 import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
 import KeyboardNotice from '@/pages/Typing/components/WordPanel/components/KeyboardNotice'
-import { articleConfigAtom } from '@/store/articleAtom'
 import type { IArticleProgress } from '@/utils/db/articles'
-import { useAtom } from 'jotai'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Navigate } from 'react-router-dom'
-import IconPencil from '~icons/tabler/pencil'
 
 type ArticlePageProps = {
   id: string
-  /** Learns the new words of a pasted article before it is read. */
-  onChooseWords?: (progress: IArticleProgress) => void
+  /** For an article that the user has pasted. */
+  own?: OwnArticleActions
 }
 
 /** One article on a computer: the typing, its results, and the editor of a pasted one. Another article needs a new key. */
-export default function ArticlePage({ id, onChooseWords }: ArticlePageProps) {
+export default function ArticlePage({ id, own }: ArticlePageProps) {
   const { t } = useTranslation()
   const needsKeyboard = useNeedsKeyboard()
   const [session, setSession] = useState<PasteSession>()
-  const page = useArticlePage({ id, isBlocked: needsKeyboard, onEditAgain: (article) => setSession(createEditSession(article)) })
+  const page = useArticlePage({
+    id,
+    isBlocked: needsKeyboard,
+    onEditAgain: (article) => setSession(createEditSession(article)),
+    onReload: own?.onReload,
+  })
   const { article, status, round, mode, isTyping, practice, outcome, results, readAloud, leave, notice } = page
-  const [config, setConfig] = useAtom(articleConfigAtom)
+  const isOwnText = !!article?.text && isTyping && !page.isExercise
   useLeaveOnEscape(() => leave())
 
   // Over the article, so that Esc leads back to the same sentence.
@@ -66,51 +63,24 @@ export default function ArticlePage({ id, onChooseWords }: ArticlePageProps) {
 
   return (
     <TextLanguageProvider value={page.language}>
-      <ShellHeader>
-        <div className="flex min-w-0 items-center">
-          {article && <ArticleNameButton article={article} onLeave={leave} />}
-          {article && round && isTyping && page.isWhole && article.starts.length > 1 && (
-            <PartButton article={article} results={round.results} index={page.index} onChange={page.goTo} />
-          )}
-        </div>
-        <div className="ml-auto flex shrink-0 items-center gap-0.5 lg:gap-1.5">
-          {article && mode && isTyping && !page.isExercise && <HintSwitcher hints={page.hints} value={mode} onChange={page.setMode} />}
-          {article?.text && round && onChooseWords && isTyping && !page.isExercise && (
-            <Tooltip content={t('study.chooseDetail')} placement="bottom">
-              <button type="button" className={`${TOOL_BUTTON} ${TOOL_OFF}`} onClick={() => onChooseWords(round.progress)}>
-                {t('study.chooseWords')}
-              </button>
-            </Tooltip>
-          )}
-          {article?.text && isTyping && !page.isExercise && (
-            <Tooltip content={t('article.edit.title')} placement="bottom">
-              <button
-                type="button"
-                aria-label={t('article.edit.title')}
-                className={`${TOOL_BUTTON} ${TOOL_OFF}`}
-                onClick={(e) => {
-                  e.currentTarget.blur()
-                  readAloud.stop()
-                  page.hideNotice()
-                  setSession(createEditSession(article))
-                }}
-              >
-                <IconPencil className={TOOL_ICON} />
-              </button>
-            </Tooltip>
-          )}
-          {!outcome && <ReadAloudButton isDisabled={!isTyping} onClick={page.listen} />}
-          <SentenceSetting label={t('article.settings.title')}>
-            <SettingSwitch
-              label={t('article.settings.translation')}
-              description={t(article?.text ? 'article.settings.noTranslation' : 'article.settings.translationDetail')}
-              checked={config.isTranslationShown}
-              onChange={(isTranslationShown) => setConfig((old) => ({ ...old, isTranslationShown }))}
-            />
-          </SentenceSetting>
-          <MoreMenu />
-        </div>
-      </ShellHeader>
+      <ArticleHeader
+        article={article}
+        onLeave={leave}
+        part={round && isTyping && page.isWhole ? { results: round.results, index: page.index, onChange: page.goTo } : undefined}
+        view={isOwnText ? { value: 'type', onChange: page.read } : undefined}
+        hint={mode && isTyping && !page.isExercise ? { hints: page.hints, value: mode, onChange: page.setMode } : undefined}
+        onWords={isOwnText && own && round ? () => own.onWords(round.progress) : undefined}
+        onEdit={
+          isOwnText
+            ? () => {
+                readAloud.stop()
+                page.hideNotice()
+                setSession(createEditSession(article))
+              }
+            : undefined
+        }
+        listen={outcome ? undefined : { isDisabled: !isTyping, onClick: page.listen }}
+      />
       <ShellNotices>
         {page.hasSaveFailed && <SaveFailed text={t('article.saveFailed')} onRetry={page.saveAgain} />}
         {isTyping && mode && (
@@ -140,7 +110,7 @@ export default function ArticlePage({ id, onChooseWords }: ArticlePageProps) {
           !results ? (
             <PageLoading />
           ) : (
-            <ArticleResults
+            <Results
               key={outcome.round}
               article={article}
               outcome={outcome}
@@ -150,6 +120,8 @@ export default function ArticlePage({ id, onChooseWords }: ArticlePageProps) {
               onRestart={page.restart}
               onGoOn={page.typeRest}
               onExercise={page.startExercise}
+              progress={round?.progress}
+              onReopen={page.reopen}
             />
           )
         ) : needsKeyboard ? (
@@ -174,4 +146,13 @@ export default function ArticlePage({ id, onChooseWords }: ArticlePageProps) {
       />
     </TextLanguageProvider>
   )
+}
+
+type ResultsProps = ArticleResultsProps & { progress?: IArticleProgress; onReopen: () => void }
+
+function Results({ progress, onReopen, ...props }: ResultsProps) {
+  const { article, outcome } = props
+  if (article.text && progress?.study && outcome.kind !== 'open')
+    return <OwnArticleResults {...props} article={{ ...article, text: article.text }} progress={progress} onReopen={onReopen} />
+  return <ArticleResults {...props} />
 }

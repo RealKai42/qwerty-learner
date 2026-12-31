@@ -7,7 +7,7 @@ import { getMeaning, loadMeanings } from '../loadWords'
 import { findMenuLines } from '../pageRows'
 import { MAX_NAME_LENGTH, getPasteNote, guessName } from '../paste'
 import { splitSections } from '../split'
-import { changeWords, getResult, getSections, startLearning, startReading } from '../study'
+import { changeWords, getResult, getSections, startLearning, startText } from '../study'
 import type { ArticleWords } from '../useWords'
 import { useMeanings } from '../useWords'
 import type { FoundWord } from '../words'
@@ -18,8 +18,7 @@ import { MainButton, OtherButton } from './StudyButtons'
 import type { Tip } from './WordTip'
 import WordTip, { TipButton } from './WordTip'
 import Tooltip from '@/components/Tooltip'
-import Sheet from '@/components/phone/Sheet'
-import { PHONE_BUTTON, PHONE_ICON_BUTTON } from '@/components/phone/styles'
+import { PHONE_ICON_BUTTON } from '@/components/phone/styles'
 import { Menu, MenuContent, MenuRadioGroup, MenuRadioItem, MenuTrigger } from '@/components/ui/menu'
 import { isComposing } from '@/components/ui/search-field'
 import { Segmented } from '@/components/ui/segmented'
@@ -39,7 +38,6 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconChevronDown from '~icons/tabler/chevron-down'
 import IconChevronLeft from '~icons/tabler/chevron-left'
-import IconDots from '~icons/tabler/dots'
 import IconX from '~icons/tabler/x'
 
 /** Words without a meaning that the list shows at most. */
@@ -62,6 +60,8 @@ type ChoosePageProps = {
   study: IStudy
   words: ArticleWords
   rows: DictRows | null
+  /** The sentence that the user is at. */
+  index: number
   onSave: (study: IStudy) => void
   onRename: (name: string) => void
   /** After the words or the text have changed. */
@@ -80,6 +80,7 @@ const textsBefore = new Map<string, { lines: ArticleLine[]; count: number }>()
 export default function ChoosePage(props: ChoosePageProps) {
   const { article, study, words, rows, onSave, onRename, onDone, onReload, onEditText, onPaste } = props
   const { index, analysis, isTech } = words
+  const place = props.index
   const { lines, text } = article
   const { t } = useTranslation()
   const isPhone = useIsPhone()
@@ -111,7 +112,6 @@ export default function ChoosePage(props: ChoosePageProps) {
     runWhenClosed(action)
   }
   const onLeave = () => leave(props.onLeave)
-  const [isMenuOpen, setIsMenuOpen] = useState(false)
   const textRef = useRef<HTMLDivElement>(null)
 
   // Every save makes another `study`, but with the same results.
@@ -205,16 +205,19 @@ export default function ChoosePage(props: ChoosePageProps) {
 
   const isJustShown = useIsJustShown(MIN_TIME_TO_START)
   const isStartingRef = useRef(false)
-  const start = async (isTextOnly: boolean) => {
-    if (isStartingRef.current || isJustShown()) return
+  /** `isAtOnce`: there is nothing to choose. */
+  const start = async (isTextOnly: boolean, isAtOnce = false) => {
+    if (isStartingRef.current || (isJustShown() && !isAtOnce)) return
     isStartingRef.current = true
     try {
       // The words that were taken out are not offered again.
       const known = Array.from(new Set([...config.known, ...Array.from(removed)])).filter((key) => !added.has(key))
-      setConfig((old) => ({ ...old, known }))
+      setConfig((old) => ({ ...old, known, ...(isNew && canLearn && { isWithoutWords: isTextOnly }) }))
+      const view = config.view ?? undefined
       const title = name.trim() || text.name
       if (isTextOnly && isNew) {
-        onSave(startReading(lines, pickedKeys))
+        const ids = splitSections(lines, []).map((start) => lines[start].id)
+        onSave(startText(ids, lines, pickedKeys, view, place))
         return leave(onDone)
       }
       await loadMeanings(index, pickedKeys)
@@ -225,7 +228,7 @@ export default function ChoosePage(props: ChoosePageProps) {
       const dict = words.length > 0 || study.dict ? await saveDictionary(next, title, lines, words, study.words) : undefined
       onSave(
         isNew
-          ? startLearning({ starts: startIds, words: studyWords, dict }, lines)
+          ? startLearning({ starts: startIds, words: studyWords, dict }, lines, view, place)
           : { ...changeWords(study, lines, { starts: startIds, words: studyWords }), dict },
       )
       leave(onDone)
@@ -237,7 +240,10 @@ export default function ChoosePage(props: ChoosePageProps) {
     }
   }
   const canLearn = list.length > 0
-  useEnter(() => start(!canLearn), { hasSpace: false })
+  /** Someone who has only typed the last article does the same with this one. */
+  const isTypist = isNew && !study.before && canLearn && config.isWithoutWords === true && config.view === 'type'
+  const isMainText = !canLearn || isTypist
+  useEnter(() => start(isMainText), { hasSpace: false })
   usePaste((text) => isNew && onPaste(text))
 
   // The rows of the text that look like the menus of a page.
@@ -308,16 +314,25 @@ export default function ChoosePage(props: ChoosePageProps) {
   )
 
   const note = getPasteNote(article.id)
+  // Without any new word, the text itself is next, unless there is something else to see here.
+  const isEmpty = isNew && !study.before && study.count === undefined && !canLearn && !note && clutter.length === 0 && !beforeClutter
+  const startRef = useRef(start)
+  startRef.current = start
+  useEffect(() => {
+    if (isEmpty && areKnownWordsReady) void startRef.current(true, true)
+  }, [isEmpty, areKnownWordsReady])
   const mainText = !isNew
     ? t('article.edit.save')
     : !canLearn
-      ? t('study.choose.read')
+      ? t('study.choose.text')
       : !hasSections
         ? t('study.choose.learn', { count: list.length })
         : firstCount > 0
           ? t('study.choose.learnFirst', { count: firstCount })
           : t('study.readSection', { number: 1 })
-  const startTyping = () => onSave({ ...study, step: 'typing' })
+  const learnButton = { text: mainText, go: () => start(!canLearn) }
+  const textButton = { text: t('study.choose.read'), go: () => start(true) }
+  const [main, other] = isTypist ? [textButton, learnButton] : [learnButton, isNew && canLearn ? textButton : undefined]
 
   const levelNames = STUDY_LEVELS.map((level) => ({ value: `${level}`, name: t(`study.levels.${level}`) }))
   const canSetLevel = isNew || !study.marks
@@ -348,29 +363,14 @@ export default function ChoosePage(props: ChoosePageProps) {
             <IconChevronLeft className="h-6 w-6" />
           </button>
           {nameField}
-          {isNew && (
-            <button
-              type="button"
-              aria-label={t('article.more', { name })}
-              onClick={() => setIsMenuOpen(true)}
-              className={PHONE_ICON_BUTTON}
-            >
-              <IconDots className="h-5 w-5" />
-            </button>
-          )}
         </header>
       ) : (
         <header className="flex w-full max-w-6xl shrink-0 items-center gap-1.5 px-4 pt-2 pb-1 lg:px-8">
           <h1 className="contents">{nameField}</h1>
           {isNew && (
-            <>
-              <button type="button" className={`${TEXT_LINK} shrink-0 px-2 py-1 text-sm text-muted-foreground`} onClick={onEditText}>
-                {t('study.choose.editText')}
-              </button>
-              <button type="button" className={`${TEXT_LINK} shrink-0 px-2 py-1 text-sm text-muted-foreground`} onClick={startTyping}>
-                {t('study.choose.type')}
-              </button>
-            </>
+            <button type="button" className={`${TEXT_LINK} shrink-0 px-2 py-1 text-sm text-muted-foreground`} onClick={onEditText}>
+              {t('study.choose.editText')}
+            </button>
           )}
           <Tooltip content={t('article.back')} hotkey="esc" placement="bottom">
             <button type="button" aria-label={t('article.back')} onClick={onLeave} className={ICON_BUTTON}>
@@ -420,6 +420,7 @@ export default function ChoosePage(props: ChoosePageProps) {
               analysis={analysis}
               lines={lines}
               starts={starts}
+              isTitleShown={name.trim() !== lines[0].text}
               chosen={chosen}
               lit={lit}
               onHover={(key, element) => !isPhone && setTip(key === undefined ? undefined : { key, element, isPressed: false })}
@@ -509,27 +510,15 @@ export default function ChoosePage(props: ChoosePageProps) {
           </div>
           {isListOpen && <div className="flex h-[42dvh] flex-col border-t border-border">{wordList}</div>}
           <div className="flex gap-2.5">
-            {isNew && canLearn && <OtherButton onClick={() => start(true)}>{t('study.choose.read')}</OtherButton>}
-            <MainButton onClick={() => start(!canLearn)}>{mainText}</MainButton>
+            {other && <OtherButton onClick={other.go}>{other.text}</OtherButton>}
+            <MainButton onClick={main.go}>{main.text}</MainButton>
           </div>
-          <Sheet isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)} title={name}>
-            <button
-              type="button"
-              className={PHONE_BUTTON}
-              onClick={() => {
-                setIsMenuOpen(false)
-                runWhenClosed(startTyping)
-              }}
-            >
-              {t('study.choose.type')}
-            </button>
-          </Sheet>
         </div>
       ) : (
         <footer className="w-full max-w-6xl shrink-0 px-4 lg:px-8">
           <div className="flex items-center justify-end gap-3 border-t border-border py-3.5">
-            {isNew && canLearn && <OtherButton onClick={() => start(true)}>{t('study.choose.read')}</OtherButton>}
-            <MainButton onClick={() => start(!canLearn)}>{mainText}</MainButton>
+            {other && <OtherButton onClick={other.go}>{other.text}</OtherButton>}
+            <MainButton onClick={main.go}>{main.text}</MainButton>
           </div>
         </footer>
       )}

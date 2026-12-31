@@ -7,15 +7,20 @@ import {
   getCurrentWords,
   getSectionWords,
   getSections,
-  goBack,
+  findNextToLearn,
+  getLooked,
+  getStarts,
   goOn,
+  goToUnit,
   learnLooked,
   leaveChoice,
   leaveResult,
   moveToText,
+  readAgain,
   restartStudy,
   startLearning,
-  startReading,
+  startText,
+  toTextStudy,
 } from '../../src/pages/Articles/study/study'
 import type { IStudy } from '../../src/utils/db/study'
 import { isStudy } from '../../src/utils/db/study'
@@ -65,7 +70,7 @@ test('the words that were looked up come back to the same place in the text', ()
 
 test('many looked up words are learned in parts, and none is lost', () => {
   const looked = Array.from({ length: 20 }, (_, i) => ({ name: `word${i}`, line: 0, at: 4, form: 'privy' }))
-  const learning = learnLooked({ ...startReading(lines, []), looked }, lines)
+  const learning = learnLooked({ ...startText([0], lines, []), looked }, lines)
   expect(getCurrentWords(learning, lines)).toHaveLength(16)
   expect(learn(learning).looked).toHaveLength(4)
   expect(learning.words).toHaveLength(20)
@@ -77,12 +82,39 @@ test('leaving the rest of the words out leads to the text at once', () => {
   expect(finishWords(start(), lines, ['privy'], ['riotous'])).toMatchObject({ step: 'text', results: { privy: 'missed' } })
 })
 
-test('the section before is there again, and its words are not asked again', () => {
+test('another section is there at once, and its words are not asked', () => {
   const second = goOn(learn(start()), lines)
-  const first = goBack(second, lines)
+  const first = goToUnit(second, 0)
   expect(first).toMatchObject({ unit: 0, step: 'text' })
-  expect(first && goBack(first, lines)).toBeUndefined()
-  expect(first && goOn(first, lines)).toMatchObject({ unit: 1, step: 'words' })
+  expect(goOn(first, lines)).toMatchObject({ unit: 1, step: 'words' })
+})
+
+test('the typing stops before the next section with new words, but not for someone who goes on without them', () => {
+  const reading = learn(start())
+  expect(findNextToLearn(reading, lines)).toBe(2)
+  expect(findNextToLearn({ ...reading, results: { ...reading.results, foul: 'ok' } }, lines)).toBe(4)
+  expect(findNextToLearn({ ...reading, isWithoutWords: true }, lines)).toBeUndefined()
+  expect(goOn({ ...reading, isWithoutWords: true }, lines, { canLearn: false })).toMatchObject({ unit: 1, step: 'text' })
+})
+
+test('the words that were looked up are those of the section, and all of them at the end', () => {
+  const looked = [toWord('day', 1), toWord('cat', 4)]
+  const reading: IStudy = { ...learn(start()), looked }
+  expect(namesOf(getLooked(reading, lines))).toEqual(['day'])
+  const end: IStudy = { ...reading, step: 'end', unit: 2, end: { round: 'a', mode: 'copy', kind: 'read' } }
+  expect(namesOf(getLooked(end, lines))).toEqual(['day', 'cat'])
+  // Their practice leads back to the end.
+  const done = learn(learnLooked(end, lines))
+  expect(done).toMatchObject({ step: 'end', looked: [], end: { round: 'a', kind: 'read', isPracticed: true } })
+  expect(isStudy(JSON.parse(JSON.stringify(done)))).toBe(true)
+})
+
+test('an article from before goes on with the typing in its section, and only the text comes once more', () => {
+  const study = toTextStudy(undefined, lines, [0, 2, 4], 3)
+  expect(study).toMatchObject({ step: 'text', view: 'type', unit: 1, words: [] })
+  expect(getStarts(study, lines)).toEqual([0, 2, 4])
+  const again = readAgain({ ...learn(start()), step: 'end', unit: 2 }, 'read')
+  expect(again).toMatchObject({ step: 'text', view: 'read', unit: 0, results: { privy: 'ok' } })
 })
 
 test('from the start, all words are new again', () => {
@@ -182,7 +214,7 @@ test('the words of a section that are all replaced by new ones are still learned
 })
 
 test('a look at the words brings the step of before back', () => {
-  const study = startReading(lines, ['privy'])
+  const study = startText([0], lines, ['privy'])
   const choosing = beginChoice(study)
   expect(choosing.step).toBe('new')
   expect(isStudy(choosing)).toBe(true)

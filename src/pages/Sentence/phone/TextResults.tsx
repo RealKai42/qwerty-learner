@@ -23,7 +23,8 @@ type TextResultsProps = {
   /** What was typed. */
   place: string
   facts: { value: string; name: string; before?: string }[]
-  troubleWords: TroubleWord[]
+  troubleTitle?: string
+  troubleWords: (TroubleWord & { isLooked?: boolean })[]
   /** For the words that the page has a meaning of already. */
   findMeaning?: (word: string) => Meaning | undefined
   /** `undefined` when there is no speed to show. */
@@ -37,7 +38,7 @@ type TextResultsProps = {
 
 /** The results of sentences or of an article. As for words, the ways to go on are in the reach of the thumb. */
 export default function TextResults(props: TextResultsProps) {
-  const { title, place, facts, troubleWords, findMeaning, shareSource, notes, others, main, children } = props
+  const { title, place, facts, troubleTitle, troubleWords, findMeaning, shareSource, notes, others, main, children } = props
   const { t } = useTranslation()
   const isJustShown = useIsJustShown(GRACE_TIME)
   const ignoreEarlyTap = (event: MouseEvent) => {
@@ -72,7 +73,7 @@ export default function TextResults(props: TextResultsProps) {
         )}
         {troubleWords.length > 0 && (
           <>
-            <h3 className="mt-5 text-[15px] font-semibold text-foreground">{t('sentence.result.trouble')}</h3>
+            <h3 className="mt-5 text-[15px] font-semibold text-foreground">{troubleTitle ?? t('sentence.result.trouble')}</h3>
             <ul className="mt-1.5 divide-y divide-border border-y border-border">
               {troubleWords.map((word) => (
                 <TroubleWordRow key={word.word} {...word} known={findMeaning?.(word.word)} />
@@ -115,7 +116,7 @@ export default function TextResults(props: TextResultsProps) {
   )
 }
 
-function TroubleWordRow({ word, count, isPeeked, known }: TroubleWord & { known?: Meaning }) {
+function TroubleWordRow({ word, count, isPeeked, isLooked, known }: TroubleWord & { known?: Meaning; isLooked?: boolean }) {
   const { t } = useTranslation()
   const language = useTextLanguage()
   const found = useMeaning(word, known)
@@ -131,7 +132,9 @@ function TroubleWordRow({ word, count, isPeeked, known }: TroubleWord & { known?
             {word}
           </p>
           <p className="text-sm text-muted-foreground">
-            {count > 0 ? t('sentence.result.mistakes', { total: count }) : t(isPeeked ? 'sentence.result.peeked' : 'sentence.result.slow')}
+            {count > 0
+              ? t('sentence.result.mistakes', { total: count })
+              : t(isLooked ? 'study.end.looked' : isPeeked ? 'sentence.result.peeked' : 'sentence.result.slow')}
           </p>
         </div>
         {found && <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-secondary-foreground">{found.text}</p>}

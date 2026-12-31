@@ -28,8 +28,10 @@ export type ArticleListData = {
   picks: ArticlePick[]
 }
 
-/** Who types along while reading finishes the article with its last section. */
-const isUnfinished = (progress: IArticleProgress) => isTypedToTheEnd(progress) && !getActiveStudy(progress)
+const isUnfinished = (progress: IArticleProgress) => {
+  const study = getActiveStudy(progress)
+  return isTypedToTheEnd(progress) && (!study || (study.step === 'text' && study.view === 'type'))
+}
 
 /** What the list needs, or nothing until it is read. */
 export function useArticleListData(): ArticleListData | undefined {
@@ -85,7 +87,10 @@ export function getActiveStudy(progress?: IArticleProgress) {
 export const hasPlace = (progress?: IArticleProgress) => !!progress && isTypedBefore(progress)
 export const isDone = ({ progress }: ArticleItem) => {
   const study = getActiveStudy(progress)
-  return study ? study.step === 'end' : !!progress && progress.finishCount > 0 && !isStarted(progress)
+  if (study?.step === 'end') return true
+  // One that was finished before the texts could be read is still at its start.
+  const isAtStart = !study || (study.step === 'text' && study.view === 'type' && study.unit === 0)
+  return isAtStart && !!progress && progress.finishCount > 0 && !isStarted(progress)
 }
 const isInProgress = (item: ArticleItem) => {
   const { progress, text } = item
@@ -134,24 +139,25 @@ export function useArticleList({ texts, progress, picks }: ArticleListData) {
     return [{ ...item, detail: t('article.practicedWords', { total: words.length, words: shownWords }) }]
   })
 
-  const describeStudy = (study: IStudy) => {
+  const describeStudy = (study: IStudy, { index, lineCount }: IArticleProgress) => {
     const { step, count, starts, unit, words } = study
     if (step === 'new') return count ? t('study.list.chosen', { count }) : t('study.list.notStarted')
     if (step === 'end') return t('study.list.done')
     const countStarts = (starts: IStudy['starts']) => new Set(starts.filter((start) => start !== null)).size
     const total = countStarts(starts)
-    const learned = words.length - getUnlearned(study).length
-    const parts = [
-      total > 1 && t('study.sectionOf', { number: Math.max(1, countStarts(starts.slice(0, unit + 1))), total }),
-      words.length > 0 && t('study.list.learned', { learned, total: words.length }),
-    ].filter(Boolean)
-    return parts.join(t('common.comma')) || t('study.list.reading')
+    if (total > 1) return t('study.sectionOf', { number: Math.max(1, countStarts(starts.slice(0, unit + 1))), total })
+    if (step !== 'text') return t('study.list.learned', { learned: words.length - getUnlearned(study).length, total: words.length })
+    return t('study.sentenceOf', { number: index + 1, total: lineCount })
   }
-  const getPlace = ({ progress }: ArticleItem) => {
+  const getPlace = (item: ArticleItem) => {
+    const { progress, text } = item
     if (!progress) return t('article.notStarted')
+    if (text && isDone(item)) return t('study.list.done')
     const study = getActiveStudy(progress)
-    if (study) return describeStudy(study)
+    if (study) return describeStudy(study, progress)
     if (progress.finishCount > 0 && !isStarted(progress)) return t('article.done')
+    // Its sections are only known with its text.
+    if (text) return t('study.sentenceOf', { number: progress.index + 1, total: progress.lineCount })
     return progress.partCount > 1
       ? t('article.partOf', { number: progress.part + 1, total: progress.partCount })
       : t('article.sentenceOf', { number: progress.index + 1, total: progress.lineCount })

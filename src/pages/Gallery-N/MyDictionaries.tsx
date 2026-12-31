@@ -9,7 +9,9 @@ import { readIndex } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { showNotice } from '@/store/noticeAtom'
 import type { Dictionary } from '@/typings'
+import { readStudyDicts } from '@/utils/db/articles'
 import { getCustomDictsVersion, restoreCustomDict, subscribeToCustomDicts } from '@/utils/db/custom-dicts'
+import { useLiveQuery } from 'dexie-react-hooks'
 import { useMemo, useSyncExternalStore } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
@@ -102,6 +104,12 @@ export default function MyDictionaries({ practices, currentDictId, onOpen }: MyD
   const { t } = useTranslation()
   const isPhone = useIsPhone()
   const dictionaries = useMyDictionaries()
+  const studyDicts = useLiveQuery(readStudyDicts, [])
+  const fromArticles = dictionaries.filter(({ id }) => studyDicts?.has(id))
+  const groups = [
+    { name: t('gallery.imported'), dictionaries: dictionaries.filter(({ id }) => !studyDicts?.has(id)) },
+    { name: t('gallery.fromArticles'), dictionaries: fromArticles },
+  ].filter(({ dictionaries }) => dictionaries.length > 0)
 
   if (dictionaries.length === 0) {
     return (
@@ -121,17 +129,22 @@ export default function MyDictionaries({ practices, currentDictId, onOpen }: MyD
 
   return (
     <>
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-3 phone:grid-cols-1 phone:gap-2">
-        {dictionaries.map((dictionary) => (
-          <DictionaryCard
-            key={dictionary.id}
-            dictionary={dictionary}
-            practice={practices.get(dictionary.id)}
-            isCurrent={dictionary.id === currentDictId}
-            onOpen={onOpen}
-          />
-        ))}
-      </div>
+      {groups.map(({ name, dictionaries }) => (
+        <section key={name} aria-label={name} className="not-first:mt-6">
+          {fromArticles.length > 0 && <h2 className="mb-2.5 text-[15px] font-semibold text-foreground">{name}</h2>}
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-3 phone:grid-cols-1 phone:gap-2">
+            {dictionaries.map((dictionary) => (
+              <DictionaryCard
+                key={dictionary.id}
+                dictionary={dictionary}
+                practice={practices.get(dictionary.id)}
+                isCurrent={dictionary.id === currentDictId}
+                onOpen={onOpen}
+              />
+            ))}
+          </div>
+        </section>
+      ))}
       <DeletedDictionaries />
     </>
   )

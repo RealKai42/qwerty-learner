@@ -16,7 +16,7 @@ export default function ArticlesPage() {
       <ArticleEntry
         key={id}
         id={id}
-        renderTyping={(onChooseWords) => <ArticlePage id={id} onChooseWords={onChooseWords} />}
+        renderTyping={(own) => <ArticlePage id={id} own={own} />}
         renderFrame={(page) => <PageColumn>{page}</PageColumn>}
       />
     )

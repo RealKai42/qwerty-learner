@@ -30,6 +30,8 @@ type ArticleTextProps = {
   lines: ArticleLine[]
   /** Where the sections begin. */
   starts: number[]
+  /** Not when the title of the page is the first line already. */
+  isTitleShown: boolean
   chosen: ReadonlySet<string>
   /** The word that the list has led to. */
   lit?: string
@@ -40,7 +42,7 @@ type ArticleTextProps = {
 const findWord = (event: React.SyntheticEvent) => (event.target as Element).closest('[data-key]')
 
 /** The article with the new words marked. Every word can be pressed. */
-export default function ArticleText({ analysis, lines, starts, chosen, lit, onHover, onPress }: ArticleTextProps) {
+export default function ArticleText({ analysis, lines, starts, isTitleShown, chosen, lit, onHover, onPress }: ArticleTextProps) {
   const { t } = useTranslation()
   const { shown, end } = useShownLines(lines.length, lit === undefined ? 0 : analysis.items.get(lit)?.places[0].line)
   return (
@@ -62,7 +64,7 @@ export default function ArticleText({ analysis, lines, starts, chosen, lit, onHo
     >
       {lines.slice(0, shown).map((line, index) => {
         const section = starts.length > 1 ? starts.indexOf(index) : -1
-        const isParagraph = index > 0 && line.paragraph !== lines[index - 1].paragraph
+        const isParagraph = index > (isTitleShown ? 0 : 1) && line.paragraph !== lines[index - 1].paragraph
         const tokens = analysis.tokens[index]
         return (
           <span key={line.id}>
@@ -73,7 +75,7 @@ export default function ArticleText({ analysis, lines, starts, chosen, lit, onHo
             ) : (
               isParagraph && line.code === undefined && <span className="block h-4" />
             )}
-            {line.code !== undefined ? (
+            {index === 0 && !isTitleShown && lines.length > 1 ? null : line.code !== undefined ? (
               <CodeRow line={line} before={lines[index - 1]} after={lines[index + 1]} />
             ) : (
               <Line

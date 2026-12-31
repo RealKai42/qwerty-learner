@@ -17,13 +17,15 @@ type PartSheetProps = {
   hasParts: boolean
   /** Missing at the start of the article. */
   onRestart?: () => void
+  /** For an article of the user. */
+  onWords?: () => void
   onGoTo: (index: number) => void
   onLeave: () => void
 }
 
 /** Another part with one tap, and another article with one more. */
 export default function PartSheet(props: PartSheetProps) {
-  const { isOpen, onClose, article, name, results, index, hasParts, onRestart, onGoTo, onLeave } = props
+  const { isOpen, onClose, article, name, results, index, hasParts, onRestart, onWords, onGoTo, onLeave } = props
   const { t } = useTranslation()
   const { starts, lines } = article
   const current = findPart(starts, index)
@@ -40,6 +42,18 @@ export default function PartSheet(props: PartSheetProps) {
         >
           {t('article.others')}
         </button>
+        {onWords && (
+          <button
+            type="button"
+            className={PHONE_BUTTON}
+            onClick={() => {
+              onClose()
+              onWords()
+            }}
+          >
+            {t('study.words.open')}
+          </button>
+        )}
         {onRestart && (
           <button
             type="button"
@@ -49,7 +63,7 @@ export default function PartSheet(props: PartSheetProps) {
               onRestart()
             }}
           >
-            {t('article.restart')}
+            {t(article.text ? 'study.list.restart' : 'article.restart')}
           </button>
         )}
         {hasParts && (

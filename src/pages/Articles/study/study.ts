@@ -1,4 +1,4 @@
-import type { IStudy, StudyWord } from '@/utils/db/study'
+import type { IStudy, StudyWord, TextView } from '@/utils/db/study'
 
 /* The way through an article whose words are learned before it is read. Every step gives a new state, which is saved. */
 
@@ -27,6 +27,16 @@ export function getSections({ starts }: IStudy, lines: Line[]): [from: number, t
   })
   return froms.map((from, index) => [from, froms[index + 1] ?? lines.length])
 }
+
+/** The first sentence of each section that has any. */
+export const getStarts = (study: IStudy, lines: Line[]) => getSections(study, lines).flatMap(([from, to]) => (to > from ? from : []))
+
+/** The section of the sentence `index`. */
+export const getUnitAt = (study: IStudy, lines: Line[], index: number) =>
+  Math.max(
+    0,
+    getSections(study, lines).findIndex(([from, to]) => index >= from && index < to),
+  )
 
 export function getSectionWords(study: IStudy, lines: Line[], unit = study.unit): StudyWord[] {
   const [from, to] = getSections(study, lines)[unit] ?? [0, 0]
@@ -63,7 +73,6 @@ const clear = (study: IStudy): IStudy => ({
   extra: undefined,
   isPaused: undefined,
   seen: undefined,
-  looked: undefined,
 })
 
 /** The first step of a section, which has nothing to learn when all of its words are known. */
@@ -75,22 +84,33 @@ const enter = (study: IStudy, lines: Line[], canLearn = true): IStudy => ({
 type Start = Pick<IStudy, 'starts' | 'words' | 'dict'>
 
 /** After the words are chosen. */
-export const startLearning = (start: Start, lines: Line[]): IStudy => enter({ ...createStudy(), ...start }, lines)
+export const startLearning = (start: Start, lines: Line[], view?: TextView, index = 0): IStudy => {
+  const study = { ...createStudy(), ...start, view }
+  return enter({ ...study, unit: getUnitAt(study, lines, index) }, lines)
+}
 
-/** Reads the whole text at once. The words that may be new are only marked, and those that are looked up can be learned. */
-export const startReading = (lines: Line[], marks: string[]): IStudy => ({
-  ...createStudy(),
-  step: 'text',
-  starts: [lines[0].id],
-  marks,
-})
+/** Without the words. Those that may be new are only marked, and the ones that are looked up can be learned. */
+export const startText = (starts: IStudy['starts'], lines: Line[], marks: string[], view?: TextView, index = 0): IStudy => {
+  const study: IStudy = { ...createStudy(), step: 'text', starts, view, marks, isWithoutWords: true }
+  return { ...study, unit: getUnitAt(study, lines, index) }
+}
 
 /** The next section with something to read, or the end. */
 export function goOn(study: IStudy, lines: Line[], { canLearn = true } = {}): IStudy {
   const sections = getSections(study, lines)
   const unit = sections.findIndex(([from, to], index) => index > study.unit && to > from)
   if (unit < 0) return { ...clear(study), step: 'end' }
-  return enter({ ...clear(study), unit }, lines, canLearn)
+  return enter({ ...clear(study), unit, isWithoutWords: study.isWithoutWords }, lines, canLearn)
+}
+
+/** The next section that has words to learn, for someone who learns them. The typing stops before it. */
+export function findNextToLearn(study: IStudy, lines: Line[]): number | undefined {
+  if (study.isWithoutWords) return undefined
+  const sections = getSections(study, lines)
+  for (let unit = study.unit + 1; unit < sections.length; unit++) {
+    const [from, to] = sections[unit]
+    if (to > from && getUnlearned(study, getSectionWords(study, lines, unit)).length > 0) return from
+  }
 }
 
 export const hasNext = (study: IStudy, lines: Line[]) =>
@@ -102,12 +122,16 @@ export function countLearnable(study: IStudy, lines: Line[]): number {
   return next.step === 'words' ? getUnlearned(next, getSectionWords(next, lines)).length : 0
 }
 
-export function goBack(study: IStudy, lines: Line[]): IStudy | undefined {
-  const sections = getSections(study, lines)
-  for (let unit = study.unit - 1; unit >= 0; unit--) {
-    const [from, to] = sections[unit]
-    if (to > from) return { ...clear(study), unit, step: 'text' }
-  }
+/** Another section, whose words are not asked for. */
+export const goToUnit = (study: IStudy, unit: number): IStudy => ({ ...clear(study), unit, step: 'text' })
+
+/** The words of this section that were looked up. After the end, those of all. */
+export function getLooked(study: IStudy, lines: Line[]): StudyWord[] {
+  const { looked = [] } = study
+  if (study.step === 'end') return looked
+  const [from, to] = getSections(study, lines)[study.unit] ?? [0, 0]
+  const ids = new Set(lines.slice(from, to).map(({ id }) => id))
+  return looked.filter(({ line }) => ids.has(line))
 }
 
 /** The words are done. When the user has left the rest of them out, there is no result to look at. `rest` was not even copied. */
@@ -137,15 +161,18 @@ const byPlace = (lines: Line[]) => {
 
 /** Practices the words that were looked up, and comes back to the text after them. The first ones are enough for one go. */
 export function learnLooked(study: IStudy, lines: Line[]): IStudy {
-  const looked = study.looked ?? []
+  const looked = getLooked(study, lines)
   const known = new Set(study.words.map(({ name }) => name))
+  const now = looked.slice(0, MAX_AT_ONCE).map(({ name }) => name)
   return {
     ...study,
     step: 'words',
     words: sortWords([...study.words, ...looked.filter(({ name }) => !known.has(name))], lines),
-    extra: looked.slice(0, MAX_AT_ONCE).map(({ name }) => name),
-    looked: looked.slice(MAX_AT_ONCE),
-    isPaused: true,
+    extra: now,
+    looked: study.looked?.filter(({ name }) => !now.includes(name)),
+    // After the end, they lead back to it.
+    isPaused: study.step === 'end' ? undefined : true,
+    end: study.end && { ...study.end, isPracticed: true },
     play: undefined,
   }
 }
@@ -156,11 +183,35 @@ export function learnAgain(study: IStudy, words: StudyWord[]): IStudy {
   return { ...study, step: 'words', play: undefined, extra: words.slice(0, isRest ? MAX_AT_ONCE : undefined).map(({ name }) => name) }
 }
 
-export const readAgain = (study: IStudy): IStudy => ({ ...clear(study), unit: 0, step: 'text' })
+/** The text once more, but not its words. */
+export const readAgain = (study: IStudy, view: TextView): IStudy => ({
+  ...clear(study),
+  unit: 0,
+  step: 'text',
+  view,
+  looked: undefined,
+  end: undefined,
+})
 
 /** The same words and sections from the start. */
 export const restartStudy = (study: IStudy, lines: Line[]): IStudy =>
-  study.step === 'new' || study.step === 'typing' ? study : enter({ ...clear(study), unit: 0, results: {} }, lines)
+  study.step === 'new' || study.step === 'typing'
+    ? study
+    : enter({ ...clear(study), unit: 0, results: {}, looked: undefined, end: undefined }, lines, !study.isWithoutWords)
+
+/** For an article that was only typed so far, or whose words were only looked at. `starts` are for a text without sections. */
+export function toTextStudy(study: IStudy | undefined, lines: Line[], starts: number[], index: number): IStudy {
+  const old = study ?? createStudy()
+  const next: IStudy = {
+    ...old,
+    step: 'text',
+    view: 'type',
+    starts: old.starts.length > 0 ? old.starts : starts.map((start) => lines[start].id),
+    choice: undefined,
+    count: undefined,
+  }
+  return { ...next, unit: getUnitAt(next, lines, index) }
+}
 
 /** The user has changed the words in the middle, or the text: `before` has the sentences until then. */
 export function changeWords(

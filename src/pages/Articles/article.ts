@@ -1,13 +1,15 @@
 import type { CleanLine } from './cleanText'
 import { countWords } from './cleanText'
 import { findPart, splitParts } from './parts'
-import { moveToText } from './study/study'
+import { splitSections } from './study/split'
+import { findNextToLearn, getStarts, getUnitAt, goOn, leaveChoice, moveToText, toTextStudy } from './study/study'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
 import { fetchChapterText, isChapterTextId } from '@/utils/chapterTexts'
 import type { ArticleLine, ArticleScore, IArticleProgress, IArticleRecord, IArticleText } from '@/utils/db/articles'
 import { createRoundId, readPastedArticle, readProgress, readRound, saveArticleText, savePastedArticle } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
+import type { IStudy } from '@/utils/db/study'
 import { fetchJson } from '@/utils/wordListFetcher'
 
 export type Article = {
@@ -46,7 +48,7 @@ async function download(id: string): Promise<Article | undefined> {
 export async function loadArticle(id: string): Promise<Article | undefined> {
   if (!findLibraryArticle(id) && !isChapterTextId(id)) {
     const pasted = await readPastedArticle(id)
-    return pasted && { id, ...pasted, starts: splitParts(pasted.lines) }
+    return pasted && { id, ...pasted, starts: splitSections(pasted.lines, []) }
   }
   const saved = downloads.get(id)
   if (saved) return saved
@@ -109,6 +111,34 @@ export function placeAt(article: Article, results: Results, index: number) {
 
 const NO_RESULTS: Results = new Map()
 
+/** The article with the sections of its study, which are its parts for the typing too. */
+export function withSections<T extends Article>(article: T, study: IStudy | undefined): T {
+  if (!article.text || !study?.starts.length) return article
+  return { ...article, starts: getStarts(study, article.lines) }
+}
+
+/** The user is at the sentence `index` now, and in its section. */
+export function moveTo(article: Article, progress: IArticleProgress, results: Results, index: number): IArticleProgress {
+  const place = placeAt(article, results, index)
+  const { study } = progress
+  return { ...progress, ...place, ...(study && { study: { ...study, unit: getUnitAt(study, article.lines, place.index) } }) }
+}
+
+/**
+ * What the user does with an article of their own. One that was typed before it could be read goes on as it was, also after
+ * a look at its words.
+ */
+export function getStudy(article: Article, progress: IArticleProgress): IStudy | undefined {
+  if (!article.text) return undefined
+  const study = progress.study && leaveChoice(progress.study)
+  if (study && study.step !== 'typing' && !(study.step === 'new' && isTypedBefore(progress))) {
+    // The section is typed, and the page was closed before the words of the next one.
+    const stop = study.step === 'text' ? findNextToLearn(study, article.lines) : undefined
+    return stop !== undefined && study.view === 'type' && progress.index >= stop ? goOn(study, article.lines) : study
+  }
+  return toTextStudy(study, article.lines, article.starts, progress.index)
+}
+
 export const createProgress = (article: Article): IArticleProgress => ({
   id: article.id,
   round: createRoundId(),
@@ -130,7 +160,7 @@ export const touch = (progress: IArticleProgress): IArticleProgress => ({
 
 /** The same article from the start. */
 export const startOver = (article: Article, progress: IArticleProgress, mode?: SentenceMode): IArticleProgress =>
-  touch({ ...progress, round: createRoundId(), ...placeAt(article, NO_RESULTS, 0), mode })
+  touch({ ...moveTo(article, progress, NO_RESULTS, 0), round: createRoundId(), mode })
 
 /** Whether the user is somewhere in the middle. */
 export const isStarted = ({ index, typedCount }: IArticleProgress) => index > 0 || typedCount > 0
@@ -143,8 +173,11 @@ export const isTypedToTheEnd = ({ lineCount, typedCount }: IArticleProgress) => 
 export type Outcome = {
   round: string
   mode: SentenceMode
-  /** 'open' when more than half of it was left out, which does not count as finished. */
-  kind: 'finished' | 'open' | 'exercise'
+  /**
+   * 'open' when more than half of it was left out, which does not count as finished. 'read' when it was read to its end
+   * instead.
+   */
+  kind: 'finished' | 'open' | 'exercise' | 'read'
   /** The last time in the same way and in the same place, a computer or a phone. */
   before?: ArticleScore
 }
@@ -173,7 +206,7 @@ export function editArticle(article: Article & { text: IArticleText }, texts: Cl
   const lines = texts.map((line, index) => ({ id: firstNewId + index, ...oldLines.get(line.text)?.shift(), ...line }))
   const { text } = article
   const name = newName || toArticleName(lines)
-  return { id: article.id, text: { ...text, name, wordCount: countWords(withoutCode(lines)) }, lines, starts: splitParts(lines) }
+  return { id: article.id, text: { ...text, name, wordCount: countWords(withoutCode(lines)) }, lines, starts: splitSections(lines, []) }
 }
 
 /** Saves another text and name for an article. The user goes on with the same sentence, if it is still there. */
@@ -184,6 +217,7 @@ export async function saveEditedArticle(article: Article, name: string, texts: C
   const edited = editArticle({ ...article, text: article.text }, texts, name)
   const results = toResults(edited, records)
   const same = edited.lines.findIndex(({ id }) => id === old.line)
-  const place = placeAt(edited, results, same < 0 ? Math.min(old.index, edited.lines.length - 1) : same)
-  savePastedArticle(edited.text, edited.lines, touch({ ...old, ...place, ...moveStudy(old, article, edited) }))
+  const moved = { ...old, ...moveStudy(old, article, edited) }
+  const place = placeAt(withSections(edited, moved.study), results, same < 0 ? Math.min(old.index, edited.lines.length - 1) : same)
+  savePastedArticle(edited.text, edited.lines, touch({ ...moved, ...place }))
 }

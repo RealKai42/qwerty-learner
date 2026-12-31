@@ -1,4 +1,4 @@
-import { loadArticle, toArticleName, touch } from '../article'
+import { isTypedBefore, loadArticle, toArticleName, touch } from '../article'
 import type { ArticleLocationState } from '../articleState'
 import { describeRemoved } from '../describeRemoved'
 import { createPastedArticle, findSame } from '../pasteArticle'
@@ -28,12 +28,6 @@ export function guessName(lines: TextLine[]): string {
   return isTitle ? text : toArticleName(rows)
 }
 
-/** An article from before that begins with its words now. Its place in the typing stays. */
-export async function beginStudy(id: string) {
-  const progress = await readProgress(id)
-  if (progress && !progress.study) await saveProgress(touch({ ...progress, study: createStudy() }))
-}
-
 export type Opened = { id: string; isOld: boolean; way?: ArticleLocationState['way'] }
 
 /**
@@ -45,8 +39,11 @@ export async function openPastedText(input: string): Promise<Opened | undefined>
   if (lines.length === 0) return undefined
   const same = await findSame(lines)
   if (same !== undefined && (await loadArticle(same))) {
-    await beginStudy(same)
-    return { id: same, isOld: true, way: 'pick' }
+    // One that is read or typed already goes on where it was.
+    const progress = (await readProgress(same)) ?? undefined
+    const isBegun = !!progress && (isTypedBefore(progress) || (!!progress.study && progress.study.step !== 'new'))
+    if (progress && !isBegun && !progress.study) await saveProgress(touch({ ...progress, study: createStudy() }))
+    return { id: same, isOld: true, ...(!isBegun && { way: 'pick' }) }
   }
   const id = createPastedArticle(guessName(lines), lines, createStudy())
   const list = [

@@ -549,6 +549,8 @@
     "contact": "Want to add your link? Email "
   },
   "gallery": {
+    "fromArticles": "From articles",
+    "imported": "Imported",
     "tabTitle": "Dictionaries: CET, IELTS, TOEFL, GRE and schoolbooks",
     "continue": "Continue {{name}}",
     "practiced": "{{times}}×",
@@ -1366,7 +1368,7 @@
   "article": {
     "tabTitle": "Articles to type, in English and Chinese",
     "intro": "Choose an article, or paste some English of your own.",
-    "goOn": "Go on",
+    "goOn": "Continue",
     "own": "Pasted",
     "showAll": "Show all {{total}}",
     "picks": "Articles with words you have practiced",
@@ -1989,17 +1991,24 @@
     "senses": "Common meanings"
   },
   "study": {
+    "sentenceOf": "Sentence {{number}} of {{total}}",
+    "typeSection": "Type part {{number}}",
+    "view": {
+      "label": "View",
+      "read": "Read",
+      "type": "Type"
+    },
     "dict": "New words from an article",
     "chooseWords": "Pick new words",
     "changeWords": "Change words",
-    "chooseDetail": "Learn the new words first, then read",
+    "chooseDetail": "Learn the new words first, then read or type",
     "loadFailed": "The word list could not be loaded",
     "readSection": "Read part {{number}}",
     "sectionOf": "Part {{number}} of {{total}}",
     "gallery": "From an article",
     "paste": {
-      "open": "Paste an English text you want to read",
-      "detail": "Its new words are picked for you: learn them, then read"
+      "open": "Paste your own English",
+      "detail": "Learn its new words first, then read or type it"
     },
     "list": {
       "notStarted": "Not started",
@@ -2007,8 +2016,7 @@
       "chosen_one": "{{count}} new word, not started",
       "chosen_other": "{{count}} new words, not started",
       "learned": "{{learned}} / {{total}} words learned",
-      "done": "Read",
-      "goOn": "Continue",
+      "done": "Finished",
       "restart": "Start over"
     },
     "levels": {
@@ -2019,11 +2027,11 @@
       "4": "IELTS"
     },
     "choose": {
+      "text": "Read or type",
       "hint": "The marked words may be new to you. Click one to take it out, or any other word to add it.",
       "phoneHint": "The marked words may be new to you. Tap a word for its meaning, to take it out or to add it.",
       "editText": "Edit text",
-      "type": "Type it",
-      "read": "Just read",
+      "read": "Skip, read or type",
       "learn_one": "Learn this word first",
       "learn_other": "Learn these {{count}} first",
       "learnFirst_one": "Learn {{count}} word of part 1",
@@ -2040,7 +2048,7 @@
       "sectionCount_one": "Part {{number}}, {{count}} word",
       "sectionCount_other": "Part {{number}}, {{count}} words",
       "none": "No new words",
-      "noneDetail": "Nothing here is above your level. Just read it, or click words in the text to add them.",
+      "noneDetail": "Nothing here is above your level. Read or type it right away, or click words in the text to add them.",
       "noMeaning": "No meaning found",
       "writeMeaning": "Not found, write a meaning",
       "editMeaning": "Change the meaning of {{word}}",
@@ -2064,6 +2072,7 @@
       "marked_other": "The new sentences have {{count}} words that may be new. They are marked"
     },
     "words": {
+      "open": "Words",
       "show": "Show it",
       "copy": "Round 1, type what you see",
       "recall": "Round 2, type from memory",
@@ -2078,6 +2087,7 @@
       "leave": "Leave"
     },
     "result": {
+      "type": "Type the article",
       "title": "New words done",
       "titleSection": "New words of part {{number}} done",
       "titleLooked": "Looked up words done",
@@ -2098,13 +2108,14 @@
       "again": "Once more"
     },
     "reading": {
-      "learned": "learned words are bold",
-      "marked": "dotted ones may be new",
+      "learnNext_one": "Learn {{count}} word first",
+      "learnNext_other": "Learn {{count}} words first",
+      "typedHint": "Click a word for its meaning. You have typed all of this part.",
+      "learned": "Learned words are bold",
+      "marked": "Dotted ones may be new",
       "stop": ". ",
       "hint": "Click a word for its meaning, or just start typing.",
       "phoneHint": "Tap a word for its meaning.",
-      "type": "Type it",
-      "before": "Previous part",
       "canLearn": "You can learn it after reading",
       "noNeed": "No need",
       "noMeaning": "No meaning found",
@@ -2113,20 +2124,23 @@
       "next": "Next part",
       "nextWords_one": "Next part, learn {{count}} word first",
       "nextWords_other": "Next part, learn {{count}} words first",
-      "nextOnlyRead": "Just read the next part",
       "nextWithout": "Skip, next part",
-      "doneWithout": "Skip, finish",
       "done": "Finish"
     },
     "end": {
-      "title": "You have read it all",
-      "learned_one": "{{count}} new word learned",
-      "learned_other": "{{count}} new words learned",
-      "missed": "Missed at first:",
-      "more_one": "and more, {{count}} in all",
-      "more_other": "and more, {{count}} in all",
+      "learn_one": "Learn this word",
+      "learn_other": "Learn these {{count}}",
+      "learnFirst_one": "Learn {{count}} first",
+      "learnFirst_other": "Learn {{count}} first",
+      "words": "words",
+      "learnedWords": "words learned",
+      "lookedWords": "Words you looked up",
+      "looked": "Looked up",
+      "trouble": "Words you looked up or got stuck on",
+      "type": "Type it",
+      "next": "Next article",
+      "title": "This one is finished",
       "readAgain": "Read again",
-      "wordsAgain": "Learn the words again",
       "restWords_one": "Learn the {{count}} left",
       "restWords_other": "Learn the {{count}} left",
       "firstWords_one": "{{total}} left, learn {{count}} first",

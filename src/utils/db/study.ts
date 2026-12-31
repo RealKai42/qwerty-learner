@@ -1,8 +1,10 @@
+import type { SentenceMode } from './sentences'
+
 /* How the user learns the words of an article before reading it. It is kept with the place in the article. */
 
 /**
- * `new`: the words are still being chosen. `typing`: the user only types the article, sentence by sentence. Otherwise it
- * goes through each section: its `words`, the `result`, its `text`, and after the last one the `end`.
+ * `new`: the words are still being chosen. Then it goes through each section: its `words`, the `result`, its `text`, and
+ * after the last one the `end`. `typing` is from before the text could be read too.
  */
 export type StudyStep = 'new' | 'typing' | 'words' | 'result' | 'text' | 'end'
 const STEPS: StudyStep[] = ['new', 'typing', 'words', 'result', 'text', 'end']
@@ -25,8 +27,26 @@ export type StudyChoice = {
   meanings: Record<string, string>
 }
 
+/** The text can be read, or typed sentence by sentence. The user can change from one to the other at any place. */
+export type TextView = 'read' | 'type'
+
+/** What the results say after the last section. As `Outcome` in the pages. */
+export type StudyEnd = {
+  round: string
+  mode: SentenceMode
+  kind: 'finished' | 'read'
+  before?: { wpm: number; accuracy: number }
+  /** The words that were hard to type have been learned since. */
+  isPracticed?: boolean
+}
+
 export interface IStudy {
   step: StudyStep
+  /** How the text is open. */
+  view?: TextView
+  /** The user goes on without the words. They are still offered. */
+  isWithoutWords?: boolean
+  end?: StudyEnd
   /** While the words are chosen: the step that comes back when the user leaves without a choice. */
   before?: StudyStep
   /** The dictionary of the user with the words. Its chapters are the sections. */
@@ -40,7 +60,7 @@ export interface IStudy {
   results: Record<string, 'ok' | 'missed'>
   /** For someone who reads first: the words that may be new. They are only marked in the text. */
   marks?: string[]
-  /** The words that the user has looked up while reading this section. */
+  /** The words that the user has looked up while reading, and has not learned. */
   looked?: StudyWord[]
   /** Some words out of their order: the ones that were looked up, or all of them once more. */
   extra?: string[]
@@ -65,11 +85,24 @@ const isWord = (value: unknown) =>
   isObject(value) && isText(value.name) && value.name !== '' && isId(value.line) && isId(value.at) && isText(value.form)
 const isWords = (value: unknown) => Array.isArray(value) && value.every(isWord)
 
+/** Not from `./sentences`, which needs a browser. */
+const MODES: readonly unknown[] = ['copy', 'cloze', 'translation', 'dictation'] satisfies SentenceMode[]
+
+const isEnd = (value: unknown) =>
+  isObject(value) &&
+  isText(value.round) &&
+  MODES.includes(value.mode) &&
+  (value.kind === 'finished' || value.kind === 'read') &&
+  isOptional(value.before, (score) => isObject(score) && isId(score.wpm) && isId(score.accuracy))
+
 /** It can come from a backup or from another version of the site. */
 export const isStudy = (value: unknown): value is IStudy =>
   isObject(value) &&
   STEPS.includes(value.step as StudyStep) &&
   isOptional(value.before, (step) => STEPS.includes(step as StudyStep)) &&
+  isOptional(value.view, (view) => view === 'read' || view === 'type') &&
+  isOptional(value.end, isEnd) &&
+  isOptional(value.isWithoutWords, (isWithout) => typeof isWithout === 'boolean') &&
   isOptional(value.dict, isText) &&
   Array.isArray(value.starts) &&
   value.starts.every((start) => start === null || isId(start)) &&

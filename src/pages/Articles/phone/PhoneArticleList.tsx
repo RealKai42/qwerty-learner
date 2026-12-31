@@ -190,7 +190,7 @@ function List({ data }: { data: ArticleListData }) {
                     <span className="block truncate text-[13px] leading-5 text-muted-foreground">{getPlace(last)}</span>
                   </span>
                   <span className="flex h-8 shrink-0 items-center rounded-full bg-primary px-3 text-[15px] font-medium text-primary-foreground">
-                    {t(getActiveStudy(last.progress) ? 'study.list.goOn' : 'article.goOn')}
+                    {t('article.goOn')}
                   </span>
                 </button>
                 {last.text && renderMore(last)}
@@ -405,7 +405,7 @@ function OwnArticleSheet({ item, onClose, onWords, onRestart, onDelete }: OwnArt
           {t(study?.words.length ? 'study.changeWords' : 'study.chooseWords')}
         </button>
         <button type="button" className={PHONE_BUTTON} onClick={choose(onRestart)}>
-          {t(study ? 'study.list.restart' : 'article.restart')}
+          {t('study.list.restart')}
         </button>
         <button type="button" className={`${PHONE_BUTTON} text-destructive!`} onClick={choose(onDelete)}>
           {t('article.delete')}

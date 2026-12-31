@@ -42,6 +42,8 @@ type PhoneTextPracticeProps = {
   onBack?: () => void
   /** Goes on, or leaves the sentence out. */
   onForward: () => void
+  /** Where the last sentence leads, when that is not to the results. */
+  lastText?: string
 }
 
 type DueKeyboardProps = Omit<ComponentProps<typeof Keyboard>, 'labels' | 'nextKey' | 'nextLabel' | 'twice'> & {
@@ -72,7 +74,7 @@ function DueKeyboard({ typer, keyboardRef, ...props }: DueKeyboardProps) {
 
 /** The sentences right above the keys, for those of a dictionary and of an article. */
 export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
-  const { typer, later, getLine, heading, dots, action, notice, readAloud, onListen, onBack, onForward } = props
+  const { typer, later, getLine, heading, dots, action, notice, readAloud, onListen, onBack, onForward, lastText } = props
   const { t } = useTranslation()
   useSyncExternalStore(typer.subscribe, () => typer.place)
   const keyboardRef = useRef<KeyboardRef>(null)
@@ -119,7 +121,7 @@ export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
 
   const { line, isLineTyped, wordsByLine } = typer
   const isLast = line === wordsByLine.length - 1
-  const goOnText = t(isLast ? 'sentence.showResult' : 'sentence.nextLine')
+  const goOnText = isLast ? (lastText ?? t('sentence.showResult')) : t('sentence.nextLine')
   const hasTip = !hasPeeked && !isLineTyped && wordsByLine[line].some(({ isCovered }) => isCovered)
   const message = notice ?? (hasTip ? { text: t('phone.recallTip'), actions: [] } : undefined)
   const [messageAction] = message?.actions ?? []

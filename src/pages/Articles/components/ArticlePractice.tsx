@@ -3,6 +3,7 @@ import AwayButton from '../../Sentence/components/AwayButton'
 import TotalsRow from '../../Sentence/components/TotalsRow'
 import { useTextLanguage } from '../../Sentence/textLanguage'
 import { usePracticeKeys } from '../../Sentence/usePracticeKeys'
+import { takeKeys } from '../study/heldKeys'
 import type { ArticlePracticeProps } from '../useArticlePractice'
 import { useArticlePractice } from '../useArticlePractice'
 import ArticleDots from './ArticleDots'
@@ -11,7 +12,7 @@ import { useIsJustShown } from '@/hooks/useIsJustShown'
 import LetterKeyboard from '@/pages/Typing/components/WordPanel/components/LetterKeyboard'
 import { articleConfigAtom } from '@/store/articleAtom'
 import { useAtomValue } from 'jotai'
-import { useSyncExternalStore } from 'react'
+import { useEffect, useSyncExternalStore } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** Two quick presses of Enter open the article. The second one must not leave out a sentence. In milliseconds. */
@@ -23,7 +24,7 @@ function NextKeyKeyboard({ typer, language }: { typer: SentenceTyper; language: 
 
 /** Types an article, or some sentences of it. Another round or way to type needs a new key. */
 export default function ArticlePractice(props: ArticlePracticeProps) {
-  const { article, indexes, mode, results, label, readAloud } = props
+  const { article, indexes, mode, results, label, nextText, readAloud } = props
   const { t } = useTranslation()
   const language = useTextLanguage()
   const { isTranslationShown } = useAtomValue(articleConfigAtom)
@@ -43,9 +44,17 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
     hasHiddenWords: () => mode !== 'copy',
   })
 
+  // The letters that have led here from the page to read.
+  useEffect(() => {
+    const keys = takeKeys()
+    if (keys.length > 0) hasTypedRef.current = true
+    keys.forEach((key) => typer.type(key))
+  }, [typer, hasTypedRef])
+
   const renderNote = (line: number) => {
+    const isLast = line === indexes.length - 1
     const end = getPartEnd(line)
-    if (!end) return <GoOnKey text={t(line === indexes.length - 1 ? 'sentence.showResult' : 'sentence.nextLine')} />
+    if (!end) return <GoOnKey text={isLast ? (nextText ?? t('sentence.showResult')) : t('sentence.nextLine')} />
     return (
       <>
         <span className="shrink-0 font-medium text-success">{t('article.partDone', { number: end.number })}</span>
@@ -58,7 +67,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
             </strong>
           </span>
         )}
-        <GoOnKey text={t('article.nextPart')} />
+        <GoOnKey text={(isLast && nextText) || t('article.nextPart')} />
       </>
     )
   }
@@ -90,7 +99,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
           current={indexes[current]}
           results={results}
           typer={typer}
-          label={label ?? (part && t('article.partOf', part))}
+          label={label ?? (part && t(article.text ? 'study.sectionOf' : 'article.partOf', part))}
         />
         <TotalsRow results={partResults} typer={typer} getKey={(line) => `${article.lines[indexes[line]].id}`} />
       </div>

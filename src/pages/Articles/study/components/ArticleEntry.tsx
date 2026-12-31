@@ -1,9 +1,11 @@
 import type { Article } from '../../article'
-import { createProgress, findLibraryArticle, isTypedBefore, loadArticle, toResults, touch } from '../../article'
+import { createProgress, findLibraryArticle, getStudy, loadArticle, toResults, touch, withSections } from '../../article'
 import type { ArticleLocationState } from '../../articleState'
-import { beginChoice, leaveChoice } from '../study'
+import { learnHabit } from '../habit'
+import { beginChoice } from '../study'
 import type { LoadedStudy, OwnArticle } from '../useStudy'
 import StudyPage from './StudyPage'
+import TextPage from './TextPage'
 import { PageLoading } from '@/components/PageShell'
 import { useLeaveArticle } from '@/hooks/useLeaveArticle'
 import { getArticleUrl } from '@/utils/articleUrl'
@@ -11,13 +13,20 @@ import { isChapterTextId } from '@/utils/chapterTexts'
 import type { IArticleProgress } from '@/utils/db/articles'
 import { readProgress, readRound, saveProgress } from '@/utils/db/articles'
 import type { ReactNode } from 'react'
-import { useCallback, useEffect, useState } from 'react'
+import { Fragment, useCallback, useEffect, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
+
+/** What the page that types the sentences of an own article leads to. */
+export type OwnArticleActions = {
+  onWords: (progress: IArticleProgress) => void
+  /** When another page is next. */
+  onReload: () => void
+}
 
 type ArticleEntryProps = {
   id: string
-  /** The page that types the sentences. `onChooseWords` is there for an article that can be learned by its words. */
-  renderTyping: (onChooseWords?: (progress: IArticleProgress) => void) => ReactNode
+  /** The page that types the sentences, and has the results. `own` is there for an article of the user. */
+  renderTyping: (own?: OwnArticleActions) => ReactNode
   /** Around the pages of this site or of a phone. */
   renderFrame: (page: ReactNode) => ReactNode
 }
@@ -31,11 +40,11 @@ export default function ArticleEntry(props: ArticleEntryProps) {
 
 const isOwn = (article: Article | undefined): article is OwnArticle => !!article?.text
 
-/** An article that the user has pasted: its words come first, unless the user only wants to type it. */
+/** An article that the user has pasted: its new words, its text to read or to type, and its end. */
 function OwnArticleEntry({ id, renderTyping, renderFrame }: ArticleEntryProps) {
   const navigate = useNavigate()
   const state = useLocation().state as ArticleLocationState | null
-  const { way } = state ?? {}
+  const { way, isInText } = state ?? {}
   const leave = useLeaveArticle()
   /** 'typing' also for an article that is gone, which that page knows about. */
   const [loaded, setLoaded] = useState<{ way: typeof way; study: LoadedStudy | 'typing'; version: number }>()
@@ -44,15 +53,13 @@ function OwnArticleEntry({ id, renderTyping, renderFrame }: ArticleEntryProps) {
   useEffect(() => {
     let isCurrent = true
     const load = async (): Promise<LoadedStudy | 'typing'> => {
-      if (way === 'type') return 'typing'
       const [article, saved] = await Promise.all([loadArticle(id), readProgress(id)])
-      if (!isOwn(article) || !saved?.study) return 'typing'
-      const study = way === 'pick' ? saved.study : leaveChoice(saved.study)
-      if (study.step === 'typing') return 'typing'
-      // The user has only looked at the words, and goes on with the typing.
-      if (study.step === 'new' && isTypedBefore(saved) && way !== 'pick') return 'typing'
+      if (!isOwn(article) || !saved) return 'typing'
+      const study = way === 'pick' && saved.study ? saved.study : getStudy(article, saved)
+      if (!study || study.step === 'end' || (study.step === 'text' && study.view === 'type' && way !== 'choose')) return 'typing'
+      if (study.step === 'new') await learnHabit()
       const progress = { ...createProgress(article), ...saved, study }
-      return { article, progress, results: toResults(article, await readRound(id, progress.round)) }
+      return { article: withSections(article, study), progress, results: toResults(article, await readRound(id, progress.round)) }
     }
     load()
       .catch((error) => {
@@ -66,20 +73,48 @@ function OwnArticleEntry({ id, renderTyping, renderFrame }: ArticleEntryProps) {
   }, [id, way, version])
 
   const reload = useCallback(() => setVersion((version) => version + 1), [])
-  const chooseWords = (progress: IArticleProgress) => {
-    saveProgress(touch({ ...progress, study: beginChoice(progress.study) }))
-    navigate(getArticleUrl(id), { replace: true, state: { ...state, way: 'pick' } satisfies ArticleLocationState })
+  const go = (next: Pick<ArticleLocationState, 'way' | 'isInText'>) => {
+    navigate(getArticleUrl(id), {
+      replace: true,
+      state: { isFromList: state?.isFromList, ...next } satisfies ArticleLocationState,
+    })
     // It can be the way that the user is on already.
     reload()
+  }
+  const openWords = (progress: IArticleProgress) => {
+    const { study } = progress
+    if (study && study.words.length > 0) return go({ way: 'choose', isInText: true })
+    saveProgress(touch({ ...progress, study: beginChoice(study) }))
+    go({ way: 'pick', isInText: true })
   }
 
   // The page from before stays until the new one is there, but not one for another way.
   if (!loaded || loaded.way !== way) return <>{renderFrame(<PageLoading />)}</>
-  if (loaded.study === 'typing') return <>{renderTyping(way === 'type' ? undefined : chooseWords)}</>
+  if (loaded.study === 'typing')
+    return <Fragment key={loaded.version}>{renderTyping({ onWords: openWords, onReload: way ? () => go({}) : reload })}</Fragment>
+  const onLeave = () => (isInText ? go({}) : leave())
+  const { step } = loaded.study.progress.study ?? {}
+  if (step === 'text' && way !== 'choose')
+    return (
+      <TextPage
+        key={loaded.version}
+        loaded={loaded.study}
+        onWords={openWords}
+        onReload={way ? () => go({}) : reload}
+        onLeave={() => leave()}
+      />
+    )
   return (
     <>
       {renderFrame(
-        <StudyPage key={loaded.version} loaded={loaded.study} isChanging={way === 'choose'} onReload={reload} onLeave={() => leave()} />,
+        <StudyPage
+          key={loaded.version}
+          loaded={loaded.study}
+          isChanging={way === 'choose'}
+          onReload={way === 'pick' && step !== 'new' ? () => go({}) : reload}
+          onChanged={onLeave}
+          onLeave={onLeave}
+        />,
       )}
     </>
   )

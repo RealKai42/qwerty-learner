@@ -7,8 +7,6 @@ import IconDots from '~icons/tabler/dots'
 
 type ArticleMenuProps = {
   name: string
-  /** Whether its words are learned before it is read. */
-  isStudy: boolean
   /** Whether some words are chosen already. */
   hasWords: boolean
   onWords: () => void
@@ -18,12 +16,12 @@ type ArticleMenuProps = {
 }
 
 /** What the user can do with an article of their own. */
-export default function ArticleMenu({ name, isStudy, hasWords, onWords, onRestart, onEdit, onDelete }: ArticleMenuProps) {
+export default function ArticleMenu({ name, hasWords, onWords, onRestart, onEdit, onDelete }: ArticleMenuProps) {
   const { t } = useTranslation()
   const triggerRef = useRef<HTMLButtonElement>(null)
   const items = [
     { text: t(hasWords ? 'study.changeWords' : 'study.chooseWords'), onSelect: onWords },
-    { text: t(isStudy ? 'study.list.restart' : 'article.restart'), onSelect: onRestart },
+    { text: t('study.list.restart'), onSelect: onRestart },
     { text: t('article.edit.menu'), onSelect: onEdit },
     { text: t('article.delete'), onSelect: onDelete },
   ]

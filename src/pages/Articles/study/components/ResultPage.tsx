@@ -39,6 +39,7 @@ export default function ResultPage({ page }: { page: Study }) {
   useEnter(goOn)
 
   const hasSections = study.starts.length > 1
+  const isTyping = study.view === 'type'
   const nextCount = countLearnable(study, article.lines)
   const text = study.isPaused
     ? t('study.result.goOnReading')
@@ -49,8 +50,8 @@ export default function ResultPage({ page }: { page: Study }) {
           ? t('study.result.nextWords', { count: nextCount })
           : t('study.result.nextSection')
       : hasSections
-        ? t('study.readSection', { number: study.unit + 1 })
-        : t('study.result.read')
+        ? t(isTyping ? 'study.typeSection' : 'study.readSection', { number: study.unit + 1 })
+        : t(isTyping ? 'study.result.type' : 'study.result.read')
   const title = study.isPaused
     ? t('study.result.titleLooked')
     : hasSections && !study.extra

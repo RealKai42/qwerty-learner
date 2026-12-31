@@ -8,12 +8,16 @@ import TextResults from '../../Sentence/phone/TextResults'
 import { TextLanguageProvider, useTextLanguage } from '../../Sentence/textLanguage'
 import { getHeading, isStarted } from '../article'
 import ArticleSource from '../components/ArticleSource'
+import type { OwnArticleActions } from '../study/components/ArticleEntry'
+import type { OwnResultsProps } from '../study/useOwnResults'
+import { useOwnResults } from '../study/useOwnResults'
 import { useArticlePage } from '../useArticlePage'
 import type { ArticlePracticeProps } from '../useArticlePractice'
 import { useArticlePractice } from '../useArticlePractice'
-import type { ArticleResultsProps } from '../useArticleResults'
+import type { ArticleResultsProps, ArticleResultsView } from '../useArticleResults'
 import { useArticleResults } from '../useArticleResults'
 import PartSheet from './PartSheet'
+import ViewRow from './ViewRow'
 import HintButton from '@/components/phone/HintButton'
 import PhoneFrame from '@/components/phone/PhoneFrame'
 import PhoneNotice from '@/components/phone/PhoneNotice'
@@ -24,8 +28,10 @@ import { useIsAfterChapter } from '@/hooks/useLeaveArticle'
 import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
 import { AfterPaint } from '@/pages/Typing/phone/AfterPaint'
 import PhoneMenu from '@/pages/Typing/phone/PhoneMenu'
+import type { LibraryArticle } from '@/resources/articles'
 import { getByline } from '@/resources/articles'
 import { articleConfigAtom } from '@/store/articleAtom'
+import type { IArticleProgress } from '@/utils/db/articles'
 import { useAtomValue } from 'jotai'
 import type { ComponentProps } from 'react'
 import { useState } from 'react'
@@ -37,9 +43,9 @@ const MAX_TROUBLE_WORDS = 9
 const MAX_DOTS = 40
 
 /** One article on a phone. What is typed, and what is kept of it, is the same as on a computer. */
-export default function PhoneArticlePage({ id }: { id: string }) {
+export default function PhoneArticlePage({ id, own }: { id: string; own?: OwnArticleActions }) {
   const { t, i18n } = useTranslation()
-  const page = useArticlePage({ id })
+  const page = useArticlePage({ id, onReload: own?.onReload })
   const { article, status, round, mode, isTyping, isWhole, practice, outcome, results, readAloud, leave, index } = page
   const isAfterChapter = useIsAfterChapter()
   const [openSheet, setOpenSheet] = useState<'parts' | 'menu'>()
@@ -59,6 +65,7 @@ export default function PhoneArticlePage({ id }: { id: string }) {
 
   const name = (article?.library ? (i18n.language === 'en' ? article.library.title : article.library.titleZh) : article?.text?.name) ?? ''
   const hasParts = isTyping && isWhole && !!article && article.starts.length > 1
+  const isOwnText = !!article?.text && isTyping && !page.isExercise
   const place = !article
     ? undefined
     : !isTyping
@@ -71,7 +78,16 @@ export default function PhoneArticlePage({ id }: { id: string }) {
 
   function toPlace(kind: 'part' | 'line', number: number, total: number) {
     return {
-      detail: t(kind === 'part' ? 'article.partOf' : 'article.sentenceOf', { number, total }),
+      detail: t(
+        kind === 'part'
+          ? article?.text
+            ? 'study.sectionOf'
+            : 'article.partOf'
+          : article?.text
+            ? 'study.sentenceOf'
+            : 'article.sentenceOf',
+        { number, total },
+      ),
       shortDetail: t(`phone.short.${kind}`, { number, total }),
     }
   }
@@ -101,12 +117,22 @@ export default function PhoneArticlePage({ id }: { id: string }) {
               index={index}
               hasParts={hasParts}
               onRestart={isWhole && isStarted(round.progress) ? () => page.restart() : undefined}
+              onWords={isOwnText && own ? () => runWhenClosed(() => own.onWords(round.progress)) : undefined}
               onGoTo={page.goTo}
               onLeave={() => runWhenClosed(leave)}
             />
           )}
           <PhoneMenu isOpen={openSheet === 'menu'} onClose={close} isText />
         </header>
+        {isOwnText && (
+          <ViewRow
+            value="type"
+            onChange={() => {
+              settle()
+              page.read()
+            }}
+          />
+        )}
         {isTyping && mode && (
           <VoiceNotice isDictation={mode === 'dictation'} way={article?.library ? 'translation' : 'copy'} {...page.voiceNotice} />
         )}
@@ -132,6 +158,8 @@ export default function PhoneArticlePage({ id }: { id: string }) {
             onRestart={page.restart}
             onGoOn={page.typeRest}
             onExercise={page.startExercise}
+            progress={round?.progress}
+            onReopen={page.reopen}
           />
         ) : (
           <Practice
@@ -156,7 +184,7 @@ type PracticeProps = ArticlePracticeProps & {
 } & Pick<ComponentProps<typeof PhoneTextPractice>, 'action' | 'notice' | 'onListen'>
 
 function Practice({ later, action, notice, onListen, ...props }: PracticeProps) {
-  const { article, indexes, mode, results, label, readAloud } = props
+  const { article, indexes, mode, results, label, nextText, readAloud } = props
   const { t, i18n } = useTranslation()
   const language = useTextLanguage()
   const { isTranslationShown } = useAtomValue(articleConfigAtom)
@@ -228,16 +256,38 @@ function Practice({ later, action, notice, onListen, ...props }: PracticeProps) 
       onListen={onListen}
       onBack={current > 0 ? () => step(-1) : undefined}
       onForward={goOn}
+      lastText={nextText && t('study.reading.next')}
     />
   )
 }
 
-function Results(props: ArticleResultsProps) {
+type ResultsProps = ArticleResultsProps & { progress?: IArticleProgress; onReopen: () => void }
+
+function Results({ progress, onReopen, ...props }: ResultsProps) {
+  const { article, outcome } = props
+  if (article.text && progress?.study && outcome.kind !== 'open')
+    return <OwnResults {...props} article={{ ...article, text: article.text }} progress={progress} onReopen={onReopen} />
+  return <LibraryResults {...props} />
+}
+
+function LibraryResults(props: ArticleResultsProps) {
   const { library } = props.article
-  const { troubleWords, ...results } = useArticleResults(props)
+  return <ResultsView {...useArticleResults(props)} library={props.outcome.kind === 'open' ? undefined : library} />
+}
+
+function OwnResults(props: OwnResultsProps) {
+  return <ResultsView {...useOwnResults(props)} />
+}
+
+function ResultsView({ library, ...results }: ArticleResultsView & { library?: LibraryArticle }) {
+  const { title, place, facts, troubleTitle, troubleWords, findMeaning, shareSource, main, others } = results
   return (
-    <TextResults {...results} troubleWords={troubleWords.slice(0, MAX_TROUBLE_WORDS)} notes={[]}>
-      {library && props.outcome.kind !== 'open' && <ArticleSource library={library} className="mt-5" />}
+    <TextResults
+      {...{ title, place, facts, troubleTitle, findMeaning, shareSource, main, others }}
+      troubleWords={troubleWords.slice(0, MAX_TROUBLE_WORDS)}
+      notes={[]}
+    >
+      {library && <ArticleSource library={library} className="mt-5" />}
     </TextResults>
   )
 }

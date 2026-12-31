@@ -1,7 +1,7 @@
 import { createProgress, toArticleName } from './article'
 import type { CleanLine } from './cleanText'
 import { countWords } from './cleanText'
-import { splitParts } from './parts'
+import { splitSections } from './study/split'
 import type { ArticleLine } from '@/utils/db/articles'
 import { createRoundId, readArticleTexts, readPastedArticle, savePastedArticle } from '@/utils/db/articles'
 import type { IStudy } from '@/utils/db/study'
@@ -30,7 +30,7 @@ export function createPastedArticle(name: string, lines: (CleanLine & Pick<Artic
   const text = { id, name: name || toArticleName(lines), wordCount: countArticleWords(lines), createdAt: Date.now() }
   const withIds = lines.map((line, index) => ({ ...line, id: index }))
   // The article is there at once, also when the browser cannot save it. Then the page says so.
-  const progress = createProgress({ id, text, lines: withIds, starts: splitParts(withIds) })
+  const progress = createProgress({ id, text, lines: withIds, starts: splitSections(withIds, []) })
   savePastedArticle(text, withIds, { ...progress, ...(study && { study }) })
   return id
 }

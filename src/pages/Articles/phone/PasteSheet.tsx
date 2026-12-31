@@ -2,10 +2,10 @@ import type { CleanLine } from '../cleanText'
 import { countWords } from '../cleanText'
 import { describeRemoved } from '../describeRemoved'
 import { findClutter, parseDraft, removeRows } from '../draft'
-import { splitParts } from '../parts'
 import { findSame } from '../pasteArticle'
 import type { PasteDraft } from '../pasteDraft'
 import { findOwnName, savePasteDraft, toPasteDraft } from '../pasteDraft'
+import { splitSections } from '../study/split'
 import Sheet from '@/components/phone/Sheet'
 import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
 import { FIELD, FOCUS_RING } from '@/components/ui/styles'
@@ -129,7 +129,7 @@ function Preview({ draft, onChange, onStart }: PreviewProps) {
   const { rows, lines } = parsed
   const clutter = useMemo(() => (isCode ? new Set<number>() : findClutter(text)), [isCode, text])
   const wordCount = useMemo(() => countWords(lines), [lines])
-  const partCount = useMemo(() => (lines.length > 0 ? splitParts(lines).length : 0), [lines])
+  const partCount = useMemo(() => (lines.length > 0 ? splitSections(lines, []).length : 0), [lines])
   const ownName = useMemo(() => findOwnName(draft, parsed), [draft, parsed])
 
   // It has the same sentences as an article from before, so the user goes on with that one.

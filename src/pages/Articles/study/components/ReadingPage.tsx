@@ -1,9 +1,7 @@
-import type { ArticleLocationState } from '../../articleState'
-import { countArticleWords } from '../../pasteArticle'
 import type { Token } from '../analyse'
 import { loadMeanings } from '../loadWords'
 import { resolve } from '../resolve'
-import { MAX_AT_ONCE, countLearnable, getResult, hasNext } from '../study'
+import { MAX_AT_ONCE, countLearnable, getLooked, getResult, hasNext } from '../study'
 import type { Study } from '../useStudy'
 import { toFoundWord, toKey } from '../words'
 import { useShownLines } from './ArticleText'
@@ -14,22 +12,15 @@ import { MIN_TIME } from './ResultPage'
 import { MainButton, OtherButton } from './StudyButtons'
 import type { Tip } from './WordTip'
 import WordTip, { TipButton } from './WordTip'
-import { TEXT_LINK } from '@/components/ui/styles'
 import { useIsJustShown } from '@/hooks/useIsJustShown'
 import { useIsPhone } from '@/hooks/useIsPhone'
-import useKeySounds from '@/hooks/useKeySounds'
 import { useStableCallback } from '@/hooks/useStableCallback'
-import { SentenceTyper } from '@/pages/Sentence/SentenceTyper'
 import { getCharacter } from '@/pages/Sentence/keys'
 import { showNotice } from '@/store/noticeAtom'
-import { sentenceConfigAtom } from '@/store/sentenceAtom'
-import { getArticleUrl } from '@/utils/articleUrl'
 import type { StudyWord } from '@/utils/db/study'
 import { isControlFocused, isKeyTaken, leaveControl } from '@/utils/hotkeys'
-import { useAtomValue } from 'jotai'
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
 
 /** In pixels, for each press of an arrow key. */
 const SCROLL_STEP = 90
@@ -42,44 +33,53 @@ const findTokens = (text: string, line: number): Token[] =>
 
 type Shown = { element: Element; line: number; token: Token; state: 'loading' | 'failed' | 'ready' }
 
-/** A section of the article to read. Any word tells what it means, and whoever wants to can just type along. */
-export default function ReadingPage({ page }: { page: Study }) {
+type ReadingPageProps = {
+  page: Study
+  /** The sentence where the typing begins, by its place in the article. The page tells it whenever it changes. */
+  onNext: (index: number) => void
+  /** From that sentence. `key` is the letter that begins it. */
+  onType: (key: string) => void
+}
+
+/** A section of the article to read. Any word tells what it means, and a letter begins to type it. */
+export default function ReadingPage({ page, onNext, onType }: ReadingPageProps) {
   const { t } = useTranslation()
   const isPhone = useIsPhone()
-  const navigate = useNavigate()
-  const { article, study, results, words, sections, getInfo } = page
+  const { article, study, progress, results, words, sections, getInfo } = page
   const { lines } = article
   const [from, to] = sections[study.unit] ?? [0, lines.length]
-
-  // Typing
-  const config = useAtomValue(sentenceConfigAtom)
-  const [playKeySound, playWrongSound, playRightSound] = useKeySounds()
-  const [hasTyped, setHasTyped] = useState(false)
-  const typedRef = useRef({ config, playKeySound, playWrongSound, playRightSound, typeLine: page.typeLine })
-  typedRef.current = { config, playKeySound, playWrongSound, playRightSound, typeLine: page.typeLine }
-  const [textIndexes] = useState(() => lines.flatMap(({ code }, index) => (index >= from && index < to && code === undefined ? index : [])))
-  const [typer] = useState(() => {
-    if (isPhone || textIndexes.length === 0) return undefined
-    const texts = textIndexes.map((index) => ({ text: lines[index].text, blanks: [], hides: 'nothing' as const }))
-    const typer = new SentenceTyper(texts, () => typedRef.current.config, {
-      onKey: (isRight) => (isRight ? typedRef.current.playKeySound() : typedRef.current.playWrongSound()),
-      onLineTyped: (line, { correctCount, wrongCount, time, mistakes, keys }) => {
-        typedRef.current.playRightSound()
-        typedRef.current.typeLine(textIndexes[line], { correctCount, wrongCount, time, mistakes, keys })
-      },
-    })
-    const first = textIndexes.findIndex((index) => !results.has(lines[index].id))
-    if (first > 0) typer.goToLine(first)
-    return typer
-  })
-  useEffect(() => () => typer?.destroy(), [typer])
-  const isAllTyped = textIndexes.every((index) => results.has(lines[index].id))
 
   // The place
   const boxRef = useRef<HTMLDivElement>(null)
   const seenIndex = lines.findIndex(({ id }) => id === study.seen)
   const { shown, end } = useShownLines(to - from, Math.max(0, seenIndex - from))
   const setSeen = useStableCallback(page.setSeen)
+
+  // The sentence that is typed next, or the first one in view when that one is far away.
+  const isLeft = (index: number) => index >= from && index < to && !results.has(lines[index].id)
+  const firstLeft = lines.findIndex((_, index) => isLeft(index))
+  const left = isLeft(progress.index) ? progress.index : firstLeft
+  const [next, setNext] = useState(left < 0 ? from : left)
+  const isAllTyped = left < 0
+  const findNext = useStableCallback(() => {
+    const box = boxRef.current?.getBoundingClientRect()
+    if (!box || isAllTyped) return
+    const isInView = (element: Element | null | undefined) => {
+      const place = element?.getBoundingClientRect()
+      return !!place && place.top >= box.top - 4 && place.bottom <= box.bottom
+    }
+    const elements = Array.from(boxRef.current?.querySelectorAll('[data-line]') ?? [])
+    const places = new Map(lines.map(({ id }, index) => [`${id}`, index]))
+    const getIndex = (element: Element) => places.get(element.getAttribute('data-line') ?? '') ?? from
+    const own = elements.find((element) => getIndex(element) === left)
+    const inView = isInView(own) ? own : elements.find((element) => isInView(element) && isLeft(getIndex(element)))
+    setNext(inView ? getIndex(inView) : left)
+  })
+  const onNextRef = useRef(onNext)
+  onNextRef.current = onNext
+  useLayoutEffect(() => {
+    onNextRef.current(next)
+  }, [next])
   useLayoutEffect(() => {
     const box = boxRef.current
     if (!box) return
@@ -91,8 +91,10 @@ export default function ReadingPage({ page }: { page: Study }) {
         const { top } = box.getBoundingClientRect()
         const first = Array.from(box.querySelectorAll('[data-line]')).find((line) => line.getBoundingClientRect().bottom > top + 8)
         if (first) setSeen(Number(first.getAttribute('data-line')))
+        findNext()
       }, SCROLL_PAUSE)
     }
+    findNext()
     box.addEventListener('scroll', onScroll)
     return () => {
       window.clearTimeout(timer)
@@ -101,18 +103,11 @@ export default function ReadingPage({ page }: { page: Study }) {
     // Only when the section opens.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
-  const showCaret = () => {
-    const box = boxRef.current
-    const caret = box?.querySelector('[data-caret]')?.getBoundingClientRect()
-    if (!box || !caret) return
-    const { top, height } = box.getBoundingClientRect()
-    const place = (caret.top - top) / height
-    if (place < 0.08 || place > 0.7) box.scrollBy({ top: caret.top - top - height * 0.35, behavior: 'smooth' })
-  }
 
   // The words
   const [tip, setTip] = useState<Shown>()
   const looked = study.looked ?? []
+  const sectionLooked = getLooked(study, lines)
   const wordByKey = useMemo(() => {
     const toWordKey = (form: string) => (words ? toKey(words.index, form) : form.toLowerCase())
     return new Map(study.words.map((word) => [toWordKey(word.form), word]))
@@ -210,34 +205,26 @@ export default function ReadingPage({ page }: { page: Study }) {
       isLeavingRef.current = false
     }
   }
-  const onward = isLast
-    ? t('study.reading.done')
-    : nextCount > 0
-      ? t('study.reading.nextWords', { count: nextCount })
-      : t('study.reading.next')
-  const main =
-    looked.length > 0
-      ? { text: t('study.reading.learnLooked', { count: Math.min(looked.length, MAX_AT_ONCE) }), go: () => void learn() }
-      : { text: onward, go: () => page.goOn(true) }
-  const other =
-    looked.length > 0
-      ? { text: t(isLast ? 'study.reading.doneWithout' : 'study.reading.nextWithout'), go: () => page.goOn(true) }
-      : nextCount > 0
-        ? { text: t('study.reading.nextOnlyRead'), go: () => page.goOn(false) }
-        : undefined
+  const learnNext = { text: t('study.reading.nextWords', { count: nextCount }), go: () => page.goOn(true) }
+  const onlyNext = {
+    text: t(nextCount > 0 && !study.isWithoutWords ? 'study.reading.nextWithout' : 'study.reading.next'),
+    go: () => page.goOn(false),
+  }
+  /** The one that Enter does, and another one. After the last section, the page of the results has the words. */
+  const [main, other] = isLast
+    ? [{ text: t('study.reading.done'), go: () => page.goOn(!study.isWithoutWords) }]
+    : sectionLooked.length > 0
+      ? [{ text: t('study.reading.learnLooked', { count: Math.min(sectionLooked.length, MAX_AT_ONCE) }), go: () => void learn() }, onlyNext]
+      : nextCount === 0
+        ? [{ text: t('study.reading.next'), go: () => page.goOn(!study.isWithoutWords) }]
+        : study.isWithoutWords
+          ? [onlyNext, { ...learnNext, text: t('study.reading.learnNext', { count: nextCount }) }]
+          : [learnNext, onlyNext]
   const press = (go: () => void) => () => {
     if (!isJustShown()) go()
   }
-  // In the middle of the typing, Enter is a habit and does not mean that the section is read.
-  const hasEnter = !hasTyped || isAllTyped
-
   const onKeyDown = useStableCallback((event: KeyboardEvent) => {
     if (event.defaultPrevented || event.isComposing || isKeyTaken(event)) return
-    if (event.key === 'Backspace') {
-      event.preventDefault()
-      typer?.deleteBackward(event.altKey || event.ctrlKey || event.metaKey)
-      return
-    }
     if (event.ctrlKey || event.metaKey || event.altKey) return
     if ((event.key === 'Enter' || event.key === ' ') && isControlFocused()) return
     if (event.key === 'ArrowUp' || event.key === 'ArrowDown') {
@@ -248,45 +235,33 @@ export default function ReadingPage({ page }: { page: Study }) {
     if (event.key === 'Enter') {
       event.preventDefault()
       if (event.repeat) return
-      if (hasEnter) press(main.go)()
-      else if (typer?.isLineTyped) typer.goOn()
+      press(main.go)()
       return
     }
-    const character = getCharacter(event)
-    if (!character) return
-    event.preventDefault()
-    // Before the first letter, Space is for the next screen of the text, as on any page.
-    if (character === ' ' && !hasTyped) {
+    if (event.key === ' ') {
+      event.preventDefault()
       const { clientHeight = 0 } = boxRef.current ?? {}
       boxRef.current?.scrollBy({ top: clientHeight * (event.shiftKey ? -0.85 : 0.85), behavior: 'smooth' })
       return
     }
+    // An input method is for something else than this text.
+    if (isPhone || event.repeat || event.keyCode === 229 || event.key === 'Process') return
+    const character = getCharacter(event)
+    if (!character.trim()) return
+    event.preventDefault()
     leaveControl()
-    if (event.repeat || !typer || isAllTyped) return
-    setTip(undefined)
-    setHasTyped(true)
-    typer.type(character)
-    requestAnimationFrame(showCaret)
+    onType(character)
   })
   useLayoutEffect(() => {
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [onKeyDown])
 
-  const startTyping = () => {
-    page.goToSection()
-    const state: ArticleLocationState = { isFromList: true, way: 'type' }
-    navigate(getArticleUrl(article.id), { state })
-  }
   const allLooks = looks.flat()
   const hints = [
-    t('common.wordCount', { total: countArticleWords(lines.slice(from, to)).toLocaleString() }),
     allLooks.includes('learned') && t('study.reading.learned'),
     allLooks.includes('marked') && t('study.reading.marked'),
   ].filter(Boolean)
-  const link = `${TEXT_LINK} shrink-0 py-0.5 text-[13px] text-muted-foreground phone:-my-3 phone:h-11 phone:text-[15px]`
-
-  let typerLine = -1
   return (
     <>
       <div
@@ -295,25 +270,10 @@ export default function ReadingPage({ page }: { page: Study }) {
         className="-mx-2 min-h-0 flex-1 scroll-pt-4 overflow-y-auto overscroll-contain scroll-fade px-2 phone:-mx-column phone:px-column"
       >
         <div className="mx-auto max-w-[720px] pt-6 pb-14 phone:pt-1 phone:pb-8">
-          <div className="mb-5 flex items-start justify-between gap-4 text-[13px] text-muted-foreground phone:mb-3">
-            <p className="leading-6">
-              {hints.join(t('common.comma'))}
-              {t('study.reading.stop')}
-              {t(isPhone ? 'study.reading.phoneHint' : 'study.reading.hint')}
-            </p>
-            <div className="flex shrink-0 gap-3">
-              {isPhone && textIndexes.length > 0 && (
-                <button type="button" className={link} onClick={startTyping}>
-                  {t('study.reading.type')}
-                </button>
-              )}
-              {sections.slice(0, study.unit).some(([from, to]) => to > from) && (
-                <button type="button" className={link} onClick={page.goBack}>
-                  {t('study.reading.before')}
-                </button>
-              )}
-            </div>
-          </div>
+          <p className="mb-5 text-[13px] leading-6 text-muted-foreground empty:hidden phone:mb-3 phone:leading-5">
+            {hints.map((hint) => `${hint}${t('study.reading.stop')}`).join('')}
+            {!isPhone && t(isAllTyped ? 'study.reading.typedHint' : 'study.reading.hint')}
+          </p>
           <div
             lang="en"
             translate="no"
@@ -331,7 +291,6 @@ export default function ReadingPage({ page }: { page: Study }) {
               const isParagraph = offset > 0 && line.paragraph !== lines[index - 1].paragraph
               if (line.code !== undefined)
                 return <CodeRow key={line.id} line={line} before={lines[index - 1]} after={index + 1 < to ? lines[index + 1] : undefined} />
-              typerLine += 1
               return (
                 <span key={line.id}>
                   {isParagraph && <span className="block h-5 phone:h-4" />}
@@ -340,9 +299,8 @@ export default function ReadingPage({ page }: { page: Study }) {
                     text={line.text}
                     tokens={sectionTokens[offset]}
                     looks={looks[offset].join()}
-                    typer={typer}
-                    typerLine={typerLine}
-                    isTyped={results.has(line.id)}
+                    isNext={index === next && !isAllTyped}
+                    hasCaret={!isPhone}
                   />
                 </span>
               )
@@ -353,9 +311,7 @@ export default function ReadingPage({ page }: { page: Study }) {
       </div>
       <div className="flex shrink-0 items-center justify-center gap-3 border-t border-border py-3.5 phone:-mx-column phone:gap-2.5 phone:px-column phone:pt-2.5 phone:pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
         {other && <OtherButton onClick={press(other.go)}>{other.text}</OtherButton>}
-        <MainButton onClick={press(main.go)} hasEnter={hasEnter}>
-          {main.text}
-        </MainButton>
+        <MainButton onClick={press(main.go)}>{main.text}</MainButton>
       </div>
       {shownTip && <WordTip tip={shownTip} onClose={() => setTip(undefined)} />}
     </>

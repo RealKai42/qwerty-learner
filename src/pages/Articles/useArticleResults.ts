@@ -1,3 +1,4 @@
+import type { TroubleWord } from '../Sentence/session'
 import { getTroubleWords } from '../Sentence/session'
 import { getTotals } from '../Sentence/totals'
 import type { Article, Outcome, Results } from './article'
@@ -5,10 +6,12 @@ import { findUntyped, preloadArticle, toRecord } from './article'
 import type { ArticleLocationState } from './articleState'
 import { readKind } from './articleState'
 import type { Meaning } from './meanings'
+import { isDone } from './useArticleList'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles, needsCredit } from '@/resources/articles'
 import { getChapterTextName } from '@/utils/chapterTexts'
-import { readAllProgress } from '@/utils/db/articles'
+import type { IArticleText } from '@/utils/db/articles'
+import { readAllProgress, readArticleTexts } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -17,14 +20,29 @@ import { useLocation } from 'react-router-dom'
 /** How much of the start of the article the share picture shows. */
 const QUOTE_SENTENCES = 2
 
+type NextArticle = { id: string; name: string; nameZh: string }
+
+/** The article of the user that is not finished, the latest first. */
+async function findNextOwn(id: string): Promise<NextArticle | undefined> {
+  const [texts, all] = await Promise.all([readArticleTexts(), readAllProgress()])
+  const progress = new Map(all.map((item) => [item.id, item]))
+  const getTime = ({ id, createdAt }: IArticleText) => progress.get(id)?.usedAt ?? createdAt
+  const [next] = texts
+    .filter((text) => text.id !== id && !isDone({ id: text.id, name: text.name, text, progress: progress.get(text.id) }))
+    .sort((a, b) => getTime(b) - getTime(a))
+  return next && { id: next.id, name: next.name, nameZh: next.name }
+}
+
 /** The next article of the library that was never finished, of the kind that the user has chosen. */
-async function findNext({ library }: Article): Promise<LibraryArticle | undefined> {
-  if (!library || library.chapterText) return undefined
+async function findNext({ id, library }: Article): Promise<NextArticle | undefined> {
+  if (!library) return findNextOwn(id)
+  if (library.chapterText) return undefined
   const finished = new Set((await readAllProgress()).filter(({ finishCount }) => finishCount > 0).map(({ id }) => id))
   const place = libraryArticles.indexOf(library)
   const others = [...libraryArticles.slice(place + 1), ...libraryArticles.slice(0, place)].filter(({ id }) => !finished.has(id))
   const kind = readKind()
-  return others.find((other) => other.kind === kind) ?? others[0]
+  const next = others.find((other) => other.kind === kind) ?? others[0]
+  return next && { id: next.id, name: next.title, nameZh: next.titleZh }
 }
 
 export type ArticleResultsProps = {
@@ -59,7 +77,7 @@ export function useArticleResults(props: ArticleResultsProps) {
   )
 
   /** `undefined` until it is known, `null` when there is none. */
-  const [next, setNext] = useState<LibraryArticle | null>()
+  const [next, setNext] = useState<NextArticle | null>()
   useEffect(() => {
     let isCurrent = true
     findNext(article).then((found) => {
@@ -103,7 +121,7 @@ export function useArticleResults(props: ArticleResultsProps) {
       : library?.chapterText
         ? [leaveText, onLeave]
         : next
-          ? [t('article.result.next', { name: getName(next) }), () => onOpen(next.id)]
+          ? [t('article.result.next', { name: i18n.language === 'en' ? next.name : next.nameZh }), () => onOpen(next.id)]
           : [leaveText, onLeave]
   const isReady = kind === 'open' || next !== undefined
 
@@ -156,10 +174,27 @@ export function useArticleResults(props: ArticleResultsProps) {
       hasSkipped ? t('article.result.skippedSome', { total: untyped.length }) : ''
     }`,
     facts: count > 0 ? facts : [],
+    troubleTitle: t('sentence.result.trouble'),
     troubleWords,
     /** Until the next article is known, there is nowhere to go. */
     main: { text: goOnText, onClick: goOn, isReady },
     others,
     shareSource: wpm > 0 ? shareSource : undefined,
+    count,
+    untyped,
+    missed,
+    /** `undefined` until it is known. */
+    next,
   }
+}
+
+type Action = { text: string; onClick: () => void }
+export type ArticleResultsView = Pick<
+  ReturnType<typeof useArticleResults>,
+  'title' | 'place' | 'troubleTitle' | 'findMeaning' | 'shareSource'
+> & {
+  facts: { value: string; name: string; before?: string }[]
+  troubleWords: (TroubleWord & { isLooked?: boolean })[]
+  main: Action & { isReady: boolean }
+  others: Action[]
 }

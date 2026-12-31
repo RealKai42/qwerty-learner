@@ -15,7 +15,7 @@ export default function PhoneArticlesPage() {
     <ArticleEntry
       key={id}
       id={id}
-      renderTyping={() => <PhoneArticlePage id={id} />}
+      renderTyping={(own) => <PhoneArticlePage id={id} own={own} />}
       renderFrame={(page) => <PhoneFrame>{page}</PhoneFrame>}
     />
   )

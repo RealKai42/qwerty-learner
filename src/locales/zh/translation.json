@@ -549,6 +549,8 @@
     "contact": "想要添加友链？请联系邮箱："
   },
   "gallery": {
+    "fromArticles": "从文章挑的",
+    "imported": "自己导入的",
     "tabTitle": "词库：四六级、考研、雅思、托福和中小学课本",
     "continue": "继续练习 {{name}}",
     "practiced": "{{times}} 次",
@@ -1366,7 +1368,7 @@
   "article": {
     "tabTitle": "英语文章打字练习：中英对照",
     "intro": "从文章库中选一篇，或粘贴自己的英文。",
-    "goOn": "接着打",
+    "goOn": "继续",
     "own": "我贴的",
     "showAll": "全部 {{total}} 篇",
     "picks": "练过的词，在这些文章里",
@@ -1989,17 +1991,24 @@
     "senses": "常用意思"
   },
   "study": {
+    "sentenceOf": "第 {{number}} 句，共 {{total}} 句",
+    "typeSection": "打第 {{number}} 段",
+    "view": {
+      "label": "看法",
+      "read": "阅读",
+      "type": "打字"
+    },
     "dict": "从文章里挑的生词",
     "chooseWords": "挑生词",
     "changeWords": "改生词",
-    "chooseDetail": "先背生词，再读原文",
+    "chooseDetail": "先背生词，再读或打",
     "loadFailed": "词表加载失败",
     "readSection": "读第 {{number}} 段",
     "sectionOf": "第 {{number}} 段，共 {{total}} 段",
     "gallery": "从文章挑生词",
     "paste": {
-      "open": "粘贴一篇想读的英文",
-      "detail": "自动挑出生词，先背熟，再读原文"
+      "open": "粘贴自己的英文",
+      "detail": "先挑出生词背一背，再读或打"
     },
     "list": {
       "notStarted": "还没开始",
@@ -2007,8 +2016,7 @@
       "chosen_one": "挑了 {{count}} 个生词，还没开始",
       "chosen_other": "挑了 {{count}} 个生词，还没开始",
       "learned": "生词背了 {{learned}} / {{total}}",
-      "done": "读完了",
-      "goOn": "继续",
+      "done": "完成了",
       "restart": "从头开始"
     },
     "levels": {
@@ -2019,11 +2027,11 @@
       "4": "雅思"
     },
     "choose": {
+      "text": "直接读或打",
       "hint": "标出来的词你可能不认识。点一下去掉，点别的词可以加上。",
       "phoneHint": "标出来的词你可能不认识。点一个词看意思，可以去掉或加上。",
       "editText": "改文字",
-      "type": "逐句打",
-      "read": "直接读",
+      "read": "不背，直接读或打",
       "learn_one": "先背这 {{count}} 个",
       "learn_other": "先背这 {{count}} 个",
       "learnFirst_one": "先背第 1 段的 {{count}} 个",
@@ -2040,7 +2048,7 @@
       "sectionCount_one": "第 {{number}} 段，{{count}} 个",
       "sectionCount_other": "第 {{number}} 段，{{count}} 个",
       "none": "没有挑出生词",
-      "noneDetail": "这篇里没有超出你水平的词。可以直接读，或者点文章里的词加上。",
+      "noneDetail": "这篇里没有超出你水平的词。可以直接读或打，也可以点文章里的词加上。",
       "noMeaning": "没查到意思",
       "writeMeaning": "没查到，写上意思",
       "editMeaning": "改 {{word}} 的意思",
@@ -2064,6 +2072,7 @@
       "marked_other": "新句子里有 {{count}} 个词可能不认识，已经标出来"
     },
     "words": {
+      "open": "生词",
       "show": "看答案",
       "copy": "第 1 遍，照着打",
       "recall": "第 2 遍，看着中文默写",
@@ -2078,6 +2087,7 @@
       "leave": "不背了"
     },
     "result": {
+      "type": "打这篇文章",
       "title": "生词背完了",
       "titleSection": "第 {{number}} 段的生词背完了",
       "titleLooked": "点过的词背完了",
@@ -2098,13 +2108,14 @@
       "again": "再背一遍"
     },
     "reading": {
+      "learnNext_one": "先背 {{count}} 个",
+      "learnNext_other": "先背 {{count}} 个",
+      "typedHint": "点一个词看意思。这一段已经打完了。",
       "learned": "加粗的是背过的",
       "marked": "有虚线的可能不认识",
       "stop": "。",
       "hint": "点一个词看意思，想打字就直接打。",
       "phoneHint": "点一个词看意思。",
-      "type": "照着打",
-      "before": "上一段",
       "canLearn": "读完可以背",
       "noNeed": "不用背",
       "noMeaning": "没查到意思",
@@ -2113,20 +2124,23 @@
       "next": "下一段",
       "nextWords_one": "下一段，先背 {{count}} 个",
       "nextWords_other": "下一段，先背 {{count}} 个",
-      "nextOnlyRead": "直接读下一段",
       "nextWithout": "不背，下一段",
-      "doneWithout": "不背，读完了",
       "done": "读完了"
     },
     "end": {
-      "title": "这篇读完了",
-      "learned_one": "背了 {{count}} 个生词",
-      "learned_other": "背了 {{count}} 个生词",
-      "missed": "没一次默对的：",
-      "more_one": "等 {{count}} 个",
-      "more_other": "等 {{count}} 个",
+      "learn_one": "背这 {{count}} 个",
+      "learn_other": "背这 {{count}} 个",
+      "learnFirst_one": "先背 {{count}} 个",
+      "learnFirst_other": "先背 {{count}} 个",
+      "words": "词",
+      "learnedWords": "背过的生词",
+      "lookedWords": "点过的词",
+      "looked": "点过",
+      "trouble": "点过的词，和打字时卡住的词",
+      "type": "打一遍",
+      "next": "下一篇",
+      "title": "这篇完成了",
       "readAgain": "再读一遍",
-      "wordsAgain": "再背一遍生词",
       "restWords_one": "背剩下的 {{count}} 个",
       "restWords_other": "背剩下的 {{count}} 个",
       "firstWords_one": "剩下 {{total}} 个，先背 {{count}} 个",

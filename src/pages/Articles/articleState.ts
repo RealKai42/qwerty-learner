@@ -12,10 +12,12 @@ export type ArticleLocationState = {
   /** Set when the results are on show. */
   outcome?: Outcome
   /**
-   * Something else than the next step of an article. `type`: its sentences, also when its words are learned. `pick`: its
-   * words, also when it was only typed so far. `choose`: other words in the middle.
+   * Something else than the next step of an article. `pick`: its words, also when it was only typed so far. `choose`: other
+   * words in the middle.
    */
-  way?: 'type' | 'pick' | 'choose'
+  way?: 'pick' | 'choose'
+  /** Whether the text is behind the words, and not the list. */
+  isInText?: boolean
 }
 
 export type ArticleNotice = { kind: 'resumed' | 'pastedBefore' | 'unsavedEdit' }

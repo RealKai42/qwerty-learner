@@ -8,11 +8,13 @@ import { useIsInWordBook, useToggleWordBook } from '@/utils/db/word-book'
 import { useTranslation } from 'react-i18next'
 
 /** A word that the user got wrong, with its meaning. The user can save it to the word book. */
-export default function TroubleWordCard({ word, count, known }: TroubleWord & { known?: Meaning }) {
+export default function TroubleWordCard({ word, count, isLooked, known }: TroubleWord & { known?: Meaning; isLooked?: boolean }) {
   const { t } = useTranslation()
   const language = useTextLanguage()
   const found = useMeaning(word, known)
-  const text = found?.text ?? (count > 0 ? t('sentence.result.mistakes', { total: count }) : t('sentence.result.peeked'))
+  const text =
+    found?.text ??
+    (count > 0 ? t('sentence.result.mistakes', { total: count }) : t(isLooked ? 'study.end.looked' : 'sentence.result.peeked'))
 
   return (
     <li className="flex items-center gap-1 rounded-lg border border-border py-2.5 pr-1.5 pl-3.5">

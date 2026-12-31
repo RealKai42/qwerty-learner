@@ -1,16 +1,31 @@
 import { getTotals } from '../Sentence/totals'
 import type { Article, Outcome, Results } from './article'
-import { findUntyped, loadArticle, startOver, toRecord, toResults } from './article'
+import { findUntyped, getStudy, loadArticle, startOver, toRecord, toResults, withSections } from './article'
 import type { IArticleProgress } from '@/utils/db/articles'
 import { readRound, saveProgress } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
+import type { IStudy } from '@/utils/db/study'
 import { recordChapterText, recordFinishedText } from '@/utils/mixpanel'
 
-/** Ends a round, and returns its outcome and the progress after it. */
-export function finishRound(article: Article, progress: IArticleProgress, results: Results, mode: SentenceMode) {
+/** The study of an article of the user ends with the round. */
+const endStudy = ({ study }: IArticleProgress, { round, mode, kind, before }: Outcome): { study?: IStudy } =>
+  study
+    ? { study: { ...study, step: 'end', seen: undefined, end: { round, mode, kind: kind === 'finished' ? kind : 'read', before } } }
+    : {}
+
+/**
+ * Ends a round, and returns its outcome and the progress after it. `isRead`: the user says that the article is read. Then
+ * the sentences that are not typed can still be typed in the same round.
+ */
+export function finishRound(article: Article, progress: IArticleProgress, results: Results, mode: SentenceMode, isRead = false) {
   const { round } = progress
   const untyped = findUntyped(article, results)
   if (untyped.length > article.lines.length / 2) {
+    // The one who types the last sentence of an own article has read the others.
+    if (isRead || (progress.study && results.has(article.lines[article.lines.length - 1].id))) {
+      const outcome: Outcome = { round, mode, kind: 'read' }
+      return { outcome, progress: { ...progress, ...endStudy(progress, outcome) } }
+    }
     const next = { ...progress, line: article.lines[untyped[0]].id, index: untyped[0] }
     return { outcome: { round, mode, kind: 'open' } as Outcome, progress: next }
   }
@@ -23,6 +38,7 @@ export function finishRound(article: Article, progress: IArticleProgress, result
   const outcome: Outcome = { round, mode, kind: 'finished', before: isOneWay ? progress[scoresName]?.[mode] : undefined }
   const next = {
     ...startOver(article, progress),
+    ...endStudy(progress, outcome),
     finishCount: progress.finishCount + 1,
     ...(isOneWay && { [scoresName]: { ...progress[scoresName], [mode]: { wpm, accuracy } } }),
     missed: Array.from(new Set(missed)),
@@ -46,6 +62,7 @@ export async function finishTypedArticle(progress: IArticleProgress) {
   if (findUntyped(article, results).length > 0) return
   const last = Array.from(results.values()).pop()
   if (!last) return
-  await saveProgress(finishRound(article, progress, results, last.mode).progress)
+  const study = getStudy(article, progress)
+  await saveProgress(finishRound(withSections(article, study), { ...progress, ...(study && { study }) }, results, last.mode).progress)
   recordFinishedArticle(article)
 }

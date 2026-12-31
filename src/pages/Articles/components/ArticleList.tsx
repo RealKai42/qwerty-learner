@@ -201,7 +201,6 @@ function List({ data, onOpen }: ListProps) {
       text && (
         <ArticleMenu
           name={name}
-          isStudy={!!study}
           hasWords={!!study?.words.length}
           onWords={async () => open(id, { way: await chooseWordsOf(item) })}
           onRestart={async () => {
@@ -365,7 +364,7 @@ function List({ data, onOpen }: ListProps) {
                 </button>
                 {/* The same as the row, for those who look for a button. */}
                 <Button type="button" tabIndex={-1} className="relative gap-2" onClick={goOn}>
-                  {t(getActiveStudy(last.progress) ? 'study.list.goOn' : 'article.goOn')}
+                  {t('article.goOn')}
                   <Kbd isOnColor>Enter</Kbd>
                 </Button>
                 {last.text && <div className="relative">{renderMenu(last)}</div>}

@@ -34,6 +34,8 @@ export type ArticlePracticeProps = {
   getBlanks: (index: number) => Blank[]
   /** Set when only some sentences are typed. */
   label?: string
+  /** What comes after the last of the sentences, when it is not the end of the article. */
+  nextText?: string
   readAloud: ReadAloud
   /** Where the header puts its wish to see another sentence. */
   goToRef: MutableRefObject<((index: number) => void) | undefined>
@@ -44,7 +46,7 @@ export type ArticlePracticeProps = {
 
 /** What the practice of an article does with each key: the voice, the records, and the place. The page only shows it. */
 export function useArticlePractice<Typer extends LineTyper>(props: ArticlePracticeProps, createTyper: CreateTyper<Typer>) {
-  const { article, indexes, startIndex, mode, round, results, getBlanks, label, readAloud, goToRef } = props
+  const { article, indexes, startIndex, mode, round, results, getBlanks, label, nextText, readAloud, goToRef } = props
   const [playKeySound, playWrongSound, playCorrectSound] = useKeySound()
   const config = useAtomValue(sentenceConfigAtom)
   const [current, setCurrent] = useState(() => Math.max(0, indexes.indexOf(startIndex)))
@@ -142,7 +144,7 @@ export function useArticlePractice<Typer extends LineTyper>(props: ArticlePracti
 
   /** What the end of a part says about it. */
   const getPartEnd = (line: number) => {
-    if (!hasParts || line === indexes.length - 1 || !starts.includes(indexes[line] + 1)) return undefined
+    if (!hasParts || (line === indexes.length - 1 && !nextText) || !starts.includes(indexes[line] + 1)) return undefined
     const words = getTroubleWords({ results: partResults }).slice(0, MAX_TROUBLE_WORDS)
     return { number: part + 1, ...getTotals({ results: partResults }), words: words.map(({ word }) => word) }
   }

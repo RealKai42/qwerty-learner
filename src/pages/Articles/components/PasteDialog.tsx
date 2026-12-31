@@ -5,10 +5,10 @@ import type { CleanLine } from '../cleanText'
 import { countWords } from '../cleanText'
 import { describeRemoved } from '../describeRemoved'
 import { compareWithOriginal, findClutter, fitPasted, parseDraft, removeRows, toDraft } from '../draft'
-import { splitParts } from '../parts'
 import { findSame } from '../pasteArticle'
 import type { PasteDraft } from '../pasteDraft'
 import { EMPTY_DRAFT, findOwnName, readEditDraft, readPasteDraft, saveEditDraft, savePasteDraft, toPasteDraft } from '../pasteDraft'
+import { splitSections } from '../study/split'
 import type { DraftEditorHandle } from './DraftEditor'
 import DraftEditor from './DraftEditor'
 import { Button } from '@/components/ui/button'
@@ -128,7 +128,7 @@ function Body({ session, closeRef, onClose, onPasted, onDone, rootRef, focusText
   const isEmpty = text.trim() === ''
   const hasNothing = lines.length === 0 && (!!original?.trim() || !isEmpty)
   const wordCount = useMemo(() => countWords(lines), [lines])
-  const partCount = useMemo(() => (lines.length > 0 ? splitParts(lines).length : 0), [lines])
+  const partCount = useMemo(() => (lines.length > 0 ? splitSections(lines, []).length : 0), [lines])
   const ownName = useMemo(() => findOwnName(draft, { rows, lines }), [draft, rows, lines])
 
   const keep = (next: PasteDraft) => {
