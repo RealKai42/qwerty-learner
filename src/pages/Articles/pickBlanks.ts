@@ -24,10 +24,12 @@ export function pickBlanks(text: string, missed: string[], chapterWords?: string
     const found = words.flatMap((word, index) => (targets.has(index) || missed.includes(word.toLowerCase()) ? [index] : []))
     // By their places: the "the" of "play the guitar" is hidden, and any other one stays.
     if (!isFull) return found
-    return found
-      .map((index) => words[index].toLowerCase())
+    const nameOf = (index: number) => words[index].toLowerCase()
+    const names = found
+      .map(nameOf)
       .sort((a, b) => Number(missed.includes(b)) - Number(missed.includes(a)) || b.length - a.length)
       .slice(0, count)
+    return found.filter((index) => names.includes(nameOf(index)))
   }
   const known = words.filter((word) => missed.includes(word.toLowerCase()))
   const long = words
