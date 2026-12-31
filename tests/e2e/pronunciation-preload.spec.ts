@@ -23,7 +23,11 @@ function createSilence(seconds: number): Buffer {
 const silentAudio = createSilence(20)
 
 /** Answers like Youdao: after a while, without a CORS header, and with nothing that a browser may cache. Returns the words asked for, in order. */
-async function recordRequests(page: Page, isRejected: (attempt: number, word: string) => boolean = () => false): Promise<string[]> {
+async function recordRequests(
+  page: Page,
+  isRejected: (attempt: number, word: string) => boolean = () => false,
+  body = silentAudio,
+): Promise<string[]> {
   const requests: string[] = []
   await page.route('**/dict.youdao.com/**', async (route) => {
     const word = new URL(route.request().url()).searchParams.get('audio') ?? ''
@@ -31,7 +35,7 @@ async function recordRequests(page: Page, isRejected: (attempt: number, word: st
     const isFailure = isRejected(count(requests, word), word)
     await new Promise((resolve) => setTimeout(resolve, 400))
     if (isFailure) return route.fulfill({ status: 500 })
-    return route.fulfill({ status: 200, contentType: 'audio/wav', headers: { 'cache-control': 'no-store' }, body: silentAudio })
+    return route.fulfill({ status: 200, contentType: 'audio/wav', headers: { 'cache-control': 'no-store' }, body })
   })
   return requests
 }
@@ -60,6 +64,26 @@ test('the next word plays the sound that was loaded ahead, without a second requ
   await expect.poll(() => count(requests, 'numerous')).toBe(1)
   await page.waitForTimeout(500)
   expect(count(requests, 'explosive')).toBe(1)
+})
+
+test('a sound whose length the browser does not know yet is read, and read again when words are repeated', async ({ page }) => {
+  await recordRequests(page, undefined, createSilence(1))
+  await page.addInitScript(() => {
+    const config = JSON.parse(localStorage.getItem('pronunciation') ?? '{}')
+    localStorage.setItem('pronunciation', JSON.stringify({ ...config, isLoop: true }))
+    // As in WebKit, for a file that does not say how long it is.
+    const { get } = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'duration') as { get: () => number }
+    Object.defineProperty(HTMLMediaElement.prototype, 'duration', {
+      get(this: HTMLMediaElement) {
+        return this.currentTime > 0 ? get.call(this) : 0
+      },
+    })
+  })
+  await start(page)
+  await expect.poll(async () => count(await playedWords(page), 'cancel')).toBeGreaterThan(1)
+  await page.keyboard.type('cancel', { delay: 30 })
+  await expect.poll(() => readWord(page)).toBe('explosive')
+  await expect.poll(async () => count(await playedWords(page), 'explosive')).toBeGreaterThan(1)
 })
 
 test('the word list does not take the sound that was loaded ahead', async ({ page }) => {
