@@ -1,0 +1,1765 @@
+[
+  {
+    "id": "a-is-for-apple",
+    "title": "A Is for Apple",
+    "titleZh": "A 是苹果的 A",
+    "words": {
+      "a": "一（个）",
+      "an": "一（个）",
+      "and": "和",
+      "alien": "外星人",
+      "armchair": "扶手椅",
+      "apartment": "公寓",
+      "afternoon": "下午",
+      "alphabet": "字母表",
+      "ask": "问",
+      "answer": "回答",
+      "apple": "苹果",
+      "again": "再一次",
+      "at": "在（某处）"
+    },
+    "text": [
+      [
+        {
+          "en": "It's afternoon in my apartment.",
+          "zh": "下午，在我家公寓里。"
+        },
+        {
+          "en": "An alien is sitting in the big armchair.",
+          "zh": "一个外星人正坐在大扶手椅里。"
+        },
+        {
+          "en": "He's learning the alphabet.",
+          "zh": "他在学字母表。"
+        }
+      ],
+      [
+        {
+          "en": "He looks at A. \"Can I ask a question? What's this?\"",
+          "zh": "他看着A。“我能问个问题吗？这是什么？”"
+        },
+        {
+          "en": "\"A is for apple,\" I answer, and I give him an apple.",
+          "zh": "“A是苹果的A。”我回答完，给了他一个苹果。"
+        },
+        {
+          "en": "Yum! He eats it.",
+          "zh": "啊呜！他把苹果吃了。"
+        },
+        {
+          "en": "He looks at A again. \"What's this?\"",
+          "zh": "他又看着A。“这是什么？”"
+        },
+        {
+          "en": "\"A is for apple,\" I say. Yum! No more apples!",
+          "zh": "“A是苹果的A。”啊呜！苹果全没了！"
+        }
+      ],
+      [
+        {
+          "en": "Now he looks at A again.",
+          "zh": "现在，他又一次看着A。"
+        },
+        {
+          "en": "\"What's this?\" I ask.",
+          "zh": "“这是什么？”我问。"
+        },
+        {
+          "en": "\"A is for again!\" says the alien.",
+          "zh": "外星人说：“A是again（再来一个）的A！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "wheres-the-baby",
+    "title": "Where's the Baby?",
+    "titleZh": "宝宝去哪儿了",
+    "words": {
+      "baby": "婴儿",
+      "bedroom": "卧室",
+      "bed": "床",
+      "ball": "球",
+      "balloon": "气球",
+      "banana": "香蕉",
+      "bat": "球拍",
+      "bag": "包",
+      "bear": "熊",
+      "bathroom": "浴室",
+      "bath": "浴缸",
+      "baseball": "棒球",
+      "baseball cap": "棒球帽",
+      "beautiful": "漂亮的"
+    },
+    "text": [
+      [
+        {
+          "en": "It's night in the baby's bedroom.",
+          "zh": "晚上，在宝宝的卧室里。"
+        },
+        {
+          "en": "Look at the baby's bed!",
+          "zh": "快看宝宝的床！"
+        },
+        {
+          "en": "There's a ball, a balloon and a banana on it.",
+          "zh": "床上有一个球、一个气球和一根香蕉。"
+        },
+        {
+          "en": "There's a bat, a bag and a big bear, too.",
+          "zh": "还有一个球拍、一个包和一只大熊。"
+        }
+      ],
+      [
+        {
+          "en": "\"Where can the baby sleep?\" asks Mum.",
+          "zh": "妈妈问：“那宝宝睡哪儿呢？”"
+        },
+        {
+          "en": "Is he in the bag? No!",
+          "zh": "在包里吗？没有！"
+        },
+        {
+          "en": "Is he under the bear? No!",
+          "zh": "在熊下面吗？没有！"
+        }
+      ],
+      [
+        {
+          "en": "Let's look in the bathroom.",
+          "zh": "我们去浴室看看吧。"
+        },
+        {
+          "en": "There he is, in the bath! There's no water.",
+          "zh": "他在这儿，在浴缸里！浴缸里没有水。"
+        },
+        {
+          "en": "He's sleeping with Dad's baseball cap.",
+          "zh": "他抱着爸爸的棒球帽，睡得正香。"
+        },
+        {
+          "en": "\"What a beautiful bed!\" says Dad.",
+          "zh": "爸爸说：“这张床真漂亮！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "the-jumping-box",
+    "title": "The Jumping Box",
+    "titleZh": "会蹦的盒子",
+    "words": {
+      "birthday": "生日",
+      "big": "大的",
+      "box": "盒子",
+      "between": "在……之间",
+      "bookcase": "书柜",
+      "bike": "自行车",
+      "bounce": "蹦跳",
+      "bird": "鸟",
+      "boat": "小船",
+      "black": "黑色的",
+      "book": "书",
+      "blue": "蓝色的",
+      "boots": "靴子",
+      "board": "板",
+      "board game": "桌游"
+    },
+    "text": [
+      [
+        {
+          "en": "It's Ben's birthday.",
+          "zh": "今天是本的生日。"
+        },
+        {
+          "en": "There's a big box between the bookcase and the bike.",
+          "zh": "书柜和自行车之间有一个大盒子。"
+        },
+        {
+          "en": "Bounce, bounce! The box can bounce!",
+          "zh": "蹦，蹦！盒子自己会蹦！"
+        }
+      ],
+      [
+        {
+          "en": "\"Are you a bird?\" asks Ben.",
+          "zh": "本问：“你是一只鸟吗？”"
+        },
+        {
+          "en": "\"No!\" says the box.",
+          "zh": "盒子说：“不是！”"
+        },
+        {
+          "en": "\"Are you a boat?\" \"No!\"",
+          "zh": "“你是一条小船吗？”“不是！”"
+        },
+        {
+          "en": "\"Are you a big black book?\" \"No, no, no!\"",
+          "zh": "“你是一本黑色的大书吗？”“不是，不是，不是！”"
+        }
+      ],
+      [
+        {
+          "en": "Ben opens the box. It's Sam, his best friend!",
+          "zh": "本打开盒子。原来是萨姆，他最好的朋友！"
+        },
+        {
+          "en": "Sam has got blue boots and a board game.",
+          "zh": "萨姆穿着蓝靴子，抱着一盒桌游。"
+        },
+        {
+          "en": "\"Happy birthday!\" says Sam.",
+          "zh": "萨姆说：“生日快乐！”"
+        },
+        {
+          "en": "Then Ben gets in the box, too. Bounce, bounce!",
+          "zh": "接着，本也钻进了盒子。蹦，蹦！"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "my-brothers-bus",
+    "title": "My Brother's Bus",
+    "titleZh": "弟弟的公共汽车",
+    "words": {
+      "chair": "椅子",
+      "brother": "弟",
+      "bus": "公共汽车",
+      "can": "可以",
+      "but": "但是",
+      "burger": "汉堡包",
+      "chips": "炸薯条",
+      "chocolate": "巧克力",
+      "cat": "猫",
+      "brown": "棕色的",
+      "carrot": "胡萝卜",
+      "bye": "再见"
+    },
+    "text": [
+      [
+        {
+          "en": "A chair, a chair and a chair.",
+          "zh": "一把椅子，一把椅子，再来一把椅子。"
+        },
+        {
+          "en": "It's my little brother's bus!",
+          "zh": "这是我弟弟的公共汽车！"
+        },
+        {
+          "en": "\"You can get on, but give me some food,\" he says.",
+          "zh": "他说：“可以上车，但是要给我吃的。”"
+        }
+      ],
+      [
+        {
+          "en": "Dad gives him a burger and chips. \"Get on!\"",
+          "zh": "爸爸给他汉堡包和薯条。“上车！”"
+        },
+        {
+          "en": "I give him some chocolate. \"Get on!\"",
+          "zh": "我给他巧克力。“上车！”"
+        },
+        {
+          "en": "Our cat gives him a brown fish. \"Get on!\"",
+          "zh": "我家的猫给他一条棕色的鱼。“上车！”"
+        }
+      ],
+      [
+        {
+          "en": "Then Mum comes with a carrot.",
+          "zh": "这时，妈妈拿着一根胡萝卜来了。"
+        },
+        {
+          "en": "My brother looks at the carrot.",
+          "zh": "弟弟看了看胡萝卜。"
+        },
+        {
+          "en": "He looks at Mum.",
+          "zh": "又看了看妈妈。"
+        },
+        {
+          "en": "\"Bye!\" he says. \"This bus is going now!\"",
+          "zh": "他说：“再见！这辆车开走啦！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "the-new-classmate",
+    "title": "The New Classmate",
+    "titleZh": "新来的同学",
+    "words": {
+      "classroom": "教室",
+      "clean": "干净的",
+      "cow": "奶牛",
+      "come": "来",
+      "class": "课",
+      "clock": "时钟",
+      "close": "关",
+      "choose": "挑选",
+      "classmate": "同班同学",
+      "count": "数数",
+      "correct": "正确的",
+      "cool": "太棒了",
+      "clap": "鼓掌"
+    },
+    "text": [
+      [
+        {
+          "en": "Our classroom is nice and clean.",
+          "zh": "我们的教室干干净净的。"
+        },
+        {
+          "en": "Then a cow walks in.",
+          "zh": "这时，一头奶牛走了进来。"
+        },
+        {
+          "en": "\"Can I come to your class?\" she asks.",
+          "zh": "她问：“我可以来上你们的课吗？”"
+        }
+      ],
+      [
+        {
+          "en": "Our teacher looks at the clock. \"Yes, you can.\"",
+          "zh": "老师看了看时钟：“可以呀。”"
+        },
+        {
+          "en": "\"Close the door and choose a chair, please.\"",
+          "zh": "“请关上门，挑一把椅子。”"
+        },
+        {
+          "en": "My classmate Kim gives the cow her chair.",
+          "zh": "我的同学金把自己的椅子让给了奶牛。"
+        }
+      ],
+      [
+        {
+          "en": "\"Now, who can count to three?\" asks the teacher.",
+          "zh": "老师问：“好，谁会数到三？”"
+        },
+        {
+          "en": "\"Me!\" says the cow. \"Moo, moo, moo!\"",
+          "zh": "奶牛说：“我！哞，哞，哞！”"
+        },
+        {
+          "en": "\"Correct!\" says the teacher.",
+          "zh": "老师说：“答对了！”"
+        },
+        {
+          "en": "\"Cool!\" we say, and we clap and clap.",
+          "zh": "我们大喊：“太棒了！”使劲鼓掌。"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "dad-and-the-cupboard",
+    "title": "Dad and the Cupboard",
+    "titleZh": "爸爸不敢开柜子",
+    "words": {
+      "day": "一天",
+      "dining room": "餐厅",
+      "do": "做",
+      "draw": "画",
+      "crayon": "蜡笔",
+      "crocodile": "鳄鱼",
+      "cupboard": "碗柜",
+      "door": "门",
+      "drawing": "图画",
+      "dad": "爸爸",
+      "don't worry": "别担心",
+      "dinner": "晚饭"
+    },
+    "text": [
+      [
+        {
+          "en": "It's a long day. Lily is in the dining room.",
+          "zh": "今天好长呀，莉莉待在餐厅里。"
+        },
+        {
+          "en": "\"What can I do? I can draw!\" she says.",
+          "zh": "她说：“干点什么好呢？画画吧！”"
+        },
+        {
+          "en": "She draws a big crocodile with a green crayon.",
+          "zh": "她用绿蜡笔画了一条大鳄鱼。"
+        },
+        {
+          "en": "It's on the cupboard door.",
+          "zh": "就画在碗柜的门上。"
+        }
+      ],
+      [
+        {
+          "en": "It's a very good drawing.",
+          "zh": "画得可真像。"
+        },
+        {
+          "en": "Dad comes in to get the plates. He stops.",
+          "zh": "爸爸进来拿盘子，一下子站住了。"
+        },
+        {
+          "en": "\"I can't open that door!\" he says.",
+          "zh": "他说：“这扇门我可不敢开！”"
+        },
+        {
+          "en": "\"That crocodile is looking at me!\"",
+          "zh": "“那条鳄鱼正盯着我呢！”"
+        }
+      ],
+      [
+        {
+          "en": "\"Don't worry, Dad,\" says Lily.",
+          "zh": "莉莉说：“别担心，爸爸。”"
+        },
+        {
+          "en": "She takes her crayon and draws again.",
+          "zh": "她拿起蜡笔，又画了几笔。"
+        },
+        {
+          "en": "Look! Now it's got a big dinner.",
+          "zh": "瞧！现在，鳄鱼有了一大盘晚饭。"
+        },
+        {
+          "en": "\"Now it wants that, not you, Dad,\" she says.",
+          "zh": "她说：“现在它想吃那个，不想吃你啦，爸爸。”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "where-is-elephant",
+    "title": "Where Is Elephant?",
+    "titleZh": "躲得太好啦",
+    "words": {
+      "evening": "傍晚",
+      "elephant": "大象",
+      "duck": "鸭",
+      "family": "家",
+      "find": "找到",
+      "ear": "耳朵",
+      "eye": "眼睛",
+      "face": "脸",
+      "father": "父亲",
+      "egg": "蛋",
+      "eat": "吃",
+      "fantastic": "极好的"
+    },
+    "text": [
+      [
+        {
+          "en": "It's evening. Elephant is with the Duck family.",
+          "zh": "傍晚，大象正和鸭子一家玩。"
+        },
+        {
+          "en": "\"Close your eyes and find me!\" he says.",
+          "zh": "他说：“闭上眼睛，来找我吧！”"
+        },
+        {
+          "en": "He stands behind their house.",
+          "zh": "他站到了鸭子家的房子后面。"
+        },
+        {
+          "en": "We can see one big ear, one eye and his face!",
+          "zh": "可是，一只大耳朵、一只眼睛，还有他的脸，全露在外面！"
+        }
+      ],
+      [
+        {
+          "en": "Father Duck is very nice.",
+          "zh": "鸭爸爸很体贴。"
+        },
+        {
+          "en": "He looks in an egg box. \"Is he in here? No!\"",
+          "zh": "他往鸡蛋盒里看了看：“在这里面吗？不在！”"
+        },
+        {
+          "en": "He looks in a shoe. \"No!\"",
+          "zh": "他又往鞋子里看了看：“也不在！”"
+        },
+        {
+          "en": "\"We can't find you!\" says Father Duck.",
+          "zh": "鸭爸爸说：“我们找不到你！”"
+        },
+        {
+          "en": "\"Please come and eat your dinner!\"",
+          "zh": "“请出来吃晚饭吧！”"
+        }
+      ],
+      [
+        {
+          "en": "Elephant comes with a big smile.",
+          "zh": "大象出来了，笑得可得意了。"
+        },
+        {
+          "en": "\"Fantastic! Now I can find you!\" he says.",
+          "zh": "他说：“太棒啦！现在换我来找你们！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "gone-fishing",
+    "title": "Gone Fishing",
+    "titleZh": "青蛙去钓鱼",
+    "words": {
+      "frog": "青蛙",
+      "food": "食物",
+      "for": "给",
+      "friend": "朋友",
+      "fishing": "钓鱼",
+      "fish": "鱼",
+      "from": "从",
+      "football": "足球运动",
+      "fun": "有趣的",
+      "foot": "脚",
+      "fruit": "水果",
+      "garden": "花园"
+    },
+    "text": [
+      [
+        {
+          "en": "Frog wants some food for his friend Mouse.",
+          "zh": "青蛙想给朋友小老鼠弄点吃的。"
+        },
+        {
+          "en": "\"Let's go fishing!\" he says.",
+          "zh": "他说：“我们去钓鱼吧！”"
+        },
+        {
+          "en": "Oh! What has he got? Is it a fish?",
+          "zh": "咦！他钓到什么了？是鱼吗？"
+        },
+        {
+          "en": "No, it's a big ball!",
+          "zh": "不是，是一个大球！"
+        }
+      ],
+      [
+        {
+          "en": "A fish looks up from the water.",
+          "zh": "一条鱼从水里探出头来。"
+        },
+        {
+          "en": "\"Can we have our ball, please?\" she asks.",
+          "zh": "她问：“把球还给我们好吗？”"
+        },
+        {
+          "en": "\"We're playing football.\"",
+          "zh": "“我们在踢足球呢。”"
+        },
+        {
+          "en": "\"Football is fun!\" says Frog. Splash! In he jumps.",
+          "zh": "青蛙说：“踢球可好玩了！”扑通！他跳了下去。"
+        },
+        {
+          "en": "He kicks with one foot. He kicks with two. Goal!",
+          "zh": "他用一只脚踢，又用两只脚踢。进啦！"
+        }
+      ],
+      [
+        {
+          "en": "\"Where's my food?\" asks Mouse.",
+          "zh": "小老鼠问：“我的吃的呢？”"
+        },
+        {
+          "en": "\"Er... have some fruit,\" says Frog.",
+          "zh": "青蛙说：“呃……吃点水果吧。”"
+        },
+        {
+          "en": "\"It's from your garden!\"",
+          "zh": "“是从你家花园里摘的！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "one-more-song",
+    "title": "One More Song",
+    "titleZh": "再唱一首",
+    "words": {
+      "go": "去",
+      "go to bed": "上床睡觉",
+      "grandpa": "爷爷",
+      "guitar": "吉他",
+      "go to sleep": "入睡",
+      "green": "绿色的",
+      "goat": "山羊",
+      "great": "太好了",
+      "grandma": "奶奶",
+      "glasses": "眼镜",
+      "good": "好的",
+      "grey": "灰色的"
+    },
+    "text": [
+      [
+        {
+          "en": "It's night, but May can't go to sleep.",
+          "zh": "天黑了，可小梅还睡不着。"
+        },
+        {
+          "en": "Grandpa gets his guitar. Grandma comes, too.",
+          "zh": "爷爷拿来了吉他。奶奶也来了。"
+        },
+        {
+          "en": "\"Listen, May,\" says Grandpa.",
+          "zh": "爷爷说：“小梅，你听。”"
+        }
+      ],
+      [
+        {
+          "en": "He sings about a green goat.",
+          "zh": "他唱了一首绿山羊的歌。"
+        },
+        {
+          "en": "May and her toy goat listen.",
+          "zh": "小梅和她的玩具山羊一起听。"
+        },
+        {
+          "en": "\"Great!\" says May. \"Again!\"",
+          "zh": "小梅说：“太好听了！再来一首！”"
+        },
+        {
+          "en": "He sings again. Look! Grandma is sleeping.",
+          "zh": "爷爷又唱了一首。瞧！奶奶睡着了。"
+        },
+        {
+          "en": "He sings again. Look! Grandpa is sleeping!",
+          "zh": "爷爷再唱一首。瞧！爷爷也睡着了！"
+        }
+      ],
+      [
+        {
+          "en": "May takes Grandma's glasses off.",
+          "zh": "小梅摘下奶奶的眼镜。"
+        },
+        {
+          "en": "Then she takes Grandpa's glasses off.",
+          "zh": "又摘下爷爷的眼镜。"
+        },
+        {
+          "en": "\"Good night,\" she says to the two grey heads.",
+          "zh": "她对两个花白的脑袋说：“晚安。”"
+        },
+        {
+          "en": "Then she and her goat go to bed.",
+          "zh": "然后，她抱着山羊，自己上床去了。"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "hold-your-hat",
+    "title": "Hold Your Hat!",
+    "titleZh": "按住帽子",
+    "words": {
+      "hippo": "河马",
+      "hat": "帽子",
+      "head": "头",
+      "he": "他",
+      "happy": "高兴的",
+      "hello": "你好",
+      "here": "这里",
+      "helicopter": "直升机",
+      "hand": "手",
+      "hair": "头发",
+      "handbag": "手提包",
+      "his": "他的",
+      "her": "她的"
+    },
+    "text": [
+      [
+        {
+          "en": "Mr Hippo is standing in front of his house.",
+          "zh": "河马先生站在自己家门口。"
+        },
+        {
+          "en": "He's got a beautiful big hat on his head.",
+          "zh": "他头上戴着一顶漂亮的大帽子。"
+        },
+        {
+          "en": "He is very happy.",
+          "zh": "他开心极了。"
+        },
+        {
+          "en": "\"Hello!\" he says to Mrs Hippo. \"Look at me!\"",
+          "zh": "他对河马太太说：“你好呀！快看我！”"
+        }
+      ],
+      [
+        {
+          "en": "Here comes a helicopter! Chop, chop, chop!",
+          "zh": "一架直升机飞来了！突突突！"
+        },
+        {
+          "en": "Quick! He puts his hand on his hat.",
+          "zh": "快！他赶紧用手按住帽子。"
+        },
+        {
+          "en": "His hat is OK.",
+          "zh": "帽子没事。"
+        },
+        {
+          "en": "But look! His hair can fly!",
+          "zh": "可是看哪！他的头发飞起来了！"
+        },
+        {
+          "en": "Down it comes on Mrs Hippo's handbag.",
+          "zh": "头发落下来，正好落在河马太太的手提包上。"
+        }
+      ],
+      [
+        {
+          "en": "\"My hair!\" says Mr Hippo.",
+          "zh": "河马先生叫道：“我的头发！”"
+        },
+        {
+          "en": "Mrs Hippo looks at it. Then she smiles.",
+          "zh": "河马太太看了看，笑了。"
+        },
+        {
+          "en": "\"It's mine now!\" she says.",
+          "zh": "她说：“现在它是我的啦！”"
+        },
+        {
+          "en": "And she puts it on her head.",
+          "zh": "说着，就戴到了自己头上。"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "the-funny-horse",
+    "title": "The Funny Horse",
+    "titleZh": "一匹怪马",
+    "words": {
+      "horse": "马",
+      "in": "在……里",
+      "it": "它",
+      "jeans": "牛仔裤",
+      "its": "它的",
+      "ice cream": "冰激凌",
+      "hooray": "太棒了",
+      "in front of": "在……前面",
+      "how": "如何",
+      "how old": "几岁",
+      "how many": "多少"
+    },
+    "text": [
+      [
+        {
+          "en": "Ann and Ben are one big horse.",
+          "zh": "安和本扮成了一匹大马。"
+        },
+        {
+          "en": "Ann is its head. Ben is its legs.",
+          "zh": "安当马头，本当马腿。"
+        },
+        {
+          "en": "It's a horse with jeans on its legs!",
+          "zh": "好一匹腿上穿着牛仔裤的马！"
+        }
+      ],
+      [
+        {
+          "en": "\"Ice cream! Hooray!\" says the horse.",
+          "zh": "马喊道：“冰激凌！太棒啦！”"
+        },
+        {
+          "en": "It stops in front of the ice cream man.",
+          "zh": "它在卖冰激凌的叔叔面前停下。"
+        },
+        {
+          "en": "\"Hello!\" says the man. \"How old are you?\"",
+          "zh": "叔叔说：“你好！你几岁啦？”"
+        },
+        {
+          "en": "\"I'm seven,\" says the head.",
+          "zh": "马头说：“我七岁。”"
+        },
+        {
+          "en": "\"I'm seven, too,\" say the legs.",
+          "zh": "马腿说：“我也七岁。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Well,\" says the man. \"How many do you want?\"",
+          "zh": "叔叔说：“好吧。那你要几个？”"
+        },
+        {
+          "en": "\"Two, please,\" says the horse.",
+          "zh": "马说：“请给我两个。”"
+        },
+        {
+          "en": "\"One for my head and one for my legs!\"",
+          "zh": "“一个给我的头，一个给我的腿！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "lemon-school",
+    "title": "Lemon School",
+    "titleZh": "柠檬水课堂",
+    "words": {
+      "kitchen": "厨房",
+      "lemon": "柠檬",
+      "lesson": "课",
+      "listen": "听",
+      "line": "一排",
+      "let's": "让我们……吧",
+      "learn": "学",
+      "lemonade": "柠檬水",
+      "jump": "跳",
+      "like": "喜欢",
+      "kiwi": "猕猴桃",
+      "lime": "青柠",
+      "know": "知道",
+      "kid": "小孩"
+    },
+    "text": [
+      [
+        {
+          "en": "In the kitchen, Mr Lemon is giving a lesson.",
+          "zh": "厨房里，柠檬老师正在上课。"
+        },
+        {
+          "en": "\"Listen!\" he says to the line of fruit.",
+          "zh": "他对排着队的水果们说：“听好啦！”"
+        },
+        {
+          "en": "\"Let's learn to be lemonade.\"",
+          "zh": "“我们来学怎么变成柠檬水。”"
+        },
+        {
+          "en": "\"Jump in the water, like this!\"",
+          "zh": "“像这样，跳进水里！”"
+        }
+      ],
+      [
+        {
+          "en": "\"Can I learn, too?\" asks a little kiwi.",
+          "zh": "一个小猕猴桃问：“我也能学吗？”"
+        },
+        {
+          "en": "\"No!\" says a lime. \"You're not a lemon.\"",
+          "zh": "青柠说：“不行！你又不是柠檬。”"
+        },
+        {
+          "en": "\"No!\" says a banana. \"Only a lemon can do it.\"",
+          "zh": "香蕉说：“不行！只有柠檬才可以。”"
+        },
+        {
+          "en": "\"I know,\" says Kiwi. \"But I can jump!\"",
+          "zh": "猕猴桃说：“我知道。可是我会跳呀！”"
+        }
+      ],
+      [
+        {
+          "en": "Splash! In he jumps.",
+          "zh": "扑通！他跳了进去。"
+        },
+        {
+          "en": "Oh dear! Now the lemonade is green.",
+          "zh": "哎呀！柠檬水变成绿色的了。"
+        },
+        {
+          "en": "A kid comes in and drinks some.",
+          "zh": "一个小孩走进来，喝了一口。"
+        },
+        {
+          "en": "\"Mmm!\" she says. \"I like this one!\"",
+          "zh": "她说：“嗯！我喜欢这一杯！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "who-said-that",
+    "title": "Who Said That?",
+    "titleZh": "是谁在说话",
+    "words": {
+      "lunch": "午餐",
+      "lots": "许多",
+      "lots of": "许多",
+      "love": "爱",
+      "meatballs": "肉丸子",
+      "me too": "我也是",
+      "me": "我",
+      "mango": "芒果",
+      "look": "看",
+      "look at": "看",
+      "living room": "客厅",
+      "mat": "垫子",
+      "long": "长的",
+      "lizard": "蜥蜴"
+    },
+    "text": [
+      [
+        {
+          "en": "We're having lunch. We've got lots of food.",
+          "zh": "吃午饭啦，桌上好多好吃的。"
+        },
+        {
+          "en": "\"I love meatballs!\" says Dad.",
+          "zh": "爸爸说：“我爱肉丸子！”"
+        },
+        {
+          "en": "\"Me too!\" But it's not Mum and it's not me.",
+          "zh": "“我也是！”可说话的不是妈妈，也不是我。"
+        }
+      ],
+      [
+        {
+          "en": "\"I love mango!\" says Mum.",
+          "zh": "妈妈说：“我爱芒果！”"
+        },
+        {
+          "en": "\"Me too!\" But it's not Dad and it's not me.",
+          "zh": "“我也是！”可说话的不是爸爸，也不是我。"
+        },
+        {
+          "en": "We look at the door. We look at the clock.",
+          "zh": "我们看看门，又看看钟。"
+        },
+        {
+          "en": "Then we look in the living room.",
+          "zh": "然后，我们往客厅里看。"
+        }
+      ],
+      [
+        {
+          "en": "There on the mat is a long, long lizard!",
+          "zh": "垫子上趴着一只好长好长的蜥蜴！"
+        },
+        {
+          "en": "\"I love lizards!\" I say.",
+          "zh": "我说：“我爱蜥蜴！”"
+        },
+        {
+          "en": "The lizard looks at his long green body.",
+          "zh": "蜥蜴看了看自己长长的绿身子。"
+        },
+        {
+          "en": "\"Me too!\" he says.",
+          "zh": "他说：“我也是！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "who-is-in-there",
+    "title": "Who Is in There?",
+    "titleZh": "镜子里是谁？",
+    "words": {
+      "morning": "早晨",
+      "monster": "怪物",
+      "new": "新的",
+      "mirror": "镜子",
+      "mouth": "嘴",
+      "name": "名字",
+      "mum": "妈妈",
+      "my": "我的",
+      "milk": "牛奶",
+      "next to": "在……旁边",
+      "nice": "好的"
+    },
+    "text": [
+      [
+        {
+          "en": "It's morning. Little Monster's got a new mirror.",
+          "zh": "早上，小怪物有了一面新镜子。"
+        },
+        {
+          "en": "A monster looks at him. He's got a very big mouth!",
+          "zh": "一个怪物正看着他。那个怪物的嘴好大呀！"
+        },
+        {
+          "en": "\"Hello. What's your name?\" asks Little Monster.",
+          "zh": "“你好，你叫什么名字？”小怪物问。"
+        },
+        {
+          "en": "The monster opens his big mouth, too. Aargh!",
+          "zh": "那个怪物也张开了大嘴。啊——！"
+        },
+        {
+          "en": "\"Mum! There's a monster in my new mirror!\"",
+          "zh": "“妈妈！我的新镜子里有个怪物！”"
+        }
+      ],
+      [
+        {
+          "en": "Mum comes in with his milk.",
+          "zh": "妈妈端着他的牛奶进来了。"
+        },
+        {
+          "en": "She stands next to him.",
+          "zh": "她站到小怪物身边。"
+        },
+        {
+          "en": "Now there's a mum monster in the mirror, too!",
+          "zh": "这下，镜子里也多了一个怪物妈妈！"
+        },
+        {
+          "en": "\"Oh, it's OK,\" says Little Monster.",
+          "zh": "“哦，那没事了。”小怪物说。"
+        },
+        {
+          "en": "\"His mum is nice, too.\"",
+          "zh": "“他的妈妈也很好。”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "a-nose-at-night",
+    "title": "A Nose at Night",
+    "titleZh": "晚上装鼻子",
+    "words": {
+      "our": "我们的",
+      "old": "旧的",
+      "no": "没有",
+      "nose": "鼻子",
+      "night": "夜晚",
+      "open": "打开",
+      "onion": "洋葱",
+      "or": "或者",
+      "orange": "橙子",
+      "on": "在……上面",
+      "oh": "啊",
+      "oh dear": "哎呀",
+      "not": "不",
+      "now": "现在",
+      "OK": "好",
+      "number": "号码",
+      "one": "一个"
+    },
+    "text": [
+      [
+        {
+          "en": "Our old robot's got no nose.",
+          "zh": "我们的旧机器人没有鼻子。"
+        },
+        {
+          "en": "At night, we open a big box.",
+          "zh": "晚上，我们打开一个大盒子。"
+        },
+        {
+          "en": "\"An onion or an orange?\" asks my sister.",
+          "zh": "“装洋葱，还是装橙子？”妹妹问。"
+        },
+        {
+          "en": "First, we put the onion on his face.",
+          "zh": "我们先把洋葱装到他脸上。"
+        },
+        {
+          "en": "Oh dear! There's water in our eyes! Not the onion!",
+          "zh": "哎呀！我们的眼睛流泪了！洋葱不行！"
+        }
+      ],
+      [
+        {
+          "en": "Now let's try the orange.",
+          "zh": "现在换橙子试试。"
+        },
+        {
+          "en": "It's just right. \"OK!\" says the robot.",
+          "zh": "正合适。“好！”机器人说。"
+        }
+      ],
+      [
+        {
+          "en": "In the morning, Dad looks at the oranges for breakfast.",
+          "zh": "早上，爸爸看了看早饭吃的橙子。"
+        },
+        {
+          "en": "\"One, two, three. Where is orange number four?\"",
+          "zh": "“一、二、三。第四个橙子呢？”"
+        },
+        {
+          "en": "Our robot does not say one word.",
+          "zh": "我们的机器人一个字也不说。"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "a-very-small-pet",
+    "title": "A Very Small Pet",
+    "titleZh": "好小的宠物",
+    "words": {
+      "paint": "画",
+      "people": "人们",
+      "park": "公园",
+      "pet": "宠物",
+      "pea": "豌豆",
+      "pardon": "请再说一遍",
+      "person": "人",
+      "paper": "纸",
+      "painting": "绘画",
+      "picture": "图画",
+      "piano": "钢琴"
+    },
+    "text": [
+      [
+        {
+          "en": "A man paints people in the park.",
+          "zh": "公园里，有个叔叔在给人画画。"
+        },
+        {
+          "en": "\"Please paint my pet,\" says a woman.",
+          "zh": "“请画一画我的宠物。”一位阿姨说。"
+        },
+        {
+          "en": "\"His name is Pip, and he is a pea.\"",
+          "zh": "“他叫皮皮，是一颗豌豆。”"
+        },
+        {
+          "en": "\"Pardon?\" says the man.",
+          "zh": "“请再说一遍？”叔叔说。"
+        },
+        {
+          "en": "\"Yes, a pea! He is a very nice person.\"",
+          "zh": "“对，一颗豌豆！他人可好了。”"
+        }
+      ],
+      [
+        {
+          "en": "The man looks at his big, big paper.",
+          "zh": "叔叔看看他那张好大好大的纸。"
+        },
+        {
+          "en": "He paints one small green dot.",
+          "zh": "他在上面点了一个小绿点。"
+        },
+        {
+          "en": "\"Oh, I love this painting!\" says the woman.",
+          "zh": "“哦，这幅画我太喜欢了！”阿姨说。"
+        },
+        {
+          "en": "\"That's my Pip!\"",
+          "zh": "“这就是我的皮皮！”"
+        },
+        {
+          "en": "\"Now can you do a picture of him playing the piano?\"",
+          "zh": "“能不能再画一张他弹钢琴的画？”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ask-the-robot",
+    "title": "Ask the Robot",
+    "titleZh": "机器人什么都知道",
+    "words": {
+      "robot": "机器人",
+      "question": "问题",
+      "polar bear": "北极熊",
+      "right": "对的",
+      "plane": "飞机",
+      "play": "玩",
+      "playground": "操场",
+      "put": "放",
+      "red": "红色的",
+      "ride": "骑",
+      "really": "真的",
+      "please": "请"
+    },
+    "text": [
+      [
+        {
+          "en": "Ask our robot a question. He can answer it!",
+          "zh": "问我们的机器人一个问题吧，他准能答上来！"
+        },
+        {
+          "en": "\"What does a polar bear eat?\" \"Meat!\" Right!",
+          "zh": "“北极熊吃什么？”“吃肉！”答对了！"
+        },
+        {
+          "en": "\"Where is that plane going?\" \"To Spain!\" Right!",
+          "zh": "“那架飞机往哪儿飞？”“西班牙！”又对了！"
+        },
+        {
+          "en": "Then May asks, \"Do you like to play?\"",
+          "zh": "接着，小梅问：“你喜欢玩吗？”"
+        },
+        {
+          "en": "\"Um,\" says the robot. \"I don't know.\"",
+          "zh": "“嗯……”机器人说，“我不知道。”"
+        }
+      ],
+      [
+        {
+          "en": "May takes him to the playground.",
+          "zh": "小梅带他去了操场。"
+        },
+        {
+          "en": "\"I can put you on this red horse,\" says May.",
+          "zh": "小梅说：“我来把你抱上这匹红色小木马。”"
+        },
+        {
+          "en": "\"Let's ride!\" she says. Clip, clop! Clip, clop!",
+          "zh": "“骑起来！”她说。嘚嘚！嘚嘚！"
+        },
+        {
+          "en": "\"Now, do you like to play?\" asks May.",
+          "zh": "“现在呢，你喜欢玩吗？”小梅问。"
+        },
+        {
+          "en": "\"Yes! I really, really do!\"",
+          "zh": "“喜欢！真的真的喜欢！”"
+        },
+        {
+          "en": "\"Again, please!\"",
+          "zh": "“请再来一次！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "sheep-and-the-big-blue-rug",
+    "title": "Sheep and the Big Blue Rug",
+    "titleZh": "小绵羊看海",
+    "words": {
+      "sheep": "绵羊",
+      "sad": "难过的",
+      "see": "看见",
+      "sea": "海",
+      "she": "她",
+      "school": "学校",
+      "room": "房间",
+      "say": "说",
+      "rug": "小地毯",
+      "sand": "沙子",
+      "shell": "贝壳",
+      "ship": "大船"
+    },
+    "text": [
+      [
+        {
+          "en": "A small sheep is very sad.",
+          "zh": "有一只小绵羊很难过。"
+        },
+        {
+          "en": "\"I want to see the sea,\" she says.",
+          "zh": "“我想看看大海。”她说。"
+        },
+        {
+          "en": "\"We can't see the sea from our school,\" says Tom.",
+          "zh": "“在我们学校可看不见大海。”汤姆说。"
+        },
+        {
+          "en": "\"But let's make a sea in our room!\"",
+          "zh": "“不过，我们可以在房间里做一个海！”"
+        }
+      ],
+      [
+        {
+          "en": "He puts a big blue rug on the floor.",
+          "zh": "他在地上铺了一块蓝色的大地毯。"
+        },
+        {
+          "en": "Anna comes with some sand and a shell.",
+          "zh": "安娜拿来了沙子和一个贝壳。"
+        },
+        {
+          "en": "Ben makes a big paper ship.",
+          "zh": "本折了一艘大纸船。"
+        },
+        {
+          "en": "The sheep stands on the blue rug.",
+          "zh": "小绵羊站到蓝地毯上。"
+        },
+        {
+          "en": "\"Splash! Splash!\" say the children.",
+          "zh": "“哗啦！哗啦！”孩子们喊。"
+        },
+        {
+          "en": "\"Oh!\" says the sheep. \"I can see the sea!\"",
+          "zh": "“哇！”小绵羊说，“我看见海了！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "the-sock-on-the-sofa",
+    "title": "The Sock on the Sofa",
+    "titleZh": "沙发上的袜子",
+    "words": {
+      "sister": "姐",
+      "sock": "短袜",
+      "sofa": "沙发",
+      "sit": "坐",
+      "smile": "微笑",
+      "short": "短的",
+      "snake": "蛇",
+      "sleep": "睡觉",
+      "so": "所以",
+      "silly": "傻的",
+      "small": "小的"
+    },
+    "text": [
+      [
+        {
+          "en": "My sister's got one long green sock.",
+          "zh": "姐姐只找到一只长长的绿袜子。"
+        },
+        {
+          "en": "\"Look! There's a green sock on the sofa!\"",
+          "zh": "“看！沙发上有一只绿袜子！”"
+        },
+        {
+          "en": "She wants to sit and put it on.",
+          "zh": "她正要坐下来穿上它。"
+        },
+        {
+          "en": "Then the sock starts to smile!",
+          "zh": "忽然，那只袜子笑了！"
+        }
+      ],
+      [
+        {
+          "en": "It's not a sock. It's a short, small snake!",
+          "zh": "那不是袜子，是一条短短的小蛇！"
+        },
+        {
+          "en": "\"I like to sleep here,\" says the snake.",
+          "zh": "“我喜欢在这儿睡觉。”小蛇说。"
+        },
+        {
+          "en": "\"This sofa is so nice!\"",
+          "zh": "“这沙发真舒服！”"
+        },
+        {
+          "en": "\"Your sock is under me. It looks like me!\"",
+          "zh": "“你的另一只袜子在我下面，它长得可像我啦！”"
+        },
+        {
+          "en": "\"You silly snake!\" says my sister.",
+          "zh": "“你这条小傻蛇！”姐姐说。"
+        },
+        {
+          "en": "So she puts one sock on him.",
+          "zh": "所以，姐姐给他穿上了一只。"
+        },
+        {
+          "en": "Now she's got one sock, and he's got one, too.",
+          "zh": "现在，姐姐穿一只，小蛇也穿一只。"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "eight-legs-go-shopping",
+    "title": "Eight Legs Go Shopping",
+    "titleZh": "蜘蛛买衣服",
+    "words": {
+      "spider": "蜘蛛",
+      "store": "商店",
+      "street": "街道",
+      "T-shirt": "T恤衫",
+      "some": "一些",
+      "table": "桌子",
+      "sorry": "对不起",
+      "stop": "停下",
+      "start": "开始",
+      "stand": "站立",
+      "sun": "太阳",
+      "song": "歌"
+    },
+    "text": [
+      [
+        {
+          "en": "A spider walks to a store in Green Street.",
+          "zh": "一只蜘蛛来到绿街上的一家商店。"
+        },
+        {
+          "en": "\"A T-shirt, please,\" he says.",
+          "zh": "“请给我拿一件T恤衫。”他说。"
+        },
+        {
+          "en": "The man puts some on the table.",
+          "zh": "店员拿了一些放在桌子上。"
+        },
+        {
+          "en": "\"Sorry,\" says the man. \"A T-shirt is for two arms.\"",
+          "zh": "“对不起，”店员说，“T恤衫只能伸两只胳膊。”"
+        },
+        {
+          "en": "\"Stop!\" says the spider. He looks at his legs.",
+          "zh": "“等一下！”蜘蛛说。他看看自己的腿。"
+        },
+        {
+          "en": "One, two, three, four, five, six, seven, eight!",
+          "zh": "一、二、三、四、五、六、七、八！"
+        }
+      ],
+      [
+        {
+          "en": "\"Then I want four, please!\"",
+          "zh": "“那请给我来四件！”"
+        },
+        {
+          "en": "Now he can start to put them on.",
+          "zh": "现在，他可以开始穿啦。"
+        },
+        {
+          "en": "Red, blue, green and yellow!",
+          "zh": "红的、蓝的、绿的、黄的！"
+        },
+        {
+          "en": "Look! He can stand in the sun and sing a song.",
+          "zh": "瞧！他站在太阳底下唱起歌来。"
+        },
+        {
+          "en": "\"They're just right!\" he sings.",
+          "zh": "他唱道：“刚刚好！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "bear-school-at-night",
+    "title": "Bear School at Night",
+    "titleZh": "小熊的夜校",
+    "words": {
+      "teddy bear": "泰迪熊",
+      "their": "他们的",
+      "teacher": "教师",
+      "tell": "告诉",
+      "thing": "东西",
+      "talk": "说话",
+      "tennis": "网球",
+      "there": "那里",
+      "they": "他们",
+      "that": "那个",
+      "the": "那（个）"
+    },
+    "text": [
+      [
+        {
+          "en": "Look in there! At night, it's a teddy bear school!",
+          "zh": "看那里面！到了晚上，那儿是泰迪熊学校！"
+        },
+        {
+          "en": "Their teacher is a very old bear.",
+          "zh": "他们的老师是一只很老很老的熊。"
+        },
+        {
+          "en": "\"Tell us about your thing from home,\" she says.",
+          "zh": "“说说你从家里带来的东西吧。”她说。"
+        },
+        {
+          "en": "A small bear stands up with a photo.",
+          "zh": "一只小熊拿着一张照片站起来。"
+        }
+      ],
+      [
+        {
+          "en": "\"This is my girl,\" he says.",
+          "zh": "他说：“这是我家的小姑娘。”"
+        },
+        {
+          "en": "\"She can talk, and she can play tennis.\"",
+          "zh": "“她会说话，还会打网球。”"
+        },
+        {
+          "en": "\"And she can tell me stories!\"",
+          "zh": "“她还会给我讲故事！”"
+        },
+        {
+          "en": "\"Oh!\" say the bears.",
+          "zh": "“哇！”熊们叫起来。"
+        },
+        {
+          "en": "They look and look at the photo.",
+          "zh": "他们盯着照片看了又看。"
+        },
+        {
+          "en": "\"Can we have one like that, too?\"",
+          "zh": "“我们也能要一个那样的吗？”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "too-big-for-the-train",
+    "title": "Too Big for the Train",
+    "titleZh": "坐不下的老虎",
+    "words": {
+      "tiger": "老虎",
+      "to": "到",
+      "toy": "玩具",
+      "train": "火车",
+      "try": "尝试",
+      "too": "太",
+      "truck": "卡车",
+      "under": "在……下面",
+      "tree": "树",
+      "those": "那些",
+      "us": "我们",
+      "today": "今天"
+    },
+    "text": [
+      [
+        {
+          "en": "Tiger walks to a toy train.",
+          "zh": "老虎走到一列玩具火车跟前。"
+        },
+        {
+          "en": "He wants to ride on it.",
+          "zh": "他想坐上去。"
+        },
+        {
+          "en": "\"Let me try,\" he says.",
+          "zh": "“让我试试。”他说。"
+        },
+        {
+          "en": "But he is too big!",
+          "zh": "可是他太大了！"
+        },
+        {
+          "en": "\"I can try a truck,\" he says.",
+          "zh": "他说：“那我找辆卡车试试吧。”"
+        },
+        {
+          "en": "Oh dear! He is too big for the truck, too.",
+          "zh": "哎呀！坐卡车，他也太大了。"
+        },
+        {
+          "en": "Tiger sits under a tree. He is very sad.",
+          "zh": "老虎坐在树下，难过极了。"
+        }
+      ],
+      [
+        {
+          "en": "\"We don't want those toys!\" say three children.",
+          "zh": "三个小朋友说：“我们不要坐那些玩具啦！”"
+        },
+        {
+          "en": "\"Give us a ride!\"",
+          "zh": "“带上我们吧！”"
+        },
+        {
+          "en": "\"We want to ride on you!\"",
+          "zh": "“我们要坐你！”"
+        },
+        {
+          "en": "Off they go, under the trees.",
+          "zh": "他们出发啦，从树下跑过。"
+        },
+        {
+          "en": "\"Toot! Toot!\" says Tiger.",
+          "zh": "“呜！呜！”老虎叫着。"
+        },
+        {
+          "en": "\"Today I'm a train!\"",
+          "zh": "“我今天是火车！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "the-man-by-the-wall",
+    "title": "The Man by the Wall",
+    "titleZh": "墙边那个人",
+    "words": {
+      "we": "我们",
+      "window": "窗户",
+      "who": "谁",
+      "wall": "墙",
+      "very": "很",
+      "white": "白色的",
+      "wave": "挥手",
+      "walk": "走路",
+      "with": "和",
+      "watermelon": "西瓜",
+      "want": "想要",
+      "well": "嗯"
+    },
+    "text": [
+      [
+        {
+          "en": "We're at the window.",
+          "zh": "我们在窗户边。"
+        },
+        {
+          "en": "\"Who is that by the wall?\"",
+          "zh": "“墙边那个人是谁呀？”"
+        },
+        {
+          "en": "He is very white, and he is waving to us.",
+          "zh": "他浑身雪白，正朝我们挥手呢。"
+        },
+        {
+          "en": "\"Hello!\" we say, and we wave, too.",
+          "zh": "“你好！”我们也朝他挥挥手。"
+        },
+        {
+          "en": "We walk to him with a big watermelon.",
+          "zh": "我们抱着一个大西瓜走过去。"
+        },
+        {
+          "en": "\"Do you want some?\"",
+          "zh": "“你想吃一点吗？”"
+        }
+      ],
+      [
+        {
+          "en": "Oh! It's Dad's white shirt in the wind!",
+          "zh": "哦！原来是爸爸的白衬衫在风里飘！"
+        },
+        {
+          "en": "\"Well,\" says my sister, \"he can have some, too.\"",
+          "zh": "“嗯，”妹妹说，“那他也可以吃一点呀。”"
+        },
+        {
+          "en": "So we sit with the shirt and eat our watermelon.",
+          "zh": "于是我们和衬衫坐在一起吃西瓜。"
+        },
+        {
+          "en": "Then we say bye-bye.",
+          "zh": "要走了，我们说再见。"
+        },
+        {
+          "en": "And we wave to him again.",
+          "zh": "我们又朝他挥了挥手。"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "a-new-colour-for-zebra",
+    "title": "A New Colour for Zebra",
+    "titleZh": "斑马换颜色",
+    "words": {
+      "young": "年轻的",
+      "zebra": "斑马",
+      "zoo": "动物园",
+      "would like": "想要",
+      "yellow": "黄色的",
+      "woman": "女人",
+      "your": "你的",
+      "yes": "是的",
+      "seven": "七",
+      "wow": "哇",
+      "you": "你"
+    },
+    "text": [
+      [
+        {
+          "en": "A young zebra lives in the zoo.",
+          "zh": "动物园里住着一匹年轻的斑马。"
+        },
+        {
+          "en": "\"I don't like black and white,\" he says.",
+          "zh": "“我不喜欢黑白色。”他说。"
+        },
+        {
+          "en": "\"I would like to be yellow!\"",
+          "zh": "“我想要黄色！”"
+        },
+        {
+          "en": "A woman comes with yellow paint.",
+          "zh": "有位阿姨拿着黄颜料走过来。"
+        },
+        {
+          "en": "\"OK,\" she says. \"Close your eyes.\"",
+          "zh": "“好吧，”她说，“闭上你的眼睛。”"
+        },
+        {
+          "en": "She paints the white, and now it's yellow.",
+          "zh": "她把白的地方涂成了黄色。"
+        }
+      ],
+      [
+        {
+          "en": "\"Yes!\" says the zebra. \"Thank you! I love it!\"",
+          "zh": "“太好了！”斑马说，“谢谢你！我真喜欢！”"
+        },
+        {
+          "en": "Then a boy comes to the zoo. He's seven.",
+          "zh": "这时，一个男孩来到动物园。他七岁。"
+        },
+        {
+          "en": "\"Wow!\" he says. \"Mum, can you see that?\"",
+          "zh": "“哇！”他叫起来，“妈妈，你看见了吗？”"
+        },
+        {
+          "en": "\"What a big bee!\"",
+          "zh": "“好大的一只蜜蜂！”"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "one-more-in-bed",
+    "title": "One More in Bed",
+    "titleZh": "数到第几只了？",
+    "words": {
+      "nine": "九",
+      "ten": "十",
+      "eleven": "十一",
+      "twelve": "十二",
+      "thirteen": "十三",
+      "fourteen": "十四",
+      "fifteen": "十五",
+      "sixteen": "十六",
+      "seventeen": "十七",
+      "eighteen": "十八",
+      "nineteen": "十九"
+    },
+    "text": [
+      [
+        {
+          "en": "I can't sleep, so I count sheep.",
+          "zh": "我睡不着，就开始数羊。"
+        },
+        {
+          "en": "They jump on my bed, one by one.",
+          "zh": "它们一只一只跳到我床上。"
+        },
+        {
+          "en": "\"One, two... nine, ten.\" Jump, jump, jump!",
+          "zh": "“一、二……九、十。”跳，跳，跳！"
+        },
+        {
+          "en": "\"Eleven, twelve, thirteen.\" Jump, jump, jump!",
+          "zh": "“十一、十二、十三。”跳，跳，跳！"
+        },
+        {
+          "en": "\"Fourteen, fifteen, sixteen.\" Jump, jump, jump!",
+          "zh": "“十四、十五、十六。”跳，跳，跳！"
+        }
+      ],
+      [
+        {
+          "en": "Number seventeen can't jump very well.",
+          "zh": "第十七只跳不太动了。"
+        },
+        {
+          "en": "Number eighteen does not jump.",
+          "zh": "第十八只干脆不跳了。"
+        },
+        {
+          "en": "She sits on my bed and looks at me.",
+          "zh": "她坐在我的床上，看着我。"
+        },
+        {
+          "en": "\"Are you sleeping?\" she asks. \"I want to sleep, too.\"",
+          "zh": "“你睡着了吗？”她问，“我也想睡觉了。”"
+        },
+        {
+          "en": "\"OK,\" I say. \"You can sleep next to me.\"",
+          "zh": "“好吧，”我说，“你睡在我旁边吧。”"
+        },
+        {
+          "en": "\"Let's start at nineteen tomorrow.\"",
+          "zh": "“明天我们从十九开始数。”"
+        }
+      ]
+    ]
+  }
+]
