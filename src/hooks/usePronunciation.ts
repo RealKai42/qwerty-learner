@@ -100,9 +100,18 @@ const canBegin = ({ readyState }: HTMLAudioElement) => readyState >= HTMLMediaEl
 
 const isReadyToPlay = (howl: Howl) => howl.state() === 'loaded' && getElements(howl).some(canBegin)
 
+/**
+ * Many files do not say how long they are. WebKit can then report a length of 0 when it is ready to play one, and Howler takes
+ * the sound for one that is already over. Without an end, it waits until the browser says that the sound has ended.
+ */
+function playWithoutLength(howl: Howl) {
+  if (howl.duration() === 0) Object.assign(howl, { _sprite: { __default: [0, Infinity] } })
+}
+
 function playNow(howl: Howl) {
   // Howler would open a second player for it, which plays when it has loaded, whatever word it belongs to by then.
   if (howl.playing()) return
+  playWithoutLength(howl)
   // After a failed download, `load` gives it another player. Howler would still choose the first one, which has no sound.
   const players = getPlayers(howl)
   howl.play(players.length > 1 ? players.find(({ _node }) => _node && canBegin(_node))?._id : undefined)
