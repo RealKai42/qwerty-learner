@@ -110,7 +110,7 @@
         },
         {
           "en": "They carry the babies on their bodies.",
-          "zh": "它们把宝宝驮在自己身上。"
+          "zh": "它们让宝宝趴在自己身上。"
         },
         {
           "en": "Many otters rest close to one another in a big group.",
@@ -148,9 +148,9 @@
     ]
   },
   {
-    "id": "forty-short-sleeves",
-    "title": "Forty Short Sleeves",
-    "titleZh": "四十个人的短袖子",
+    "id": "a-class-with-short-sleeves",
+    "title": "A Class with Short Sleeves",
+    "titleZh": "全班都是短袖子",
     "words": {
       "rule": "规则",
       "follow": "跟随",
