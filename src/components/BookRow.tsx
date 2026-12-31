@@ -2,7 +2,7 @@ import Tooltip from '@/components/Tooltip'
 import WrittenWord from '@/components/WrittenWord'
 import { FOCUS_RING, ICON_BUTTON, ROW_ICON_BUTTON } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
-import { generateWordSoundSrc, prepareVoice, speakWord } from '@/hooks/usePronunciation'
+import { generateWordSoundSrc, getTwinSoundSrc, prepareVoice, speakWord } from '@/hooks/usePronunciation'
 import { LANG_PRON_MAP } from '@/resources/soundResource'
 import { pronunciationConfigAtom } from '@/store'
 import type { LanguageType, PronunciationType } from '@/typings'
@@ -61,7 +61,8 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
     const { pronunciation, defaultPronIndex } = LANG_PRON_MAP[sound.language]
     const pron = sound.accent ?? (pronunciation.some((item) => item.pron === type) ? type : pronunciation[defaultPronIndex].pron)
     // Youdao has らけっと but not ラケット.
-    const sources = [generateWordSoundSrc(sound.text, pron, sound.notation), generateWordSoundSrc(sound.text, pron)]
+    const twin = getTwinSoundSrc(pron, sound.notation)
+    const sources = twin ? [twin] : [generateWordSoundSrc(sound.text, pron, sound.notation), generateWordSoundSrc(sound.text, pron)]
     const found = Array.from(new Set(sources)).filter(Boolean)
     if (found.length === 0) return
     audio?.pause()

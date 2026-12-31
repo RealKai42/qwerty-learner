@@ -151,7 +151,10 @@ test('the menu, the dictionaries and the donation lead to it', async ({ page }) 
   for (const { refs, dictionaries = 0 } of entries) if (refs[0] === newest.refs[0]) count += dictionaries
   await page.getByRole('link', { name: `最近新增 ${count} 本词典` }).click()
   await expect(page).toHaveURL(new RegExp(`/changelog/#${newest.place}$`))
-  await expect(page.getByRole('heading', { level: 4, name: newest.zh[0] })).toBeInViewport()
+  // A small update has no heading, and its list opens.
+  const update = page.locator(`#${newest.place}`)
+  await expect(update).toContainText(newest.zh[0])
+  await expect(update).toBeInViewport()
 
   await page.goto('/')
   await page.locator('footer').getByRole('button', { name: '支持我们' }).click()

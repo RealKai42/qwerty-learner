@@ -42,8 +42,8 @@ export default function PracticeHeader({ tab, place, onPlace, onTab = onPlace, o
 }
 
 const ONE_LINE = 'block max-w-full truncate text-[17px] font-semibold leading-[22px]'
-const TWO_LINES = 'line-clamp-2 max-w-full wrap-break-word text-[15px] font-semibold leading-[17px]'
-const SMALL_LINES = 'line-clamp-2 max-w-full wrap-break-word text-[13px] font-semibold leading-[16px]'
+const TWO_LINES = 'line-clamp-2 text-balance max-w-full wrap-break-word text-[15px] font-semibold leading-[17px]'
+const SMALL_LINES = 'line-clamp-2 text-balance max-w-full wrap-break-word text-[13px] font-semibold leading-[16px]'
 
 function Place({ name, detail, shortDetail, onClick }: PracticePlace & { onClick?: () => void }) {
   const boxRef = useRef<HTMLButtonElement>(null)

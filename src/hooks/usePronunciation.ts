@@ -3,7 +3,7 @@ import { type WordSource, useWordAccent } from './useWordAccent'
 import { pronunciationConfigAtom, pronunciationIsOpenAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
 import { kanaReading } from '@/utils/kana'
-import { SITE_SOUND_LANGUAGES, toSoundFile, toSpoken } from '@/utils/spokenWord'
+import { SITE_SOUND_LANGUAGES, toSoundFile, toSpoken, toTwin } from '@/utils/spokenWord'
 import { hasVoice, speakText, stopSpeaking, unlockVoice } from '@/utils/systemVoice'
 import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
@@ -120,11 +120,23 @@ const isAboutToPlay = (howl: Howl) => (howl as unknown as { _playLock: boolean }
  */
 const missingSounds = new Set<string>()
 
-/** `replaced` is the sound of Youdao, for a word that this site may have a sound of too. */
-type Sounds = { src: string; fallback: string; replaced?: string }
+/**
+ * `replaced` is the sound of Youdao, for a word that this site may have a sound of too. `isTwin` is for a word that only this
+ * site can read: its file is always there, so when it can not be loaded, the request has failed for once.
+ */
+type Sounds = { src: string; fallback: string; replaced?: string; isTwin?: boolean }
+
+/** The sound of this site for a word whose letters can be read in two ways, or nothing for other words. */
+export function getTwinSoundSrc(type: PronunciationType, notation?: string): string {
+  const twin = toTwin(type, notation)
+  return twin ? getOwnSound(twin, 'ru') : ''
+}
 
 /** The sound to begin with, and the one to try when Youdao does not have it. */
 function chooseSounds(word: string, type: PronunciationType, notation?: string): Sounds {
+  // There is no word while its sound is not wanted.
+  const twin = word && getTwinSoundSrc(type, notation)
+  if (twin) return { src: twin, fallback: '', isTwin: true }
   const src = generateWordSoundSrc(word, type, notation)
   if (type && SITE_SOUND_LANGUAGES.has(type) && src) {
     const own = getOwnSound(toSpoken(word, type), type)
@@ -274,11 +286,9 @@ export default function usePronunciationSound(
     if (!src) return
 
     const isMissing = missingSounds.has(src) && getVoiceLocale(type) !== undefined
-    if (isMissing && sounds.replaced) {
-      // The voice reads the word this time. The next time, it may have been a request that failed for once.
-      missingSounds.delete(src)
-      missingSounds.delete(sounds.replaced)
-    }
+    // The voice reads the word this time. The next time, it may have been a request that failed for once.
+    if (isMissing && (sounds.replaced || sounds.isTwin)) missingSounds.delete(src)
+    if (isMissing && sounds.replaced) missingSounds.delete(sounds.replaced)
     const howl = (canUsePreloaded && takePreloadedSound(src)) || createSound(src, isMissing)
     const onStopped = () => setIsPlaying(false)
     howl.on('play', () => {
@@ -326,7 +336,7 @@ export default function usePronunciationSound(
         missingSounds.delete(sounds.replaced)
       }
       if (!fallback && getVoiceLocale(type)) {
-        if (!sounds.replaced) missingSounds.add(src)
+        if (!sounds.replaced && !sounds.isTwin) missingSounds.add(src)
         missingSoundRef.current = howl
         if (!isWantedRef.current) return
         isWantedRef.current = false
@@ -428,7 +438,7 @@ export function usePreloadPronunciationSound(
 ) {
   const type = useWordAccent(source)
   const isOpen = useAtomValue(pronunciationIsOpenAtom)
-  const src = word && isOpen ? generateWordSoundSrc(word, type, notation) : ''
+  const src = word && isOpen ? getTwinSoundSrc(type, notation) || generateWordSoundSrc(word, type, notation) : ''
   const getSounds = useStableCallback(() => {
     const sounds = chooseSounds(word ?? '', type, notation)
     // The romaji of a Japanese word is only seldom needed.

@@ -1,4 +1,4 @@
-import { toSoundFile, toSpoken } from '@/utils/spokenWord'
+import { toSoundFile, toSpoken, toTwin } from '@/utils/spokenWord'
 import { getSpokenWords } from '@/utils/spokenWords'
 import { expect, test } from '@playwright/test'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
@@ -42,4 +42,21 @@ test('an Italian word is read without the short one before it', () => {
   expect(getSpokenWords("Dov'è", 'it')).toEqual(['è'])
   expect(getSpokenWords("dell'acqua.", 'it')).toEqual(['acqua'])
   expect(getSpokenWords("po'", 'it')).toEqual(['po'])
+})
+
+test('a Russian word that can be read in two ways has its own sound', () => {
+  expect(toTwin('ru', 'замо́к')).toBe('замо́к')
+  expect(toTwin('ru', 'соба́ка')).toBeUndefined()
+  expect(toTwin('ru')).toBeUndefined()
+  expect(toTwin('de', 'замо́к')).toBeUndefined()
+  const dicts = readdirSync('public/dicts').filter((name) => name.startsWith('Russian_'))
+  const words = dicts.flatMap((name) => JSON.parse(readFileSync(`public/dicts/${name}`, 'utf8')) as { name: string; notation?: string }[])
+  const twins = Array.from(new Set(words.flatMap(({ notation }) => toTwin('ru', notation) ?? [])))
+  expect(twins.length).toBeGreaterThan(60)
+  expect(twins.filter((twin) => !existsSync(`public/sounds/ru/${toSoundFile(twin)}`))).toEqual([])
+  // Two words with the same letters and another stress are both twins: otherwise one is read as the other.
+  const stresses = new Map<string, Set<string>>()
+  words.forEach(({ name, notation }) => stresses.set(name, (stresses.get(name) ?? new Set()).add(notation ?? name)))
+  const pairs = Array.from(stresses.values()).filter((notations) => notations.size > 1)
+  expect(pairs.flatMap((notations) => Array.from(notations)).filter((notation) => !toTwin('ru', notation))).toEqual([])
 })
