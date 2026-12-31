@@ -17,7 +17,11 @@
 </p>
 
 <p align="center">
-  無料・オープンソース・登録不要、PC でもスマホでも開いてすぐ練習。英語のほかに 9 言語も練習できます
+  日本語・韓国語・ドイツ語・フランス語など、9 つの外国語も練習できます
+</p>
+
+<p align="center">
+  無料・オープンソース・登録不要、PC でもスマホでも開いてすぐ練習
 </p>
 
 <p align="center">
@@ -94,7 +98,7 @@
 
 ### 使ってみる：短い文章・例文・記事
 
-- **章ごとの短い文章**：章を終えると、その章の単語を使った短い物語や紹介文を入力できます。習った単語は太字になり、2 回目は穴埋めにもできます。**2,900 編以上**あり、CET-4、CET-6、大学院入試、大学入試、IELTS、TOEFL、GRE、TEM-4、TEM-8、New Concept English、中学・高校の新しい教科書に対応し、韓国語、ドイツ語、フランス語、スペイン語にも一部あります。文章は AI が書き、すべて読んで手直ししています。
+- **章ごとの短い文章**：章を終えると、その章の単語を使った短い物語や紹介文を入力できます。習った単語は太字になり、2 回目は穴埋めにもできます。**2,900 編以上**あり、CET-4、CET-6、大学院入試、大学入試、IELTS、TOEFL、GRE、TEM-4、TEM-8、New Concept English、中学・高校の新しい教科書に対応し、韓国語、ドイツ語、フランス語、スペイン語にも一部あります。文章と中国語訳は AI が書いたものです。一編ずつ別に確認して修正していますが、誤りが残っている可能性があります。
 - **例文**：練習中の辞書の例文を、1 回目は見ながら、2 回目は穴埋めで、翌日は中国語訳だけを見て入力します。現在は英語の辞書に対応しています。
 - **記事**：寓話、名作の抜粋、スピーチ、詩、技術記事など **300 記事以上**を中国語訳つきで収録。自分の英文を貼り付けて練習することもできます。
 - **毎日の 5 単語**：よく使う組み合わせから単語を当てます。難易度は 3 段階です。
@@ -111,6 +115,8 @@
 - **日本語**：ローマ字で入力します。ヘボン式と訓令式に対応しています。
 - **ドイツ語・フランス語・スペイン語など**：é は e、ñ は n、ß は ss と入力します。特殊文字を探す必要はありません。
 
+これらの言語の意味と例文の多くは AI が書いたもので、母語話者による全件の確認は受けていません。誤りを見つけたら [Issues](https://github.com/RealKai42/qwerty-learner/issues) でお知らせください。
+
 <div align="center">
   <img src="./languages.png" alt="Qwerty Learner 韓国語の練習画面" width="100%" />
 </div>
@@ -120,6 +126,8 @@
 **960 種類以上・82 万語以上**の辞書を内蔵。中国の小中高校の教科書、CET-4 / CET-6、大学院入試から IELTS、TOEFL、GRE まで、さまざまな職業の専門用語、プログラマー向けの単語や各種言語の API、英語以外の 9 言語もあります。
 
 ほしい辞書がないときは、テキストの貼り付けや Excel / CSV / TXT / Markdown ファイルのドラッグ＆ドロップで、自分の辞書をインポートできます。辞書の貢献も大歓迎です。
+
+CET-4、CET-6、大学院入試、IELTS など 21 種類の辞書には[単語表のページ](https://qwerty.kaiyi.cool/wordlist/)もあり、意味を隠して自己テストしたり、印刷したり、表としてダウンロードしたりできます。
 
 <div align="center">
   <img src="./gallery.png" alt="Qwerty Learner 辞書ギャラリー" width="100%" />
@@ -145,8 +153,8 @@
 
 ### 練習記録と設定
 
-- **記録は手元に**：練習記録は自分のブラウザに保存され、アカウントは不要です。パソコンのフォルダに自動保存でき、ブラウザのデータを消しても元に戻せます。別の端末でバックアップをインポートすると、両方の記録が統合されます。
-- **設定**：ダークモード、14 種類の打鍵音、単語ループ、シャッフル、運指ガイド、カスタムショートカット、文字サイズ。画面は中国語と英語に対応。
+- **記録は手元に**：練習記録は自分のブラウザに保存され、アカウントは不要です。パソコン版の Chrome・Edge で自動保存をオンにすると、選んだフォルダにも保存され、ブラウザのデータを消しても元に戻せます。別の端末でバックアップをインポートすると、両方の記録が統合されます。
+- **設定**：ダークモード、14 種類の打鍵音、単語ループ、シャッフル、カスタムショートカット、文字サイズ。画面は中国語と英語に対応。
 
 ## 🤝 貢献方法
 
@@ -246,7 +254,7 @@ docker compose up -d
 | **日常・専門英語**   | 頻出単語（COCA / Oxford / NGSL など）、New Concept English、RAZ / EF レベル別読本、語根・接辞、医学・航空・IT 専門用語 |
 | **プログラミング**   | 開発者向け英単語、Linux コマンド、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL の API・キーワード      |
 
-その他の言語：
+その他の言語（9 言語に各 20 種類以上、ほかにカザフ語 2 種類）：
 
 | 言語               | 辞書数 | 収録内容                                                                                                                      |
 | ------------------ | ------ | ----------------------------------------------------------------------------------------------------------------------------- |
@@ -328,11 +336,19 @@ CEFR C1・C2 辞書は Octanove Learning Inc. の [Octanove Vocabulary Profile C
 
 「延世韓国語」6 冊の辞書の単語と品詞は、Open Yonsei Korean Vocabulary contributors の [Open Yonsei Korean Vocabulary dataset 0.1.0](https://github.com/Amulopapa67/open-yonsei-korean-vocabulary)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）に基づき、記号の削除、同じ冊の重複語の統合、まとめて書かれた語の分割、誤字と品詞の修正を加えたものです。元データの品詞は韓国国立国語院『韓国語基礎辞典』を参考にしています。中国語訳は独自に書いたもので、元データの訳を写したものではありません。書き終えた後、誤りを見つけるためにだけ元データと照合しました。辞書は同一ライセンスで提供され、延世大学とは関係ありません。
 
-「TOPIK 初級」の単語と、出典として『韓国語基礎辞典』を示した韓国語の例文は、韓国国立国語院の[『韓国語基礎辞典』](https://krdict.korean.go.kr)によるもので、[CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) に基づき利用しています。変更した例文にはその旨を表示しています。中国語訳は AI によるもので、これらの例文と訳は同一ライセンスで提供されます。「ゲーテ A1」「ゲーテ A2」「TOPIK 初級」の辞書は、ゲーテ・インスティトゥートおよび TOPIK の主催者とは関係ありません。
+「TOPIK 初級」「TOPIK 中級」「TOPIK 上級」の単語と、出典として『韓国語基礎辞典』を示した韓国語の例文は、韓国国立国語院の[『韓国語基礎辞典』](https://krdict.korean.go.kr)によるもので、[CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) に基づき利用しています。変更した例文にはその旨を表示しています。中国語訳は AI によるもので、これらの例文と訳は同一ライセンスで提供されます。「ゲーテ A1」「ゲーテ A2」「ゲーテ B1」と 3 冊の TOPIK の辞書は、ゲーテ・インスティトゥートおよび TOPIK の主催者とは関係ありません。
 
 「フランス語常用単語」と「フランス語（常用単語の次に学ぶ語）」の選定には Boris New 氏と Christophe Pallier 氏の [Lexique 3.83](http://www.lexique.org) の頻度（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）を、「スペイン語常用単語」と「スペイン語（常用単語の次に学ぶ語）」の選定には [spanish_data](https://github.com/doozan/spanish_data) の頻度表（[FrequencyWords](https://github.com/hermitdave/FrequencyWords) に基づく、[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）を参考にしました。人名・文字・卑語を除き、一部の単語を加え、短文に合わせて順序を変えています。中国語訳と例文は別に書いたものです。これら 6 冊の辞書も同じライセンスで提供されます。
 
 一部のドイツ語の単語の音声（`public/sounds/de`）は合成音声です。[Piper](https://github.com/OHF-Voice/piper1-gpl) と [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) の音声モデルで作成しました。元の録音は Thorsten Müller 氏が [CC0](https://creativecommons.org/publicdomain/zero/1.0/) で公開しています。一部のスペイン語とフランス語の単語の音声（`public/sounds/es`、`public/sounds/fr`）も同じ方法で作成しました。スペイン語は [davefx](https://github.com/OHF-Voice/voice-datasets)（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)）、フランス語は [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) の録音で学習した音声モデル（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）です。
+
+イタリア語、ポルトガル語、インドネシア語でオンライン辞書に音声がない単語（`public/sounds/it`、`public/sounds/pt`、`public/sounds/id`）は [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) で合成しました。モデルは [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE) で公開されています。一部のロシア語の単語（`public/sounds/ru`）は Piper の [dmitri](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/dmitri/medium) と [denis](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/denis/medium)（CC0）、ブラジルの 3 冊（`public/sounds/pt-br`）は Piper の [cadu](https://github.com/OHF-Voice/voice-datasets)（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)）で合成しました。
+
+その他の韓国語辞書 11 冊の表記、分かち書き、品詞、漢字は、『韓国語基礎辞典』と韓国国立国語院の[『ウリマルセム』](https://opendict.korean.go.kr)（どちらも [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/)）で確認しました。慣用句とことわざも『韓国語基礎辞典』から選んでいます。中国語の意味と例文は AI が書いたものです。
+
+ロシア語の単語のアクセントは [Wiktionary](https://en.wiktionary.org) のロシア語の項目に基づきます（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+
+「毎日の 5 単語」の問題は AI が書き、別の AI が確認しました。単語のレベルは CEFR-J Wordlist 1.5（東京外国語大学投野由紀夫研究室作成、出典を示せば研究・商用とも無料）によります。詳細は [src/resources/clueGuess](../src/resources/clueGuess/README.md) をご覧ください。
 
 記事ライブラリはパブリックドメイン作品および MIT / CC BY / CC0 ライセンスのオープン記事を収録しています。出典・ライセンス・改変箇所は [docs/articles.md](./articles.md) および [public/article-licenses.txt](../public/article-licenses.txt) をご参照ください。
 

@@ -174,7 +174,7 @@ const languages = (page: Page) => page.getByRole('group', { name: /^其他语言
 /** The word of the language, and how much of it is typed. */
 const readLetters = (page: Page) =>
   languages(page)
-    .locator('p[aria-label] > span')
+    .locator('p > .sr-only ~ span')
     .evaluateAll((letters) => letters.map((letter) => [(letter as HTMLElement).innerText.trim(), letter.className.includes('#86efac')]))
 
 test('a language of the introduction changes the keys, and the visitor types with them', async ({ page }) => {
@@ -208,6 +208,32 @@ test('a language of the introduction changes the keys, and the visitor types wit
   await expect(languages(page).getByRole('link', { name: /20 本词典/ })).toHaveAttribute('href', /gallery\?language=ru$/)
 })
 
+test('the introduction follows a keyboard that is set to Korean or Russian', async ({ page }) => {
+  await page.goto('/about/')
+  await languages(page).scrollIntoViewIfNeeded()
+  const press = (keys: [key: string, code: string][]) =>
+    page.evaluate((list) => {
+      for (const [key, code] of list) {
+        window.dispatchEvent(new KeyboardEvent('keydown', { key, code, bubbles: true, cancelable: true }))
+        window.dispatchEvent(new KeyboardEvent('keyup', { key, code, bubbles: true }))
+      }
+    }, keys)
+
+  await languages(page).getByRole('radio').filter({ hasText: '韩语' }).click()
+  await press([
+    ['ㅅ', 'KeyT'],
+    ['ㅏ', 'KeyK'],
+    ['ㄹ', 'KeyF'],
+  ])
+  await expect.poll(async () => (await readLetters(page))[0]).toEqual(['사', true])
+  // The word is read out whole, and not letter by letter.
+  await expect(languages(page).locator('p > .sr-only')).toHaveText('사랑')
+
+  await languages(page).getByRole('radio').filter({ hasText: '俄语' }).first().click()
+  await press([['п', 'KeyG']])
+  await expect.poll(async () => (await readLetters(page))[0]).toEqual(['п', true])
+})
+
 test('the arrows go through the languages of the introduction, and round at the end', async ({ page }) => {
   await page.goto('/about/')
   const switches = languages(page).getByRole('radio')
@@ -225,7 +251,7 @@ test('the languages of the introduction have as many dictionaries as they say', 
   const dictionaries = listDictionaries()
   for (const button of await switches.all()) {
     await button.click()
-    const link = languages(page).getByRole('link')
+    const link = languages(page).getByRole('link', { name: /本词典/ })
     const id = new URL((await link.getAttribute('href')) ?? '', page.url()).searchParams.get('language')
     const count = dictionaries.filter(({ languageCategory }) => languageCategory === id).length
     expect(count).toBeGreaterThanOrEqual(20)
@@ -388,6 +414,76 @@ test('the lines of the dictionaries stay in their column, however many there are
     // The names stay on one line.
     for (const name of await groups.locator('b + span').all())
       expect(await name.evaluate((item) => item.getClientRects().length), `at ${width}`).toBe(1)
+  }
+})
+
+test('a group with few dictionaries still has room for its number and its name', async ({ page }) => {
+  // One group has far more than the others, as when a language is new.
+  const sizes = Object.entries({ school: 300, college: 100, abroad: 90, daily: 100, code: 5, other: 3 })
+  const books = sizes.flatMap(([shelf, count]) =>
+    Array.from({ length: count }, (_, index) => ({ id: `${shelf}-${index}`, length: 500, shelf })),
+  )
+  await page.route('**/about/dictionaries.js', (route) =>
+    route.fulfill({
+      contentType: 'text/javascript',
+      body: `export const books = ${JSON.stringify(books)}; export const getName = (place) => books[place].id; export const search = () => []`,
+    }),
+  )
+  for (const language of ['zh', 'en']) {
+    await page.goto(`/about/?lang=${language}`)
+    const groups = page.locator('#dictionaries ul.shelves > li')
+    await expect(groups).toHaveCount(6)
+    await expect(groups.last().locator('b')).toContainText('3')
+    for (const width of [1920, 1440, 1280, 1200, 1024, 820, 768, 390]) {
+      await page.setViewportSize({ width, height: 900 })
+      const items = await groups.evaluateAll((list) =>
+        list.map((item) => {
+          const lines = item.querySelector('svg')?.getBoundingClientRect() ?? new DOMRect()
+          const column = item.getBoundingClientRect()
+          const texts = [...item.querySelectorAll('b, b + span')].map((text) => {
+            const range = document.createRange()
+            range.selectNodeContents(text)
+            const box = range.getBoundingClientRect()
+            return { rows: box.height / Number.parseFloat(getComputedStyle(text).fontSize), overhang: box.right - column.right }
+          })
+          return { isFilled: Math.abs(lines.width - column.width) < 1, texts }
+        }),
+      )
+      for (const { isFilled, texts } of items) {
+        // On a phone the groups are below each other, and the lines are as wide as their number.
+        if (width >= 768) expect(isFilled, `${language} at ${width}`).toBe(true)
+        for (const { rows, overhang } of texts) {
+          expect(rows, `${language} at ${width}`).toBeLessThan(2)
+          expect(overhang, `${language} at ${width}`).toBeLessThanOrEqual(0)
+        }
+      }
+    }
+  }
+})
+
+test('the links at the top of the introduction do not cover each other', async ({ page }) => {
+  for (const language of ['zh', 'en']) {
+    await page.goto(`/about/?lang=${language}`)
+    for (const width of [768, 820, 1024, 1440]) {
+      await page.setViewportSize({ width, height: 900 })
+      // The bar gets narrower on the way down.
+      for (const top of [0, 1600]) {
+        await page.evaluate((y) => scrollTo(0, y), top)
+        await expect
+          .poll(
+            () =>
+              page.locator('header').evaluate((header) => {
+                const boxes = [...header.querySelectorAll('a, button')]
+                  .map((item) => item.getBoundingClientRect())
+                  .filter(({ width }) => width > 2)
+                  .sort((one, other) => one.left - other.left)
+                return Math.max(...boxes.slice(1).map(({ left }, index) => Math.round(boxes[index].right - left)))
+              }),
+            { message: `${language} at ${width}, ${top} down` },
+          )
+          .toBeLessThanOrEqual(1)
+      }
+    }
   }
 })
 
@@ -698,7 +794,7 @@ test('an address can ask for a language, until the visitor chooses one', async (
 
   await page.goto('/about/?lang=en#questions')
   // The page scrolls there once it is loaded, and the header gets narrower. A button that moves away under the mouse gets no click.
-  await expect.poll(async () => (await page.getByRole('banner').getByRole('navigation').boundingBox())?.width).toBe(840)
+  await expect.poll(async () => (await page.getByRole('banner').getByRole('navigation').boundingBox())?.width).toBe(920)
   await page.getByRole('banner').getByRole('button', { name: '中文' }).click()
   await expect(heading(page)).toBeAttached()
   await expect(page).toHaveURL(/\/about\/#questions$/)

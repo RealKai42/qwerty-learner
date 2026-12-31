@@ -17,7 +17,11 @@
 </p>
 
 <p align="center">
-  Free, open-source, no sign-up required — works right in your browser on desktop and mobile. For English and nine more languages
+  Also for Japanese, Korean, German, French and five more languages
+</p>
+
+<p align="center">
+  Free, open-source, no sign-up required — works right in your browser on desktop and mobile
 </p>
 
 <p align="center">
@@ -82,7 +86,7 @@ Pick a dictionary and type through its chapters. After a chapter, you can type a
 
 **IPA, pronunciation and examples**: While typing, Qwerty Learner shows the [IPA][ipa] of the current word and reads it aloud, in American or British English and at the speed you like. Over 90% of the English entries have an example sentence with a Chinese translation. Hold `Tab` to see common phrases and tips.
 
-**Dictation mode**: After finishing a chapter, Qwerty Learner asks if you want to dictate it, to consolidate the words you learned. You can also switch it on at any time and hide all letters, the vowels, the consonants, or some at random, and even hide how many letters there are.
+**Dictation mode**: After finishing a chapter, Qwerty Learner asks if you want to type it again from memory, to consolidate the words you learned. You can also switch it on at any time and hide all letters, the vowels, the consonants, or some at random, and even hide how many letters there are.
 
 **Listen**: Hear only the sound and spell the word. The meaning appears when you are done.
 
@@ -102,7 +106,7 @@ Pick a dictionary and type through its chapters. After a chapter, you can type a
 
 ### Use Them: Short Texts, Sentences and Articles
 
-- **A short text after each chapter**: A little story or article with the words you just typed. They stand out in bold, and can be left out for a second round. There are **2,900+** of them, for CET-4, CET-6, Kaoyan, Gaokao, IELTS, TOEFL, GRE, TEM-4, TEM-8, New Concept English and several series of new middle and high school textbooks, and some for Korean, German, French and Spanish. They are written by AI, and each one was read and revised.
+- **A short text after each chapter**: A little story or article with the words you just typed. They stand out in bold, and can be left out for a second round. There are **2,900+** of them, for CET-4, CET-6, Kaoyan, Gaokao, IELTS, TOEFL, GRE, TEM-4, TEM-8, New Concept English and several series of new middle and high school textbooks, and some for Korean, German, French and Spanish. The texts and their Chinese are written by AI. Each one had a separate check and was revised, and mistakes are still possible.
 - **Sentences**: The example sentences of your dictionary. Type them as you see them, then with blanks, and the next day from the Chinese alone. For English dictionaries.
 - **Articles**: **300+ articles** with Chinese translations: fables, classics, speeches, poems and technical writing. You can also paste in your own.
 - **Daily Five**: Five words a day. Guess each word from the phrases it is used in, at one of three levels.
@@ -118,6 +122,8 @@ Japanese, Korean, German, French, Spanish, Russian, Portuguese, Italian and Indo
 - **Korean and Russian**: Follow the keys that light up on the keyboard on the screen, without switching your input method. This works on the phone too. Russian words show their stress.
 - **Japanese**: Type romaji, Hepburn or Kunrei.
 - **German, French, Spanish and others**: Type e for é, n for ñ and ss for ß. There is no need to look for special letters.
+
+Most meanings and examples for these languages are written by AI, and no native speaker has checked each one. Please tell us about mistakes in [Issues](https://github.com/RealKai42/qwerty-learner/issues).
 
 <div align="center">
   <img src="./languages.png" alt="Qwerty Learner Korean Practice" width="100%" />
@@ -155,8 +161,8 @@ The phone version has its own keyboard for words, short texts, sentences and art
 
 ### Your Records & Settings
 
-- **Your records are yours**: They are kept in your own browser, with no account. They can be saved to a folder on your computer automatically, so that clearing the browser loses nothing. Import a backup on another device, and the records of both are merged.
-- **Settings**: Dark mode, 14 keyboard sounds, word loop, shuffle, finger positions, custom hotkeys, font size, and an interface in Chinese or English.
+- **Your records are yours**: They are kept in your own browser, with no account. Turn on auto save in Chrome or Edge on a computer, and they are also saved to a folder you choose, so that clearing the browser loses nothing. Import a backup on another device, and the records of both are merged.
+- **Settings**: Dark mode, 14 keyboard sounds, word loop, shuffle, custom hotkeys, font size, and an interface in Chinese or English.
 
 ## 🤝 How to Contribute
 
@@ -240,7 +246,7 @@ Browse all **960+ dictionaries (820,000+ entries)** directly on the site's Dicti
 | **Everyday & Domain**    | High-frequency word lists (COCA, Oxford 3000/5000, NGSL), New Concept English, RAZ / EF leveled readers, roots, medical/aviation |
 | **Coding & APIs**        | Developer vocabulary, Linux commands, OI / XCPC, JavaScript, Python, Java, Rust, C#, Go, SQL APIs & keywords, AI terms           |
 
-Other languages:
+Other languages (20 or more dictionaries for each of nine, and 2 for Kazakh):
 
 | Language       | Dictionaries | Coverage                                                                                                                          |
 | -------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
@@ -326,6 +332,14 @@ This project is inspired by many other excellent works.
 - **Common French and Spanish Words, and the words after the basics**: The words of the French dictionaries were chosen by the frequencies of [Lexique 3.83](http://www.lexique.org) by Boris New and Christophe Pallier, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Those of the Spanish ones were chosen by the frequency list of [spanish_data](https://github.com/doozan/spanish_data), which is based on [FrequencyWords](https://github.com/hermitdave/FrequencyWords), under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Names, letters and vulgar words were removed, some words were added, and the order was changed to fit the short texts. The Chinese definitions and the example sentences were written separately. The six dictionaries are provided under the same licenses.
 
 The sounds of some German words (`public/sounds/de`) are synthetic. They were made with [Piper](https://github.com/OHF-Voice/piper1-gpl) and the [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) voice, whose recordings Thorsten Müller has released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Those of some Spanish and French words (`public/sounds/es`, `public/sounds/fr`) were made in the same way, with the [davefx](https://github.com/OHF-Voice/voice-datasets) voice ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)) and with a voice trained on the [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) French Speech Synthesis Database ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+
+The sounds that the online dictionary lacks for Italian, Portuguese and Indonesian (`public/sounds/it`, `public/sounds/pt`, `public/sounds/id`) were made with [Supertonic 3](https://huggingface.co/Supertone/supertonic-3), whose model is released under [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE). Those of some Russian words (`public/sounds/ru`) use the [dmitri](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/dmitri/medium) and [denis](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/denis/medium) voices of Piper (CC0), and those of the three dictionaries for Brazil (`public/sounds/pt-br`) its [cadu](https://github.com/OHF-Voice/voice-datasets) voice ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)).
+
+- **Other Korean Dictionaries**: The spelling, spacing, parts of speech and Chinese characters of the other 11 Korean dictionaries were checked against the Basic Korean Dictionary and [Urimalsaem](https://opendict.korean.go.kr), both of the National Institute of Korean Language, under [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/). The idioms and proverbs were chosen from the Basic Korean Dictionary too. The Chinese and the examples are written by AI.
+
+- **Russian Stress**: The stress of Russian words follows the Russian entries of [Wiktionary](https://en.wiktionary.org) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
+
+- **Daily Five**: The puzzles are written by AI and checked by another AI. The levels of the words come from the CEFR-J Wordlist 1.5, compiled by the Yukio Tono Laboratory at Tokyo University of Foreign Studies, which is free for research and commercial use with a citation. See [src/resources/clueGuess](../src/resources/clueGuess/README.md).
 
 - **Article Library**: Contains public-domain works and open-licensed texts (MIT / CC BY / CC0). See [docs/articles.md](./articles.md) and [public/article-licenses.txt](../public/article-licenses.txt) for sources, licenses, and modifications.
 
