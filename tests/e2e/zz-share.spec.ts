@@ -3,6 +3,7 @@ import type { Page } from './setup'
 import { expect, readWord, test, typeMistake } from './setup'
 import type { Download } from '@playwright/test'
 import { readFileSync } from 'node:fs'
+import { inflateSync } from 'node:zlib'
 
 const library: Record<string, { en: string }> = JSON.parse(readFileSync('examples/en.json', 'utf-8'))
 const cet4: string[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf-8')).map(({ name }: { name: string }) => name)
@@ -103,74 +104,73 @@ const typeArticle = async (page: Page, sentences: string[]) => {
   }
 }
 
-for (const kind of ['paper', 'still']) {
-  for (const copy of [1, 2]) {
-    test(`PROBE share ${kind} ${copy}`, async ({ page }) => {
-      test.setTimeout(240_000)
-      const lines: string[] = []
-      const start = Date.now()
-      const at = () => ((Date.now() - start) / 1000).toFixed(1)
-      await page.addInitScript(() => {
-        const state = { frames: 0, longest: 0 }
-        Object.assign(window, { __frames: state })
-        let last = performance.now()
-        const tick = () => {
-          const now = performance.now()
-          state.frames += 1
-          state.longest = Math.max(state.longest, now - last)
-          last = now
-          requestAnimationFrame(tick)
-        }
-        requestAnimationFrame(tick)
-      })
-      if (kind === 'still') await page.emulateMedia({ reducedMotion: 'reduce' })
-      const read = () =>
-        picture(page).evaluate(async (image: HTMLImageElement) => {
-          const frames = (window as unknown as { __frames: { frames: number; longest: number } }).__frames
-          const begin = performance.now()
-          const result = await Promise.race([
-            image.decode().then(
-              () => 'ok',
-              (error) => String(error),
-            ),
-            new Promise((resolve) => setTimeout(resolve, 60_000, 'STUCK')),
-          ])
-          const decoded = performance.now()
-          const canvas = document.createElement('canvas')
-          canvas.width = image.naturalWidth
-          canvas.height = image.naturalHeight
-          const context = canvas.getContext('2d') as CanvasRenderingContext2D
-          context.drawImage(image, 0, 0)
-          context.getImageData(4, 4, 1, 1)
-          context.getImageData(862, 1287, 1, 1)
-          const end = performance.now()
-          const { frames: count, longest } = frames
-          frames.longest = 0
-          return {
-            url: image.src,
-            text: `${result} decode=${Math.round(decoded - begin)} pixels=${Math.round(end - decoded)} frames=${count} longest=${Math.round(longest)} paper=${!!document.querySelector('canvas[data-confetti]')}`,
-          }
-        })
-      try {
-        await finishChapter(page)
-        lines.push(`${at()} finished`)
-        await openShare(page, '分享你的成绩给朋友')
-        lines.push(`${at()} opened`)
-        let last = await read()
-        lines.push(`${at()} first ${last.text}`)
-        for (const name of ['深色', '深色', ...Array.from({ length: 9 }, () => '换一张插画')]) {
-          const pressed = Date.now()
-          await button(page, name).click()
-          const clicked = Date.now()
-          await expect(picture(page)).not.toHaveAttribute('src', last.url, { timeout: 60_000 })
-          const shown = Date.now()
-          last = await read()
-          lines.push(`${at()} ${name} click=${clicked - pressed} paint=${shown - clicked} read=${Date.now() - shown} ${last.text}`)
-        }
-      } finally {
-        lines.push(`${at()} end`)
-        console.log(`SHARELOG ${kind} ${copy} #${test.info().repeatEachIndex}\n${lines.map((line) => `SH ${line}`).join('\n')}`)
-      }
-    })
+/** The top left pixel as it is in the file, without any browser. */
+function readCorner(file: Buffer) {
+  const parts: Buffer[] = []
+  for (let at = 8; at < file.length;) {
+    const length = file.readUInt32BE(at)
+    if (file.toString('latin1', at + 4, at + 8) === 'IDAT') parts.push(file.subarray(at + 8, at + 8 + length))
+    at += length + 12
   }
+  return `${Array.from(inflateSync(Buffer.concat(parts)).subarray(1, 5)).join(',')} type=${file[25]} size=${file.length}`
+}
+
+type Reading = { url: string; now: string; later: string; bitmap: string; file: string }
+
+const readBoth = (page: Page) =>
+  picture(page).evaluate(async (image: HTMLImageElement): Promise<Reading> => {
+    const read = (source: CanvasImageSource) => {
+      const canvas = document.createElement('canvas')
+      canvas.width = 1080
+      canvas.height = 1440
+      const context = canvas.getContext('2d') as CanvasRenderingContext2D
+      context.drawImage(source, 0, 0)
+      return Array.from(context.getImageData(4, 4, 1, 1).data).join(',')
+    }
+    await image.decode()
+    const now = read(image)
+    const blob = await (await fetch(image.src)).blob()
+    const bitmap = read(await createImageBitmap(blob))
+    await new Promise((resolve) => setTimeout(resolve, 200))
+    const later = read(image)
+    const file = await new Promise<string>((resolve) => {
+      const reader = new FileReader()
+      reader.onload = () => resolve(String(reader.result).split(',')[1])
+      reader.readAsDataURL(blob)
+    })
+    return { url: image.src, now, later, bitmap, file }
+  })
+
+const press = (page: Page, name: string) => button(page, name).evaluate((element: HTMLElement) => element.click())
+
+for (const kind of ['paper', 'still']) {
+  test(`PROBE black ${kind}`, async ({ page }) => {
+    test.setTimeout(300_000)
+    if (kind === 'still') await page.emulateMedia({ reducedMotion: 'reduce' })
+    await finishChapter(page)
+    let count = 0
+    const bad: string[] = []
+    const check = async (what: string) => {
+      const { now, later, bitmap, file } = await readBoth(page)
+      const corner = readCorner(Buffer.from(file, 'base64'))
+      count += 1
+      if ([now, later, bitmap, corner].some((text) => text.startsWith('0,0,0')))
+        bad.push(`BLACK ${what} now=${now} later=${later} bitmap=${bitmap} file=${corner}`)
+      if (count === 1) console.log(`BLACKFIRST ${kind} now=${now} later=${later} bitmap=${bitmap} file=${corner}`)
+    }
+    const begin = Date.now()
+    for (let round = 0; Date.now() - begin < 200_000; round++) {
+      await openShare(page, '分享你的成绩给朋友')
+      await check(`round ${round} open`)
+      for (const name of ['换一张插画', '换一张插画', '换一张插画']) {
+        const before = await picture(page).getAttribute('src')
+        await press(page, name)
+        await expect(picture(page)).not.toHaveAttribute('src', before as string, { timeout: 30_000 })
+        await check(`round ${round} next`)
+      }
+      await page.keyboard.press('Escape')
+      await expect(dialog(page)).toHaveCount(0)
+    }
+    console.log(`BLACKSUM ${kind} read=${count} bad=${bad.length}\n${bad.join('\n')}`)
+  })
 }
