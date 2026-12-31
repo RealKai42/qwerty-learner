@@ -41,7 +41,8 @@ async function readPicture(page: Page) {
     const canvas = document.createElement('canvas')
     canvas.width = image.naturalWidth
     canvas.height = image.naturalHeight
-    const context = canvas.getContext('2d') as CanvasRenderingContext2D
+    // Reading back from a canvas on the graphics card takes most of a second on a machine without one.
+    const context = canvas.getContext('2d', { willReadFrequently: true }) as CanvasRenderingContext2D
     context.drawImage(image, 0, 0)
     const at = (x: number, y: number) => Array.from(context.getImageData(x, y, 1, 1).data.slice(0, 3)).join(',')
     return { url: image.src, width: image.naturalWidth, height: image.naturalHeight, ground: at(4, 4), codeGround: at(862, 1287) }
@@ -193,7 +194,9 @@ test.describe('after a chapter of words', () => {
     let last = await readPicture(page)
     const grounds = [last.ground]
     for (let press = 0; press < 9; press++) {
-      await button(page, '换一张插画').click()
+      // Every click waits for several frames until the button stands still, and a key does not.
+      if (press === 0) await button(page, '换一张插画').click()
+      else await page.keyboard.press('Enter')
       last = await readNewPicture(page, last)
       grounds.push(last.ground)
     }
