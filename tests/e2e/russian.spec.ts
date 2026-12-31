@@ -132,16 +132,63 @@ test('a word that the service does not have is read by the sound of this site', 
   await expect.poll(() => page.evaluate(() => (window as Window & { __own?: string[] }).__own?.[0])).toBe('_ud_u6_u8.mp3')
 })
 
-test('a word that could be read in two ways is read by the sound of this site alone', async ({ page }) => {
+const TWINS = [
+  { name: 'замок', notation: 'замо́к' },
+  { name: 'дома', notation: 'дома́' },
+  { name: 'дома', notation: 'до́ма' },
+].map((word) => ({ ...word, trans: [`释义 ${word.notation}`] }))
+const TWIN_FILES = ['_tz_ts_u4_u6_ld_u2.mp3', '_tw_u6_u4_ts_ld.mp3', '_tw_u6_ld_u4_ts.mp3']
+
+/** The sounds of Russian words that the page asks for, and those that it plays. */
+async function recordSounds(page: Page) {
   const asked: string[] = []
   page.on('request', (request) => {
-    const url = decodeURIComponent(request.url())
-    if (url.includes('dictvoice') || url.includes('/sounds/ru/')) asked.push(url)
+    if (/dictvoice|sounds\/ru\//.test(request.url())) asked.push(request.url().split('/').pop() ?? '')
   })
   await page.route('https://dict.youdao.com/**', (route) => route.fulfill({ status: 500 }))
-  await open(page, false, WORDS.slice(0, 1))
-  await expect.poll(() => asked.some((url) => url.endsWith('/sounds/ru/_tz_ts_u4_u6_ld_u2.mp3'))).toBe(true)
-  expect(asked.filter((url) => url.includes('замок'))).toEqual([])
+  await page.addInitScript(() => {
+    const played: string[] = []
+    Object.assign(window, { __twins: played })
+    const { play } = HTMLAudioElement.prototype
+    HTMLAudioElement.prototype.play = function () {
+      if (/dictvoice|sounds\/ru\//.test(this.src)) played.push(this.src.split('/').pop() ?? '')
+      return play.call(this)
+    }
+  })
+  return { asked, getPlayed: () => page.evaluate(() => (window as Window & { __twins?: string[] }).__twins ?? []) }
+}
+
+test('words with the same letters and another stress are read by their own sounds', async ({ page }) => {
+  const { asked, getPlayed } = await recordSounds(page)
+  await open(page, false, TWINS)
+  await expect.poll(async () => (await getPlayed()).at(-1)).toBe(TWIN_FILES[0])
+  await page.keyboard.type('pfvjr', { delay: 30 })
+  await word(page, 'дома́')
+  await expect.poll(async () => (await getPlayed()).at(-1)).toBe(TWIN_FILES[1])
+  await page.keyboard.type('ljvf', { delay: 30 })
+  await word(page, 'до́ма')
+  await expect.poll(async () => (await getPlayed()).at(-1)).toBe(TWIN_FILES[2])
+  expect(asked.filter((file) => !TWIN_FILES.includes(file))).toEqual([])
+})
+
+test('without pronunciation, no sound of such a word is loaded or played', async ({ browser }) => {
+  const context = await browser.newContext({ ...phone, locale: 'zh-CN' })
+  const page = await context.newPage()
+  const { asked, getPlayed } = await recordSounds(page)
+  await prepare(page, false, TWINS)
+  await page.addInitScript(() => {
+    const config = JSON.parse(localStorage.getItem('pronunciation') ?? '{}')
+    localStorage.setItem('pronunciation', JSON.stringify({ ...config, isOpen: false }))
+  })
+  await page.goto('/')
+  await startOnPhone(page)
+  const next = page.getByRole('region', { name: '键盘' }).locator('[data-next]')
+  for (let i = 0; i < 5; i++) await next.tap()
+  await expect(page.getByTestId('phone-word')).toHaveText('дома́')
+  await page.waitForTimeout(500)
+  expect(asked).toEqual([])
+  expect(await getPlayed()).toEqual([])
+  await context.close()
 })
 
 test('the sentence of a word shows it in the form that it has there, and dictation takes it out', async ({ page }) => {
