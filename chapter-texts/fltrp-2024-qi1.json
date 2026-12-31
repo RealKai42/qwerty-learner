@@ -291,148 +291,154 @@
     ]
   },
   {
-    "id": "a-new-instrument",
-    "title": "A New Instrument",
-    "titleZh": "新乐器",
+    "id": "a-band-in-the-bathroom",
+    "title": "A Band in the Bathroom",
+    "titleZh": "浴室里的乐队",
     "words": {
-      "rock music": "摇滚乐",
-      "band": "乐队",
-      "different": "不同的",
+      "electric": "电的，用电的",
       "sound": "声音",
-      "electric": "电的",
-      "guitar": "吉他",
-      "instrument": "乐器",
       "suddenly": "突然地",
-      "skate": "滑冰",
+      "different": "不同的",
+      "instrument": "乐器",
       "decide": "决定",
       "practice": "练习",
-      "festival": "节日",
-      "stage": "舞台",
-      "enjoy": "喜爱",
-      "smile": "微笑"
+      "rush": "冲，奔",
+      "smile": "微笑",
+      "nod": "点头",
+      "band": "乐队",
+      "everybody": "每人，人人",
+      "enjoy": "享受……的乐趣；喜爱"
     },
     "text": [
       [
         {
-          "en": "Lu Zhi's rock music band has a new song.",
-          "zh": "陆志的摇滚乐队有一首新歌。"
+          "en": "My electric toothbrush makes a sound like a bee.",
+          "zh": "我的电动牙刷有一种声音，像蜜蜂一样。"
         },
         {
-          "en": "\"It needs a different sound, like swish, swish,\" he says.",
-          "zh": "“它需要一种不一样的声音，像唰唰那样。”他说。"
+          "en": "One night, I suddenly notice something.",
+          "zh": "有天晚上，我突然发现了一件事。"
         },
         {
-          "en": "They try the electric guitar and every other instrument.",
-          "zh": "他们试了电吉他，又试遍了别的乐器。"
-        },
-        {
-          "en": "But no sound is right.",
-          "zh": "可是哪种声音都不对。"
+          "en": "When I open my mouth wide, the sound is different!",
+          "zh": "我把嘴张大，声音就不一样了！"
         }
       ],
       [
         {
-          "en": "Suddenly, they hear Lu Zhi's brother skate past: swish, swish!",
-          "zh": "突然，他们听见陆志的弟弟穿着旱冰鞋滑过：唰，唰！"
+          "en": "\"My mouth is an instrument!\" I think.",
+          "zh": "“我的嘴巴是一件乐器啊！”我心想。"
         },
         {
-          "en": "So the boys decide: he has to join the band!",
-          "zh": "于是男孩们决定：一定要让他加入乐队！"
+          "en": "I decide to play \"Happy Birthday\" on it.",
+          "zh": "我决定用它来演奏《生日快乐》。"
+        },
+        {
+          "en": "It takes a lot of practice.",
+          "zh": "这可得练上好多遍。"
         }
       ],
       [
         {
-          "en": "After a week of practice, they play at a music festival.",
-          "zh": "练习了一个星期后，他们去音乐节上演出。"
+          "en": "Mum and Dad hear me and rush in.",
+          "zh": "爸爸妈妈听见了，冲了进来。"
         },
         {
-          "en": "On the stage, Lu Zhi's brother skates round and round.",
-          "zh": "舞台上，陆志的弟弟一圈又一圈地滑。"
+          "en": "\"Is there a bee in here?\" asks Dad.",
+          "zh": "“这里有蜜蜂吗？”爸爸问。"
         },
         {
-          "en": "People enjoy it, so they smile and clap.",
-          "zh": "大家很喜欢，笑着鼓起掌来。"
+          "en": "I just smile and play the song for them.",
+          "zh": "我只是笑了笑，给他们演奏了这首歌。"
         },
         {
-          "en": "\"What is that instrument?\" a girl asks.",
-          "zh": "“那是什么乐器？”一个女孩问。"
+          "en": "They nod and get their toothbrushes, too.",
+          "zh": "他们点点头，也拿来了自己的牙刷。"
         },
         {
-          "en": "\"My brother!\" says Lu Zhi.",
-          "zh": "“我弟弟！”陆志说。"
+          "en": "\"Now we are a band!\" says Mum.",
+          "zh": "“现在我们是一支乐队了！”妈妈说。"
+        },
+        {
+          "en": "We enjoy our music every night, but not everybody next door does.",
+          "zh": "我们每晚都很享受自己的音乐，隔壁的人就不一定了。"
         }
       ]
     ]
   },
   {
-    "id": "the-magic-notebook",
-    "title": "The Magic Notebook",
-    "titleZh": "魔法笔记本",
+    "id": "half-a-heart-each",
+    "title": "Half a Heart Each",
+    "titleZh": "一人半颗心",
     "words": {
-      "weak": "虚弱的",
-      "volleyball": "排球",
-      "ground": "地面",
-      "lonely": "孤独的",
+      "traditional": "传统的",
+      "paper-cutting": "剪纸",
       "classmate": "同班同学",
-      "notebook": "笔记本",
-      "magic": "魔法",
-      "hold": "拿着",
-      "high": "高",
-      "almost": "几乎",
+      "volleyball": "排球（运动）",
+      "high": "高，在高处",
       "shake": "抖动",
+      "heart": "心脏；内心",
+      "ground": "地面",
+      "magic": "魔法",
+      "almost": "几乎，差不多",
       "tap": "轻拍",
-      "joy": "高兴",
-      "heart": "内心"
+      "hold": "拿着，抱住",
+      "lonely": "孤独的，寂寞的",
+      "joy": "高兴，愉快"
     },
     "text": [
       [
         {
-          "en": "Mao Ran is new here, and her arms are too weak for volleyball.",
-          "zh": "毛然是新来的，胳膊没力气，打不好排球。"
+          "en": "Today our class is learning traditional paper-cutting.",
+          "zh": "今天我们班学传统剪纸。"
         },
         {
-          "en": "She often sits on the ground and feels lonely.",
-          "zh": "她常常一个人坐在地上，觉得很孤单。"
+          "en": "My classmate Dong Yi is great at volleyball.",
+          "zh": "我的同学董毅排球打得特别好。"
         },
         {
-          "en": "One day, a classmate gives her a notebook.",
-          "zh": "有一天，一位同学送给她一个笔记本。"
-        },
-        {
-          "en": "\"It is magic,\" the girl says.",
-          "zh": "“这是魔法本。”那个女生说。"
+          "en": "He can jump high, but with scissors, his hands shake.",
+          "zh": "他能跳得很高，可是一拿起剪刀，手就发抖。"
         }
       ],
       [
         {
-          "en": "Page one says, \"Hold your hands together.\"",
-          "zh": "第一页写着：“两手握在一起。”"
+          "en": "He folds some red paper and cuts out half a heart.",
+          "zh": "他把红纸对折，剪出半颗心。"
         },
         {
-          "en": "Page two says, \"When the ball is high, don't be afraid.\"",
-          "zh": "第二页写着：“球飞得高的时候，别害怕。”"
+          "en": "Oh no! Two halves fall to the ground.",
+          "zh": "哎呀！掉到地上的是两个半颗心。"
         },
         {
-          "en": "She practises almost every day, even when her arms shake.",
-          "zh": "她几乎天天练，胳膊发抖了也接着练。"
+          "en": "\"I always cut the wrong side,\" he says.",
+          "zh": "“我老是剪错边。”他说。"
+        },
+        {
+          "en": "\"It's magic, but the bad kind!\"",
+          "zh": "“这也算魔法，不过是坏的那种！”"
         }
       ],
       [
         {
-          "en": "At last, she can tap the ball over the net!",
-          "zh": "终于，她能把球轻轻拍过网了！"
+          "en": "I almost laugh, but I tap his arm.",
+          "zh": "我差点笑出来，不过还是拍了拍他的胳膊。"
         },
         {
-          "en": "The team shouts with joy.",
-          "zh": "全队高兴地欢呼起来。"
+          "en": "\"Give me one half and hold the other,\" I say.",
+          "zh": "“给我半颗，另外半颗你自己拿好。”我说。"
         },
         {
-          "en": "That night, she writes from her heart on the last page:",
-          "zh": "那天晚上，她在最后一页写下了心里话："
+          "en": "Now we each have half a heart on our desks.",
+          "zh": "现在我们俩的桌上各有半颗心。"
         },
         {
-          "en": "\"The real magic is these girls.\"",
-          "zh": "“真正的魔法是这些女孩。”"
+          "en": "\"They don't look lonely at all,\" says our teacher.",
+          "zh": "“它们看起来一点也不孤单。”老师说。"
+        },
+        {
+          "en": "Dong Yi jumps for joy.",
+          "zh": "董毅高兴得跳了起来。"
         }
       ]
     ]
@@ -509,70 +515,71 @@
     ]
   },
   {
-    "id": "the-queen-pulls",
-    "title": "The Queen Pulls",
-    "titleZh": "女王拉车了",
+    "id": "the-best-parts",
+    "title": "The Best Parts",
+    "titleZh": "最精彩的部分",
     "words": {
-      "race": "比赛",
-      "pull": "拉",
-      "trailer": "拖车",
+      "trailer": "（电影的）预告片",
+      "actress": "女演员",
       "queen": "女王",
-      "pick": "摘",
-      "pick up": "捡起",
-      "bright": "明亮的",
-      "change": "更换",
-      "refuse": "拒绝",
-      "hug": "拥抱",
+      "serious": "严重的",
+      "disease": "疾病，病",
+      "change": "更换（衣服等）",
+      "matter": "要紧",
       "stay": "停留",
-      "serious": "认真的"
+      "bright": "明亮的",
+      "result": "结果",
+      "hug": "拥抱"
     },
     "text": [
       [
         {
-          "en": "It's race day, and I pull my sister Mi Yi in a trailer.",
-          "zh": "今天比赛，我拉着小拖车，车里坐着我妹妹米伊。"
+          "en": "My sister Mi Yi wants to make a film with Mum's phone.",
+          "zh": "我妹妹米伊想用妈妈的手机拍一部电影。"
         },
         {
-          "en": "She sits there like a queen.",
-          "zh": "她像女王一样坐在里面。"
+          "en": "\"First, we need a trailer,\" she says.",
+          "zh": "“首先，我们要有一部预告片。”她说。"
         },
         {
-          "en": "\"Stop! I have to pick that flower,\" she says.",
-          "zh": "“停车！我要摘那朵花。”她说。"
+          "en": "Grandma is the actress, and she plays a queen.",
+          "zh": "奶奶当女演员，演一位女王。"
         },
         {
-          "en": "Then I have to pick up her bright hat.",
-          "zh": "后来我又得去捡她那顶鲜亮的帽子。"
-        },
-        {
-          "en": "\"Change your hat,\" I say. \"I refuse!\" she cries.",
-          "zh": "我说：“换顶帽子吧。”她大喊：“我拒绝！”"
+          "en": "The queen has a serious disease: she can't stop laughing!",
+          "zh": "女王得了一种很严重的病：笑个不停！"
         }
       ],
       [
         {
-          "en": "We are last, and then I fall down.",
-          "zh": "我们落到了最后，接着我还摔了一跤。"
+          "en": "Grandma refuses to change her old slippers.",
+          "zh": "奶奶不肯换掉脚上的旧拖鞋。"
         },
         {
-          "en": "Mi Yi jumps out and gives me a hug.",
-          "zh": "米伊跳下车，抱了抱我。"
+          "en": "\"It doesn't matter,\" says Mi Yi.",
+          "zh": "“没关系。”米伊说。"
         },
         {
-          "en": "\"Sit in my seat and stay there,\" she says with a serious face.",
-          "zh": "“坐到我的位子上，别动。”她一脸认真地说。"
+          "en": "\"Stay there, hold this bright lamp and laugh!\"",
+          "zh": "“待在那儿，拿着这盏亮亮的灯，笑！”"
+        }
+      ],
+      [
+        {
+          "en": "The result is great, and we all hug the queen.",
+          "zh": "拍出来的效果好极了，我们都去抱了抱女王。"
         },
         {
-          "en": "Now the queen can pull me over the line.",
-          "zh": "这下，女王拉着我过了终点线。"
+          "en": "\"So when can we see the film?\" asks Dad.",
+          "zh": "“那我们什么时候能看电影？”爸爸问。"
         },
         {
-          "en": "\"A queen pulls the trailer?\" asks a judge.",
-          "zh": "“女王拉车？”一位裁判问。"
+          "en": "\"There isn't one,\" says Mi Yi, and she hides behind Grandma.",
+          "zh": "“没有电影。”米伊说着，躲到了奶奶身后。"
         },
         {
-          "en": "\"That's new!\"",
-          "zh": "“这可是头一回见！”"
+          "en": "\"All the best parts are in the trailer.\"",
+          "zh": "“最精彩的部分都在预告片里了。”"
         }
       ]
     ]

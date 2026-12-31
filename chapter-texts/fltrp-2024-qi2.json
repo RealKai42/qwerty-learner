@@ -707,65 +707,76 @@
     ]
   },
   {
-    "id": "a-sea-that-is-going-down",
-    "title": "A Sea That Is Going Down",
-    "titleZh": "一片正在下降的海",
+    "id": "the-snake-that-waits-for-rain",
+    "title": "The Snake That Waits for Rain",
+    "titleZh": "等雨的蛇",
     "words": {
-      "surface": "水面",
-      "flow": "流动",
-      "only": "只",
-      "salty": "咸的",
+      "snake": "蛇",
       "such as": "例如",
-      "however": "然而",
-      "less": "较少的",
-      "level": "水平线",
       "land": "陆地",
+      "lie": "躺，平放",
+      "surface": "水面",
+      "however": "然而，不过",
+      "salty": "咸的，含盐的",
+      "die": "死亡",
+      "less": "较少地，更不",
       "scientist": "科学家",
-      "lie": "位于"
+      "only": "只，仅",
+      "suggest": "暗示，表明"
     },
     "text": [
       [
         {
-          "en": "The Dead Sea's surface can go down three centimetres on a hot day.",
-          "zh": "一个大热天，死海的水面就能下降三厘米。"
+          "en": "Some animals, such as this sea snake, seldom come to land.",
+          "zh": "有些动物很少到陆地上来，例如这种海蛇。"
         },
         {
-          "en": "Where does the water go?",
-          "zh": "水到哪儿去了？"
+          "en": "Sometimes it comes up to lie on the surface.",
+          "zh": "有时候，它会浮上来躺在海面上。"
         },
         {
-          "en": "No river flows out of the Dead Sea.",
-          "zh": "没有一条河从死海流出去。"
+          "en": "However, it never drinks salty water.",
+          "zh": "不过，它从来不喝咸水。"
         },
         {
-          "en": "It can only go into the air under the hot sun.",
-          "zh": "它只能在烈日下变成水汽，跑到空气里。"
-        },
-        {
-          "en": "The salt stays, so the sea gets more and more salty.",
-          "zh": "盐却留了下来，所以海水越来越咸。"
+          "en": "With no rain, it may not drink for months, but it does not die.",
+          "zh": "不下雨的时候，它可能好几个月喝不到水，却不会死。"
         }
       ],
       [
         {
-          "en": "Rivers such as the Jordan flow into it.",
-          "zh": "约旦河等河流会流进死海。"
+          "en": "Then the rain comes, and some of it stays on top.",
+          "zh": "后来下雨了，有一部分雨水会留在最上面。"
         },
         {
-          "en": "However, people now use much of that water to grow food.",
-          "zh": "可是如今，人们把其中很多水拿去种庄稼了。"
+          "en": "For a short time, the water there is less salty.",
+          "zh": "有一小段时间，那里的水没那么咸。"
         },
         {
-          "en": "So less water comes in, and the water level keeps falling.",
-          "zh": "流进来的水少了，水位就一直往下落。"
+          "en": "Now the snake can drink!",
+          "zh": "现在蛇可以喝水了！"
+        }
+      ],
+      [
+        {
+          "en": "A scientist wanted to be sure.",
+          "zh": "有一位科学家想弄个明白。"
         },
         {
-          "en": "A scientist can tell you that the sea is getting smaller.",
-          "zh": "科学家会告诉你，这片海正在变小。"
+          "en": "In 2017, his team gave fresh water to 99 snakes.",
+          "zh": "2017 年，他的团队给 99 条这种蛇喂淡水。"
         },
         {
-          "en": "Old beaches now lie on dry land, far from the water.",
-          "zh": "从前的湖滩，如今位于离水很远的干地上。"
+          "en": "Before the rain, about eight in ten drank it.",
+          "zh": "下雨之前，十条里大约有八条喝了。"
+        },
+        {
+          "en": "After five days of rain, only about one in ten did.",
+          "zh": "下了五天雨以后，十条里大约只有一条喝。"
+        },
+        {
+          "en": "What does this suggest? The others were full!",
+          "zh": "这说明了什么？别的蛇已经喝饱了！"
         }
       ]
     ]

@@ -499,77 +499,77 @@
     ]
   },
   {
-    "id": "the-show-of-failed-inventions",
-    "title": "The Show of Failed Inventions",
-    "titleZh": "失败发明展",
+    "id": "the-machine-that-could-not-fold",
+    "title": "The Machine That Could Not Fold",
+    "titleZh": "不会叠衣服的机器",
     "words": {
-      "imaginative": "富有想象力的",
-      "inventor": "发明家",
-      "am": "上午",
-      "pm": "下午",
-      "object": "物品",
-      "fail": "失败",
-      "once": "一次",
-      "solve": "解决",
+      "everyday": "每天的，日常的",
       "machine": "机器",
-      "congratulations": "祝贺",
-      "warn": "提醒注意",
-      "trouble": "麻烦",
-      "talent": "天赋"
+      "solve": "解决",
+      "am": "上午",
+      "glue": "胶水",
+      "once": "一旦",
+      "fail": "失败",
+      "pm": "下午",
+      "object": "物体，物品",
+      "trouble": "困难，麻烦",
+      "talent": "天赋，才能",
+      "inventor": "发明家，发明者",
+      "congratulations": "祝贺"
     },
     "text": [
       [
         {
-          "en": "We are looking for every imaginative inventor in our school!",
-          "zh": "寻找全校每一位富有想象力的发明家！"
+          "en": "Kai hated one everyday job: folding his clothes.",
+          "zh": "凯讨厌一件每天都要做的事：叠衣服。"
         },
         {
-          "en": "The Invention Club will hold a Show of Failed Inventions next Friday.",
-          "zh": "下周五，发明社将举办“失败发明展”。"
+          "en": "\"A machine can solve this,\" he said at 9 am on Saturday.",
+          "zh": "“这个问题可以交给机器来解决。”星期六上午九点，他说。"
         },
         {
-          "en": "It is in the school hall from 9 am to 4 pm.",
-          "zh": "地点在学校礼堂，时间是上午九点到下午四点。"
-        },
-        {
-          "en": "Any object is welcome, but it must fail at least once.",
-          "zh": "什么东西都可以拿来，但至少得失败过一次。"
-        },
-        {
-          "en": "It does not need to solve a problem.",
-          "zh": "它不用解决任何问题。"
+          "en": "He made one from a box, some glue and an old toy car.",
+          "zh": "他用一个盒子、一些胶水和一辆旧玩具车做了一台机器。"
         }
       ],
       [
         {
-          "en": "Last year's winner was Zhan Tao's machine for folding clothes.",
-          "zh": "去年的冠军是詹涛的叠衣服机器。"
+          "en": "Once it was ready, he put a T-shirt on it.",
+          "zh": "机器一做好，他就放了一件T恤上去。"
         },
         {
-          "en": "It did not fold a single shirt, but it made a wonderfully cool wind.",
-          "zh": "它一件衣服也没叠好，扇出来的风却特别凉快。"
+          "en": "Its paper arms went round and round, and the shirt flew away.",
+          "zh": "纸手臂转了一圈又一圈，T恤飞走了。"
         },
         {
-          "en": "It now works as our classroom fan every day.",
-          "zh": "现在它天天在我们教室里当电扇用。"
+          "en": "Try, fail, try again: that was his whole day.",
+          "zh": "试一次，失败，再试一次：他一整天就这么过去了。"
         },
         {
-          "en": "Congratulations, Zhan Tao!",
-          "zh": "祝贺詹涛！"
-        },
-        {
-          "en": "We warn visitors to our classroom: hold on to your hats near it!",
-          "zh": "提醒来我们教室的人：走到它旁边请按住帽子！"
+          "en": "By 5 pm, there was a sock on every object in the room.",
+          "zh": "到下午五点，房间里每样东西上都挂着一只袜子。"
         }
       ],
       [
         {
-          "en": "Is your machine giving you trouble?",
-          "zh": "你的机器也让你很头疼吗？"
+          "en": "Grandma came in to see what the trouble was.",
+          "zh": "奶奶进来看看出了什么麻烦。"
         },
         {
-          "en": "Then you may have a talent for this, so come and join us!",
-          "zh": "那你可能很有这方面的天赋，快来参加吧！"
+          "en": "\"I have no talent for this,\" Kai said. \"I'm no inventor.\"",
+          "zh": "“我没有这个天赋。”凯说，“我当不了发明家。”"
+        },
+        {
+          "en": "Grandma sat down in front of the machine and closed her eyes.",
+          "zh": "奶奶在机器前面坐下，闭上了眼睛。"
+        },
+        {
+          "en": "\"Congratulations!\" she said. \"It's a wonderful fan!\"",
+          "zh": "“恭喜你！”她说，“这是一台很棒的电扇！”"
+        },
+        {
+          "en": "Kai folded his clothes by hand, and Grandma enjoyed the wind.",
+          "zh": "凯动手叠起了衣服，奶奶在一旁吹着风。"
         }
       ]
     ]
