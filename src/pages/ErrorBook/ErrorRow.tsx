@@ -36,7 +36,12 @@ const ErrorRow: FC<IErrorRowProps> = ({ record, onDelete }) => {
     <BookRow
       word={record.word}
       notation={notation}
-      sound={{ text: word ? getPronunciationText(word, language) : record.word, language, notation: word?.notation }}
+      sound={{
+        text: word ? getPronunciationText(word, language) : record.word,
+        language,
+        accent: dictInfo?.accent,
+        notation: word?.notation,
+      }}
       meaning={word ? word.trans.join('；') : <LoadingWordUI isLoading={isLoading} hasError={hasError} isRemoved={isRemoved} />}
       note={dictInfo ? getDictionaryName(dictInfo) : record.dict}
       value={t('errorBook.mistakeCount', { count: record.wrongCount })}

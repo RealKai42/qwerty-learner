@@ -1,0 +1,3662 @@
+[
+  {
+    "name": "sou",
+    "trans": [
+      "动. ser（是）现在时，我"
+    ]
+  },
+  {
+    "name": "és",
+    "trans": [
+      "动. ser（是）现在时，你"
+    ]
+  },
+  {
+    "name": "é",
+    "trans": [
+      "动. ser（是）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "somos",
+    "trans": [
+      "动. ser（是）现在时，我们"
+    ]
+  },
+  {
+    "name": "são",
+    "trans": [
+      "动. ser（是）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "era",
+    "trans": [
+      "动. ser（是）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "éramos",
+    "trans": [
+      "动. ser（是）过去未完成时，我们"
+    ]
+  },
+  {
+    "name": "eram",
+    "trans": [
+      "动. ser（是）过去未完成时，他们、你们"
+    ]
+  },
+  {
+    "name": "fui",
+    "trans": [
+      "动. ser（是）或 ir（去）简单过去时，我"
+    ]
+  },
+  {
+    "name": "foste",
+    "trans": [
+      "动. ser（是）或 ir（去）简单过去时，你"
+    ]
+  },
+  {
+    "name": "foi",
+    "trans": [
+      "动. ser（是）或 ir（去）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "fomos",
+    "trans": [
+      "动. ser（是）或 ir（去）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "foram",
+    "trans": [
+      "动. ser（是）或 ir（去）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "seja",
+    "trans": [
+      "动. ser（是）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "sejam",
+    "trans": [
+      "动. ser（是）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "fosse",
+    "trans": [
+      "动. ser（是）或 ir（去）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "for",
+    "trans": [
+      "动. ser（是）或 ir（去）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "sido",
+    "trans": [
+      "动. ser（是）过去分词"
+    ]
+  },
+  {
+    "name": "estou",
+    "trans": [
+      "动. estar（在；处于）现在时，我"
+    ]
+  },
+  {
+    "name": "estás",
+    "trans": [
+      "动. estar（在；处于）现在时，你"
+    ]
+  },
+  {
+    "name": "está",
+    "trans": [
+      "动. estar（在；处于）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "estamos",
+    "trans": [
+      "动. estar（在；处于）现在时，我们"
+    ]
+  },
+  {
+    "name": "estão",
+    "trans": [
+      "动. estar（在；处于）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "estava",
+    "trans": [
+      "动. estar（在；处于）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "estavam",
+    "trans": [
+      "动. estar（在；处于）过去未完成时，他们、你们"
+    ]
+  },
+  {
+    "name": "estive",
+    "trans": [
+      "动. estar（在；处于）简单过去时，我"
+    ]
+  },
+  {
+    "name": "esteve",
+    "trans": [
+      "动. estar（在；处于）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "estivemos",
+    "trans": [
+      "动. estar（在；处于）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "estiveram",
+    "trans": [
+      "动. estar（在；处于）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "esteja",
+    "trans": [
+      "动. estar（在；处于）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "estivesse",
+    "trans": [
+      "动. estar（在；处于）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "estiver",
+    "trans": [
+      "动. estar（在；处于）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "tenho",
+    "trans": [
+      "动. ter（有）现在时，我"
+    ]
+  },
+  {
+    "name": "tens",
+    "trans": [
+      "动. ter（有）现在时，你"
+    ]
+  },
+  {
+    "name": "tem",
+    "trans": [
+      "动. ter（有）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "temos",
+    "trans": [
+      "动. ter（有）现在时，我们"
+    ]
+  },
+  {
+    "name": "têm",
+    "trans": [
+      "动. ter（有）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "tinha",
+    "trans": [
+      "动. ter（有）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "tinham",
+    "trans": [
+      "动. ter（有）过去未完成时，他们、你们"
+    ]
+  },
+  {
+    "name": "tive",
+    "trans": [
+      "动. ter（有）简单过去时，我"
+    ]
+  },
+  {
+    "name": "tiveste",
+    "trans": [
+      "动. ter（有）简单过去时，你"
+    ]
+  },
+  {
+    "name": "teve",
+    "trans": [
+      "动. ter（有）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "tivemos",
+    "trans": [
+      "动. ter（有）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "tiveram",
+    "trans": [
+      "动. ter（有）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "tenha",
+    "trans": [
+      "动. ter（有）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "tenham",
+    "trans": [
+      "动. ter（有）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "tivesse",
+    "trans": [
+      "动. ter（有）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "tiver",
+    "trans": [
+      "动. ter（有）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "vou",
+    "trans": [
+      "动. ir（去）现在时，我"
+    ]
+  },
+  {
+    "name": "vais",
+    "trans": [
+      "动. ir（去）现在时，你"
+    ]
+  },
+  {
+    "name": "vai",
+    "trans": [
+      "动. ir（去）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "vamos",
+    "trans": [
+      "动. ir（去）现在时，我们"
+    ]
+  },
+  {
+    "name": "vão",
+    "trans": [
+      "动. ir（去）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "ia",
+    "trans": [
+      "动. ir（去）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "íamos",
+    "trans": [
+      "动. ir（去）过去未完成时，我们"
+    ]
+  },
+  {
+    "name": "vá",
+    "trans": [
+      "动. ir（去）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "vás",
+    "trans": [
+      "动. ir（去）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "faço",
+    "trans": [
+      "动. fazer（做）现在时，我"
+    ]
+  },
+  {
+    "name": "fazes",
+    "trans": [
+      "动. fazer（做）现在时，你"
+    ]
+  },
+  {
+    "name": "faz",
+    "trans": [
+      "动. fazer（做）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "fazemos",
+    "trans": [
+      "动. fazer（做）现在时，我们"
+    ]
+  },
+  {
+    "name": "fazem",
+    "trans": [
+      "动. fazer（做）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "fazia",
+    "trans": [
+      "动. fazer（做）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "fiz",
+    "trans": [
+      "动. fazer（做）简单过去时，我"
+    ]
+  },
+  {
+    "name": "fizeste",
+    "trans": [
+      "动. fazer（做）简单过去时，你"
+    ]
+  },
+  {
+    "name": "fez",
+    "trans": [
+      "动. fazer（做）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "fizemos",
+    "trans": [
+      "动. fazer（做）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "fizeram",
+    "trans": [
+      "动. fazer（做）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "faça",
+    "trans": [
+      "动. fazer（做）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "fizesse",
+    "trans": [
+      "动. fazer（做）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "fizer",
+    "trans": [
+      "动. fazer（做）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "faria",
+    "trans": [
+      "动. fazer（做）条件式，我、他、她、您"
+    ]
+  },
+  {
+    "name": "feito",
+    "trans": [
+      "动. fazer（做）过去分词"
+    ]
+  },
+  {
+    "name": "digo",
+    "trans": [
+      "动. dizer（说）现在时，我"
+    ]
+  },
+  {
+    "name": "diz",
+    "trans": [
+      "动. dizer（说）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "dizem",
+    "trans": [
+      "动. dizer（说）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "disse",
+    "trans": [
+      "动. dizer（说）简单过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "disseste",
+    "trans": [
+      "动. dizer（说）简单过去时，你"
+    ]
+  },
+  {
+    "name": "disseram",
+    "trans": [
+      "动. dizer（说）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "diga",
+    "trans": [
+      "动. dizer（说）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "dissesse",
+    "trans": [
+      "动. dizer（说）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "disser",
+    "trans": [
+      "动. dizer（说）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "direi",
+    "trans": [
+      "动. dizer（说）将来时，我"
+    ]
+  },
+  {
+    "name": "dito",
+    "trans": [
+      "动. dizer（说）过去分词"
+    ]
+  },
+  {
+    "name": "posso",
+    "trans": [
+      "动. poder（能，可以）现在时，我"
+    ]
+  },
+  {
+    "name": "podes",
+    "trans": [
+      "动. poder（能，可以）现在时，你"
+    ]
+  },
+  {
+    "name": "pode",
+    "trans": [
+      "动. poder（能，可以）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "podemos",
+    "trans": [
+      "动. poder（能，可以）现在时，我们"
+    ]
+  },
+  {
+    "name": "podem",
+    "trans": [
+      "动. poder（能，可以）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "podia",
+    "trans": [
+      "动. poder（能，可以）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "pude",
+    "trans": [
+      "动. poder（能，可以）简单过去时，我"
+    ]
+  },
+  {
+    "name": "pôde",
+    "trans": [
+      "动. poder（能，可以）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "puderam",
+    "trans": [
+      "动. poder（能，可以）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "possa",
+    "trans": [
+      "动. poder（能，可以）虚拟式现在时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "pudesse",
+    "trans": [
+      "动. poder（能，可以）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "puder",
+    "trans": [
+      "动. poder（能，可以）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "quero",
+    "trans": [
+      "动. querer（想要）现在时，我"
+    ]
+  },
+  {
+    "name": "queres",
+    "trans": [
+      "动. querer（想要）现在时，你"
+    ]
+  },
+  {
+    "name": "quer",
+    "trans": [
+      "动. querer（想要）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "queremos",
+    "trans": [
+      "动. querer（想要）现在时，我们"
+    ]
+  },
+  {
+    "name": "queria",
+    "trans": [
+      "动. querer（想要）过去未完成时，我、他、她、您（礼貌地说「想要」）"
+    ]
+  },
+  {
+    "name": "quis",
+    "trans": [
+      "动. querer（想要）简单过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "quiseram",
+    "trans": [
+      "动. querer（想要）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "queira",
+    "trans": [
+      "动. querer（想要）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "quiser",
+    "trans": [
+      "动. querer（想要）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "sejas",
+    "trans": [
+      "动. ser（是）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "sejamos",
+    "trans": [
+      "动. ser（是）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "fosses",
+    "trans": [
+      "动. ser（是）或 ir（去）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "fôssemos",
+    "trans": [
+      "动. ser（是）或 ir（去）虚拟式过去时，我们"
+    ]
+  },
+  {
+    "name": "fossem",
+    "trans": [
+      "动. ser（是）或 ir（去）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "fores",
+    "trans": [
+      "动. ser（是）或 ir（去）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "formos",
+    "trans": [
+      "动. ser（是）或 ir（去）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "forem",
+    "trans": [
+      "动. ser（是）或 ir（去）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "sê",
+    "trans": [
+      "动. ser（是）命令式，你"
+    ]
+  },
+  {
+    "name": "estávamos",
+    "trans": [
+      "动. estar（在；处于）过去未完成时，我们"
+    ]
+  },
+  {
+    "name": "estiveste",
+    "trans": [
+      "动. estar（在；处于）简单过去时，你"
+    ]
+  },
+  {
+    "name": "estejas",
+    "trans": [
+      "动. estar（在；处于）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "estejamos",
+    "trans": [
+      "动. estar（在；处于）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "estejam",
+    "trans": [
+      "动. estar（在；处于）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "estivesses",
+    "trans": [
+      "动. estar（在；处于）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "estivéssemos",
+    "trans": [
+      "动. estar（在；处于）虚拟式过去时，我们"
+    ]
+  },
+  {
+    "name": "estivessem",
+    "trans": [
+      "动. estar（在；处于）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "estiveres",
+    "trans": [
+      "动. estar（在；处于）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "estivermos",
+    "trans": [
+      "动. estar（在；处于）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "estiverem",
+    "trans": [
+      "动. estar（在；处于）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "tinhas",
+    "trans": [
+      "动. ter（有）过去未完成时，你"
+    ]
+  },
+  {
+    "name": "tínhamos",
+    "trans": [
+      "动. ter（有）过去未完成时，我们"
+    ]
+  },
+  {
+    "name": "tenhas",
+    "trans": [
+      "动. ter（有）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "tenhamos",
+    "trans": [
+      "动. ter（有）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "tivesses",
+    "trans": [
+      "动. ter（有）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "tivéssemos",
+    "trans": [
+      "动. ter（有）虚拟式过去时，我们"
+    ]
+  },
+  {
+    "name": "tivessem",
+    "trans": [
+      "动. ter（有）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "tiveres",
+    "trans": [
+      "动. ter（有）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "tivermos",
+    "trans": [
+      "动. ter（有）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "tiverem",
+    "trans": [
+      "动. ter（有）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "ias",
+    "trans": [
+      "动. ir（去）过去未完成时，你"
+    ]
+  },
+  {
+    "name": "iam",
+    "trans": [
+      "动. ir（去）过去未完成时，他们、你们"
+    ]
+  },
+  {
+    "name": "faças",
+    "trans": [
+      "动. fazer（做）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "façamos",
+    "trans": [
+      "动. fazer（做）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "façam",
+    "trans": [
+      "动. fazer（做）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "fizesses",
+    "trans": [
+      "动. fazer（做）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "fizessem",
+    "trans": [
+      "动. fazer（做）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "fizeres",
+    "trans": [
+      "动. fazer（做）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "fizermos",
+    "trans": [
+      "动. fazer（做）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "fizerem",
+    "trans": [
+      "动. fazer（做）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "farei",
+    "trans": [
+      "动. fazer（做）将来时，我"
+    ]
+  },
+  {
+    "name": "fará",
+    "trans": [
+      "动. fazer（做）将来时，他、她、您"
+    ]
+  },
+  {
+    "name": "farão",
+    "trans": [
+      "动. fazer（做）将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "farias",
+    "trans": [
+      "动. fazer（做）条件式，你"
+    ]
+  },
+  {
+    "name": "dissemos",
+    "trans": [
+      "动. dizer（说）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "digas",
+    "trans": [
+      "动. dizer（说）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "digamos",
+    "trans": [
+      "动. dizer（说）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "digam",
+    "trans": [
+      "动. dizer（说）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "dissesses",
+    "trans": [
+      "动. dizer（说）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "dissessem",
+    "trans": [
+      "动. dizer（说）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "disseres",
+    "trans": [
+      "动. dizer（说）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "disserem",
+    "trans": [
+      "动. dizer（说）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "dirá",
+    "trans": [
+      "动. dizer（说）将来时，他、她、您"
+    ]
+  },
+  {
+    "name": "diria",
+    "trans": [
+      "动. dizer（说）条件式，我、他、她、您"
+    ]
+  },
+  {
+    "name": "pudeste",
+    "trans": [
+      "动. poder（能，可以）简单过去时，你"
+    ]
+  },
+  {
+    "name": "pudemos",
+    "trans": [
+      "动. poder（能，可以）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "possas",
+    "trans": [
+      "动. poder（能，可以）虚拟式现在时，你"
+    ]
+  },
+  {
+    "name": "possamos",
+    "trans": [
+      "动. poder（能，可以）虚拟式现在时，我们"
+    ]
+  },
+  {
+    "name": "possam",
+    "trans": [
+      "动. poder（能，可以）虚拟式现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "pudesses",
+    "trans": [
+      "动. poder（能，可以）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "pudéssemos",
+    "trans": [
+      "动. poder（能，可以）虚拟式过去时，我们"
+    ]
+  },
+  {
+    "name": "pudessem",
+    "trans": [
+      "动. poder（能，可以）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "puderes",
+    "trans": [
+      "动. poder（能，可以）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "pudermos",
+    "trans": [
+      "动. poder（能，可以）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "puderem",
+    "trans": [
+      "动. poder（能，可以）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "quiseste",
+    "trans": [
+      "动. querer（想要）简单过去时，你"
+    ]
+  },
+  {
+    "name": "quisemos",
+    "trans": [
+      "动. querer（想要）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "queiras",
+    "trans": [
+      "动. querer（想要）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "queiram",
+    "trans": [
+      "动. querer（想要）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "quisesse",
+    "trans": [
+      "动. querer（想要）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "quisesses",
+    "trans": [
+      "动. querer（想要）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "quisessem",
+    "trans": [
+      "动. querer（想要）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "quiseres",
+    "trans": [
+      "动. querer（想要）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "quisermos",
+    "trans": [
+      "动. querer（想要）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "quiserem",
+    "trans": [
+      "动. querer（想要）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "sei",
+    "trans": [
+      "动. saber（知道；会）现在时，我"
+    ]
+  },
+  {
+    "name": "soube",
+    "trans": [
+      "动. saber（知道；会）简单过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "soubeste",
+    "trans": [
+      "动. saber（知道；会）简单过去时，你"
+    ]
+  },
+  {
+    "name": "soubemos",
+    "trans": [
+      "动. saber（知道；会）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "souberam",
+    "trans": [
+      "动. saber（知道；会）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "saiba",
+    "trans": [
+      "动. saber（知道；会）虚拟式现在时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "saibas",
+    "trans": [
+      "动. saber（知道；会）虚拟式现在时，你"
+    ]
+  },
+  {
+    "name": "saibamos",
+    "trans": [
+      "动. saber（知道；会）虚拟式现在时，我们"
+    ]
+  },
+  {
+    "name": "saibam",
+    "trans": [
+      "动. saber（知道；会）虚拟式现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "soubesse",
+    "trans": [
+      "动. saber（知道；会）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "soubesses",
+    "trans": [
+      "动. saber（知道；会）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "soubéssemos",
+    "trans": [
+      "动. saber（知道；会）虚拟式过去时，我们"
+    ]
+  },
+  {
+    "name": "soubessem",
+    "trans": [
+      "动. saber（知道；会）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "souber",
+    "trans": [
+      "动. saber（知道；会）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "souberes",
+    "trans": [
+      "动. saber（知道；会）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "soubermos",
+    "trans": [
+      "动. saber（知道；会）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "souberem",
+    "trans": [
+      "动. saber（知道；会）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "vejo",
+    "trans": [
+      "动. ver（看见，看）现在时，我"
+    ]
+  },
+  {
+    "name": "vês",
+    "trans": [
+      "动. ver（看见，看）现在时，你"
+    ]
+  },
+  {
+    "name": "vê",
+    "trans": [
+      "动. ver（看见，看）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "vemos",
+    "trans": [
+      "动. ver（看见，看）现在时，我们"
+    ]
+  },
+  {
+    "name": "veem",
+    "trans": [
+      "动. ver（看见，看）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "vi",
+    "trans": [
+      "动. ver（看见，看）简单过去时，我"
+    ]
+  },
+  {
+    "name": "viste",
+    "trans": [
+      "动. ver（看见，看）简单过去时，你"
+    ]
+  },
+  {
+    "name": "viu",
+    "trans": [
+      "动. ver（看见，看）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "vimos",
+    "trans": [
+      "动. ver（看见，看）简单过去时，我们；vir（来）现在时，我们"
+    ]
+  },
+  {
+    "name": "viram",
+    "trans": [
+      "动. ver（看见，看）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "veja",
+    "trans": [
+      "动. ver（看见，看）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "vejas",
+    "trans": [
+      "动. ver（看见，看）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "vejamos",
+    "trans": [
+      "动. ver（看见，看）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "vejam",
+    "trans": [
+      "动. ver（看见，看）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "visse",
+    "trans": [
+      "动. ver（看见，看）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "visses",
+    "trans": [
+      "动. ver（看见，看）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "víssemos",
+    "trans": [
+      "动. ver（看见，看）虚拟式过去时，我们"
+    ]
+  },
+  {
+    "name": "vissem",
+    "trans": [
+      "动. ver（看见，看）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "vir",
+    "trans": [
+      "动. ver（看见，看）虚拟式将来时，我、他、她、您（和「来」的原形同形）"
+    ]
+  },
+  {
+    "name": "vires",
+    "trans": [
+      "动. ver（看见，看）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "virmos",
+    "trans": [
+      "动. ver（看见，看）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "virem",
+    "trans": [
+      "动. ver（看见，看）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "venho",
+    "trans": [
+      "动. vir（来）现在时，我"
+    ]
+  },
+  {
+    "name": "vens",
+    "trans": [
+      "动. vir（来）现在时，你"
+    ]
+  },
+  {
+    "name": "vem",
+    "trans": [
+      "动. vir（来）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "vêm",
+    "trans": [
+      "动. vir（来）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "vinha",
+    "trans": [
+      "动. vir（来）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "vinhas",
+    "trans": [
+      "动. vir（来）过去未完成时，你"
+    ]
+  },
+  {
+    "name": "vínhamos",
+    "trans": [
+      "动. vir（来）过去未完成时，我们"
+    ]
+  },
+  {
+    "name": "vinham",
+    "trans": [
+      "动. vir（来）过去未完成时，他们、你们"
+    ]
+  },
+  {
+    "name": "vim",
+    "trans": [
+      "动. vir（来）简单过去时，我"
+    ]
+  },
+  {
+    "name": "vieste",
+    "trans": [
+      "动. vir（来）简单过去时，你"
+    ]
+  },
+  {
+    "name": "veio",
+    "trans": [
+      "动. vir（来）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "viemos",
+    "trans": [
+      "动. vir（来）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "vieram",
+    "trans": [
+      "动. vir（来）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "venha",
+    "trans": [
+      "动. vir（来）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "venhas",
+    "trans": [
+      "动. vir（来）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "venhamos",
+    "trans": [
+      "动. vir（来）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "venham",
+    "trans": [
+      "动. vir（来）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "viesse",
+    "trans": [
+      "动. vir（来）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "viesses",
+    "trans": [
+      "动. vir（来）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "viéssemos",
+    "trans": [
+      "动. vir（来）虚拟式过去时，我们"
+    ]
+  },
+  {
+    "name": "viessem",
+    "trans": [
+      "动. vir（来）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "vier",
+    "trans": [
+      "动. vir（来）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "vieres",
+    "trans": [
+      "动. vir（来）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "viermos",
+    "trans": [
+      "动. vir（来）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "vierem",
+    "trans": [
+      "动. vir（来）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "vindo",
+    "trans": [
+      "动. vir（来）过去分词"
+    ]
+  },
+  {
+    "name": "dou",
+    "trans": [
+      "动. dar（给）现在时，我"
+    ]
+  },
+  {
+    "name": "dás",
+    "trans": [
+      "动. dar（给）现在时，你"
+    ]
+  },
+  {
+    "name": "dá",
+    "trans": [
+      "动. dar（给）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "damos",
+    "trans": [
+      "动. dar（给）现在时，我们"
+    ]
+  },
+  {
+    "name": "dão",
+    "trans": [
+      "动. dar（给）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "dei",
+    "trans": [
+      "动. dar（给）简单过去时，我"
+    ]
+  },
+  {
+    "name": "deste",
+    "trans": [
+      "动. dar（给）简单过去时，你"
+    ]
+  },
+  {
+    "name": "deu",
+    "trans": [
+      "动. dar（给）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "demos",
+    "trans": [
+      "动. dar（给）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "deram",
+    "trans": [
+      "动. dar（给）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "dê",
+    "trans": [
+      "动. dar（给）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "dês",
+    "trans": [
+      "动. dar（给）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "deem",
+    "trans": [
+      "动. dar（给）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "desse",
+    "trans": [
+      "动. dar（给）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "desses",
+    "trans": [
+      "动. dar（给）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "déssemos",
+    "trans": [
+      "动. dar（给）虚拟式过去时，我们"
+    ]
+  },
+  {
+    "name": "dessem",
+    "trans": [
+      "动. dar（给）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "der",
+    "trans": [
+      "动. dar（给）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "deres",
+    "trans": [
+      "动. dar（给）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "dermos",
+    "trans": [
+      "动. dar（给）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "derem",
+    "trans": [
+      "动. dar（给）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "trago",
+    "trans": [
+      "动. trazer（带来）现在时，我"
+    ]
+  },
+  {
+    "name": "traz",
+    "trans": [
+      "动. trazer（带来）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "trouxe",
+    "trans": [
+      "动. trazer（带来）简单过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "trouxeste",
+    "trans": [
+      "动. trazer（带来）简单过去时，你"
+    ]
+  },
+  {
+    "name": "trouxemos",
+    "trans": [
+      "动. trazer（带来）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "trouxeram",
+    "trans": [
+      "动. trazer（带来）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "traga",
+    "trans": [
+      "动. trazer（带来）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "tragas",
+    "trans": [
+      "动. trazer（带来）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "tragamos",
+    "trans": [
+      "动. trazer（带来）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "tragam",
+    "trans": [
+      "动. trazer（带来）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "trouxesse",
+    "trans": [
+      "动. trazer（带来）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "trouxesses",
+    "trans": [
+      "动. trazer（带来）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "trouxessem",
+    "trans": [
+      "动. trazer（带来）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "trouxer",
+    "trans": [
+      "动. trazer（带来）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "trouxeres",
+    "trans": [
+      "动. trazer（带来）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "trouxermos",
+    "trans": [
+      "动. trazer（带来）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "trouxerem",
+    "trans": [
+      "动. trazer（带来）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "trarei",
+    "trans": [
+      "动. trazer（带来）将来时，我"
+    ]
+  },
+  {
+    "name": "trará",
+    "trans": [
+      "动. trazer（带来）将来时，他、她、您"
+    ]
+  },
+  {
+    "name": "traria",
+    "trans": [
+      "动. trazer（带来）条件式，我、他、她、您"
+    ]
+  },
+  {
+    "name": "há",
+    "trans": [
+      "动. haver（有，存在）现在时，他、她、您（表示「有」时单复数都用它）"
+    ]
+  },
+  {
+    "name": "hei",
+    "trans": [
+      "动. haver（有，存在）现在时，我（后接 de，表示一定要）"
+    ]
+  },
+  {
+    "name": "hás",
+    "trans": [
+      "动. haver（有，存在）现在时，你（后接 de，表示一定会）"
+    ]
+  },
+  {
+    "name": "hão",
+    "trans": [
+      "动. haver（有，存在）现在时，他们、你们（后接 de，表示一定会）"
+    ]
+  },
+  {
+    "name": "houve",
+    "trans": [
+      "动. haver（有，存在）简单过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "haja",
+    "trans": [
+      "动. haver（有，存在）虚拟式现在时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "houvesse",
+    "trans": [
+      "动. haver（有，存在）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "houver",
+    "trans": [
+      "动. haver（有，存在）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "ponho",
+    "trans": [
+      "动. pôr（放）现在时，我"
+    ]
+  },
+  {
+    "name": "pões",
+    "trans": [
+      "动. pôr（放）现在时，你"
+    ]
+  },
+  {
+    "name": "põe",
+    "trans": [
+      "动. pôr（放）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "pomos",
+    "trans": [
+      "动. pôr（放）现在时，我们"
+    ]
+  },
+  {
+    "name": "põem",
+    "trans": [
+      "动. pôr（放）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "punha",
+    "trans": [
+      "动. pôr（放）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "punhas",
+    "trans": [
+      "动. pôr（放）过去未完成时，你"
+    ]
+  },
+  {
+    "name": "púnhamos",
+    "trans": [
+      "动. pôr（放）过去未完成时，我们"
+    ]
+  },
+  {
+    "name": "punham",
+    "trans": [
+      "动. pôr（放）过去未完成时，他们、你们"
+    ]
+  },
+  {
+    "name": "pus",
+    "trans": [
+      "动. pôr（放）简单过去时，我"
+    ]
+  },
+  {
+    "name": "puseste",
+    "trans": [
+      "动. pôr（放）简单过去时，你"
+    ]
+  },
+  {
+    "name": "pôs",
+    "trans": [
+      "动. pôr（放）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "pusemos",
+    "trans": [
+      "动. pôr（放）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "puseram",
+    "trans": [
+      "动. pôr（放）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "ponha",
+    "trans": [
+      "动. pôr（放）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "ponhas",
+    "trans": [
+      "动. pôr（放）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "ponhamos",
+    "trans": [
+      "动. pôr（放）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "ponham",
+    "trans": [
+      "动. pôr（放）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "pusesse",
+    "trans": [
+      "动. pôr（放）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "pusesses",
+    "trans": [
+      "动. pôr（放）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "puséssemos",
+    "trans": [
+      "动. pôr（放）虚拟式过去时，我们"
+    ]
+  },
+  {
+    "name": "pusessem",
+    "trans": [
+      "动. pôr（放）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "puser",
+    "trans": [
+      "动. pôr（放）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "puseres",
+    "trans": [
+      "动. pôr（放）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "pusermos",
+    "trans": [
+      "动. pôr（放）虚拟式将来时，我们"
+    ]
+  },
+  {
+    "name": "puserem",
+    "trans": [
+      "动. pôr（放）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "posto",
+    "trans": [
+      "动. pôr（放）过去分词"
+    ]
+  },
+  {
+    "name": "peço",
+    "trans": [
+      "动. pedir（请求，要）现在时，我"
+    ]
+  },
+  {
+    "name": "peça",
+    "trans": [
+      "动. pedir（请求，要）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "peças",
+    "trans": [
+      "动. pedir（请求，要）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "peçamos",
+    "trans": [
+      "动. pedir（请求，要）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "peçam",
+    "trans": [
+      "动. pedir（请求，要）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "ouço",
+    "trans": [
+      "动. ouvir（听，听见）现在时，我"
+    ]
+  },
+  {
+    "name": "oiço",
+    "trans": [
+      "动. ouvir（听，听见）现在时，我（葡萄牙也常用）"
+    ]
+  },
+  {
+    "name": "ouça",
+    "trans": [
+      "动. ouvir（听，听见）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "oiça",
+    "trans": [
+      "动. ouvir（听，听见）虚拟式现在时，我、他、她、您（葡萄牙也常用）；也用来请您做"
+    ]
+  },
+  {
+    "name": "ouças",
+    "trans": [
+      "动. ouvir（听，听见）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "ouçam",
+    "trans": [
+      "动. ouvir（听，听见）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "leio",
+    "trans": [
+      "动. ler（读，看书）现在时，我"
+    ]
+  },
+  {
+    "name": "lês",
+    "trans": [
+      "动. ler（读，看书）现在时，你"
+    ]
+  },
+  {
+    "name": "lê",
+    "trans": [
+      "动. ler（读，看书）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "lemos",
+    "trans": [
+      "动. ler（读，看书）现在时或简单过去时，我们"
+    ]
+  },
+  {
+    "name": "leem",
+    "trans": [
+      "动. ler（读，看书）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "leia",
+    "trans": [
+      "动. ler（读，看书）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "leias",
+    "trans": [
+      "动. ler（读，看书）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "leiam",
+    "trans": [
+      "动. ler（读，看书）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "saio",
+    "trans": [
+      "动. sair（出去，离开）现在时，我"
+    ]
+  },
+  {
+    "name": "sais",
+    "trans": [
+      "动. sair（出去，离开）现在时，你"
+    ]
+  },
+  {
+    "name": "sai",
+    "trans": [
+      "动. sair（出去，离开）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "saímos",
+    "trans": [
+      "动. sair（出去，离开）现在时或简单过去时，我们"
+    ]
+  },
+  {
+    "name": "saem",
+    "trans": [
+      "动. sair（出去，离开）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "saí",
+    "trans": [
+      "动. sair（出去，离开）简单过去时，我"
+    ]
+  },
+  {
+    "name": "saíste",
+    "trans": [
+      "动. sair（出去，离开）简单过去时，你"
+    ]
+  },
+  {
+    "name": "saiu",
+    "trans": [
+      "动. sair（出去，离开）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "saíram",
+    "trans": [
+      "动. sair（出去，离开）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "saía",
+    "trans": [
+      "动. sair（出去，离开）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "saíamos",
+    "trans": [
+      "动. sair（出去，离开）过去未完成时，我们"
+    ]
+  },
+  {
+    "name": "saíam",
+    "trans": [
+      "动. sair（出去，离开）过去未完成时，他们、你们"
+    ]
+  },
+  {
+    "name": "saia",
+    "trans": [
+      "动. sair（出去，离开）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "saias",
+    "trans": [
+      "动. sair（出去，离开）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "saiamos",
+    "trans": [
+      "动. sair（出去，离开）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "saiam",
+    "trans": [
+      "动. sair（出去，离开）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "saísse",
+    "trans": [
+      "动. sair（出去，离开）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "saísses",
+    "trans": [
+      "动. sair（出去，离开）虚拟式过去时，你"
+    ]
+  },
+  {
+    "name": "saíssem",
+    "trans": [
+      "动. sair（出去，离开）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "saíres",
+    "trans": [
+      "动. sair（出去，离开）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "saírem",
+    "trans": [
+      "动. sair（出去，离开）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "saído",
+    "trans": [
+      "动. sair（出去，离开）过去分词"
+    ]
+  },
+  {
+    "name": "caio",
+    "trans": [
+      "动. cair（摔倒，掉下）现在时，我"
+    ]
+  },
+  {
+    "name": "cais",
+    "trans": [
+      "动. cair（摔倒，掉下）现在时，你"
+    ]
+  },
+  {
+    "name": "cai",
+    "trans": [
+      "动. cair（摔倒，掉下）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "caímos",
+    "trans": [
+      "动. cair（摔倒，掉下）现在时或简单过去时，我们"
+    ]
+  },
+  {
+    "name": "caem",
+    "trans": [
+      "动. cair（摔倒，掉下）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "caí",
+    "trans": [
+      "动. cair（摔倒，掉下）简单过去时，我"
+    ]
+  },
+  {
+    "name": "caíste",
+    "trans": [
+      "动. cair（摔倒，掉下）简单过去时，你"
+    ]
+  },
+  {
+    "name": "caiu",
+    "trans": [
+      "动. cair（摔倒，掉下）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "caíram",
+    "trans": [
+      "动. cair（摔倒，掉下）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "caía",
+    "trans": [
+      "动. cair（摔倒，掉下）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "caíam",
+    "trans": [
+      "动. cair（摔倒，掉下）过去未完成时，他们、你们"
+    ]
+  },
+  {
+    "name": "caia",
+    "trans": [
+      "动. cair（摔倒，掉下）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "caias",
+    "trans": [
+      "动. cair（摔倒，掉下）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "caiam",
+    "trans": [
+      "动. cair（摔倒，掉下）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "caísse",
+    "trans": [
+      "动. cair（摔倒，掉下）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "caíssem",
+    "trans": [
+      "动. cair（摔倒，掉下）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "caíres",
+    "trans": [
+      "动. cair（摔倒，掉下）虚拟式将来时，你"
+    ]
+  },
+  {
+    "name": "caído",
+    "trans": [
+      "动. cair（摔倒，掉下）过去分词"
+    ]
+  },
+  {
+    "name": "perco",
+    "trans": [
+      "动. perder（丢失；错过；输）现在时，我"
+    ]
+  },
+  {
+    "name": "perca",
+    "trans": [
+      "动. perder（丢失；错过；输）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "percas",
+    "trans": [
+      "动. perder（丢失；错过；输）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "percamos",
+    "trans": [
+      "动. perder（丢失；错过；输）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "percam",
+    "trans": [
+      "动. perder（丢失；错过；输）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "durmo",
+    "trans": [
+      "动. dormir（睡觉）现在时，我"
+    ]
+  },
+  {
+    "name": "durma",
+    "trans": [
+      "动. dormir（睡觉）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "durmas",
+    "trans": [
+      "动. dormir（睡觉）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "durmam",
+    "trans": [
+      "动. dormir（睡觉）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "sinto",
+    "trans": [
+      "动. sentir（感到）现在时，我"
+    ]
+  },
+  {
+    "name": "sinta",
+    "trans": [
+      "动. sentir（感到）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "sintas",
+    "trans": [
+      "动. sentir（感到）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "sintam",
+    "trans": [
+      "动. sentir（感到）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "prefiro",
+    "trans": [
+      "动. preferir（更喜欢，宁愿）现在时，我"
+    ]
+  },
+  {
+    "name": "prefira",
+    "trans": [
+      "动. preferir（更喜欢，宁愿）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "prefiras",
+    "trans": [
+      "动. preferir（更喜欢，宁愿）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "prefiram",
+    "trans": [
+      "动. preferir（更喜欢，宁愿）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "visto",
+    "trans": [
+      "动. ver（看见，看）过去分词；vestir（穿）现在时，我"
+    ]
+  },
+  {
+    "name": "vista",
+    "trans": [
+      "动. vestir（穿）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "vistas",
+    "trans": [
+      "动. vestir（穿）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "vistam",
+    "trans": [
+      "动. vestir（穿）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "sirvo",
+    "trans": [
+      "动. servir（端上，招待）现在时，我"
+    ]
+  },
+  {
+    "name": "sirva",
+    "trans": [
+      "动. servir（端上，招待）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "sirvas",
+    "trans": [
+      "动. servir（端上，招待）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "sirvam",
+    "trans": [
+      "动. servir（端上，招待）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "sigo",
+    "trans": [
+      "动. seguir（跟着，沿着走）现在时，我"
+    ]
+  },
+  {
+    "name": "siga",
+    "trans": [
+      "动. seguir（跟着，沿着走）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "sigas",
+    "trans": [
+      "动. seguir（跟着，沿着走）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "sigam",
+    "trans": [
+      "动. seguir（跟着，沿着走）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "consigo",
+    "trans": [
+      "动. conseguir（能做到；得到）现在时，我"
+    ]
+  },
+  {
+    "name": "consiga",
+    "trans": [
+      "动. conseguir（能做到；得到）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "consigas",
+    "trans": [
+      "动. conseguir（能做到；得到）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "consigamos",
+    "trans": [
+      "动. conseguir（能做到；得到）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "consigam",
+    "trans": [
+      "动. conseguir（能做到；得到）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "minto",
+    "trans": [
+      "动. mentir（说谎）现在时，我"
+    ]
+  },
+  {
+    "name": "minta",
+    "trans": [
+      "动. mentir（说谎）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "mintas",
+    "trans": [
+      "动. mentir（说谎）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "mintam",
+    "trans": [
+      "动. mentir（说谎）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "repito",
+    "trans": [
+      "动. repetir（重复）现在时，我"
+    ]
+  },
+  {
+    "name": "repita",
+    "trans": [
+      "动. repetir（重复）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "repitas",
+    "trans": [
+      "动. repetir（重复）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "repitam",
+    "trans": [
+      "动. repetir（重复）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "sobes",
+    "trans": [
+      "动. subir（上去；上涨）现在时，你"
+    ]
+  },
+  {
+    "name": "sobe",
+    "trans": [
+      "动. subir（上去；上涨）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "sobem",
+    "trans": [
+      "动. subir（上去；上涨）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "fujo",
+    "trans": [
+      "动. fugir（逃跑）现在时，我"
+    ]
+  },
+  {
+    "name": "foges",
+    "trans": [
+      "动. fugir（逃跑）现在时，你"
+    ]
+  },
+  {
+    "name": "foge",
+    "trans": [
+      "动. fugir（逃跑）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "fogem",
+    "trans": [
+      "动. fugir（逃跑）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "fuja",
+    "trans": [
+      "动. fugir（逃跑）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "fujas",
+    "trans": [
+      "动. fugir（逃跑）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "fujam",
+    "trans": [
+      "动. fugir（逃跑）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "constróis",
+    "trans": [
+      "动. construir（建造）现在时，你"
+    ]
+  },
+  {
+    "name": "constrói",
+    "trans": [
+      "动. construir（建造）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "constroem",
+    "trans": [
+      "动. construir（建造）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "construímos",
+    "trans": [
+      "动. construir（建造）现在时或简单过去时，我们"
+    ]
+  },
+  {
+    "name": "construí",
+    "trans": [
+      "动. construir（建造）简单过去时，我"
+    ]
+  },
+  {
+    "name": "construíste",
+    "trans": [
+      "动. construir（建造）简单过去时，你"
+    ]
+  },
+  {
+    "name": "construíram",
+    "trans": [
+      "动. construir（建造）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "construía",
+    "trans": [
+      "动. construir（建造）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "construído",
+    "trans": [
+      "动. construir（建造）过去分词"
+    ]
+  },
+  {
+    "name": "meço",
+    "trans": [
+      "动. medir（量；身高是）现在时，我"
+    ]
+  },
+  {
+    "name": "meça",
+    "trans": [
+      "动. medir（量；身高是）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "meças",
+    "trans": [
+      "动. medir（量；身高是）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "meçam",
+    "trans": [
+      "动. medir（量；身高是）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "valho",
+    "trans": [
+      "动. valer（值；有用）现在时，我"
+    ]
+  },
+  {
+    "name": "valha",
+    "trans": [
+      "动. valer（值；有用）虚拟式现在时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "valham",
+    "trans": [
+      "动. valer（值；有用）虚拟式现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "caibo",
+    "trans": [
+      "动. caber（装得下，进得去）现在时，我"
+    ]
+  },
+  {
+    "name": "coube",
+    "trans": [
+      "动. caber（装得下，进得去）简单过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "couberam",
+    "trans": [
+      "动. caber（装得下，进得去）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "caiba",
+    "trans": [
+      "动. caber（装得下，进得去）虚拟式现在时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "caibam",
+    "trans": [
+      "动. caber（装得下，进得去）虚拟式现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "coubesse",
+    "trans": [
+      "动. caber（装得下，进得去）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "coubessem",
+    "trans": [
+      "动. caber（装得下，进得去）虚拟式过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "couber",
+    "trans": [
+      "动. caber（装得下，进得去）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "couberem",
+    "trans": [
+      "动. caber（装得下，进得去）虚拟式将来时，他们、你们"
+    ]
+  },
+  {
+    "name": "odeio",
+    "trans": [
+      "动. odiar（讨厌，恨）现在时，我"
+    ]
+  },
+  {
+    "name": "odeias",
+    "trans": [
+      "动. odiar（讨厌，恨）现在时，你"
+    ]
+  },
+  {
+    "name": "odeia",
+    "trans": [
+      "动. odiar（讨厌，恨）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "odeiam",
+    "trans": [
+      "动. odiar（讨厌，恨）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "odeie",
+    "trans": [
+      "动. odiar（讨厌，恨）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "odeies",
+    "trans": [
+      "动. odiar（讨厌，恨）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "rio",
+    "trans": [
+      "动. rir（笑）现在时，我"
+    ]
+  },
+  {
+    "name": "ris",
+    "trans": [
+      "动. rir（笑）现在时，你"
+    ]
+  },
+  {
+    "name": "ri",
+    "trans": [
+      "动. rir（笑）现在时，他、她、您；简单过去时，我"
+    ]
+  },
+  {
+    "name": "rimos",
+    "trans": [
+      "动. rir（笑）现在时或简单过去时，我们"
+    ]
+  },
+  {
+    "name": "riem",
+    "trans": [
+      "动. rir（笑）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "ria",
+    "trans": [
+      "动. rir（笑）过去未完成时或虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "rias",
+    "trans": [
+      "动. rir（笑）虚拟式现在时或过去未完成时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "riam",
+    "trans": [
+      "动. rir（笑）虚拟式现在时或过去未完成时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "passeio",
+    "trans": [
+      "动. passear（散步；遛）现在时，我"
+    ]
+  },
+  {
+    "name": "passeias",
+    "trans": [
+      "动. passear（散步；遛）现在时，你"
+    ]
+  },
+  {
+    "name": "passeia",
+    "trans": [
+      "动. passear（散步；遛）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "passeiam",
+    "trans": [
+      "动. passear（散步；遛）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "passeie",
+    "trans": [
+      "动. passear（散步；遛）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "passeies",
+    "trans": [
+      "动. passear（散步；遛）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "conheço",
+    "trans": [
+      "动. conhecer（认识，熟悉）现在时，我"
+    ]
+  },
+  {
+    "name": "dirijo",
+    "trans": [
+      "动. dirigir（管理，领导）现在时，我（巴西也指开车）"
+    ]
+  },
+  {
+    "name": "ajo",
+    "trans": [
+      "动. agir（行动）现在时，我"
+    ]
+  },
+  {
+    "name": "cheguei",
+    "trans": [
+      "动. chegar（到达）简单过去时，我"
+    ]
+  },
+  {
+    "name": "chegue",
+    "trans": [
+      "动. chegar（到达）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "chegues",
+    "trans": [
+      "动. chegar（到达）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "cheguemos",
+    "trans": [
+      "动. chegar（到达）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "cheguem",
+    "trans": [
+      "动. chegar（到达）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "paguei",
+    "trans": [
+      "动. pagar（付钱）简单过去时，我"
+    ]
+  },
+  {
+    "name": "pague",
+    "trans": [
+      "动. pagar（付钱）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "pagues",
+    "trans": [
+      "动. pagar（付钱）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "paguem",
+    "trans": [
+      "动. pagar（付钱）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "fiquei",
+    "trans": [
+      "动. ficar（留下；变得）简单过去时，我"
+    ]
+  },
+  {
+    "name": "fique",
+    "trans": [
+      "动. ficar（留下；变得）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "fiques",
+    "trans": [
+      "动. ficar（留下；变得）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "fiquemos",
+    "trans": [
+      "动. ficar（留下；变得）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "fiquem",
+    "trans": [
+      "动. ficar（留下；变得）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "comecei",
+    "trans": [
+      "动. começar（开始）简单过去时，我"
+    ]
+  },
+  {
+    "name": "comece",
+    "trans": [
+      "动. começar（开始）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "comeces",
+    "trans": [
+      "动. começar（开始）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "comecemos",
+    "trans": [
+      "动. começar（开始）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "comecem",
+    "trans": [
+      "动. começar（开始）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "mantenho",
+    "trans": [
+      "动. manter（保持）现在时，我"
+    ]
+  },
+  {
+    "name": "manténs",
+    "trans": [
+      "动. manter（保持）现在时，你"
+    ]
+  },
+  {
+    "name": "mantém",
+    "trans": [
+      "动. manter（保持）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "mantêm",
+    "trans": [
+      "动. manter（保持）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "mantinha",
+    "trans": [
+      "动. manter（保持）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "mantive",
+    "trans": [
+      "动. manter（保持）简单过去时，我"
+    ]
+  },
+  {
+    "name": "manteve",
+    "trans": [
+      "动. manter（保持）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "mantivemos",
+    "trans": [
+      "动. manter（保持）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "mantiveram",
+    "trans": [
+      "动. manter（保持）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "mantenha",
+    "trans": [
+      "动. manter（保持）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "mantenhas",
+    "trans": [
+      "动. manter（保持）虚拟式现在时，你；也用来叫你别做"
+    ]
+  },
+  {
+    "name": "mantenham",
+    "trans": [
+      "动. manter（保持）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "mantivesse",
+    "trans": [
+      "动. manter（保持）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "mantiver",
+    "trans": [
+      "动. manter（保持）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "obtenho",
+    "trans": [
+      "动. obter（得到，取得）现在时，我"
+    ]
+  },
+  {
+    "name": "obtém",
+    "trans": [
+      "动. obter（得到，取得）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "obtêm",
+    "trans": [
+      "动. obter（得到，取得）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "obtive",
+    "trans": [
+      "动. obter（得到，取得）简单过去时，我"
+    ]
+  },
+  {
+    "name": "obteve",
+    "trans": [
+      "动. obter（得到，取得）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "obtiveram",
+    "trans": [
+      "动. obter（得到，取得）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "obtenha",
+    "trans": [
+      "动. obter（得到，取得）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "obtivesse",
+    "trans": [
+      "动. obter（得到，取得）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "obtiver",
+    "trans": [
+      "动. obter（得到，取得）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "suponho",
+    "trans": [
+      "动. supor（猜想，假定）现在时，我"
+    ]
+  },
+  {
+    "name": "supõe",
+    "trans": [
+      "动. supor（猜想，假定）现在时，他、她、您；命令式，你"
+    ]
+  },
+  {
+    "name": "supunha",
+    "trans": [
+      "动. supor（猜想，假定）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "supus",
+    "trans": [
+      "动. supor（猜想，假定）简单过去时，我"
+    ]
+  },
+  {
+    "name": "supôs",
+    "trans": [
+      "动. supor（猜想，假定）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "suponha",
+    "trans": [
+      "动. supor（猜想，假定）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "suponhamos",
+    "trans": [
+      "动. supor（猜想，假定）虚拟式现在时，我们；也表示我们来……吧"
+    ]
+  },
+  {
+    "name": "suposto",
+    "trans": [
+      "动. supor（猜想，假定）过去分词（也表示「本来应该」）"
+    ]
+  },
+  {
+    "name": "proponho",
+    "trans": [
+      "动. propor（提议，提出）现在时，我"
+    ]
+  },
+  {
+    "name": "propõe",
+    "trans": [
+      "动. propor（提议，提出）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "propõem",
+    "trans": [
+      "动. propor（提议，提出）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "propunha",
+    "trans": [
+      "动. propor（提议，提出）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "propus",
+    "trans": [
+      "动. propor（提议，提出）简单过去时，我"
+    ]
+  },
+  {
+    "name": "propôs",
+    "trans": [
+      "动. propor（提议，提出）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "propusemos",
+    "trans": [
+      "动. propor（提议，提出）简单过去时，我们"
+    ]
+  },
+  {
+    "name": "propuseram",
+    "trans": [
+      "动. propor（提议，提出）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "proponha",
+    "trans": [
+      "动. propor（提议，提出）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "propusesse",
+    "trans": [
+      "动. propor（提议，提出）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "propuser",
+    "trans": [
+      "动. propor（提议，提出）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "proposto",
+    "trans": [
+      "动. propor（提议，提出）过去分词"
+    ]
+  },
+  {
+    "name": "componho",
+    "trans": [
+      "动. compor（作曲；组成）现在时，我"
+    ]
+  },
+  {
+    "name": "compõe",
+    "trans": [
+      "动. compor（作曲；组成）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "compõem",
+    "trans": [
+      "动. compor（作曲；组成）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "compunha",
+    "trans": [
+      "动. compor（作曲；组成）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "compus",
+    "trans": [
+      "动. compor（作曲；组成）简单过去时，我"
+    ]
+  },
+  {
+    "name": "compôs",
+    "trans": [
+      "动. compor（作曲；组成）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "compuseram",
+    "trans": [
+      "动. compor（作曲；组成）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "componha",
+    "trans": [
+      "动. compor（作曲；组成）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "composto",
+    "trans": [
+      "动. compor（作曲；组成）过去分词"
+    ]
+  },
+  {
+    "name": "intervenho",
+    "trans": [
+      "动. intervir（介入，干预）现在时，我"
+    ]
+  },
+  {
+    "name": "intervém",
+    "trans": [
+      "动. intervir（介入，干预）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "intervêm",
+    "trans": [
+      "动. intervir（介入，干预）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "intervim",
+    "trans": [
+      "动. intervir（介入，干预）简单过去时，我"
+    ]
+  },
+  {
+    "name": "interveio",
+    "trans": [
+      "动. intervir（介入，干预）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "intervieram",
+    "trans": [
+      "动. intervir（介入，干预）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "intervenha",
+    "trans": [
+      "动. intervir（介入，干预）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "interviesse",
+    "trans": [
+      "动. intervir（介入，干预）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "intervier",
+    "trans": [
+      "动. intervir（介入，干预）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "prevejo",
+    "trans": [
+      "动. prever（预测，预料）现在时，我"
+    ]
+  },
+  {
+    "name": "prevê",
+    "trans": [
+      "动. prever（预测，预料）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "preveem",
+    "trans": [
+      "动. prever（预测，预料）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "previ",
+    "trans": [
+      "动. prever（预测，预料）简单过去时，我"
+    ]
+  },
+  {
+    "name": "previu",
+    "trans": [
+      "动. prever（预测，预料）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "previram",
+    "trans": [
+      "动. prever（预测，预料）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "preveja",
+    "trans": [
+      "动. prever（预测，预料）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "previsto",
+    "trans": [
+      "动. prever（预测，预料）过去分词"
+    ]
+  },
+  {
+    "name": "requeiro",
+    "trans": [
+      "动. requerer（申请；需要）现在时，我"
+    ]
+  },
+  {
+    "name": "requer",
+    "trans": [
+      "动. requerer（申请；需要）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "requeira",
+    "trans": [
+      "动. requerer（申请；需要）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "requeiram",
+    "trans": [
+      "动. requerer（申请；需要）虚拟式现在时，他们、你们；也用来请你们做"
+    ]
+  },
+  {
+    "name": "satisfaço",
+    "trans": [
+      "动. satisfazer（满足，使满意）现在时，我"
+    ]
+  },
+  {
+    "name": "satisfaz",
+    "trans": [
+      "动. satisfazer（满足，使满意）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "satisfez",
+    "trans": [
+      "动. satisfazer（满足，使满意）简单过去时，他、她、您"
+    ]
+  },
+  {
+    "name": "satisfizeram",
+    "trans": [
+      "动. satisfazer（满足，使满意）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "satisfaça",
+    "trans": [
+      "动. satisfazer（满足，使满意）虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "satisfizesse",
+    "trans": [
+      "动. satisfazer（满足，使满意）虚拟式过去时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "satisfizer",
+    "trans": [
+      "动. satisfazer（满足，使满意）虚拟式将来时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "satisfeito",
+    "trans": [
+      "动. satisfazer（满足，使满意）过去分词"
+    ]
+  },
+  {
+    "name": "produz",
+    "trans": [
+      "动. produzir（生产）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "traduz",
+    "trans": [
+      "动. traduzir（翻译）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "reduz",
+    "trans": [
+      "动. reduzir（减少）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "incluis",
+    "trans": [
+      "动. incluir（包括，算进）现在时，你"
+    ]
+  },
+  {
+    "name": "inclui",
+    "trans": [
+      "动. incluir（包括，算进）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "incluem",
+    "trans": [
+      "动. incluir（包括，算进）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "incluímos",
+    "trans": [
+      "动. incluir（包括，算进）现在时或简单过去时，我们"
+    ]
+  },
+  {
+    "name": "incluí",
+    "trans": [
+      "动. incluir（包括，算进）简单过去时，我"
+    ]
+  },
+  {
+    "name": "incluíram",
+    "trans": [
+      "动. incluir（包括，算进）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "incluía",
+    "trans": [
+      "动. incluir（包括，算进）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "incluído",
+    "trans": [
+      "动. incluir（包括，算进）过去分词"
+    ]
+  },
+  {
+    "name": "destróis",
+    "trans": [
+      "动. destruir（毁坏）现在时，你"
+    ]
+  },
+  {
+    "name": "destrói",
+    "trans": [
+      "动. destruir（毁坏）现在时，他、她、您"
+    ]
+  },
+  {
+    "name": "destroem",
+    "trans": [
+      "动. destruir（毁坏）现在时，他们、你们"
+    ]
+  },
+  {
+    "name": "destruí",
+    "trans": [
+      "动. destruir（毁坏）简单过去时，我"
+    ]
+  },
+  {
+    "name": "destruíram",
+    "trans": [
+      "动. destruir（毁坏）简单过去时，他们、你们"
+    ]
+  },
+  {
+    "name": "destruía",
+    "trans": [
+      "动. destruir（毁坏）过去未完成时，我、他、她、您"
+    ]
+  },
+  {
+    "name": "destruído",
+    "trans": [
+      "动. destruir（毁坏）过去分词"
+    ]
+  },
+  {
+    "name": "aberto",
+    "trans": [
+      "动. abrir（打开）过去分词"
+    ]
+  },
+  {
+    "name": "escrito",
+    "trans": [
+      "动. escrever（写）过去分词"
+    ]
+  },
+  {
+    "name": "coberto",
+    "trans": [
+      "动. cobrir（盖住）过去分词"
+    ]
+  },
+  {
+    "name": "pago",
+    "trans": [
+      "动. pagar（付钱）过去分词；现在时，我"
+    ]
+  },
+  {
+    "name": "ganho",
+    "trans": [
+      "动. ganhar（赢；挣）过去分词；现在时，我"
+    ]
+  },
+  {
+    "name": "gasto",
+    "trans": [
+      "动. gastar（花费）过去分词；现在时，我"
+    ]
+  },
+  {
+    "name": "preso",
+    "trans": [
+      "动. prender（抓住；固定住）过去分词（多和 ser、estar 连用）"
+    ]
+  },
+  {
+    "name": "aceite",
+    "trans": [
+      "动. aceitar（接受）过去分词；虚拟式现在时，我、他、她、您（巴西的过去分词是 aceito）；也用来请您做"
+    ]
+  },
+  {
+    "name": "entregue",
+    "trans": [
+      "动. entregar（交给，送到）过去分词；虚拟式现在时，我、他、她、您；也用来请您做"
+    ]
+  },
+  {
+    "name": "morto",
+    "trans": [
+      "动. morrer（死）或 matar（杀死）过去分词（多和 ser、estar 连用）"
+    ]
+  },
+  {
+    "name": "eleito",
+    "trans": [
+      "动. eleger（选举）过去分词（多和 ser、estar 连用）"
+    ]
+  },
+  {
+    "name": "limpo",
+    "trans": [
+      "动. limpar（弄干净）过去分词；现在时，我"
+    ]
+  }
+]

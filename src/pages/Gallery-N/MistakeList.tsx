@@ -38,6 +38,7 @@ export default function MistakeList({ dictionary, words, isLoading, error, onDel
           sound={{
             text: getPronunciationText(originData, dictionary.language),
             language: dictionary.language,
+            accent: dictionary.accent,
             notation: originData.notation,
           }}
           meaning={trans.join('；')}

@@ -1,5 +1,5 @@
-import { addData } from './backup-helpers'
-import { PHONE_OPTIONS, emulatePhone, setBefore } from './phone-helpers'
+import { DAY, addData, wordRecord } from './backup-helpers'
+import { PHONE_OPTIONS, emulatePhone, getKey, setBefore } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
 import { readFileSync } from 'node:fs'
 
@@ -479,4 +479,113 @@ test('a Japanese word is read as it is written, and by its romaji when the servi
   await expect.poll(readPlayed).toEqual(['きんようび'])
   await page.getByRole('button', { name: '播放 テープ 的发音' }).click()
   await expect.poll(readPlayed).toEqual(['きんようび', 'テープ', 'てえぷ'])
+})
+
+test.describe('words of Brazil and of Portugal together', () => {
+  const BRAZIL = { word: 'o ônibus', dict: 'portuguese-brazil', wrongCount: 3 }
+  const PORTUGAL = { word: 'olá', dict: 'portuguese-basic', wrongCount: 1 }
+
+  /** The sounds of the two words that the page asks for, in their order. */
+  async function listenToAccents(page: Page) {
+    const sounds: string[] = []
+    const answer = { path: 'public/sounds/correct.wav', contentType: 'audio/wav' }
+    await page.route('https://dict.youdao.com/**', (route) => {
+      const { searchParams } = new URL(route.request().url())
+      const word = searchParams.get('audio')
+      if (word === BRAZIL.word || word === PORTUGAL.word) sounds.push(`${word} ${searchParams.get('le')}`)
+      return route.fulfill(answer)
+    })
+    await page.route('**/sounds/pt-br/*', (route) => {
+      sounds.push(route.request().url().includes('nibus') ? `${BRAZIL.word} pt-br` : 'another word pt-br')
+      return route.fulfill(answer)
+    })
+    return sounds
+  }
+
+  for (const isPhone of [false, true]) {
+    test.describe(isPhone ? 'on a phone' : 'on a computer', () => {
+      if (isPhone) test.use(PHONE_OPTIONS)
+
+      test('are each practiced in their own accent', async ({ page }) => {
+        if (isPhone) await emulatePhone(page)
+        const sounds = await listenToAccents(page)
+        await openErrorBook(page, [BRAZIL, PORTUGAL])
+        sounds.length = 0
+        await startButton(page).click()
+        await expect(page).toHaveURL(/\/$/)
+        if (isPhone) {
+          await getKey(page, 'o').tap()
+        } else {
+          await expect(page.getByText('按任意键').first()).toBeVisible()
+          await page.keyboard.press('Enter')
+        }
+        // The second one is loaded ahead.
+        await expect.poll(() => [...new Set(sounds)]).toEqual([`${BRAZIL.word} pt-br`, `${PORTUGAL.word} pt`])
+      })
+    })
+  }
+
+  /** As someone who has typed both words before. */
+  async function openWithRecords(page: Page, words: { word: string; dict: string }[], currentDict: string) {
+    await page.goto('/error-book')
+    await expect(page.getByText('还没有错词')).toBeVisible()
+    const now = Math.floor(Date.now() / 1000)
+    await addData(page, {
+      wordRecords: words.flatMap(({ word, dict }) => [
+        wordRecord(word, now - 40 * DAY, { dict }),
+        wordRecord(word, now - 30 * DAY, { dict, dictation: 'hideAll' }),
+      ]),
+    })
+    await setStorage(page, { currentDict, autoReview: { isOpen: true, isTipDue: false }, hasSeenReviewIntro: true })
+    await page.goto('/')
+  }
+
+  test('are each read in their own accent in the review of today', async ({ page }) => {
+    const sounds = await listenToAccents(page)
+    await openWithRecords(page, [BRAZIL, PORTUGAL], 'portuguese-travel')
+    await page.getByRole('button', { name: '今日复习 2 词' }).click()
+    await expect(page.getByText('按任意键').first()).toBeVisible()
+    await page.keyboard.press('Enter')
+    await expect.poll(() => [...new Set(sounds)].sort()).toEqual([`${BRAZIL.word} pt-br`, `${PORTUGAL.word} pt`])
+  })
+
+  const CHAPTER = ['mapa', 'livro', 'banco', 'porta']
+
+  for (const [currentDict, file, other, sound] of [
+    ['portuguese-basic', 'Portuguese_Basic', BRAZIL, 'o ônibus pt-br'],
+    ['portuguese-brazil', 'Portuguese_Brazil', PORTUGAL, 'olá pt'],
+  ] as const) {
+    test(`are each read in their own accent in the review after a chapter of ${currentDict}`, async ({ page }) => {
+      const sounds = await listenToAccents(page)
+      await page.route(`**/dicts/${file}.json`, (route) => route.fulfill({ json: CHAPTER.map((name) => ({ name, trans: [name] })) }))
+      await openWithRecords(page, [other], currentDict)
+      await startTyping(page, CHAPTER[0])
+      for (const word of CHAPTER) await typeWord(page, word)
+      await expect.poll(() => [...new Set(sounds)].filter((sound) => !sound.startsWith('another'))).toEqual([sound])
+    })
+  }
+
+  for (const currentDict of ['portuguese-brazil', 'portuguese-basic', 'cet4']) {
+    test(`are each read in their own accent in the details, while ${currentDict} is practiced`, async ({ page }) => {
+      const sounds = await listenToAccents(page)
+      await setStorage(page, { currentDict })
+      await openErrorBook(page, [BRAZIL, PORTUGAL])
+      for (const [{ word }, sound] of [
+        [BRAZIL, 'o ônibus pt-br'],
+        [PORTUGAL, 'olá pt'],
+      ] as const) {
+        sounds.length = 0
+        await page
+          .getByRole('listitem')
+          .filter({ hasText: word })
+          .getByRole('button', { name: `查看 ${word} 的详细记录` })
+          .click()
+        const dialog = page.getByRole('dialog')
+        await dialog.getByRole('button', { name: '播放发音' }).click()
+        await expect.poll(() => [...new Set(sounds)]).toEqual([sound])
+        await page.keyboard.press('Escape')
+        await expect(dialog).toBeHidden()
+      }
+    })
+  }
 })
