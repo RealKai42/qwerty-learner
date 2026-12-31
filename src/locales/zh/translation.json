@@ -1208,6 +1208,8 @@
     "typed": "打过了",
     "empty": "这本词典还没有例句",
     "notEnglish": "打句子现在只支持英语",
+    "backToWords": "回到单词",
+    "otherLanguageDetail": "单词练习里照常能看例句。",
     "emptyDetail": "请换一本词典，或练习 CET-4 的例句。大多数英语词典都有例句。",
     "chooseDictionary": "换词典",
     "openDefault": "打 CET-4 的例句",
@@ -1369,6 +1371,9 @@
     "showAll": "全部 {{total}} 篇",
     "picks": "练过的词，在这些文章里",
     "practicedWords": "{{total}} 个练过的词：{{words}}",
+    "chapterTexts": "「{{name}}」的短文",
+    "libraryEnglish": "英语文章",
+    "introOther": "下面的文章库都是英语的。也可以粘贴自己的英文。",
     "library": "文章库",
     "kind": "题材",
     "kinds": {
@@ -1771,6 +1776,7 @@
   },
   "dailyWords": {
     "title": "每日五词",
+    "titleEnglish": "每日五词（英语）",
     "place": "第 {{number}} 个，共 {{total}} 个",
     "more": "继续玩",
     "menu": {
@@ -1854,6 +1860,19 @@
   },
   "memorize": {
     "title": "记单词",
+    "language": {
+      "title": "今天有 {{total}} 个{{name}}词要复习",
+      "titleNone": "今天不用复习{{name}}",
+      "how": "看中文把词打出来，想不起来的明天再来。",
+      "none": "新词在「单词」里按章节学。打过的词会隔几天回到这里，每次最多 20 个。",
+      "start": "开始复习",
+      "titleDone": "今天的{{name}}复习做完了",
+      "done": "没想起来的词明天会再来。",
+      "doneMore": "还有到期的词，有空可以再来一组。",
+      "more": "再来一组",
+      "code": "编程",
+      "other": "还有 {{total}} 个{{name}}词要复习"
+    },
     "loadFailed": "单词没有加载出来",
     "loadFailedDetail": "请检查网络，再试一次。已经记过的不会丢。",
     "saveFailed": "浏览器没能存下刚才的记录，会在下一个词时再试一次",
@@ -1910,7 +1929,7 @@
       "back": "回到练习",
       "noMore": "这本词典的词都学过了，可以去词库换一本。",
       "noMoreWordBook": "生词本里没有新的英语单词了。",
-      "notEnglish": "记单词现在只支持英语。你正在练的不是英语词典，换一本英语词典就有新词了。",
+      "notEnglish": "记单词现在只支持英语单词。你正在练的词典没有这样的词，换一本英语单词词典就有新词了。",
       "gallery": "去词库",
       "open": "{{word}} 的详情",
       "wordBookEmpty": "生词本里还没有英语单词。练习时收藏的词会放在那里，也可以先从词典里选新词。",

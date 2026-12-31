@@ -15,12 +15,14 @@ import { readCards } from '@/utils/db/cards'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { isKnownWord } from '@/utils/db/known-words'
 import { toCurrentEntries, wordBookDB } from '@/utils/db/word-book'
+import { EXAM_ANSWERS_DICT } from '@/utils/examAnswers'
 import { getCurrentName } from '@/utils/renamedWords'
 import { addMissingWords, readEnglishPractice, readMissingWords } from '@/utils/review'
 import { countStreak, getScheduleKey, toDay } from '@/utils/review/schedule'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 
-export const isEnglish = (dictId: string | undefined) => dictId !== undefined && idDictionaryMap[dictId]?.language === 'en'
+export const isEnglish = (dictId: string | undefined) =>
+  dictId !== undefined && dictId !== EXAM_ANSWERS_DICT && idDictionaryMap[dictId]?.language === 'en'
 
 const isKnown = (name: string) => isKnownWord({ name, trans: [], usphone: '', ukphone: '' }, 'en')
 
@@ -94,7 +96,7 @@ async function readStudied(today: number) {
     names.add(word)
     if (missing.has(getScheduleKey('en', word)) || isKnown(word)) return
     // A word that the user has taken out of a dictionary of their own may also be in another one.
-    const [dict, ...otherDicts] = dicts.filter((dict) => !isTakenOut(dict, word))
+    const [dict, ...otherDicts] = dicts.filter((dict) => dict !== EXAM_ANSWERS_DICT && !isTakenOut(dict, word))
     if (dict === undefined) return
     const answer = answers.get(word)
     const results = uniteResults(practiced, answer?.results ?? [])
@@ -147,8 +149,8 @@ async function readWanted({ source, place, hasFresh }: Pick<PlanSettings, 'sourc
     const entries = toCurrentEntries(await wordBookDB.words.orderBy('addedAt').reverse().toArray())
     // One that its dictionary no longer has would take the place of another word every day.
     const missing = readMissingWords()
-    const isThere = ({ name, language }: { name: string; language: string }) =>
-      language === 'en' && !missing.has(getScheduleKey('en', name))
+    const isThere = ({ name, language, dict }: { name: string; language: string; dict: string }) =>
+      language === 'en' && dict !== EXAM_ANSWERS_DICT && !missing.has(getScheduleKey('en', name))
     const words = entries.filter(isThere).map(({ name, dict }) => ({ word: name, dict }))
     const names = new Set(words.map(({ word }) => word))
     return { has: ({ word }) => names.has(word), words }
@@ -193,6 +195,10 @@ export async function countToday(settings: PlanSettings): Promise<TodayCount> {
   const freshCount = words.filter(({ kind }) => kind === 'fresh').length
   return freshCount === words.length ? { total: 0, freshCount: 0 } : { total: words.length, freshCount }
 }
+
+/** How many English words are left to review, for a user of the cards who practices another language now. */
+export const countBesideLanguage = async (settings: PlanSettings): Promise<number> =>
+  (await readCards()).length > 0 ? (await countToday(settings)).total : 0
 
 export type CardWord = PracticeWord & Pick<PlanWord, 'kind' | 'state' | 'again'>
 export type Session = Omit<Plan, 'words'> & { words: CardWord[]; today: number; isMore: boolean }

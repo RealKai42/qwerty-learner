@@ -13,6 +13,7 @@ const { generatedFilesPlugin } = require('./generatedFiles')
 const LIBRARY = 'examples/en.json'
 const OTHER_MEANINGS = 'examples/other-meanings.json'
 const PHRASES = 'examples/phrases.json'
+const ANSWERS = 'examples/answers.json'
 const NOTES = 'examples/notes.json'
 const SENSES = 'examples/senses.json'
 const JA_LIBRARY = 'examples/ja.json'
@@ -89,6 +90,12 @@ const pickExample = (library, otherMeanings, phrases, { name, trans }) => {
   }
   return undefined
 }
+
+/** The examples of a dictionary of exam answers, keyed by "name\tnotation", where the notation is what is read. */
+const pickAnswerExamples = (answers, words) =>
+  JSON.stringify(
+    Object.fromEntries(words.flatMap((word) => (answers[jaWordKey(word)] ? [[jaWordKey(word), answers[jaWordKey(word)]]] : []))),
+  )
 
 /** The examples of the words of an English dictionary, as JSON, or nothing when no word has one. */
 const pickExamples = (library, otherMeanings, phrases, { url }) => {
@@ -288,6 +295,7 @@ const examplesPlugin = () => {
   const library = readJson(LIBRARY)
   const otherMeanings = readJson(OTHER_MEANINGS)
   const phrases = readJson(PHRASES)
+  const answers = readJson(ANSWERS)
   const jaLibrary = readJson(JA_LIBRARY)
   const codeLibrary = readOptionalJson(CODE_LIBRARY)
   const deLibrary = readOptionalJson(DE_LIBRARY)
@@ -307,7 +315,8 @@ const examplesPlugin = () => {
     let json
     if (dictionary.language === 'en' || dictionary.id === 'coder') {
       if (!NON_PHRASE_ENGLISH_DICT_IDS.has(dictionary.id)) {
-        json = pickExamples(library, otherMeanings, phrases, dictionary)
+        const answerWords = readWords(dictionary.url).filter(({ notation }) => notation)
+        json = answerWords.length > 0 ? pickAnswerExamples(answers, answerWords) : pickExamples(library, otherMeanings, phrases, dictionary)
       }
     } else if ((dictionary.language === 'romaji' || dictionary.language === 'ja') && !KANA_IDS.has(dictionary.id)) {
       json = pickJapaneseExamples(jaLibrary, dictionary)
@@ -398,6 +407,7 @@ module.exports = {
   LIBRARY,
   OTHER_MEANINGS,
   PHRASES,
+  ANSWERS,
   NOTES,
   SENSES,
   JA_LIBRARY,

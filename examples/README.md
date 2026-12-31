@@ -3,6 +3,7 @@
 - `en.json`：所有英语词典共用的单词例句库，按单词查找。一个单词只写一次。
 - `other-meanings.json`：同一单词在不同词典里释义不同时的按义覆盖库，按 `for` 中的释义汉字匹配，支持并列填写该释义专属的 `c`、`m`、`k` 或 `none`。
 - `phrases.json`：英语短语与搭配例句库（由 AI 生成，对非词根组英语词典生效，仅在单词练习页显示，不进入句子模式；`form` 支持连续变形字符串如 `"putting off"` 或拆分数组如 `["keep", "posted"]`，以便默写完整遮挡；`other` 支持按释义覆盖例句与搭配提示）。
+- `answers.json`：听力填空答案（时间、日期、金额、地址、人名）的例句，由 AI 生成，按 `答案\tnotation` 做键，`notation` 是读出来的话。读音在 `public/sounds/en/`，改了答案或读法要重新合成。
 - `notes.json`：英语/程序员词典的默认搭配（`c`）与分类提示（`m`、`k`），或以 `none` 注明不适合写的原因，全部由 AI 生成。
 - `senses.json`：有几个常用意思的单词，每个意思一句例句。`scripts/examples.js` 的 `sensesPlugin` 按词典生成 `/senses/` 文件，只给「记单词」的卡片用。
 - `forms.json`：英语单词的不规则变化，按单词查找。规则变化不写。逐条和 ECDICT（MIT）、WordNet 核对过。
