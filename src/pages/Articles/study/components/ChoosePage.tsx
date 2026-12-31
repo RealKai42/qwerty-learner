@@ -5,7 +5,7 @@ import { saveDictionary } from '../dictionary'
 import type { DictRows } from '../dictionary'
 import { getMeaning, loadMeanings } from '../loadWords'
 import { findMenuLines } from '../pageRows'
-import { getPasteNote, guessName } from '../paste'
+import { MAX_NAME_LENGTH, getPasteNote, guessName } from '../paste'
 import { splitSections } from '../split'
 import { changeWords, getResult, getSections, startLearning, startReading } from '../study'
 import type { ArticleWords } from '../useWords'
@@ -42,7 +42,6 @@ import IconChevronLeft from '~icons/tabler/chevron-left'
 import IconDots from '~icons/tabler/dots'
 import IconX from '~icons/tabler/x'
 
-const MAX_NAME_LENGTH = 60
 /** Words without a meaning that the list shows at most. */
 const MAX_MISSING = 12
 /** How long a word that the list has led to stands out, in milliseconds. */

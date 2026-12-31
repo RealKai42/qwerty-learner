@@ -2,6 +2,7 @@ import type { CleanText } from '../cleanText'
 import { cleanText } from '../cleanText'
 import { parseDraft, toDraft } from '../draft'
 import type { TextLine } from './analyse'
+import { isPageRow } from './pageRows'
 
 const CODE_SIGNS = /^\s*(\$ |\/\/|#!|#\[|\/\*|--> |\|\s|\d+\s*\||error(\[|:)|warning: |= (note|help):|[}\])]+[;,)]*\s*($|\/\/))/
 const CODE_START = /^\s*(let|const|var|fn|def|use|pub|struct|impl|import|return|println!|console\.|async|await)\b/
@@ -57,9 +58,10 @@ function cutFooter(rows: string[]): { rows: string[]; cutCount: number } {
   return { rows: rows.slice(0, end), cutCount: countWords(rows.slice(end).join(' ')) }
 }
 
-/** Puts an empty row around a heading, which would otherwise become the beginning of the first sentence. */
+/** Puts an empty row around a heading and the name of the author, which would otherwise become the beginning of the first sentence. */
 function splitHeadings(rows: string[]): string[] {
   return rows.flatMap((row, index) => {
+    if (isPageRow(row.trim())) return ['', row, '']
     const next = rows[index + 1] ?? ''
     const isAfterEnd = index === 0 || /(^|[.!?:"'”’)])\s*$/.test(rows[index - 1])
     const isHeading =

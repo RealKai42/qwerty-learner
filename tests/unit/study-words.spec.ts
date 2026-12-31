@@ -186,6 +186,8 @@ test.describe('a page that was pasted as a whole', () => {
   test('has the name of its article, not of its menu', () => {
     const { lines } = parseText(PAGE)
     expect(withoutPageRows(lines)[0].text).toBe('A frozen world may be hiding next door')
+    // The author is not in the same paragraph.
+    expect(lines.find(({ text }) => text.startsWith('By Laura'))?.paragraph).not.toBe(withoutPageRows(lines)[0].paragraph)
     expect(findMenuLines(lines).map((line) => lines[line].text)).toContain('Skip to main content')
   })
 

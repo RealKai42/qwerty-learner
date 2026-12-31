@@ -70,7 +70,7 @@ export function toArticleName(lines: { text: string; code?: string }[]): string 
 
 /** The name above the text: the one in English, or the one that the user gave. */
 export const getHeading = ({ library, text, lines }: Article) =>
-  library ? library.title : text && text.name !== toArticleName(lines) ? text.name : undefined
+  library ? library.title : text && text.name !== toArticleName(lines) && text.name !== lines[0].text ? text.name : undefined
 
 export type LineScoreInMode = Pick<IArticleRecord, 'mode' | 'correctCount' | 'wrongCount' | 'time' | 'mistakes' | 'isPhone'>
 

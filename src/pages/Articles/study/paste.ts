@@ -9,12 +9,21 @@ import { createStudy } from './study'
 import i18n from '@/i18n'
 import { readProgress, saveProgress } from '@/utils/db/articles'
 
+/** The field for the name takes no more. */
+export const MAX_NAME_LENGTH = 60
+
 /** What was left out of the texts that were pasted in this visit. It is only worth a look right after the paste. */
 const notes = new Map<string, string>()
 export const getPasteNote = (id: string) => notes.get(id)
 
-/** The start of the text itself, for an article that has no name. */
-export const guessName = (lines: TextLine[]) => toArticleName(withoutPageRows(lines))
+/** The title, or the start of the text itself, for an article that has no name. */
+export function guessName(lines: TextLine[]): string {
+  const rows = withoutPageRows(lines)
+  const [{ text, code }] = rows
+  const isTitle =
+    code === undefined && text.length <= MAX_NAME_LENGTH && !/[.,;:]["')]*$/.test(text) && rows[1]?.paragraph !== rows[0].paragraph
+  return isTitle ? text : toArticleName(rows)
+}
 
 /** An article from before that begins with its words now. Its place in the typing stays. */
 export async function beginStudy(id: string) {
