@@ -1,3 +1,4 @@
+import ViewRow from '../../phone/ViewRow'
 import type { Token } from '../analyse'
 import { loadMeanings } from '../loadWords'
 import { resolve } from '../resolve'
@@ -39,10 +40,12 @@ type ReadingPageProps = {
   onNext: (index: number) => void
   /** From that sentence. `key` is the letter that begins it. */
   onType: (key: string) => void
+  /** On a phone, where the switch is above the text. */
+  onView: () => void
 }
 
 /** A section of the article to read. Any word tells what it means, and a letter begins to type it. */
-export default function ReadingPage({ page, onNext, onType }: ReadingPageProps) {
+export default function ReadingPage({ page, onNext, onType, onView }: ReadingPageProps) {
   const { t } = useTranslation()
   const isPhone = useIsPhone()
   const { article, study, progress, results, words, sections, getInfo } = page
@@ -264,16 +267,27 @@ export default function ReadingPage({ page, onNext, onType }: ReadingPageProps) 
   ].filter(Boolean)
   return (
     <>
+      {isPhone && (
+        <div className="-mx-column shrink-0">
+          <ViewRow
+            value="read"
+            onChange={onView}
+            hint={t(allLooks.includes('marked') ? 'study.reading.phoneMarked' : 'study.reading.phoneHint')}
+          />
+        </div>
+      )}
       <div
         ref={boxRef}
         data-scroll
         className="-mx-2 min-h-0 flex-1 scroll-pt-4 overflow-y-auto overscroll-contain scroll-fade px-2 phone:-mx-column phone:px-column"
       >
         <div className="mx-auto max-w-[720px] pt-6 pb-14 phone:pt-1 phone:pb-8">
-          <p className="mb-5 text-[13px] leading-6 text-muted-foreground empty:hidden phone:mb-3 phone:leading-5">
-            {hints.map((hint) => `${hint}${t('study.reading.stop')}`).join('')}
-            {!isPhone && t(isAllTyped ? 'study.reading.typedHint' : 'study.reading.hint')}
-          </p>
+          {!isPhone && (
+            <p className="mb-5 text-[13px] leading-6 text-muted-foreground">
+              {hints.map((hint) => `${hint}${t('study.reading.stop')}`).join('')}
+              {t(isAllTyped ? 'study.reading.typedHint' : 'study.reading.hint')}
+            </p>
+          )}
           <div
             lang="en"
             translate="no"

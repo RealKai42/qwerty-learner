@@ -134,7 +134,7 @@ test.describe('the articles', () => {
     await page.keyboard.type(`${await page.getByTestId('sentence').first().innerText()} `)
     await page.waitForTimeout(300)
     await page.keyboard.press('Escape')
-    await expect(page.getByRole('region', { name: '接着打' })).toContainText('双城记')
+    await expect(page.getByRole('region', { name: '继续' })).toContainText('双城记')
     // The next one takes its place.
     await expect(rows(page)).toHaveCount(3)
     await expect(picks(page)).not.toContainText('双城记')

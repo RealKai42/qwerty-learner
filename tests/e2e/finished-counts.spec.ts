@@ -149,7 +149,7 @@ test.describe('articles', () => {
     const id = new URL(page.url()).searchParams.get('id') ?? ''
     expect(id).not.toBe('')
     await type(page, PASTED)
-    await expect(results(page)).toContainText('整篇打完了')
+    await expect(results(page)).toContainText('这篇完成了')
     await expect.poll(() => events.count('Article'), { timeout: 15_000 }).toBe(1)
     const sent = JSON.stringify(events.all.filter(({ event }) => event === 'Article'))
     for (const text of ['zebra', 'Nobody', id]) expect(sent).not.toContain(text)

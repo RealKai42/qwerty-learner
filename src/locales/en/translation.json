@@ -2015,8 +2015,8 @@
       "restart": "Start over"
     },
     "levels": {
-      "0": "Junior high",
-      "1": "Senior high",
+      "0": "Grade 9",
+      "1": "Grade 12",
       "2": "CET-4",
       "3": "CET-6",
       "4": "IELTS"
@@ -2111,14 +2111,15 @@
       "stop": ". ",
       "hint": "Click a word for its meaning, or just start typing.",
       "phoneHint": "Tap a word for its meaning.",
+      "phoneMarked": "Dotted words may be new. Tap to look up.",
       "canLearn": "You can learn it after reading",
       "noNeed": "No need",
       "noMeaning": "No meaning found",
       "learnLooked_one": "Learn the word you looked up",
       "learnLooked_other": "Learn the {{count}} you looked up",
       "next": "Next part",
-      "nextWords_one": "Next part, learn {{count}} word first",
-      "nextWords_other": "Next part, learn {{count}} words first",
+      "nextWords_one": "Next part, {{count}} word first",
+      "nextWords_other": "Next part, {{count}} words first",
       "nextWithout": "Skip, next part",
       "done": "Finish"
     },

@@ -82,7 +82,7 @@ export default function ChoosePage(props: ChoosePageProps) {
   const { index, analysis, isTech } = words
   const place = props.index
   const { lines, text } = article
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const isPhone = useIsPhone()
   const isNew = study.step === 'new'
   useDocumentTitle(t('sentence.switch.articles'))
@@ -331,7 +331,7 @@ export default function ChoosePage(props: ChoosePageProps) {
           ? t('study.choose.learnFirst', { count: firstCount })
           : t('study.readSection', { number: 1 })
   const learnButton = { text: mainText, go: () => start(!canLearn) }
-  const textButton = { text: t('study.choose.read'), go: () => start(true) }
+  const textButton = { text: t(isPhone ? 'study.choose.text' : 'study.choose.read'), go: () => start(true) }
   const [main, other] = isTypist ? [textButton, learnButton] : [learnButton, isNew && canLearn ? textButton : undefined]
 
   const levelNames = STUDY_LEVELS.map((level) => ({ value: `${level}`, name: t(`study.levels.${level}`) }))
@@ -456,6 +456,7 @@ export default function ChoosePage(props: ChoosePageProps) {
                 <Segmented
                   size="sm"
                   label={t('study.choose.level')}
+                  className="max-lg:[&>button]:px-1.5"
                   options={levelNames}
                   value={`${level}`}
                   onChange={(value) => setLevel(Number(value))}
@@ -492,7 +493,7 @@ export default function ChoosePage(props: ChoosePageProps) {
                   aria-label={`${t('study.choose.level')} ${t(`study.levels.${level}`)}`}
                   className={`flex h-11 shrink-0 items-center gap-1 rounded-lg text-[15px] text-muted-foreground ${FOCUS_RING}`}
                 >
-                  <span className="max-[359px]:hidden">{t('study.choose.iAm')}</span>
+                  <span className={i18n.language === 'en' ? 'hidden' : 'max-[359px]:hidden'}>{t('study.choose.iAm')}</span>
                   <span className="text-brand">{t(`study.levels.${level}`)}</span>
                   <IconChevronDown className="h-4 w-4" />
                 </MenuTrigger>

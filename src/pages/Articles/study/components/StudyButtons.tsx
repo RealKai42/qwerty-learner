@@ -4,6 +4,9 @@ import { Kbd } from '@/components/ui/kbd'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import type { ReactNode } from 'react'
 
+/** Side by side, each gets what its words need, and they share the rest. */
+const WIDTH = 'w-auto! flex-auto! px-2.5! text-[16px]!'
+
 type StudyButtonProps = { onClick: () => void; children: ReactNode }
 
 /** What Enter does too, unless it is for something else at the moment. */
@@ -11,7 +14,7 @@ export function MainButton({ onClick, children, hasEnter = true }: StudyButtonPr
   const isPhone = useIsPhone()
   if (isPhone)
     return (
-      <button type="button" className={`${PHONE_PRIMARY_BUTTON} text-[16px]!`} onClick={onClick}>
+      <button type="button" className={`${PHONE_PRIMARY_BUTTON} ${WIDTH}`} onClick={onClick}>
         {children}
       </button>
     )
@@ -27,7 +30,7 @@ export function OtherButton({ onClick, children }: StudyButtonProps) {
   const isPhone = useIsPhone()
   if (isPhone)
     return (
-      <button type="button" className={`${PHONE_BUTTON} text-[16px]!`} onClick={onClick}>
+      <button type="button" className={`${PHONE_BUTTON} ${WIDTH}`} onClick={onClick}>
         {children}
       </button>
     )

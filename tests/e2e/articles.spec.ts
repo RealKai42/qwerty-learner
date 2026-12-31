@@ -20,7 +20,7 @@ const readSentence = async (page: Page) => (await text(page).textContent()) ?? '
 const library = (page: Page) => page.getByRole('region', { name: '文章库' })
 const row = (page: Page, name: string) => library(page).getByRole('listitem').filter({ hasText: name })
 const place = (page: Page, name: string) => row(page, name).getByTestId('place')
-const goOnCard = (page: Page) => page.getByRole('region', { name: '接着打' })
+const goOnCard = (page: Page) => page.getByRole('region', { name: '继续' })
 const own = (page: Page) => page.getByRole('region', { name: '我贴的' })
 const notice = (page: Page) => page.getByRole('status')
 const results = (page: Page) => page.getByRole('region', { name: '练习结果' })
@@ -908,6 +908,8 @@ test.describe('what is saved', () => {
     await open(page)
     const other = await context.newPage()
     await open(other)
+    // A tab in the background has no frames, which a click waits for.
+    await page.bringToFront()
     await startPasted(page)
     await openArticle(other)
     await type(other, FOX.slice(0, 2))
@@ -997,7 +999,7 @@ test.describe('what is saved', () => {
     await type(page, ['One day the sun came out.'])
     await backToList(page)
     await expect(page.getByRole('alert')).toContainText('未能保存到浏览器')
-    await expect(goOnCard(page)).toContainText('第 2 / 4 句')
+    await expect(goOnCard(page)).toContainText('第 2 句，共 4 句')
     await openArticle(page)
     await type(page, FOX.slice(0, 2))
 
@@ -1078,7 +1080,7 @@ test.describe('what is saved', () => {
     await page.keyboard.press('Escape')
     await page.getByRole('link', { name: '文章', exact: true }).click()
     await expect(place(page, '狐狸和葡萄')).toHaveText('第 5 / 8 句')
-    await expect(own(page)).toContainText('第 2 / 4 句')
+    await expect(own(page)).toContainText('第 2 句，共 4 句')
     // The new file of this browser has them too, and the old one is as it was.
     await expect.poll(async () => (await backupsIn(page)).map(({ backup }) => (backup as Saved).articles?.records.length)).toEqual([5, 5])
     const files = await backupsIn(page)
@@ -1112,7 +1114,7 @@ test.describe('what is saved', () => {
     await closeData(device)
     await device.getByRole('link', { name: '文章', exact: true }).click()
     await expect(place(device, '狐狸和葡萄')).toHaveText('第 4 / 8 句')
-    await expect(own(device)).toContainText('第 2 / 4 句')
+    await expect(own(device)).toContainText('第 2 句，共 4 句')
 
     await device.getByRole('link', { name: '单词', exact: true }).click()
     await openData(device)

@@ -29,6 +29,8 @@ test.use(PHONE_OPTIONS)
 const FOX = [[{ en: 'A fox saw grapes.', zh: '狐狸看见了葡萄。' }], [{ en: 'It went away.', zh: '它走开了。' }]]
 const LINES = FOX.flat().map(({ en }) => en)
 const OWN = 'One day the sun came out. The wind was cold.'
+/** With a new word, so that it begins with the choice of its words, where it can have a name. */
+const SUN = 'One day the sun came out. The torrent was cold.'
 
 type Record = { article: string; line: number; mode: string; wrongCount: number; isPhone?: true; keys: { word: string }[] }
 type Progress = {
@@ -47,7 +49,7 @@ async function open(page: Page, path = '/articles', storage: { [key: string]: un
   await page.goto(path)
 }
 const library = (page: Page) => page.getByRole('region', { name: '文章库' })
-const goOnCard = (page: Page) => page.getByRole('region', { name: '接着打' })
+const goOnCard = (page: Page) => page.getByRole('region', { name: '继续' })
 const row = (page: Page, name: string) => library(page).getByRole('listitem').filter({ hasText: name })
 const sheet = (page: Page) => page.getByRole('dialog')
 const right = (page: Page) => currentLine(page).locator('[data-state="right"]')
@@ -56,18 +58,23 @@ const place = (page: Page, name: string | RegExp) => page.locator('header').getB
 
 /** Puts a text into the box, and starts to type it. */
 async function startPasted(page: Page, text: string, name?: string) {
-  await page.getByRole('button', { name: /^粘贴一篇想读的英文/ }).tap()
+  await page.getByRole('button', { name: /^粘贴自己的英文/ }).tap()
   const box = sheet(page).getByRole('textbox', { name: '英文' })
   await box.focus()
   await paste(page, text)
   await expect(sheet(page)).toHaveCount(0)
-  // The one that is typed already goes on at once.
-  await expect(page.getByTestId('study-choose').or(currentLine(page)).first()).toBeVisible()
-  if (await page.getByTestId('study-choose').isVisible()) {
-    if (name !== undefined) await page.getByRole('textbox', { name: '文章名' }).fill(name)
-    await page.getByRole('button', { name: /：更多$/ }).tap()
-    await sheet(page).getByRole('button', { name: '逐句打' }).tap()
-  }
+  // One that is typed already goes on at once, and one without new words is there at once.
+  const choose = page.getByTestId('study-choose')
+  const reading = page.getByTestId('study-reading')
+  await expect(choose.or(reading).or(currentLine(page)).first()).toBeVisible()
+  await expect(async () => {
+    if (await choose.isVisible()) {
+      if (name !== undefined) await page.getByRole('textbox', { name: '文章名' }).fill(name)
+      await page.getByRole('button', { name: /直接读或打/ }).tap({ timeout: 1000 })
+    }
+    if (!(await currentLine(page).isVisible())) await page.getByRole('radio', { name: '打字' }).tap({ timeout: 1000 })
+    await expect(currentLine(page)).toBeVisible({ timeout: 1000 })
+  }).toPass()
   await expect(currentLine(page)).toBeVisible()
   await expect(sheet(page)).toHaveCount(0)
   // A key in the place of the button could be the second of two taps on it.
@@ -285,8 +292,8 @@ test('left-out sentences are offered at the end', async ({ page }) => {
 
 test('a text of the user is cleaned, typed, deleted and brought back', async ({ page }) => {
   await open(page)
-  await startPasted(page, `太阳出来了。${OWN} https://example.com`, 'My sun')
-  await expect(place(page, 'My sun 第 1 / 2 句')).toBeVisible()
+  await startPasted(page, `太阳出来了。${SUN} https://example.com`, 'My sun')
+  await expect(place(page, 'My sun 第 1 句，共 2 句')).toBeVisible()
   // There is no Chinese to type it from.
   await page.getByRole('button', { name: /^提示/ }).tap()
   await expect(sheet(page).getByRole('button', { name: '听写' })).toBeVisible()
@@ -294,12 +301,12 @@ test('a text of the user is cleaned, typed, deleted and brought back', async ({ 
   await page.goBack()
   await expect(sheet(page)).toHaveCount(0)
   await typeLine(page, 'One day the sun came out.')
-  await expect.poll(() => readLine(page)).toBe('The wind was cold.')
+  await expect.poll(() => readLine(page)).toBe('The torrent was cold.')
 
   await page.goBack()
   await expect(goOnCard(page)).toContainText('My sun')
   // The same text again goes on with the same article.
-  await startPasted(page, OWN)
+  await startPasted(page, SUN)
   await expect(page.getByText('这篇以前贴过，接着第 2 句打。')).toBeVisible()
   await page.goBack()
   await page.getByRole('button', { name: 'My sun：更多' }).tap()
@@ -313,7 +320,7 @@ test('a text of the user is cleaned, typed, deleted and brought back', async ({ 
 
 test('a text that is not started waits in the list, and can be pasted anew', async ({ page }) => {
   await open(page)
-  await page.getByRole('button', { name: /^粘贴一篇想读的英文/ }).tap()
+  await page.getByRole('button', { name: /^粘贴自己的英文/ }).tap()
   const box = sheet(page).getByRole('textbox', { name: '英文' })
   await box.focus()
   await paste(page, '只有中文。')
@@ -321,7 +328,7 @@ test('a text that is not started waits in the list, and can be pasted anew', asy
   // A keyboard can put the text in without a paste.
   await box.fill('')
   await box.fill(OWN)
-  await expect(page.getByTestId('study-choose')).toBeVisible()
+  await expect(page.getByTestId('study-reading')).toBeVisible()
   await page.goBack()
   await expect(page.getByRole('button', { name: /更多$/ })).toBeVisible()
   // It was left in the box by the version of before.
@@ -331,7 +338,7 @@ test('a text that is not started waits in the list, and can be pasted anew', asy
   await sheet(page).getByRole('button', { name: '重新粘贴' }).tap()
   await expect(box).toBeEmpty()
   await page.goBack()
-  await expect(page.getByRole('button', { name: /^粘贴一篇想读的英文/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /^粘贴自己的英文/ })).toBeVisible()
 })
 
 test('the search finds an article, and the back button leads to the list and then out', async ({ page }) => {
@@ -364,15 +371,15 @@ test('a long text has parts, and each can be opened', async ({ page }) => {
   await open(page)
   const texts = Array.from(
     { length: 60 },
-    (_, i) => `The ${'abcdefghijklmnopqrstuvwxyz'[i % 26]}${i % 3 ? 'nd' : 'st'} bird flew over the quiet hills again.`,
+    (_, i) => `The ${'abcdefghijklmnopqrstuvwxyz'[i % 26]}${i % 3 ? 'nd' : 'st'} bird flew over the luxuriant hills again.`,
   )
   await startPasted(page, texts.join('\n\n'), 'Birds')
-  await expect(place(page, /^Birds 第 1 \/ \d+ 段$/)).toBeVisible()
+  await expect(place(page, /^Birds 第 1 段，共 \d+ 段$/)).toBeVisible()
   await place(page, /^Birds/).tap()
   await sheet(page)
     .getByRole('button', { name: /^第 2 段/ })
     .tap()
-  await expect(place(page, /^Birds 第 2 \/ \d+ 段$/)).toBeVisible()
+  await expect(place(page, /^Birds 第 2 段，共 \d+ 段$/)).toBeVisible()
   await expect(currentLine(page)).toContainText('第 2 段')
   expect(texts).toContain(await readLine(page))
   expect(await readLine(page)).not.toBe(texts[0])
@@ -384,7 +391,7 @@ for (const width of [320, 390]) {
     await page.setViewportSize({ width, height: 568 })
     await open(page)
     const long = 'a'.repeat(90)
-    await startPasted(page, `The ${long} word.\nThe end of it.`, 'N'.repeat(60))
+    await startPasted(page, `The ${long} word.\nThe end of the torrent.`, 'N'.repeat(60))
     const tabs = await page.getByRole('navigation', { name: '练习内容' }).boundingBox()
     expect((tabs?.x ?? 0) + (tabs?.width ?? 0)).toBeLessThan(width - 44)
     await expectToFitPhone(page)

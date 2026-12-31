@@ -93,7 +93,7 @@ export default function TextPage({ loaded, onWords, onReload, onLeave }: TextPag
   const goToPart = (index: number) => page.goTo(getUnitAt(study, article.lines, index))
   // It stays until the next page is there.
   const text = study.step === 'text' && (
-    <ReadingPage key={study.unit} page={page} onNext={(index) => (nextRef.current = index)} onType={type} />
+    <ReadingPage key={study.unit} page={page} onNext={(index) => (nextRef.current = index)} onType={type} onView={() => type()} />
   )
   const failed = hasFailed ? <SaveFailed text={t('article.saveFailed')} onRetry={retry} /> : <SaveFailureNotice />
 
@@ -130,7 +130,7 @@ export default function TextPage({ loaded, onWords, onReload, onLeave }: TextPag
           />
           <PhoneMenu isOpen={openSheet === 'menu'} onClose={() => setOpenSheet(undefined)} isText />
         </header>
-        <ViewRow value="read" onChange={() => type()} hint={t('study.reading.phoneHint')} />
+        {!text && <ViewRow value="read" onChange={() => type()} />}
         <div className="flex min-h-0 flex-1 flex-col px-column">{text || <PageLoading />}</div>
       </PhoneFrame>
     )

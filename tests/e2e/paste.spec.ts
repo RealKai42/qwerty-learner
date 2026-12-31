@@ -11,7 +11,7 @@ const nameField = (page: Page) => dialog(page).getByRole('textbox', { name: '文
 const button = (page: Page, name: string | RegExp) => page.getByRole('button', { name })
 const info = (page: Page) => dialog(page).getByRole('status')
 const notice = (page: Page) => page.getByRole('status')
-const goOnCard = (page: Page) => page.getByRole('region', { name: '接着打' })
+const goOnCard = (page: Page) => page.getByRole('region', { name: '继续' })
 const own = (page: Page) => page.getByRole('region', { name: '我贴的' })
 
 async function open(page: Page) {
@@ -70,7 +70,7 @@ test.describe('a pasted text', () => {
     await expect(currentText(page)).toHaveText(SECOND)
     await backToList(page)
     await expect(goOnCard(page)).toContainText('One day the sun came out')
-    await expect(goOnCard(page)).toContainText('第 2 / 4 句')
+    await expect(goOnCard(page)).toContainText('第 2 句，共 4 句')
   })
 
   test('with its Chinese beside it, is only the English', async ({ page }) => {
@@ -181,7 +181,7 @@ test.describe('the text in the dialog', () => {
     await expect(currentText(page)).toHaveText('The sun came out today.')
     await backToList(page)
     // It is an article now.
-    await expect(pasteEntry(page)).toHaveText(/^粘贴一篇想读的英文/)
+    await expect(pasteEntry(page)).toHaveText(/^粘贴自己的英文/)
   })
 
   test('takes a paste between its words, and says what was left out', async ({ page }) => {
@@ -259,7 +259,7 @@ test.describe('a text that is not started', () => {
     await expect(field(page)).toHaveValue('My own words are here.')
     await close(page)
     await button(page, '删除草稿').click()
-    await expect(pasteEntry(page)).toHaveText(/^粘贴一篇想读的英文/)
+    await expect(pasteEntry(page)).toHaveText(/^粘贴自己的英文/)
     await button(page, '撤销').click()
     await expect(pasteEntry(page)).toContainText('未开始，5 词')
   })
@@ -292,7 +292,7 @@ test.describe('an edit of a pasted article', () => {
     await expect(dialog(page)).toHaveCount(0)
     await goOnCard(page).getByRole('button').first().click()
     await type(page, ['An old man walked down the road.', FOURTH])
-    await expect(page.getByRole('region', { name: '练习结果' })).toContainText(/4句/)
+    await expect(page.getByRole('region', { name: '练习结果' })).toContainText('这篇完成了')
   })
 
   test('is at once what is typed, also with as many sentences as before', async ({ page }) => {
@@ -354,7 +354,7 @@ test('a pasted article can start over and be deleted', async ({ page }) => {
   await startPasted(page, PASTED)
   await type(page, [FIRST])
   await backToList(page)
-  await chooseInMenu(page, '从头打')
+  await chooseInMenu(page, '从头开始')
   await expect(currentText(page)).toHaveText(FIRST)
   await expect(notice(page)).toHaveCount(0)
   await backToList(page)
@@ -442,7 +442,7 @@ test.describe('someone who pasted an article before there was a dialog', () => {
   test('finds the article, the edit and the text that waited', async ({ page }) => {
     await comeBack(page, readVisitor())
     await expect(goOnCard(page)).toContainText('One day the sun came out')
-    await expect(goOnCard(page)).toContainText('第 2 / 4 句')
+    await expect(goOnCard(page)).toContainText('第 2 句，共 4 句')
 
     await expect(pasteEntry(page)).toContainText('My own words')
     // It is still there when the page was only looked at.
@@ -461,7 +461,7 @@ test.describe('someone who pasted an article before there was a dialog', () => {
     await goOnCard(page).getByRole('button').first().click()
     await type(page, ['The wind was cold and strong.', 'An old man walked down the road - "alone".', 'He wore a big warm coat.'])
     // The sentence from before counts too.
-    await expect(page.getByRole('region', { name: '练习结果' })).toContainText(/4句/)
+    await expect(page.getByRole('region', { name: '练习结果' })).toContainText('这篇完成了')
     await backToList(page)
     await chooseInMenu(page, '编辑')
     await expect(field(page)).toHaveValue(/An old man walked/)

@@ -21,7 +21,7 @@ export function ArticleNameButton({ article, onLeave }: { article: Article; onLe
     <Tooltip content={t(isAfterChapter ? 'chapterText.leave' : 'article.others')} hotkey="esc" placement="bottom" className="min-w-0">
       <button
         type="button"
-        className={`${CHIP} min-w-0`}
+        className={`${CHIP} max-w-full min-w-0`}
         onClick={(e) => {
           e.currentTarget.blur()
           onLeave()
