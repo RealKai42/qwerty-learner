@@ -639,6 +639,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['四级作文', '六级作文', '四六级写作', '考研作文', '考研写作', '大作文'], ids: ['cet-kaoyan-writing'] },
   { words: ['考研复试', '复试', '复试英语', '研究生面试', '英文自我介绍'], ids: ['kaoyan-interview'] },
   { words: ['教师资格证', '教资', '教师招聘', '教招', '英语教学法', '学科知识'], ids: ['english-teacher-certificate'] },
+  { words: ['雅思听力', '听力填空', '雅思听写', '数字听写', '字母拼读', 'IELTS listening'], ids: ['ielts-listening-answers'] },
   { words: ['雅思口语', '口语话题', 'IELTS speaking'], ids: ['ielts-speaking-topics'] },
   { words: ['语言学', '英美文学', '文学术语', '英专考研', '英语专业考研'], ids: ['linguistics-literature'] },
   { words: ['护理', '护士', '护理英语', 'NCLEX', '涉外护士'], ids: ['nursing-english'] },

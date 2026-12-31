@@ -115,6 +115,10 @@ export class WordTyping {
     private readonly maxForgotten = 2,
     /** For a language with several spellings of a word: the one that begins with this, or null when there is none. */
     private readonly respell?: (input: string) => string | null,
+    /** Whether the digits are typed too. Otherwise they come by themselves. */
+    readonly hasDigits = false,
+    /** Hides the letters of another spelling. */
+    private readonly hide?: (text: string) => readonly boolean[],
   ) {
     this.text = text
     this.original = { text, hidden }
@@ -131,7 +135,13 @@ export class WordTyping {
     this.hidden = hidden
     const keys = text
       .split('')
-      .map((char) => ((this.isHangul || this.isRussian) && isLatin(char) ? [] : toPlainKeys(char).map(toKeyLetter)))
+      .map((char) =>
+        this.hasDigits && /\d/.test(char)
+          ? [char]
+          : (this.isHangul || this.isRussian) && isLatin(char)
+            ? []
+            : toPlainKeys(char).map(toKeyLetter),
+      )
     this.places = keys.flatMap((letters, index) => letters.map(() => index))
     this.letters = keys.flat().join('')
     this.firstPlace = this.places[0] ?? text.length
@@ -185,6 +195,11 @@ export class WordTyping {
     return drawTyped(typed)
   }
 
+  /** Whether a letter or digit is typed, and does not come by itself. */
+  isTypedByKey(char: string): boolean {
+    return isKeyLetter(char) || (this.hasDigits && /\d/.test(char))
+  }
+
   isLetterShown(index: number): boolean {
     return this.isShown || (this.hidden !== undefined && !this.hidden[index])
   }
@@ -212,6 +227,11 @@ export class WordTyping {
     return this.respell !== undefined && this.respell(this.text.slice(0, this.at) + letter) !== null
   }
 
+  /** Whether the word can be typed with these letters first. */
+  canBeginWith(letters: string): boolean {
+    return this.respell ? this.respell(letters) !== null : this.letters.startsWith(letters.toLowerCase())
+  }
+
   /** Whether one key gives the whole of a letter that otherwise takes two. */
   private isPair(letter: string): boolean {
     return !/[a-z]/i.test(letter) && letter.toLowerCase() === this.text[this.at]?.toLowerCase() && toPlainKeys(letter).length > 1
@@ -229,7 +249,7 @@ export class WordTyping {
   }
 
   type(letter: string | null, now: number, { isFacing = false, isAccented = false }: TypeOptions = {}): TypeResult {
-    if (this.isDone || !letter) return { kind: 'none' }
+    if (this.isDone || !letter || (!this.hasDigits && /\d/.test(letter))) return { kind: 'none' }
     const { due, at, rhythm } = this
     // A word without any letter that has a key. One tap goes on.
     if (!due) {
@@ -333,7 +353,15 @@ export class WordTyping {
       if (text === null) continue
       const { hidden } = this
       const added = text.length - this.text.length
-      this.spell(text, hidden && Array.from(text, (_, i) => hidden[i < start.length ? i : Math.max(start.length, i - added)] ?? true))
+      const other = this.hide?.(text)
+      this.spell(
+        text,
+        hidden &&
+          Array.from(
+            text,
+            (_, i) => (i >= start.length && other ? other[i] : hidden[i < start.length ? i : Math.max(start.length, i - added)]) ?? true,
+          ),
+      )
       return true
     }
     return false
@@ -380,6 +408,13 @@ export class WordTyping {
   private startOver() {
     if (this.text !== this.original.text) this.spell(this.original.text, this.original.hidden)
     this.goTo([])
+  }
+
+  /** The word ends here, in a shorter spelling. */
+  finishAs(text: string) {
+    this.spell(text, this.hidden?.slice(0, text.length))
+    this.goTo(this.typedAt)
+    this.isDone = true
   }
 
   /** Another try from the first letter, for a word that was left. Its mistakes stay. */

@@ -1,5 +1,4 @@
 import type { WordTyping } from './WordTyping'
-import { isKeyLetter } from './WordTyping'
 import style from './index.module.css'
 import { canMove } from '@/components/ui/motion'
 import { STRESS, findStress } from '@/utils/cyrillic'
@@ -132,7 +131,7 @@ function PhoneWord({
               const index = first + offset
               const isWrong = wrong?.at === index
               const isTyped = index < (wrong?.at ?? at)
-              const isVisible = typing.isLetterShown(index) || isPeeking || isTyped || !isKeyLetter(char)
+              const isVisible = typing.isLetterShown(index) || isPeeking || isTyped || !typing.isTypedByKey(char)
               // From memory, the letter that was typed. A shown word keeps its own.
               const isHalf = !wrong && typing.isHalf && index === at
               const letter = isWrong && !isVisible ? wrong.letter : isVisible ? char : (isHalf && typing.drawn) || '_'

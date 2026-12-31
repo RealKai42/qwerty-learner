@@ -4,6 +4,7 @@ const fs = require('fs')
 const path = require('path')
 const { listDictionaries, loadResource, readJson, readWords } = require('./dictionaries')
 const {
+  ANSWERS,
   CODE_LIBRARY,
   DE_LIBRARY,
   KO_LIBRARY,
@@ -90,8 +91,10 @@ const hasKey = (character) => /^[ -~ßœæŒÆ…]$/.test(character) || /^[a-z][
 const isHangul = (character) => /^[\uac00-\ud7a3]$/.test(character)
 /** Russian letters are typed by the place of their keys. */
 const isRussian = (character) => /^[а-яё]$/i.test(character)
-const checkKeys = (position, { id, language }, { name }) => {
-  const missing = [...name].filter(
+const checkKeys = (position, { id, language }, { name, notation }) => {
+  // The £ of an exam answer comes by itself.
+  const typed = language === 'en' && notation ? name.replace(/^£/, '') : name
+  const missing = [...typed].filter(
     (character) => !hasKey(character) && !(language === 'ko' && isHangul(character)) && !(language === 'ru' && isRussian(character)),
   )
   if (missing.length > 0 && !UNTYPEABLE[id]?.includes(name)) errors.push(`${position} cannot be typed: ${name} has ${missing.join(' ')}`)
@@ -339,6 +342,26 @@ Object.entries(readJson(PHRASES)).forEach(([name, entry]) => {
       })
     }
   }
+})
+
+const answers = readJson(ANSWERS)
+const answerWords = new Map(
+  entries
+    .filter(({ language }) => language === 'en')
+    .flatMap(({ url }) => readWords(url))
+    .filter(({ notation }) => notation)
+    .map((word) => [jaWordKey(word), word]),
+)
+answerWords.forEach(({ name }, key) => {
+  if (!answers[key]) errors.push(`${name} has no example in ${ANSWERS}`)
+})
+Object.entries(answers).forEach(([key, { en, zh, form }]) => {
+  const position = `the example of ${key} in ${ANSWERS}`
+  if (!answerWords.has(key)) errors.push(`${position} belongs to no answer`)
+  if (!hasPhraseForm(en, form)) errors.push(`${position} does not contain ${form}`)
+  // As after "8 a.m.".
+  if (en.includes('..')) errors.push(`${position} ends with two points`)
+  if (!/^[ -~]+$/.test(en) || !/[\u4e00-\u9fff]/.test(zh)) errors.push(`${position} is not a sentence with a translation`)
 })
 
 const KANA_2CHAR_VERBS = {
