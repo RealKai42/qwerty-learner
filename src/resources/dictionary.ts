@@ -2372,7 +2372,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'ielts-listening-answers',
     name: '雅思听力填空',
-    description: '时间、日期、金额、电话、邮编、人名和地址，打开「听写」听着填',
+    description: '打开「听写」，听时间、金额、地址和人名来填',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS_listening_answers.json',
