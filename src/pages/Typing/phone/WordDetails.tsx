@@ -6,6 +6,7 @@ import SheetFrame from '@/components/phone/SheetFrame'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { currentDictInfoAtom, fontSizeConfigAtom, isShowExampleAtom } from '@/store'
 import type { Word } from '@/typings'
+import { getMeaning } from '@/utils/examAnswers'
 import { getNotesUrl } from '@/utils/wordListFetcher'
 import { useAtomValue } from 'jotai'
 import { memo, useEffect, useLayoutEffect, useRef, useState } from 'react'
@@ -16,12 +17,14 @@ type WordDetailsProps = {
   isDictation: boolean
   isListening: boolean
   isTransVisible: boolean
+  /** What is read for the answer of a listening test would give it away. */
+  isAnswerHidden: boolean
   /** The size that the user has set, for a usual size of 1. */
   scale: number
 }
 
 /** The meaning, and the example as long as there is room for all of it. */
-function WordDetails({ word, isDictation, isListening, isTransVisible, scale }: WordDetailsProps) {
+function WordDetails({ word, isDictation, isListening, isTransVisible, isAnswerHidden, scale }: WordDetailsProps) {
   const { t } = useTranslation()
   const { language } = useAtomValue(currentDictInfoAtom)
   const isShowExample = useAtomValue(isShowExampleAtom)
@@ -80,7 +83,7 @@ function WordDetails({ word, isDictation, isListening, isTransVisible, scale }: 
             hasMore ? 'mask-[linear-gradient(#000_calc(100%-34px),transparent)]' : ''
           }`}
         >
-          {isTransVisible ? word.trans.join('；') : '\u00a0'}
+          {isTransVisible ? getMeaning(word, language, isAnswerHidden) : '\u00a0'}
         </div>
         {showExample && example ? (
           <div ref={exampleRef} data-testid="example" className="shrink-0" style={{ fontSize: 15 * scale }}>

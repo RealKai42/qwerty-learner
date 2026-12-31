@@ -4,7 +4,6 @@ import type { WordTyping } from './WordTyping'
 import { toKeyLetter } from './WordTyping'
 import style from './index.module.css'
 import type { KeyboardLayout } from './keyLayout'
-import { ROW_COUNT } from './keyLayout'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { readRussianKey } from '@/utils/cyrillic'
 import { keyOfHangul, readHangulKey } from '@/utils/hangul'
@@ -13,8 +12,9 @@ import { forwardRef, memo, useEffect, useImperativeHandle, useLayoutEffect, useR
 import { useTranslation } from 'react-i18next'
 
 /** A letter of a keyboard that is connected. One with an accent counts as its key here, and ß and œ as both of theirs. */
-function readLetter(key: string): string | undefined {
+function readLetter(key: string, hasDigits: boolean): string | undefined {
   if (key.length !== 1) return undefined
+  if (/\d/.test(key)) return hasDigits ? key : undefined
   const keys = toPlainKeys(key)
   return keys.length > 1 ? key.toLowerCase() : keys[0]
 }
@@ -180,7 +180,11 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(
         // The labels are for the places of the keys. Shift gives another letter there.
         const hangul = hasLabelsRef.current ? readHangulKey(event) : undefined
         const russian = layoutRef.current.alphabet === 'russian' ? readRussianKey(event)?.toLowerCase() : undefined
-        const letter = hangul ? keyOfHangul(hangul) : russian ? toKeyLetter(russian) : readLetter(event.key)
+        const letter = hangul
+          ? keyOfHangul(hangul)
+          : russian
+            ? toKeyLetter(russian)
+            : readLetter(event.key, handlersRef.current.getWord().hasDigits)
         if (!letter) return
         handlersRef.current.onTouch(event.timeStamp)
         handlersRef.current.onPress(
@@ -207,7 +211,7 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(
         aria-label={t('phone.keyboard')}
         className={`${style.keyboard} ${unit > MAX_COVERED_UNIT ? style.largeKeys : ''}`}
       >
-        <div ref={padRef} className="relative" style={{ height: rowHeight * ROW_COUNT }}>
+        <div ref={padRef} className="relative" style={{ height: rowHeight * rows.length }}>
           {rows
             .join('')
             .split('')

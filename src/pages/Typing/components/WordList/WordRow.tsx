@@ -8,6 +8,7 @@ import { currentDictInfoAtom, isKunreiShikiEnabledAtom, phoneticConfigAtom } fro
 import type { WordWithIndex } from '@/typings'
 import { STRESS, findStress } from '@/utils/cyrillic'
 import { useToggleWordBook } from '@/utils/db/word-book'
+import { isExamAnswer } from '@/utils/examAnswers'
 import { hepburnToKunreiShiki } from '@/utils/kana'
 import { stripPhoneticMarks } from '@/utils/phonetic'
 import { getPlainWord, getTextLang, getWrittenWord } from '@/utils/writtenWord'
@@ -63,6 +64,7 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
     else if (!(e.target as Element).closest('button')) wordPronunciationIconRef.current?.play()
   }
 
+  const trans = isWordCovered && isExamAnswer(word, language) ? word.trans.slice(0, 1) : word.trans
   const writtenWord = getWrittenWord(word, language)
   const isNotation = writtenWord !== word.name
   const phonetic =
@@ -116,13 +118,13 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
         </Cell>
         <div className="min-w-0">
           <div className="text-sm leading-6 wrap-break-word text-secondary-foreground">
-            {!isStacked && word.trans.length <= MAX_MEANING_LINES
-              ? word.trans.map((line, i) => (
+            {!isStacked && trans.length <= MAX_MEANING_LINES
+              ? trans.map((line, i) => (
                   <p key={i}>
                     <Meaning text={line} />
                   </p>
                 ))
-              : word.trans.map((line, i) => (
+              : trans.map((line, i) => (
                   <Fragment key={i}>
                     {i > 0 && '；'}
                     <Meaning text={line} />

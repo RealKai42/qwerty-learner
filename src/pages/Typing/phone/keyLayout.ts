@@ -1,5 +1,5 @@
 /** The keys as geometry, and what a finger on them means. */
-export type Alphabet = 'latin' | 'russian'
+export type Alphabet = 'latin' | 'russian' | 'digits'
 type Rows = {
   rows: string[]
   /** How far each row is moved to the right, in keys. */
@@ -9,9 +9,13 @@ type Rows = {
 const ALPHABETS: Record<Alphabet, Rows> = {
   latin: { rows: ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'], start: [0, 0.5, 1.5] },
   russian: { rows: ['йцукенгшщзх', 'фывапролджэ', 'ячсмитьбю'], start: [0, 0, 1] },
+  /** For dates, prices and postcodes. */
+  digits: { rows: ['1234567890', 'qwertyuiop', 'asdfghjkl', 'zxcvbnm'], start: [0, 0, 0.5, 1.5] },
 }
-/** Every keyboard has as many. */
-export const ROW_COUNT = 3
+/** Every keyboard has as many rows of letters. */
+const LETTER_ROWS = 3
+/** The digits are above them. They are as far from each other as the letters of the first row. */
+const toLetterRow = (row: number, rows: string[]) => Math.max(0, row - (rows.length - LETTER_ROWS))
 /** As wide as the keys of a real keyboard, on a phone that is unfolded and on a tablet. Wider ones would be too far apart for the hands. */
 const MAX_UNIT = 100
 /** When the keyboard is split, the left thumb has this many letters of each row. */
@@ -73,7 +77,7 @@ export function createLayout(
   const keys: Record<string, Key> = {}
   rows.forEach((row, r) =>
     row.split('').forEach((letter, i) => {
-      const x = start + (rowStart[r] + i + 0.5) * unit + (i < LEFT_LETTERS[r] ? 0 : gap)
+      const x = start + (rowStart[r] + i + 0.5) * unit + (i < LEFT_LETTERS[toLetterRow(r, rows)] ? 0 : gap)
       keys[letter] = { letter, x, y: (r + 0.5) * rowHeight }
     }),
   )
@@ -86,12 +90,12 @@ export function createLayout(
  * phone.
  */
 export function keyAt(layout: KeyboardLayout, x: number, y: number): string | null {
-  if (y > ROW_COUNT * layout.rowHeight) return null
+  if (y > layout.rows.length * layout.rowHeight) return null
   const left = x - layout.shift[0]
-  const row = Math.max(0, Math.min(2, Math.floor((y - layout.shift[1]) / layout.rowHeight)))
+  const row = Math.max(0, Math.min(layout.rows.length - 1, Math.floor((y - layout.shift[1]) / layout.rowHeight)))
   const distance = (letter: string) => Math.abs(layout.keys[letter].x - left)
   const nearest = layout.rows[row].split('').reduce((best, letter) => (distance(letter) < distance(best) ? letter : best))
-  return distance(nearest) > layout.unit * MAX_DISTANCE[row] ? null : nearest
+  return distance(nearest) > layout.unit * MAX_DISTANCE[toLetterRow(row, layout.rows)] ? null : nearest
 }
 
 /** Where a point is from the middle of a key, in keys and rows. */
@@ -120,7 +124,7 @@ export function isFacing(layout: KeyboardLayout, due: string | null, x: number, 
 function getPlace(letter: string): [number, number] | undefined {
   for (const { rows, start } of Object.values(ALPHABETS)) {
     const row = rows.findIndex((keys) => keys.includes(letter))
-    if (row >= 0) return [start[row] + rows[row].indexOf(letter), row]
+    if (row >= 0) return [start[row] + rows[row].indexOf(letter), row - (rows.length - LETTER_ROWS)]
   }
   return undefined
 }
