@@ -1164,7 +1164,6 @@
     "start": "Review {{total}} words",
     "back": "Back",
     "tooltip": "Words you have practiced, due today: {{total}}",
-    "tooltipNew": "Words for today: {{total}}, {{news}} of them new",
     "note": "Type the word from its meaning. Hold {{key}} to see the answer, and the word comes back tomorrow",
     "noteWithoutHotkey": "Type the word from its meaning. Point at the word to see the answer, and it comes back tomorrow",
     "noteOnPhone": "Type the word from its meaning. Hold the line to look, and the word comes back tomorrow",
@@ -1940,6 +1939,7 @@
     "settings": {
       "title": "Settings",
       "newPerDay": "New words a day",
+      "load0": "No new words, only the ones that you have practiced.",
       "load5": "If you come every day, about 30 reviews a day after two months, or 6 minutes. With many reviews, there are fewer new words.",
       "load10": "If you come every day, about 60 reviews a day after two months, or 12 minutes. With many reviews, there are fewer new words.",
       "load20": "If you come every day, about 120 reviews a day after two months, or 24 minutes. With many reviews, there are fewer new words.",
@@ -1958,16 +1958,11 @@
       "soundDetail": "First the word, and then the example with the answer. The practice has the same setting."
     },
     "pace": {
-      "learned": "{{learned}} / {{total}} words of {{name}} learned from cards or memory",
-      "measured": "About {{time}} to go at this speed",
-      "planned": "With {{count}} new words a day, it takes about {{time}}",
-      "finished": "All of them are learned",
-      "days_one": "1 day",
-      "days_other": "{{count}} days",
-      "months_one": "1 month",
-      "months_other": "{{count}} months",
-      "learnedOnly": "{{learned}} / {{total}} words learned from cards or memory",
-      "known": "{{total}} marked as known"
+      "practiced": "{{name}}: {{practiced}} of {{total}} words practiced",
+      "practicedOnly": "{{practiced}} of {{total}} words practiced",
+      "finished": "All of them are practiced",
+      "known": "{{total}} of these are marked as known",
+      "otherKnown": "Others marked as known: {{total}}"
     },
     "list": {
       "title": "Learned words",

@@ -98,40 +98,6 @@ export function countNewWords(newPerDay: number, reviewCount: number): number {
   return Math.max(Math.ceil(newPerDay * MIN_SHARE), Math.min(newPerDay, Math.round(newPerDay * share)))
 }
 
-/** How much of the new words a day is left after so many days, for a user who comes every day. It comes from a simulation of a year. */
-const NEW_WORD_SHARES = [
-  { until: 30, share: 1 },
-  { until: 60, share: 0.85 },
-  { until: 90, share: 0.72 },
-  { until: 210, share: 0.57 },
-  { until: Infinity, share: 0.4 },
-]
-/** The speed is the one of so many days, once there are enough of them. */
-const SPEED_DAYS = 14
-const MIN_SPEED_DAYS = 7
-/** On fewer days than this, the user has only tried it, or has not been here for a while. */
-const MIN_LEARNING_DAYS = 5
-
-/** In how many days all words are learned. `isMeasured` says that it goes on as in the last days. */
-export function estimateDays(studied: readonly StudiedWord[], leftCount: number, newPerDay: number, today: number) {
-  const days = studied.flatMap(({ learnedDay }) => (learnedDay !== undefined && learnedDay > today - SPEED_DAYS ? [learnedDay] : []))
-  // After a long break, the speed is the one since the user has come back.
-  const length = days.reduce((max, day) => Math.max(max, today - day + 1), 0)
-  const recentCount = days.length
-  if (length >= MIN_SPEED_DAYS && new Set(days).size >= MIN_LEARNING_DAYS)
-    return { days: Math.ceil((leftCount * length) / recentCount), isMeasured: true }
-
-  let left = leftCount
-  let start = 0
-  for (const { until, share } of NEW_WORD_SHARES) {
-    const perDay = newPerDay * share
-    if (left <= perDay * (until - start)) return { days: Math.ceil(start + left / perDay), isMeasured: false }
-    left -= perDay * (until - start)
-    start = until
-  }
-  return { days: 0, isMeasured: false }
-}
-
 /** The new words spread over the reviews, so that neither comes in one block. */
 function mix<T>(reviews: readonly T[], news: readonly T[]): T[] {
   const total = reviews.length + news.length
@@ -145,7 +111,7 @@ function mix<T>(reviews: readonly T[], news: readonly T[]): T[] {
 }
 
 /** The words that were only typed while they were in view, the last ones first. On the first day, it is too soon to ask. */
-const sortMet = (words: readonly StudiedWord[], today: number) =>
+export const sortMet = (words: readonly StudiedWord[], today: number) =>
   words
     .filter((word) => !word.state && !word.today && (word.firstDay ?? today) < today)
     .sort((a, b) => (b.lastPracticeDay ?? 0) - (a.lastPracticeDay ?? 0) || b.mistakeCount - a.mistakeCount)

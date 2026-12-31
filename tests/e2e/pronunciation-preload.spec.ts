@@ -1,4 +1,4 @@
-import { type Page, expect, readWord, test, typeMistake } from './setup'
+import { type Page, expect, readWord, showMistakes, test, typeMistake } from './setup'
 
 /** Outlasts a test. Howler rewinds a sound when it ends, and WebKit may then ask for the file again. */
 function createSilence(seconds: number): Buffer {
@@ -168,6 +168,7 @@ test('a pause keeps the sound that was loaded ahead', async ({ page }) => {
 })
 
 test('a switch never plays the sound that was loaded ahead for another word', async ({ page }) => {
+  await showMistakes(page)
   const requests = await recordRequests(page)
   await start(page)
   const shown = ['cancel']

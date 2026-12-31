@@ -17,7 +17,7 @@ export default function DailyReviewButton() {
   const { isTyping, isFinished, isSavingLastWord } = useContext(PracticeStatusContext)!
   const currentDictId = useAtomValue(currentDictIdAtom)
   const [revision, setRevision] = useState(0)
-  const { total: count, freshCount } = useReviewCount(`${currentDictId}/${isFinished}/${isSavingLastWord}/${revision}`)
+  const count = useReviewCount(`${currentDictId}/${isFinished}/${isSavingLastWord}/${revision}`)
   const startReview = useStartReview()
 
   const start = async () => {
@@ -30,12 +30,7 @@ export default function DailyReviewButton() {
   const label = t('dailyReview.start', { total: count })
   return (
     <div className="relative ml-1 shrink-0 lg:ml-2">
-      <Tooltip
-        content={
-          freshCount > 0 ? t('dailyReview.tooltipNew', { total: count, news: freshCount }) : t('dailyReview.tooltip', { total: count })
-        }
-        placement="bottom"
-      >
+      <Tooltip content={t('dailyReview.tooltip', { total: count })} placement="bottom">
         <button
           type="button"
           aria-label={label}

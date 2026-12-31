@@ -1,6 +1,6 @@
 import { DAY, START, entry, merge, openData, openDevice, saveBackup, wordRecord, writeData } from './backup-helpers'
 import { PHONE_OPTIONS, emulatePhone, phoneResults, readPhoneWord, setBefore, touchKeys, typePhoneWord } from './phone-helpers'
-import { type Page, expect, openOldReview, readWord, test } from './setup'
+import { type Page, expect, openOldReview, readWord, showMistakes, test } from './setup'
 import { readFileSync } from 'node:fs'
 
 const WORDS: string[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf-8')).map(({ name }: { name: string }) => name)
@@ -192,6 +192,7 @@ test('after the words of the word book, the next visit goes back to the dictiona
 })
 
 test('after a review of the mistakes, the next visit goes back to the chapter from before', async ({ page }) => {
+  await showMistakes(page)
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe(WORDS[0])
   await writeData(page, { wordRecords: [wordRecord('remote', START, { id: 1, wrongCount: 2 })] })

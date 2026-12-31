@@ -2,9 +2,9 @@ import {
   activeDictationConfigAtom,
   chapterReviewAtom,
   currentChapterAtom,
-  currentDictIdAtom,
   currentDictInfoAtom,
   hotkeyConfigAtom,
+  isReviewingListAtom,
   missedPracticeAtom,
 } from '@/store'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
@@ -16,7 +16,7 @@ import { useTranslation } from 'react-i18next'
 /** Says at the start of a review, or of the extra practice of the missed words, why the word is hidden, and what to do about it. */
 export default function ReviewNote({ className = '' }: { className?: string }) {
   const { t } = useTranslation()
-  const isDailyReview = useAtomValue(currentDictIdAtom) === DAILY_REVIEW_ID
+  const isReviewingList = useAtomValue(isReviewingListAtom)
   const { isOpen: isDictation, isListening } = useAtomValue(activeDictationConfigAtom)
   const { peek } = useAtomValue(hotkeyConfigAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
@@ -37,8 +37,9 @@ export default function ReviewNote({ className = '' }: { className?: string }) {
       </p>
     )
   }
-  if (!(isDailyReview || isMissedPractice) || !isDictation || isListening) return null
-  const texts = isMissedPractice ? 'missedPractice' : 'dailyReview'
+  if (!(isReviewingList || isMissedPractice) || !isDictation || isListening) return null
+  // Only the review of today is where the words come back.
+  const texts = isMissedPractice || dictionary.id !== DAILY_REVIEW_ID ? 'missedPractice' : 'dailyReview'
 
   return (
     <p className={`pointer-events-none text-sm text-muted-foreground ${className}`}>
