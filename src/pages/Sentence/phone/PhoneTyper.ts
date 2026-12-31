@@ -1,5 +1,5 @@
-import type { LineDraft, LineTyper, TyperEvents, TyperLine } from '../SentenceTyper'
-import { MAX_KEY_GAP, MAX_WORD_GAP, MISTAKES_TO_HINT, MISTAKES_TO_SHOW, findCore, isLetterMistakes } from '../SentenceTyper'
+import type { Blank, LineDraft, LineTyper, TyperEvents, TyperLine } from '../SentenceTyper'
+import { MAX_KEY_GAP, MAX_WORD_GAP, MISTAKES_TO_HINT, MISTAKES_TO_SHOW, findCore, isInBlanks, isLetterMistakes } from '../SentenceTyper'
 import type { Press } from '@/pages/Typing/phone/Fingers'
 import type { TypeResult } from '@/pages/Typing/phone/WordTyping'
 import { WordTyping, createRhythm, isKeyLetter, toPlain } from '@/pages/Typing/phone/WordTyping'
@@ -61,7 +61,7 @@ export class PhoneTyper implements LineTyper {
       text
         .split(/\s+/)
         .filter(Boolean)
-        .map((part): PhoneTextWord => {
+        .map((part, index): PhoneTextWord => {
           const characters = part.split('')
           const hasKeys = characters.some(isKeyLetter)
           const word = {
@@ -74,7 +74,7 @@ export class PhoneTyper implements LineTyper {
             version: 0,
             shakeCount: 0,
           }
-          const isCovered = hasKeys && this.isInCover(word)
+          const isCovered = hasKeys && this.isInCover(word, index)
           return { ...word, isCovered, typing: this.createTyping(part, isCovered) }
         }),
     )
@@ -181,10 +181,10 @@ export class PhoneTyper implements LineTyper {
   }
 
   /** Hides more words in the sentences after the current one. */
-  addBlanks(line: number, blanks: string[]) {
+  addBlanks(line: number, blanks: Blank[]) {
     this.lines[line] = { ...this.lines[line], blanks: [...this.lines[line].blanks, ...blanks] }
-    this.wordsByLine[line].forEach((word) => {
-      if (word.isCovered || !word.hasKeys || !this.isInCover(word)) return
+    this.wordsByLine[line].forEach((word, index) => {
+      if (word.isCovered || !word.hasKeys || !this.isInCover(word, index)) return
       word.isCovered = true
       this.startAnew(word)
     })
@@ -327,9 +327,12 @@ export class PhoneTyper implements LineTyper {
     return { correctCount: sum(({ rightCount }) => rightCount), wrongCount: sum(({ wrongCount }) => wrongCount) }
   }
 
-  private isInCover({ characters, start, end, line }: Pick<PhoneTextWord, 'characters' | 'start' | 'end' | 'line'>): boolean {
+  private isInCover(
+    { characters, start, end, line }: Pick<PhoneTextWord, 'characters' | 'start' | 'end' | 'line'>,
+    index: number,
+  ): boolean {
     const { hides, blanks } = this.lines[line]
-    return hides === 'all' || (hides === 'blanks' && blanks.includes(characters.slice(start, end).join('').toLowerCase()))
+    return hides === 'all' || (hides === 'blanks' && isInBlanks(blanks, characters.slice(start, end), index))
   }
 
   private createTyping(text: string, isCovered: boolean): WordTyping {

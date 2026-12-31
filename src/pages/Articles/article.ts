@@ -1,8 +1,6 @@
 import type { CleanLine } from './cleanText'
 import { countWords } from './cleanText'
 import { findPart, splitParts } from './parts'
-import { findCore } from '@/pages/Sentence/SentenceTyper'
-import { findTargets } from '@/pages/Sentence/findTargets'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
 import { fetchChapterText, isChapterTextId } from '@/utils/chapterTexts'
@@ -146,36 +144,6 @@ export type Outcome = {
   kind: 'finished' | 'open' | 'exercise'
   /** The last time in the same way and in the same place, a computer or a phone. */
   before?: ArticleScore
-}
-
-/** A sentence with more words has two of them hidden. */
-const LONG_SENTENCE = 12
-
-/**
- * The words to hide in a sentence: the ones that the user had trouble with, and long ones, but no names.
- * In the text of a chapter, they are the words and phrases of the chapter instead of the long ones. A text that has moved to another
- * chapter has none, and is as any other article. `isFull`: most words of the text are words of the chapters.
- */
-export function pickBlanks(text: string, missed: string[], chapterWords?: string[], isFull = false): string[] {
-  const words = text.split(' ').map((word) => word.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, ''))
-  const count = words.length > LONG_SENTENCE ? 2 : 1
-  // German nouns have a capital, as English names do, and a Korean word has few letters.
-  const isLong = isFull ? /^(?:[\p{L}'-]{4,}|[\uac00-\ud7a3]{3})$/u : /^[a-z][a-z'-]{3,}$/
-  if (chapterWords?.length) {
-    const parts = text.split(' ').map((part) => ({ characters: Array.from(part), ...findCore(Array.from(part)) }))
-    const targets = findTargets(parts, chapterWords)
-    // A target keeps its digits, as the typer compares the whole word: 1980s, mp3. A number that was missed is not hidden: no one can guess it.
-    const names = parts.map(({ characters, start, end }) => characters.slice(start, end).join('').toLowerCase())
-    const found = names.filter((_, index) => targets.has(index) || missed.includes(words[index].toLowerCase()))
-    if (!isFull) return found
-    return found.sort((a, b) => Number(missed.includes(b)) - Number(missed.includes(a)) || b.length - a.length).slice(0, count)
-  }
-  const known = words.filter((word) => missed.includes(word.toLowerCase()))
-  const long = words
-    .filter((word) => isLong.test(word) && !missed.includes(word))
-    .sort((a, b) => b.length - a.length)
-    .slice(0, Math.max(0, count - known.length))
-  return [...known, ...long].map((word) => word.toLowerCase())
 }
 
 /** Changes the text of an article that the user has pasted. The sentences that stay keep their results. */

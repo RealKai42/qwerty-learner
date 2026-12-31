@@ -1,23 +1,13 @@
 import type { LineResult } from '../Sentence/SentenceTyper'
 import { useReadAloud } from '../Sentence/useReadAloud'
 import type { Article, Results } from './article'
-import {
-  createProgress,
-  editArticle,
-  findUntyped,
-  isStarted,
-  loadArticle,
-  pickBlanks,
-  placeAt,
-  startOver,
-  toResults,
-  touch,
-} from './article'
+import { createProgress, editArticle, findUntyped, isStarted, loadArticle, placeAt, startOver, toResults, touch } from './article'
 import type { ArticleLocationState, ArticleNotice } from './articleState'
 import { articleNoticeAtom } from './articleState'
 import type { CleanLine } from './cleanText'
 import { createPastedArticle } from './pasteArticle'
 import { savePasteDraft } from './pasteDraft'
+import { pickBlanks } from './pickBlanks'
 import { finishRound, recordFinishedArticle } from './rounds'
 import { useArticleSaving } from './useArticleSaving'
 import { useArticleInvite } from '@/components/Donation'
