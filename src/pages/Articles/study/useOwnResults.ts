@@ -112,13 +112,15 @@ export function useOwnResults(props: OwnResultsProps): ArticleResultsView {
           text: t('sentence.result.retry', { total: missed.length }),
           onClick: () => onExercise(missed, 'missed'),
         },
-      rest.length > 0 && {
-        text:
-          rest.length > MAX_AT_ONCE
-            ? t('study.end.firstWords', { total: rest.length, count: MAX_AT_ONCE })
-            : t('study.end.restWords', { count: rest.length }),
-        onClick: change(() => page.learnAgain(rest)),
-      },
+      // One kind of words at a time: these come when the others are learned.
+      main === goOn &&
+        rest.length > 0 && {
+          text:
+            rest.length > MAX_AT_ONCE
+              ? t('study.end.firstWords', { total: rest.length, count: MAX_AT_ONCE })
+              : t('study.end.restWords', { count: rest.length }),
+          onClick: change(() => page.learnAgain(rest)),
+        },
       count === 0 && { text: t('study.end.readAgain'), onClick: change(page.readAgain) },
       !!next && { text: t('article.back'), onClick: onLeave },
     ] as (ArticleResultsView['others'][number] | false)[]
