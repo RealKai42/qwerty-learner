@@ -11366,7 +11366,7 @@ const russianDicts: DictionaryResource[] = [
   {
     id: 'russian-forms',
     name: '俄语不规则变化',
-    description: '「我写」「很多朋友」「三个人一起」里要单独记的形式，按时、格、命令式分组',
+    description: '「我写」「很多朋友」「三个人一起」里要单独记的形式，按时态、格和命令式分组',
     category: '俄语学习',
     tags: ['语法'],
     url: '/dicts/Russian_Forms.json',
