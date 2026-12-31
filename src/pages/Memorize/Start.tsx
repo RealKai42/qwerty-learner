@@ -61,7 +61,7 @@ export default function Start({ session, settings, otherReview, onStart }: Start
           <p className="mt-2 text-[15px] text-secondary-foreground tabular-nums">{parts.join(t('common.comma'))}</p>
           <div className="mt-6 space-y-3 border-t border-border pt-5 text-[15px] leading-relaxed text-secondary-foreground">
             <p>{t(goal === 'spell' ? 'memorize.start.howSpell' : 'memorize.start.how')}</p>
-            {isBehind && <p>{t('memorize.start.behind')}</p>}
+            {isBehind && settings.newPerDay > 0 && <p>{t('memorize.start.behind')}</p>}
             {hasSource && (
               <div className="flex flex-wrap items-center gap-x-3">
                 <p>{t('memorize.start.source', { name: sourceName })}</p>

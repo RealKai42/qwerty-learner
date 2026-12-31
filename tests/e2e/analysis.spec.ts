@@ -328,7 +328,7 @@ test('the words with mistakes can be practiced from here', async ({ page }) => {
   const button = page.getByRole('button', { name: '练这 2 个词' })
   await button.focus()
   await page.keyboard.press('Enter')
-  await expect.poll(() => readWord(page)).toBe('explosive')
+  await expect.poll(() => readWord(page)).toBe('_'.repeat('explosive'.length))
 })
 
 test('a chapter opens from its square', async ({ page }) => {

@@ -1,4 +1,4 @@
-import { type Locator, type Page, expect, readWord, test } from './setup'
+import { type Locator, type Page, expect, readWord, showMistakes, test } from './setup'
 
 const practiceLink = (page: Page, name: string) => page.getByRole('navigation', { name: '练习内容' }).getByRole('link', { name })
 const title = (page: Page, name: string) => page.getByRole('heading', { name, exact: true })
@@ -185,6 +185,7 @@ test('with the keyboard, the sidebar opens a page, and typing still goes to the 
 })
 
 test('the practice of the mistakes leads back to the dictionary, and can go on from the error book', async ({ page }) => {
+  await showMistakes(page)
   await makeMistakes(page, 3)
   await page.getByRole('link', { name: '查看错题本' }).click()
   await page.getByRole('button', { name: '开始练习' }).click()

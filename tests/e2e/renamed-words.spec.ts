@@ -1,6 +1,6 @@
 import type { Data, Row } from './backup-helpers'
 import { DAY, START, entry, merge, openData, openDevice, readData, saveBackup, wordRecord, writeData } from './backup-helpers'
-import { expect, openOldReview, readWord, test } from './setup'
+import { expect, openOldReview, readWord, showMistakes, test } from './setup'
 import type { Browser, Page } from '@playwright/test'
 
 // "achive" became "achieve" in this dictionary, which also had the word in the right spelling.
@@ -47,6 +47,7 @@ test('the error book shows one word for both spellings, and undoing the removal 
 
 test('the practice of the mistakes has the corrected word', async ({ browser }) => {
   const page = await openWith(browser, { wordRecords: [old()] })
+  await showMistakes(page)
   await page.goto('/error-book')
   await page.getByRole('button', { name: '开始练习' }).click()
   await expect.poll(() => readWord(page)).toBe('achieve')
@@ -179,6 +180,7 @@ test('a word that was written as one follows the correction to two, in the mista
     wordRecords: [wordRecord('aminoacid', TODAY, { dict, wrongCount: 1, mistakes: { 5: ['x'] } })],
     wordBook: [entry('aminoacid', { dict })],
   })
+  await showMistakes(page)
   for (const path of ['/word-book', '/error-book']) {
     await page.goto(path)
     await expect(page.getByRole('listitem')).toHaveCount(1)

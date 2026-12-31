@@ -3,6 +3,11 @@ import { PHONE_OPTIONS, emulatePhone, getKey, setBefore } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
 import { readFileSync } from 'node:fs'
 
+// The words are on show, so that a test can read which one comes.
+test.beforeEach(({ page }) =>
+  page.addInitScript(() => localStorage.setItem('mistakesConfig', '{"isDictation":false,"isTransVisible":true}')),
+)
+
 type Mistake = { word: string; dict: string; wrongCount: number; chapter?: number; timeStamp?: number; isPeeked?: boolean }
 
 const wordsOf = (file: string): string[] =>

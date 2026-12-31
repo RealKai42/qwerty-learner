@@ -1,4 +1,4 @@
-import { type Page, closeNewDialog, expect, readWord, test } from './setup'
+import { type Page, closeNewDialog, expect, readWord, showMistakes, test } from './setup'
 
 async function setStorage(page: Page, values: Record<string, unknown>) {
   await page.addInitScript((entries) => {
@@ -167,6 +167,7 @@ test('the word book and a review do not lose the place from before them', async 
 })
 
 test('switching between the error book, a review, the word book, and dictionaries keeps every place', async ({ page }) => {
+  await showMistakes(page)
   const startPractice = async (list: string) => {
     await page.getByRole('link', { name: `查看${list}` }).click()
     await page.getByRole('button', { name: '开始练习' }).click()

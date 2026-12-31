@@ -44,7 +44,7 @@ export default function PhoneResults() {
     ...(canRepeat
       ? [
           { id: 'repeat', text: t('result.repeat'), action: results.repeat },
-          { id: 'dictate', text: t('result.dictation'), action: results.dictate },
+          ...(results.canDictate ? [{ id: 'dictate', text: t('result.dictation'), action: results.dictate }] : []),
         ]
       : []),
   ]

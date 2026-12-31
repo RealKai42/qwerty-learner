@@ -440,7 +440,7 @@ test.describe('a new word that the user knows makes room for another one', () =>
     await expect(page.getByText('1 / 5')).toBeVisible()
     for (const name of WORDS.slice(7, 12)) await answer(page, name, true)
     await expect(page.getByRole('heading', { name: '今天的 5 个词记完了' })).toBeVisible()
-    await expect(page.getByText(/共 \d+ 个词，用卡片或默写记过 5\s个，熟词 7 个/)).toBeVisible()
+    await expect(page.getByText(/共 [\d,]+ 个词，练过 5\s个，另有没练过的熟词 7 个/)).toBeVisible()
     expect((await answers(page)).map(([name]) => name)).toEqual(WORDS.slice(7, 12))
   })
 
@@ -466,7 +466,7 @@ test.describe('a new word that the user knows makes room for another one', () =>
 
 test('another dictionary is chosen from the start page, and leads back to it', async ({ page }) => {
   await openWith(page)
-  await expect(page.getByText(/共 \d+ 个词，用卡片或默写记过 0\s个，每天 10 个，大约要 \d+ 个月/)).toBeVisible()
+  await expect(page.getByText(/共 [\d,]+ 个词，练过 0\s个$/)).toBeVisible()
   await button(page, '换词典').click()
   await expect(page).toHaveURL(/\/gallery/)
   await page.keyboard.press('Escape')
@@ -552,9 +552,35 @@ test('the review of today has its name on the page too, and its words are not ca
   await expect(page.getByText(/^练过的词 3 个，新词 7 个/)).toBeVisible()
 })
 
-test('a time of many years is not shown', async ({ page }) => {
-  await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'dict', hasStarted: false } })
-  await expect(page.getByText(/^共 \d+ 个词，用卡片或默写记过 0\s个$/)).toBeVisible()
+test('without new words, only the practiced ones come', async ({ page }) => {
+  await openWith(
+    page,
+    { wordRecords: WORDS.slice(0, 3).map((name) => wordRecord(name, daysAgo(3))), knownWords: [entry(WORDS[0]), entry(WORDS[9])] },
+    { memorizeConfig: { newPerDay: 0, goal: 'know', source: 'dict', hasStarted: false } },
+  )
+  await expect(page.getByRole('heading', { name: '今天 2 个词' })).toBeVisible()
+  await expect(page.getByText(/共 [\d,]+ 个词，练过 3\s个，其中熟词 1 个，另有没练过的熟词 1 个$/)).toBeVisible()
+})
+
+test('without new words, more of them are only offered while there are practiced ones', async ({ page }) => {
+  await openWith(
+    page,
+    { wordRecords: WORDS.slice(0, 7).map((name) => wordRecord(name, daysAgo(3))) },
+    { memorizeConfig: { newPerDay: 0, goal: 'know', source: 'dict', hasStarted: false } },
+  )
+  await begin(page)
+  const finish = async (count: number) => {
+    for (let i = 0; i < count; i++) {
+      await button(page, /^看答案/).waitFor()
+      await page.keyboard.press(' ')
+      await page.keyboard.press('j')
+    }
+  }
+  await finish(5)
+  await press(page, '再来 2 个')
+  await finish(2)
+  await expect(page.getByRole('heading', { name: '今天的 7 个词记完了' })).toBeVisible()
+  await expect(button(page, /^再来/)).toHaveCount(0)
 })
 
 test('the back of the card saves a word, Space remembers it, and the last page opens the forgotten ones', async ({ page }) => {
@@ -838,11 +864,11 @@ test.describe('the practice from before', () => {
     await expect(page.getByRole('heading', { name: '今天 10 个词' })).toBeVisible()
   })
 
-  test('once the user has begun with the cards, the review has the new words too, and says so', async ({ page }) => {
+  test('once the user has begun with the cards, the review still has only practiced words', async ({ page }) => {
     const memorizeConfig = { newPerDay: 10, goal: 'spell', source: 'dict', hasStarted: true }
     await openWith(page, { cards: [cardRecord('remote', daysAgo(4))] }, { memorizeConfig }, '/')
-    await reviewButton(page, 11).hover()
-    await expect(page.getByRole('tooltip')).toContainText('今天要记 11 个，其中新词 10 个')
+    await reviewButton(page, 1).click()
+    await expect(word(page, 'remote')).toBeVisible()
   })
 
   test('new words begin at the chapter of the user', async ({ page }) => {
@@ -1136,8 +1162,8 @@ test.describe('on a phone', () => {
 })
 
 test.describe('the learned words', () => {
-  const list = (page: Page) => page.getByRole('list', { name: '背过的词' }).getByRole('listitem')
-  const link = (page: Page) => page.getByRole('link', { name: '背过的词' })
+  const list = (page: Page) => page.getByRole('list', { name: '考过的词' }).getByRole('listitem')
+  const link = (page: Page) => page.getByRole('link', { name: '考过的词' })
   const search = (page: Page) => page.getByRole('searchbox', { name: '搜索单词或释义' })
   /** Due since long ago, due tomorrow, and in some days. */
   const learned = () => [
@@ -1153,7 +1179,7 @@ test.describe('the learned words', () => {
     await expect(button(page, /^开始/)).toBeVisible()
     await expect(link(page)).toHaveCount(0)
     await page.goto('/learned-words')
-    await expect(page.getByText('还没有背过的词')).toBeVisible()
+    await expect(page.getByText('还没有考过的词')).toBeVisible()
     await button(page, '去记单词').click()
     await expect(button(page, /^开始/)).toBeVisible()
   })
@@ -1162,7 +1188,7 @@ test.describe('the learned words', () => {
     await openWith(page, { cards: learned() })
     await link(page).click()
     await expect(page).toHaveURL(/learned-words$/)
-    await expect(page).toHaveTitle(/背过的词/)
+    await expect(page).toHaveTitle(/考过的词/)
     await expect(list(page)).toHaveCount(4)
     await expect(list(page).nth(0)).toContainText('该复习了')
     await expect(list(page).nth(1)).toContainText('该复习了')

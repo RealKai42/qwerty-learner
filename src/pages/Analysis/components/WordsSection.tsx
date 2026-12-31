@@ -18,7 +18,7 @@ const MIN_GROWTH_WEEKS = 3
 function ReviewButton() {
   const { t } = useTranslation()
   const [revision, setRevision] = useState(0)
-  const { total: count } = useReviewCount(revision)
+  const count = useReviewCount(revision)
   const startReview = useStartReview()
   if (count === 0) return null
 

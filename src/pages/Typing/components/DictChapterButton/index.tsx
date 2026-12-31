@@ -8,7 +8,7 @@ import { TOOL_BUTTON, TOOL_ICON } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'
 import { getDictionaryNameParts } from '@/i18n/dictionary'
-import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
+import { chapterReviewAtom, currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { getChapterName } from '@/utils'
 import range from '@/utils/range'
@@ -39,6 +39,7 @@ export const DictChapterButton = () => {
   const isDailyReview = currentDictInfo.id === DAILY_REVIEW_ID
   const { previous, goBack } = useListPractice()
   const isReviewMode = useAtomValue(isReviewModeAtom)
+  const isReviewing = useAtomValue(chapterReviewAtom) !== null
   const nextPageState = useNextPageState()
 
   const leaveExtraPractice = useLeaveExtraPractice()
@@ -103,7 +104,10 @@ export const DictChapterButton = () => {
             disabled: isEmptyChapter(index),
           }))}
         >
-          <ListButton tooltip={t('header.switchChapter')}>{getChapterName(currentDictInfo, currentChapter)}</ListButton>
+          <ListButton tooltip={t('header.switchChapter')}>
+            {getChapterName(currentDictInfo, currentChapter)}
+            {isReviewing && `${t('common.comma')}${t('autoReview.part')}`}
+          </ListButton>
         </Select>
       )}
     </div>
