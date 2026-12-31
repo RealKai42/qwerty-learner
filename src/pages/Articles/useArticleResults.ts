@@ -2,6 +2,7 @@ import { getTroubleWords } from '../Sentence/session'
 import { getTotals } from '../Sentence/totals'
 import type { Article, Outcome, Results } from './article'
 import { findUntyped, preloadArticle, toRecord } from './article'
+import type { ArticleLocationState } from './articleState'
 import { readKind } from './articleState'
 import type { Meaning } from './meanings'
 import type { LibraryArticle } from '@/resources/articles'
@@ -11,6 +12,7 @@ import { readAllProgress } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { useLocation } from 'react-router-dom'
 
 /** How much of the start of the article the share picture shows. */
 const QUOTE_SENTENCES = 2
@@ -44,6 +46,9 @@ export function useArticleResults(props: ArticleResultsProps) {
   const { t, i18n } = useTranslation()
   const { kind, mode, before } = outcome
   const { library, text } = article
+  // Opened from the list, the text of a chapter leads back there, and not to the next chapter.
+  const { isFromList } = (useLocation().state as ArticleLocationState | null) ?? {}
+  const leaveText = t(library?.chapterText && !isFromList ? 'result.next' : 'article.back')
   const record = useMemo(() => toRecord(results), [results])
   const { count, cleanCount, wpm, accuracy, seconds } = getTotals({ results: record })
   const troubleWords = useMemo(() => getTroubleWords({ results: record }), [record])
@@ -96,10 +101,10 @@ export function useArticleResults(props: ArticleResultsProps) {
         ? [t('article.result.typeRest', { total: untyped.length }), onGoOn]
         : [t('article.restart'), () => onRestart()]
       : library?.chapterText
-        ? [t('result.next'), onLeave]
+        ? [leaveText, onLeave]
         : next
           ? [t('article.result.next', { name: getName(next) }), () => onOpen(next.id)]
-          : [t('article.back'), onLeave]
+          : [leaveText, onLeave]
   const isReady = kind === 'open' || next !== undefined
 
   const title =
@@ -141,7 +146,7 @@ export function useArticleResults(props: ArticleResultsProps) {
           },
         ]
       : []),
-    ...(kind === 'open' || next ? [{ text: t(library?.chapterText ? 'result.next' : 'article.back'), onClick: onLeave }] : []),
+    ...(kind === 'open' || next ? [{ text: leaveText, onClick: onLeave }] : []),
   ]
 
   return {

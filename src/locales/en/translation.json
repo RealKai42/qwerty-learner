@@ -606,6 +606,11 @@
       "continue": "Continue",
       "continueName": "Continue {{name}}"
     },
+    "startHere": {
+      "label": "Start here",
+      "start": "Start",
+      "startName": "Start {{name}}"
+    },
     "languages": "Language",
     "moreLanguages": "More",
     "fewerLanguages": "Less",
@@ -688,7 +693,7 @@
     "it": "Italian",
     "pt": "Portuguese",
     "pt-br": "Portuguese (Brazil)",
-    "romaji": "Romaji",
+    "romaji": "Japanese",
     "hapin": "Hapin",
     "zh": "Mandarin",
     "ja": "Japanese",
@@ -985,6 +990,7 @@
     },
     "start": "Start practicing",
     "slogan": "Words learning and English muscle memory training software designed for keyboard workers",
+    "otherLanguages": "Also for Japanese, Korean, German, French and 5 more languages",
     "freeFor": "Open source, non-profit, and free for {{days, number}} days."
   },
   "keyboard": {
@@ -1156,6 +1162,7 @@
     "start": "Review {{total}} words",
     "back": "Back",
     "tooltip": "Words you have practiced, due today: {{total}}",
+    "tooltipNew": "Words for today: {{total}}, {{news}} of them new",
     "note": "Type the word from its meaning. Hold {{key}} to see the answer, and the word comes back tomorrow",
     "noteWithoutHotkey": "Type the word from its meaning. Point at the word to see the answer, and it comes back tomorrow",
     "noteOnPhone": "Type the word from its meaning. Hold the line to look, and the word comes back tomorrow",
@@ -1201,6 +1208,8 @@
     "typed": "Typed before",
     "empty": "No example sentences in this dictionary yet",
     "notEnglish": "Typing sentences is for English only for now",
+    "backToWords": "Back to the words",
+    "otherLanguageDetail": "The words still come with their examples.",
     "emptyDetail": "Choose another dictionary, or type the sentences of CET-4. Most English dictionaries have sentences.",
     "chooseDictionary": "Change dictionary",
     "openDefault": "Type the CET-4 sentences",
@@ -1362,6 +1371,9 @@
     "showAll": "Show all {{total}}",
     "picks": "Articles with words you have practiced",
     "practicedWords": "{{total}} practiced words: {{words}}",
+    "chapterTexts": "Texts for {{name}}",
+    "libraryEnglish": "Articles in English",
+    "introOther": "The library below is in English. You can also paste an English text of your own.",
     "library": "Library",
     "kind": "Kind",
     "kinds": {
@@ -1764,6 +1776,7 @@
   },
   "dailyWords": {
     "title": "Daily Five",
+    "titleEnglish": "Daily Five (English)",
     "place": "Word {{number}} of {{total}}",
     "more": "More words",
     "menu": {
@@ -1847,6 +1860,19 @@
   },
   "memorize": {
     "title": "Memorize",
+    "language": {
+      "title": "{{total}} words to review today ({{name}})",
+      "titleNone": "No words to review today ({{name}})",
+      "how": "Type each word from its meaning. One that you forget comes back tomorrow.",
+      "none": "New words are in the chapters. The ones you have typed come back here after some days, up to 20 at a time.",
+      "start": "Start the review",
+      "titleDone": "The review of today is done ({{name}})",
+      "done": "The words you forgot come back tomorrow.",
+      "doneMore": "More words are due, if you have time for another set.",
+      "more": "Another set",
+      "code": "Code",
+      "other": "{{total}} more words to review ({{name}})"
+    },
     "loadFailed": "The words did not load",
     "loadFailedDetail": "Check your connection and try again. What you have done is kept.",
     "saveFailed": "The browser could not save the last answer. It will be tried again with the next word",

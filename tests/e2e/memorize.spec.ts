@@ -552,23 +552,6 @@ test('the review of today has its name on the page too, and its words are not ca
   await expect(page.getByText(/^练过的词 3 个，新词 7 个/)).toBeVisible()
 })
 
-test('English cards sound English, also for who practices Japanese, which keeps its sounds', async ({ page, context }) => {
-  const sounds: string[] = []
-  context.on('request', (request) => request.url().includes('audio=cancel') && sounds.push(request.url()))
-  const readAccent = () => page.evaluate(() => JSON.parse(localStorage.getItem('pronunciation') ?? '{}').type as string)
-  await page.addInitScript(() => localStorage.setItem('currentDict', '"japanese001"'))
-  await openWith(page, { cards: [cardRecord('cancel', daysAgo(5))] }, {}, '/')
-  await expect.poll(readAccent).toBe('romaji')
-  await page.getByRole('link', { name: '记单词' }).click()
-  await begin(page)
-  await expect(word(page, 'cancel')).toBeVisible()
-  await expect(page.getByText(/^美 \[/)).toBeVisible()
-  await expect.poll(() => sounds.length).toBeGreaterThan(0)
-  expect(sounds.filter((url) => !url.includes('type=2'))).toEqual([])
-  // Another tab may be on the practice, so the setting stays.
-  expect(await readAccent()).toBe('romaji')
-})
-
 test('a time of many years is not shown', async ({ page }) => {
   await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'dict', hasStarted: false } })
   await expect(page.getByText(/^共 \d+ 个词，用卡片或默写记过 0\s个$/)).toBeVisible()
@@ -842,12 +825,24 @@ test.describe('the practice from before', () => {
     await expect(word(page, 'salary')).toBeVisible()
   })
 
-  test('once the user has begun with the cards, the button of the practice has the new words too', async ({ page }) => {
+  test('new words alone are no review, also when the user has begun with the cards', async ({ page }) => {
     await openWith(page)
     await begin(page)
-    await answer(page, 'cancel', true)
+    await expect(word(page, 'cancel')).toBeVisible()
     await page.keyboard.press('Escape')
-    await expect(reviewButton(page, 9)).toBeVisible()
+    await expect(page.getByText('按任意键开始')).toBeVisible()
+    // Longer than the count takes.
+    await page.waitForTimeout(1000)
+    await expect(button(page, /^今日复习/)).toHaveCount(0)
+    await page.goto('/memorize')
+    await expect(page.getByRole('heading', { name: '今天 10 个词' })).toBeVisible()
+  })
+
+  test('once the user has begun with the cards, the review has the new words too, and says so', async ({ page }) => {
+    const memorizeConfig = { newPerDay: 10, goal: 'spell', source: 'dict', hasStarted: true }
+    await openWith(page, { cards: [cardRecord('remote', daysAgo(4))] }, { memorizeConfig }, '/')
+    await reviewButton(page, 11).hover()
+    await expect(page.getByRole('tooltip')).toContainText('今天要记 11 个，其中新词 10 个')
   })
 
   test('new words begin at the chapter of the user', async ({ page }) => {
@@ -862,12 +857,10 @@ test.describe('the practice from before', () => {
   })
 })
 
-test('a dictionary in another language says so, and the review of its words stays as it was', async ({ page }) => {
+test('the words of a code dictionary have their own review', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('currentDict', '"coder"'))
   await openWith(page, { wordRecords: [wordRecord('python', daysAgo(3), { dict: 'coder' })] })
-  await expect(page.getByText('记单词现在只支持英语')).toBeVisible()
-  await press(page, '去词库')
-  await expect(page).toHaveURL(/\/gallery/)
+  await expect(page.getByRole('heading', { name: '今天有 1 个编程词要复习' })).toBeVisible()
 })
 
 test('without a connection, the page says so and tries again', async ({ page }) => {
@@ -988,6 +981,60 @@ test.describe('the answers are not lost', () => {
     const data = await readData(page)
     expect(data.cards).toHaveLength(2)
     expect(data.wordRecords).toHaveLength(1)
+  })
+})
+
+/** Enough records for a reminder to save them, all of today, so that they are not asked. */
+const manyRecords = () => Array.from({ length: 250 }, () => wordRecord('cancel', now()))
+const oneDue = () => ({ cards: [cardRecord('remote', daysAgo(4))], wordRecords: manyRecords() })
+const RECORDS_REMINDER = /你的 [\d,]+ 条练习记录/
+
+test('the end of the cards reminds of a backup as the other results do, but not who only comes back to the page', async ({ page }) => {
+  // As in the browsers that can't save to a folder.
+  await page.addInitScript(() => delete (window as { showDirectoryPicker?: unknown }).showDirectoryPicker)
+  await openWith(page, oneDue(), {}, '/')
+  await reviewButton(page, 1).click()
+  await answer(page, 'remote', true)
+  await expect(page.getByRole('heading', { name: '今天的 1 个词记完了' })).toBeVisible()
+  await expect(page.getByText(RECORDS_REMINDER)).toBeVisible()
+  await page.reload()
+  await expect(page.getByRole('heading', { name: '今天的 1 个词记完了' })).toBeVisible()
+  await page.waitForTimeout(1000)
+  await expect(page.getByText(RECORDS_REMINDER)).toHaveCount(0)
+})
+
+test.describe('on an iPhone', () => {
+  test.use({
+    ...PHONE_OPTIONS,
+    userAgent:
+      'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1',
+  })
+
+  test('the end of the cards has the tips of the other results, and the weekly backup can be turned off again', async ({ page }) => {
+    await emulatePhone(page)
+    await page.addInitScript(() => delete (window as { showDirectoryPicker?: unknown }).showDirectoryPicker)
+    await setBefore(page, { hasStartedOnPhone: true, hasSeenReviewIntro: true })
+    await page.goto('/')
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    await addData(page, oneDue())
+    await page.goto('/memorize?review')
+    await press(page, /^看答案/)
+    await press(page, /^想起来了/)
+    await expect(page.getByRole('heading', { name: '今天的 1 个词记完了' })).toBeVisible()
+    await expect(page.getByText('把网站加到主屏幕，记录不会被清掉')).toBeVisible()
+    await expect(page.getByText(RECORDS_REMINDER)).toBeVisible()
+    await expectToFitPhone(page)
+    const download = page.waitForEvent('download')
+    await button(page, '开启').click()
+    await download
+    await expect(page.getByText(/^已开启，以后每周最多一份/)).toBeVisible()
+
+    await page.goto('/settings#data')
+    const weekly = page.getByRole('switch', { name: '每周自动下载一份备份' })
+    await expect(weekly).toBeChecked()
+    await weekly.click()
+    await expect(weekly).not.toBeChecked()
+    await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('backupInfo') ?? '{}').isAutoDownload)).toBe(false)
   })
 })
 

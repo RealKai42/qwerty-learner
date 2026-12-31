@@ -11,12 +11,15 @@ import { Kbd } from '@/components/ui/kbd'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
+import BackupReminder from '@/pages/Typing/components/ResultScreen/BackupReminder'
+import HomeScreenTip from '@/pages/Typing/phone/HomeScreenTip'
 import { memorizeConfigAtom } from '@/store/memorizeAtom'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { DaySummary, PlanSettings } from '@/utils/memorize'
 import { isEnglish } from '@/utils/memorize'
 import { MORE_NEW_WORDS } from '@/utils/memorize/plan'
 import { useSetAtom } from 'jotai'
+import type { ReactNode } from 'react'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconChevronRight from '~icons/tabler/chevron-right'
@@ -24,6 +27,12 @@ import IconChevronRight from '~icons/tabler/chevron-right'
 type SummaryProps = {
   summary: DaySummary
   settings: PlanSettings
+  /** The way to the words of another language. */
+  otherReview?: ReactNode
+  /** Whether another language is practiced, and only the English words that are due were asked. */
+  isBesideLanguage?: boolean
+  /** Whether the user has just done the last card, and does not only come back to the page. */
+  hasFinished: boolean
   /** Returns whether there were more words. */
   onMore: () => Promise<boolean>
   /** The last word, when it was marked as known. */
@@ -34,7 +43,17 @@ type SummaryProps = {
 }
 
 /** All of today is done, or there was nothing to do. */
-export default function Summary({ summary, settings, known, onMore, onUndo, onClose }: SummaryProps) {
+export default function Summary({
+  summary,
+  settings,
+  otherReview,
+  isBesideLanguage = false,
+  hasFinished,
+  known,
+  onMore,
+  onUndo,
+  onClose,
+}: SummaryProps) {
   const { t, i18n } = useTranslation()
   const isPhone = useIsPhone()
   const setConfig = useSetAtom(memorizeConfigAtom)
@@ -72,13 +91,13 @@ export default function Summary({ summary, settings, known, onMore, onUndo, onCl
       ? t('memorize.done.left', { total: leftCount })
       : isWordBookEmpty
         ? t('memorize.done.wordBookEmpty')
-        : !canHaveNew
+        : !canHaveNew && !isBesideLanguage
           ? t('memorize.done.notEnglish')
           : hasNoMore
             ? t(settings.source === 'wordBook' ? 'memorize.done.noMoreWordBook' : 'memorize.done.noMore')
             : undefined
   const tomorrow = tomorrowCount > 0 ? t('memorize.done.tomorrow', { total: tomorrowCount }) : t('memorize.done.tomorrowNone')
-  const isGalleryOffered = settings.source === 'dict' && !canHaveMore
+  const isGalleryOffered = settings.source === 'dict' && !canHaveMore && !isBesideLanguage
   const moreText = leftCount > 0 ? t('memorize.done.moreReviews') : t('memorize.done.more', { total: MORE_NEW_WORDS })
   const other = canHaveMore
     ? { text: moreText, onClick: more }
@@ -126,6 +145,7 @@ export default function Summary({ summary, settings, known, onMore, onUndo, onCl
             <p className="mt-3 text-[15px] leading-relaxed text-secondary-foreground">{note ?? tomorrow}</p>
             {summary.hasLearned && <LearnedLink className="mt-3 text-[15px]" />}
             {buttons}
+            {otherReview}
           </div>
         ) : (
           <div className="mx-auto my-auto w-full max-w-[560px] py-4">
@@ -171,6 +191,13 @@ export default function Summary({ summary, settings, known, onMore, onUndo, onCl
             )}
             {summary.hasLearned && <LearnedLink className="mt-2 text-[15px]" />}
             {buttons}
+            {otherReview}
+            {hasFinished && (
+              <>
+                {isPhone && <HomeScreenTip />}
+                <BackupReminder className={isPhone ? 'mt-4' : 'mt-7'} />
+              </>
+            )}
           </div>
         )}
       </div>

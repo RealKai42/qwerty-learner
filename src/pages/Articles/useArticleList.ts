@@ -63,6 +63,8 @@ export type ArticleItem = {
   detail?: string
   library?: LibraryArticle
   text?: IArticleText
+  /** A text of a chapter, which is in none of the other lists. */
+  isChapterText?: boolean
   progress?: IArticleProgress
 }
 

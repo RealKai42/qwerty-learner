@@ -52,6 +52,7 @@ export default function PhoneWelcome() {
                 </span>
               ))}
             </h1>
+            <p className="mt-3 text-[15px] text-muted-foreground">{t('about.otherLanguages')}</p>
             <p className="mt-4 text-[17px] leading-relaxed text-balance text-secondary-foreground">{t('about.welcome.lead')}</p>
             <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-1">
               <button

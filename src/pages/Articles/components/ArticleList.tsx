@@ -7,6 +7,7 @@ import { EMPTY_DRAFT, readPasteDraft, savePasteDraft } from '../pasteDraft'
 import type { ArticleItem, ArticleListData } from '../useArticleList'
 import { hasPlace, isDone, useArticleList, useArticleListData } from '../useArticleList'
 import { useArticleSaving } from '../useArticleSaving'
+import { useChapterTextItems } from '../useChapterTextItems'
 import { usePaste } from '../usePaste'
 import ArticleMenu from './ArticleMenu'
 import ArticleSearchInput from './ArticleSearchInput'
@@ -28,8 +29,9 @@ import { getArticleUrl } from '@/utils/articleUrl'
 import { deletePastedArticle, saveProgress } from '@/utils/db/articles'
 import { isControlChosenByKeyboard, isControlFocused, isDialogOpen } from '@/utils/hotkeys'
 import { useSetAtom } from 'jotai'
-import type { KeyboardEvent, ReactNode } from 'react'
+import type { KeyboardEvent, MouseEvent, ReactNode } from 'react'
 import { useLayoutEffect, useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
@@ -78,6 +80,8 @@ function List({ data, onOpen }: ListProps) {
   const isEnglish = i18n.language === 'en'
   const setNotice = useSetAtom(articleNoticeAtom)
   const list = useArticleList(data)
+  const chapterTexts = useChapterTextItems(data)
+  const isLibraryForeign = chapterTexts && !chapterTexts.isEnglish
   const { query, setQuery, isSearching, kinds, kind, setKind, last, shownOwn, pickedItems, shown, getPlace } = list
   const [session, setSession] = useState<PasteSession>()
   const [draft, setDraft] = useState(readPasteDraft)
@@ -147,6 +151,9 @@ function List({ data, onOpen }: ListProps) {
     const rows = Array.from(listRef.current?.querySelectorAll<HTMLElement>('[data-row]') ?? [])
     const isDown = event.key === 'ArrowDown'
     const at = rows.indexOf(target)
+    // Whoever has just chosen a kind goes to its articles, and not to the first row of the page.
+    const isAtKind = at === -1 && (kind !== kinds[0] || !!target.closest('[role="group"]'))
+    const firstOfKind = isAtKind && isDown ? rows.find((row) => row.closest('[data-library]')) : undefined
     const next =
       target === search
         ? isDown
@@ -154,14 +161,23 @@ function List({ data, onOpen }: ListProps) {
           : undefined
         : !isDown && (at === 0 || (isSearching && at === 1))
           ? search
-          : // From anywhere else, the first article is next.
-            rows[Math.max(0, at) + (isDown ? 1 : -1)]
+          : (firstOfKind ??
+            // From anywhere else, the first article is next.
+            rows[Math.max(0, at) + (isDown ? 1 : -1)])
     event.preventDefault()
     next?.focus()
     if (next === rows[0]) listRef.current?.closest('[data-scroll]')?.scrollTo({ top: 0 })
   }
   const onKeyDownRef = useRef(onKeyDown)
   onKeyDownRef.current = onKeyDown
+
+  /** The button leaves, and the first of the new rows gets the focus, so that the keys go on from there. */
+  const showAll = (show: () => void) => (event: MouseEvent<HTMLElement>) => {
+    const section = event.currentTarget.closest('section')
+    const count = section?.querySelectorAll('[data-row]').length ?? 0
+    flushSync(show)
+    section?.querySelectorAll<HTMLElement>('[data-row]')[count]?.focus()
+  }
 
   const renderMenu = ({ id, name, text, progress }: ArticleItem) =>
     text && (
@@ -200,7 +216,7 @@ function List({ data, onOpen }: ListProps) {
   )
 
   const renderRow = (item: ArticleItem, list: RowList = 'other') => {
-    const { id, library } = item
+    const { id, library, text } = item
     const rowId = getRowId(id, list)
     const isPlaceShown = hasPlace(item.progress)
     return (
@@ -215,7 +231,7 @@ function List({ data, onOpen }: ListProps) {
           type="button"
           data-row
           // Without the menu, the text ends where the line under it does.
-          className={`${ROW} ${library ? '-mr-2' : ''}`}
+          className={`${ROW} ${text ? '' : '-mr-2'}`}
           onClick={(e) => {
             leftFrom = { rowId, top: e.currentTarget.getBoundingClientRect().top }
             open(id)
@@ -224,14 +240,15 @@ function List({ data, onOpen }: ListProps) {
           onFocus={() => preloadArticle(id)}
         >
           {renderName(item)}
-          {library && (
+          {(library || (item.isChapterText && isPlaceShown)) && (
             <span
               data-testid="place"
               className={`shrink-0 text-[13px] whitespace-nowrap tabular-nums ${isPlaceShown ? 'text-brand' : 'text-muted-foreground'}`}
             >
               {isPlaceShown
                 ? `${isDone(item) ? '✓ ' : ''}${getPlace(item)}`
-                : `${t(`article.levels.${library.level}`)}${t('common.comma')}${t('common.wordCount', { total: library.wordCount.toLocaleString() })}`}
+                : library &&
+                  `${t(`article.levels.${library.level}`)}${t('common.comma')}${t('common.wordCount', { total: library.wordCount.toLocaleString() })}`}
             </span>
           )}
         </button>
@@ -279,7 +296,7 @@ function List({ data, onOpen }: ListProps) {
         onKeyDown={onKeyDown}
       >
         <div ref={listRef} className="w-full pb-10">
-          <p className="mb-5 text-[15px] text-muted-foreground">{t('article.intro')}</p>
+          <p className="mb-5 text-[15px] text-muted-foreground">{t(isLibraryForeign ? 'article.introOther' : 'article.intro')}</p>
           <PasteEntry
             draft={draft}
             onOpen={() => setSession({ draft: draft ?? EMPTY_DRAFT })}
@@ -334,6 +351,22 @@ function List({ data, onOpen }: ListProps) {
             </section>
           )}
 
+          {chapterTexts && !isSearching && chapterTexts.shown.length > 0 && (
+            <section aria-label={chapterTexts.title} className="mt-7">
+              <h2 className={`mb-1 ${HEADING}`}>{chapterTexts.title}</h2>
+              <ul>{chapterTexts.shown.map((item) => renderRow(item))}</ul>
+              {chapterTexts.total > chapterTexts.shown.length && (
+                <button
+                  type="button"
+                  className="mt-1 -ml-2 rounded-sm px-2 py-2 text-sm text-brand hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
+                  onClick={showAll(chapterTexts.showAll)}
+                >
+                  {t('article.showAll', { total: chapterTexts.total })}
+                </button>
+              )}
+            </section>
+          )}
+
           {shownOwn.length > 0 && !isSearching && (
             <section aria-label={t('article.own')} className="mt-7">
               <h2 className={`mb-1 ${HEADING}`}>{t('article.own')}</h2>
@@ -341,8 +374,8 @@ function List({ data, onOpen }: ListProps) {
               {list.ownCount > shownOwn.length && (
                 <button
                   type="button"
-                  className="mt-1 rounded-sm px-2 py-2 text-sm text-brand hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
-                  onClick={list.showAllOwn}
+                  className="mt-1 -ml-2 rounded-sm px-2 py-2 text-sm text-brand hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
+                  onClick={showAll(list.showAllOwn)}
                 >
                   {t('article.showAll', { total: list.ownCount })}
                 </button>
@@ -357,9 +390,11 @@ function List({ data, onOpen }: ListProps) {
             </section>
           )}
 
-          <section aria-label={t('article.library')} className="mt-8">
+          <section aria-label={t('article.library')} data-library className="mt-8">
             <div className="mb-1 flex flex-wrap items-center gap-x-4 gap-y-1">
-              <h2 className={HEADING}>{t(isSearching ? 'article.search.results' : 'article.library')}</h2>
+              <h2 className={HEADING}>
+                {t(isSearching ? 'article.search.results' : isLibraryForeign ? 'article.libraryEnglish' : 'article.library')}
+              </h2>
               {isSearching ? (
                 <p role="status" className="py-1 text-[13px] text-muted-foreground">
                   {shown.length > 0
