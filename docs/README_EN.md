@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  Free, open-source, no sign-up required — works right in your browser on desktop and mobile
+  Free, open-source, no sign-up required — works right in your browser on desktop and mobile. For English and nine more languages
 </p>
 
 <p align="center">
@@ -54,25 +54,6 @@ Qwerty Learner also has a Visual Studio Code extension (50,000+ installs). With 
 - **Plugin**: [VSCode Plugin Market](https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner)
 - **Project**: [GitHub](https://github.com/RealKai42/qwerty-learner-vscode)
 
-## 🚀 Quick Deploy
-
-### Vercel
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FRealKai42%2Fqwerty-learner)
-
-1. Update `Vercel Build & Development Settings` -> `Output Directory` to `build`
-2. Click Deploy
-
-### Docker
-
-```sh
-git clone https://github.com/RealKai42/qwerty-learner.git
-cd qwerty-learner
-docker compose up -d
-```
-
-Open `http://localhost:8990/` (Nginx listens on port `5173` inside the container; adjust the mapping in [docker-compose.yaml](../docker-compose.yaml)).
-
 ## ✨ Design Goals
 
 Qwerty Learner is designed for people who type English in their daily work and English is not their mother tongue. It is common for them to type faster in their native language than in English. This is mainly because they have built strong [muscle memory][mm] through years of typing in their native language, while their muscle memory for English words and phrases is relatively weak — causing them to "forget how to spell" mid-typing.
@@ -95,41 +76,56 @@ Qwerty Learner is also helpful for developers. It has built-in dictionaries of w
 
 ## 🛠 Features
 
-Pick a dictionary and type through its chapters. The words you have typed come back for review when it is time, and you meet them again in sentences and articles. Everything else is optional.
+Pick a dictionary and type through its chapters. After a chapter, you can type a short text that uses its words, and the words you have typed come back for review when it is time. Everything else is optional.
 
 ### Type Words
 
 **IPA, pronunciation and examples**: While typing, Qwerty Learner shows the [IPA][ipa] of the current word and reads it aloud, in American or British English and at the speed you like. Over 90% of the English entries have an example sentence with a Chinese translation. Hold `Tab` to see common phrases and tips.
 
-**Dictation mode**: After finishing a chapter, Qwerty Learner asks if you want to dictate it, to consolidate the words you learned. You can also switch it on at any time and hide all letters, the vowels, the consonants, or some at random.
+**Dictation mode**: After finishing a chapter, Qwerty Learner asks if you want to dictate it, to consolidate the words you learned. You can also switch it on at any time and hide all letters, the vowels, the consonants, or some at random, and even hide how many letters there are.
 
 **Listen**: Hear only the sound and spell the word. The meaning appears when you are done.
+
+**Key hints**: A keyboard under the word shows where the next key is and which finger types it. It is off by default; turn it on in the "…" menu.
 
 [ipa]: https://en.wikipedia.org/wiki/International_Phonetic_Alphabet
 
 ### Remember Them
 
 - **Auto review**: Each chapter ends with a few words from earlier, typed from their meaning. The better you know a word, the longer it stays away; the ones you forgot are back tomorrow. It is on for new users and can be turned off at any time.
-- **Memorize**: Flashcards. As in Anki, see the word, recall the meaning, and turn the card. Once you know a word well, you spell it. You choose how many new words a day, and the [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) algorithm plans the reviews. A word with several common meanings has an example for each of them, and a list of the words you have learned shows when each one comes back. For English dictionaries.
+- **Memorize**: Flashcards. See the word, recall the meaning, and turn the card. Once you know a word well, you spell it. You choose how many new words a day, and the [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) algorithm plans the reviews. A word with several common meanings has an example for each of them, and a list of the words you have learned shows when each one comes back. For English dictionaries.
 - **Error book, saved words and known words**: Mistakes are recorded for you, and any word can be saved with one click. Both lists can be practiced and exported. Words you mark as known are skipped in every dictionary.
 
 <div align="center">
   <img src="./memorize.png" alt="Qwerty Learner Memorize Page" width="100%" />
 </div>
 
-### Use Them: Sentences, Articles and Daily Five
+### Use Them: Short Texts, Sentences and Articles
 
-- **Sentences**: The example sentences of your dictionary. Type them as you see them, then with blanks, and the next day from the Chinese alone.
+- **A short text after each chapter**: A little story or article with the words you just typed. They stand out in bold, and can be left out for a second round. There are **2,900+** of them, for CET-4, CET-6, Kaoyan, Gaokao, IELTS, TOEFL, GRE, TEM-4, TEM-8, New Concept English and several series of new middle and high school textbooks, and some for Korean, German, French and Spanish. They are written by AI, and each one was read and revised.
+- **Sentences**: The example sentences of your dictionary. Type them as you see them, then with blanks, and the next day from the Chinese alone. For English dictionaries.
 - **Articles**: **300+ articles** with Chinese translations: fables, classics, speeches, poems and technical writing. You can also paste in your own.
 - **Daily Five**: Five words a day. Guess each word from the phrases it is used in, at one of three levels.
 
 <div align="center">
-  <img src="./articles.png" alt="Qwerty Learner Article Practice" width="100%" />
+  <img src="./chapter-text.png" alt="Qwerty Learner Short Text After a Chapter" width="100%" />
+</div>
+
+### Other Languages
+
+Japanese, Korean, German, French, Spanish, Russian, Portuguese, Italian and Indonesian have **20 or more** dictionaries each, most of them with Chinese meanings, example sentences and pronunciation. The keyboard you have is enough:
+
+- **Korean and Russian**: Follow the keys that light up on the keyboard on the screen, without switching your input method. This works on the phone too. Russian words show their stress.
+- **Japanese**: Type romaji, Hepburn or Kunrei.
+- **German, French, Spanish and others**: Type e for é, n for ñ and ss for ß. There is no need to look for special letters.
+
+<div align="center">
+  <img src="./languages.png" alt="Qwerty Learner Korean Practice" width="100%" />
 </div>
 
 ### Dictionaries & Custom Import
 
-**800+ built-in dictionaries (700,000+ entries)**, from school textbooks and Chinese college exams to IELTS, TOEFL and GRE, plus words for developers, programming APIs, Japanese, German, Korean, French, Spanish and other languages. See [the full range below](#-dictionaries--api-thesaurus).
+**960+ built-in dictionaries (820,000+ entries)**, from school textbooks and Chinese college exams to IELTS, TOEFL and GRE, plus words for many kinds of work, words for developers, programming APIs and nine other languages. See [the full range below](#-dictionaries--api-thesaurus).
 
 If yours is missing, import your own list by pasting text or dragging in an Excel, CSV, TXT or Markdown file. Contributions of more dictionaries are always welcome.
 
@@ -151,7 +147,7 @@ The statistics show how well you know each word, how much you practiced each day
 
 ### On Your Phone
 
-The phone version has its own keyboard for words, sentences and articles. A tablet with a keyboard works as well.
+The phone version has its own keyboard for words, short texts, sentences and articles. A tablet with a keyboard works as well.
 
 <div align="center">
   <img src="./mobile.png" alt="Qwerty Learner on a Phone" width="100%" />
@@ -196,6 +192,25 @@ Environment check & one-click install scripts:
 - Environment check: [scripts/pre-check.ps1](../scripts/pre-check.ps1) (Windows) / [scripts/pre-check.sh](../scripts/pre-check.sh) (macOS)
 - Install & start: [scripts/install.ps1](../scripts/install.ps1) (Windows 10 1709+ with `winget`) / [scripts/install.sh](../scripts/install.sh) (macOS with `homebrew`)
 
+## 🚀 Quick Deploy
+
+### Vercel
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FRealKai42%2Fqwerty-learner)
+
+1. Update `Vercel Build & Development Settings` -> `Output Directory` to `build`
+2. Click Deploy
+
+### Docker
+
+```sh
+git clone https://github.com/RealKai42/qwerty-learner.git
+cd qwerty-learner
+docker compose up -d
+```
+
+Open `http://localhost:8990/` (Nginx listens on port `5173` inside the container; adjust the mapping in [docker-compose.yaml](../docker-compose.yaml)).
+
 ## 📜 Changelog
 
 The [changelog](https://qwerty.kaiyi.cool/changelog/en/) has every year of updates since the first commit in January 2021, and the people who made them.
@@ -215,16 +230,30 @@ The [changelog](https://qwerty.kaiyi.cool/changelog/en/) has every year of updat
 
 ## 📕 Dictionaries & API Thesaurus
 
-Browse all **800+ dictionaries (700,000+ entries)** directly on the site's Dictionary Gallery:
+Browse all **960+ dictionaries (820,000+ entries)** directly on the site's Dictionary Gallery:
 
-| Category                 | Coverage                                                                                                                                   |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| **K-12 Textbooks**       | Major Chinese primary, middle, and high school textbook series (new & classic), Zhongkao / Gaokao core vocabularies                        |
-| **College & Grad Exams** | CET-4 / CET-6, Kaoyan, TEM-4 / TEM-8, PETS, college English textbooks                                                                      |
-| **International Exams**  | IELTS, TOEFL, GRE, GMAT, SAT / ACT, PTE, KET / PET / FCE, CEFR C1/C2, BEC / TOEIC, Duolingo                                                |
-| **Everyday & Domain**    | High-frequency word lists (COCA, Oxford 3000/5000, NGSL), New Concept English, RAZ / EF leveled readers, roots, medical/aviation           |
-| **Coding & APIs**        | Developer vocabulary, Linux commands, OI / XCPC, JavaScript, Python, Java, Rust, C#, Go, SQL APIs & keywords, AI terms                     |
-| **Other Languages**      | Japanese (Kana, JLPT N1–N5, Hepburn & Kunrei romaji), German, Korean, French, Spanish, Kazakh ([Hapin](https://ha-pin.js.org)), Indonesian |
+| Category                 | Coverage                                                                                                                         |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| **K-12 Textbooks**       | Major Chinese primary, middle, and high school textbook series (new & classic), Zhongkao / Gaokao core vocabularies              |
+| **College & Grad Exams** | CET-4 / CET-6, Kaoyan, TEM-4 / TEM-8, PETS, college English textbooks                                                            |
+| **International Exams**  | IELTS, TOEFL, GRE, GMAT, SAT / ACT, PTE, KET / PET / FCE, CEFR C1/C2, BEC / TOEIC, Duolingo                                      |
+| **Everyday & Domain**    | High-frequency word lists (COCA, Oxford 3000/5000, NGSL), New Concept English, RAZ / EF leveled readers, roots, medical/aviation |
+| **Coding & APIs**        | Developer vocabulary, Linux commands, OI / XCPC, JavaScript, Python, Java, Rust, C#, Go, SQL APIs & keywords, AI terms           |
+
+Other languages:
+
+| Language       | Dictionaries | Coverage                                                                                                                          |
+| -------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| **Japanese**   | 44           | Kana, JLPT N1–N5, common textbooks, EJU, loanwords, four-character idioms, verb pairs, part-time jobs, anime, news                |
+| **German**     | 25           | Goethe A1–B1, B2, academic German, irregular verbs, prepositions, idioms, offices, health, driving, jobs, nursing, engineering    |
+| **Indonesian** | 21           | First words to B2, affixes, everyday speech, news, travel, food, renting, factories, mines, building sites, business, trade       |
+| **Korean**     | 20           | TOPIK beginner to advanced, Yonsei textbooks, studying, food, shopping, health, dramas, work, idioms, loanwords                   |
+| **French**     | 20           | Common words and the next ones, verb forms, prepositions, genders, colloquial words, travel, study, health, work, Canadian French |
+| **Spanish**    | 20           | Common words and the next ones, verb forms, prepositions, colloquial words, travel, study, health, trade, Latin America           |
+| **Russian**    | 20           | School syllabuses, A1–B1, aspect and verbs of motion, cases, idioms, travel, study, science, business, engineering, culture       |
+| **Portuguese** | 20           | First words to C1, verb forms, idioms, news, paperwork, health, trade, shops, building and mines, law of Macau, Brazil            |
+| **Italian**    | 20           | First words to B2, verb forms, driving theory, restaurants, health, renting, travel, design, trade, music scores, opera           |
+| **Kazakh**     | 2            | 3,000 basic words, with [Hapin](https://ha-pin.js.org)                                                                            |
 
 Special thanks to early community dictionary & API contributors:
 
