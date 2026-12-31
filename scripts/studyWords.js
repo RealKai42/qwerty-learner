@@ -78,7 +78,9 @@ const BETTER = new Map(
     prep: 'n. 准备；预备\nv. 做准备，预备',
     slate: 'vt. (常用被动)安排，预定\nn. 石板；板岩\nadj. 石板色的',
     spank: 'vt. 打(小孩)屁股\nadv. (spanking new) 崭新的',
+    fumble: 'v. 笨手笨脚地做；摸索\nn. 笨拙的处理',
     sucker: 'n. 容易上当的人；吸盘；(sucker for) 对…着迷的人\nv. 欺骗，诱骗',
+    wince: 'v. (因疼痛或尴尬)皱眉，龇牙咧嘴\nn. 皱眉',
   }),
 )
 const PARTS = [/(^|[^a-z])(v|vt|vi)\b/i, /(^|[^a-z])n\b/i, /(^|[^a-z])(adj|a|adv)\b/i, /(^|[^a-z])pl\b/i, /(^|[^a-z])(adv|conj|prep)\b/i]

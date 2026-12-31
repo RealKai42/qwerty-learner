@@ -8,7 +8,8 @@ const MAX_WORDS = 12
 const BYLINE = /^(?:(?:written|words|story|text|photos?|photographs?|edited|reviewed|illustrations?)\s+)?by\s+(?=\S)/i
 const IN_BYLINE = /^(?:["'(]*[A-Z].*|and|&|de|van|von|der|of|for|the)$/
 const READING_TIME = /\b\d+\s*-?\s*min(?:ute)?s?\s+read\b/i
-const DATE = /^(?:(?:published|updated|posted|last (?:updated|modified|edited))\b.{0,40}\d{4}\b|[A-Z][a-z]+ \d{1,2}, \d{4}\b)/i
+const DATE =
+  /^(?:(?:published|updated|posted|last (?:updated|modified|edited))\b.{0,40}\d{4}\b|(?:(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*,? )?(?:[A-Z][a-z]+ \d{1,2}, |\d{1,2} [A-Z][a-z]+ )\d{4}\b)/i
 const CREDIT = /^(?:credits?|(?:photo(?:graph)?|image|picture|illustration)s?(?: (?:credits?|by|courtesy(?: of)?))?)\s*:/i
 
 const isByline = (text: string) =>
@@ -22,26 +23,37 @@ const isByline = (text: string) =>
 export const isPageRow = (text: string) =>
   text.split(/\s+/).length <= MAX_WORDS && (isByline(text) || READING_TIME.test(text) || DATE.test(text) || CREDIT.test(text))
 
-/** With fewer words, the last row of a menu is hardly a title, unless the name of the author is below it. */
-const MIN_TITLE_WORDS = 4
+/** Buttons and notes with as many words as a title. */
+const ACTION =
+  /^(?:skip to|sign (?:up|in)|log in|subscribe (?:to|for|now)|support (?:us|our|independent)|listen to this|share (?:this|on)|follow us|open in|download (?:the|our)|get (?:the|our) (?:app|newsletter)|already a|this (?:article|story|post) (?:is|was)|we use cookies)\b/i
+/** A title and the line under it have so many words, and the names in a menu do not. */
+const MIN_TITLE_WORDS = 5
+/** A shorter one is known by its place: right over the text, or over the name of the author. */
+const MIN_SHORT_TITLE_WORDS = 4
+/** The first menu is at the top of a page. */
+const MAX_TOP = 2
 
 /** The numbers of the sentences that look like the menus and buttons of a page. */
 export function findMenuLines(lines: TextLine[]): number[] {
-  const rows = toDraft(lines).split('\n')
+  const draft = toDraft(lines).split('\n')
   let line = -1
-  const lineByRow = rows.map((row) => (row ? ++line : -1))
-  const found = Array.from(findClutter(rows.join('\n')))
+  const lineByRow = draft.map((row) => (row ? ++line : -1))
+  const found = Array.from(findClutter(draft.join('\n')))
     .map((row) => lineByRow[row])
     .filter((line) => line >= 0 && lines[line].code === undefined)
     .sort((a, b) => a - b)
 
-  // The title is a short row too, right between the first menu and the text.
-  const firstEnd = found.findIndex((line, at) => found[at + 1] !== line + 1)
-  let title = firstEnd
-  while (title >= 0 && isPageRow(lines[found[title]].text)) title--
-  if (title < 0 || found[firstEnd] === lines.length - 1) return found
-  const isTitle = title < firstEnd || lines[found[title]].text.split(/\s+/).length >= MIN_TITLE_WORDS
-  return isTitle ? found.filter((_, at) => at !== title) : found
+  // The title and what is under it are short rows too, between the first menu and the text.
+  const end = found.findIndex((line, at) => found[at + 1] !== line + 1)
+  if (end < 0 || found[0] > MAX_TOP || found[end] === lines.length - 1) return found
+  const count = (line: number) => lines[line].text.split(/\s+/).length
+  const rows = found.slice(0, end + 1).filter((line) => !isPageRow(lines[line].text) && !ACTION.test(lines[line].text))
+  const titles = rows.filter((line) => count(line) >= MIN_TITLE_WORDS)
+  if (titles.length > 0) return found.filter((line) => !titles.includes(line))
+  const last = rows.filter((line) => count(line) > 1).pop()
+  if (last === undefined) return found
+  const isTitle = count(last) >= MIN_SHORT_TITLE_WORDS || (last < found[end] && isByline(lines[last + 1].text))
+  return isTitle ? found.filter((line) => line !== last) : found
 }
 
 /** The rows of the text itself, or all of them when there is nothing else. */

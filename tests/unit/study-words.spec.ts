@@ -191,6 +191,19 @@ test.describe('a page that was pasted as a whole', () => {
     expect(findMenuLines(lines).map((line) => lines[line].text)).toContain('Skip to main content')
   })
 
+  test('keeps its title and the line under it, whatever is between them and the text', () => {
+    const body = PAGE.split('\n\n').slice(-3).join('\n\n')
+    const top = ['Open in app', 'Sign up', 'Sign in', 'Search', '', 'This article is more than 2 months old', '']
+    const title = ['The Quiet Joy of Fixing Things Yourself', '', 'What a leaky faucet taught me about patience', '']
+    const author = ['Hannah Brooks', 'Follow', '6 min read', 'Nov 14, 2026', 'Listen', 'Share', '']
+    const { lines } = parseText([...top, ...title, ...author, body].join('\n'))
+    const menu = findMenuLines(lines)
+    const left = lines.filter((_, index) => !menu.includes(index)).map(({ text }) => text)
+    expect(left.slice(0, 2)).toEqual(['The Quiet Joy of Fixing Things Yourself', 'What a leaky faucet taught me about patience'])
+    expect(left[2]).toMatch(/^Astronomers/)
+    expect(withoutPageRows(lines)[0].text).toBe('The Quiet Joy of Fixing Things Yourself')
+  })
+
   test('has no new words in the rows about its author', () => {
     const picked = pick(PAGE)
     expect(picked).toContain('trove')
@@ -210,6 +223,7 @@ test.describe('a page that was pasted as a whole', () => {
       'Photo: Jane Doe/AP',
       '12-minute read',
       'Updated March 3, 2025',
+      'Thu 15 Oct 2026 07.00 BST',
     ])
       expect(isPageRow(text), text).toBe(true)
   })

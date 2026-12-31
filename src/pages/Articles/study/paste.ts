@@ -21,7 +21,10 @@ export function guessName(lines: TextLine[]): string {
   const rows = withoutPageRows(lines)
   const [{ text, code }] = rows
   const isTitle =
-    code === undefined && text.length <= MAX_NAME_LENGTH && !/[.,;:]["')]*$/.test(text) && rows[1]?.paragraph !== rows[0].paragraph
+    code === undefined &&
+    text.length <= MAX_NAME_LENGTH &&
+    !/[.,;:]["')]*$/.test(text) &&
+    (rows[1]?.paragraph !== rows[0].paragraph || /^["'(]*[A-Z]/.test(rows[1].text))
   return isTitle ? text : toArticleName(rows)
 }
 
