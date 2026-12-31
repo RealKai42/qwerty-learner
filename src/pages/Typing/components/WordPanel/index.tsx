@@ -19,6 +19,7 @@ import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
+import { getOwnDict } from '@/hooks/useWordAccent'
 import {
   activeDictationConfigAtom,
   chapterReviewAtom,
@@ -84,7 +85,9 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   const neighboursRef = useFadeOnChange<HTMLDivElement>(currentWord)
   const nextWord = words[index + 1] as Word | undefined
 
-  usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, currentLanguage), nextWord?.notation, isTyping)
+  usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, currentLanguage), nextWord?.notation, isTyping, {
+    dict: getOwnDict(nextWord),
+  })
 
   const typeLetterRef = useRef<(action: WordUpdateAction) => void>()
   const reloadCurrentWordComponent = useCallback(() => {

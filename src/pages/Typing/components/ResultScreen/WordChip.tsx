@@ -2,6 +2,7 @@ import { MissedWordNote } from '../WordPanel/components/Example'
 import styles from './index.module.css'
 import WrittenWord from '@/components/WrittenWord'
 import usePronunciationSound from '@/hooks/usePronunciation'
+import { getOwnDict } from '@/hooks/useWordAccent'
 import { currentDictInfoAtom } from '@/store'
 import type { WordWithIndex } from '@/typings'
 import { getPlainWord } from '@/utils/writtenWord'
@@ -21,7 +22,7 @@ type WordChipProps = {
 /** A word that needs more practice, and why. A click reads it aloud. */
 export default function WordChip({ word, wrongCount, index, isPeeked }: WordChipProps) {
   const { t } = useTranslation()
-  const { play, stop } = usePronunciationSound(word.name, false, word.notation)
+  const { play, stop } = usePronunciationSound(word.name, false, word.notation, false, { dict: getOwnDict(word) })
   const { language } = useAtomValue(currentDictInfoAtom)
   const trans = word.trans.join('；')
   let reason = t('missedPractice.skipped')

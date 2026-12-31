@@ -1,4 +1,5 @@
 import { useStableCallback } from './useStableCallback'
+import { useWordAccent } from './useWordAccent'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { pronunciationConfigAtom } from '@/store'
 import type { LanguageType } from '@/typings'
@@ -9,9 +10,15 @@ import type { RefObject } from 'react'
 import { useEffect, useState } from 'react'
 
 /** Reads the example of a word that is on show. Only one of the two can be heard at once. */
-export function useExampleReader(text: string | undefined, wordRef: RefObject<WordPronunciationIconRef>, language: LanguageType = 'en') {
-  const { type, volume, rate } = useAtomValue(pronunciationConfigAtom)
-  const isBrazilian = language === 'pt' && type === 'pt-br'
+export function useExampleReader(
+  text: string | undefined,
+  wordRef: RefObject<WordPronunciationIconRef>,
+  language: LanguageType = 'en',
+  dict?: string,
+) {
+  const { volume, rate } = useAtomValue(pronunciationConfigAtom)
+  const type = useWordAccent({ language, dict })
+  const isBrazilian = type === 'pt-br'
   const [isReading, setIsReading] = useState(false)
   const [hasFailed, setHasFailed] = useState(false)
 
