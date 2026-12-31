@@ -14,10 +14,12 @@ export type TyperSettings = {
   isStrict: boolean
 }
 
+/** A word to hide: in lower case, wherever it is in the sentence, or by its place, from 0. */
+export type Blank = string | number
+
 export type TyperLine = {
   text: string
-  /** Words to hide, in lower case. */
-  blanks: string[]
+  blanks: Blank[]
   hides: 'nothing' | 'blanks' | 'all'
 }
 
@@ -95,7 +97,7 @@ export interface LineTyper {
   readonly lineShare: number
   readonly subscribe: (listener: () => void) => () => void
   isCovered(word: SpokenWord): boolean
-  addBlanks(line: number, blanks: string[]): void
+  addBlanks(line: number, blanks: Blank[]): void
   restoreDraft(line: number, draft: LineDraft): void
   goToLine(line: number): void
   goOn(): void
@@ -150,6 +152,9 @@ export function findCore(characters: string[]): { start: number; end: number } {
   return { start: Math.max(first, 0), end }
 }
 
+export const isInBlanks = (blanks: Blank[], core: string[], index: number) =>
+  blanks.includes(index) || blanks.includes(core.join('').toLowerCase())
+
 /** A draft comes from the storage, where anything can be. */
 export const isLetterMistakes = (value: unknown): value is LetterMistakes =>
   typeof value === 'object' &&
@@ -201,7 +206,7 @@ export class SentenceTyper implements LineTyper {
       text
         .split(/\s+/)
         .filter(Boolean)
-        .map((part): TyperWord => {
+        .map((part, index): TyperWord => {
           const characters = Array.from(part)
           const { start, end } = findCore(characters)
           return {
@@ -219,7 +224,7 @@ export class SentenceTyper implements LineTyper {
             typed: [],
             isPeeked: false,
             isFinished: false,
-            isBlank: blanks.includes(characters.slice(start, end).join('').toLowerCase()),
+            isBlank: isInBlanks(blanks, characters.slice(start, end), index),
             time: 0,
             version: 0,
             bumpCount: 0,
@@ -321,12 +326,14 @@ export class SentenceTyper implements LineTyper {
   }
 
   /** Hides more words in the sentences after the current one. */
-  addBlanks(line: number, blanks: string[]) {
-    this.words.forEach((word) => {
-      if (word.line !== line || !blanks.includes(SentenceTyper.coreOf(word).toLowerCase())) return
-      word.isBlank = true
-      word.version++
-    })
+  addBlanks(line: number, blanks: Blank[]) {
+    this.words
+      .filter((word) => word.line === line)
+      .forEach((word, index) => {
+        if (!isInBlanks(blanks, word.characters.slice(word.start, word.end), index)) return
+        word.isBlank = true
+        word.version++
+      })
     this.notify()
   }
 

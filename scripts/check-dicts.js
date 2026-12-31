@@ -801,9 +801,19 @@ readTexts().forEach(({ id, title, titleZh, words, text, ...rest }) => {
   }
   if (!title || !titleZh || !words || Object.keys(rest).length > 0) return report('is malformed')
   const lines = text.flat()
-  const written = new Set(lines.flatMap(({ en }) => en.split(' ')).map((word) => word.replace(/^[^a-z]+|[^a-z]+$/gi, '').toLowerCase()))
+  // A phrase is there when its words follow each other in a sentence, with no punctuation between them.
+  const isWritten = (name) => {
+    const count = name.split(' ').length
+    return lines.some(({ en }) => {
+      const parts = en.split(' ')
+      return parts.some((_, index) => {
+        const run = parts.slice(index, index + count).join(' ')
+        return run.replace(/^[^a-z0-9]+|[^a-z0-9]+$/gi, '').toLowerCase() === name
+      })
+    })
+  }
   Object.entries(words).forEach(([word, meaning]) => {
-    if (!written.has(word.toLowerCase())) report(`does not have ${word} as it is written in the dictionaries`)
+    if (!isWritten(word.toLowerCase())) report(`does not have ${word} as it is written in the dictionaries`)
     if (!/[\u4e00-\u9fff]/.test(meaning)) report(`has no meaning for ${word}`)
   })
   lines.forEach(({ en, zh }) => {

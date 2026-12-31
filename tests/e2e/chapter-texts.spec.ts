@@ -102,6 +102,32 @@ test('the text is typed to its end, then once more without the words of the chap
   await expect.poll(() => readWord(page)).toBe(NAMES[20])
 })
 
+test('a phrase of the chapter is left out as a whole, and is bold as a whole once it is typed', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('currentDict', '"pep-2024-ba1"')
+    localStorage.setItem('currentChapter', '2')
+  })
+  await setBefore(page, {
+    chapterProgress: { dictId: 'pep-2024-ba1', chapter: 2, index: 19, order: Array.from({ length: 20 }, (_, index) => index) },
+  })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('turn around')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await page.keyboard.type('turn around', { delay: 30 })
+  await startButton(page).click()
+
+  // None of the other words of the sentence belongs to the chapter.
+  const line = 'Gao Yang and three friends decided to get together on Saturday.'
+  await expect(currentText(page)).toHaveText(line)
+  await page.getByRole('button', { name: /^提示/ }).click()
+  await page.getByRole('menuitemradio', { name: /挖空/ }).click()
+  await expect(sentence(page).locator('[data-state="blank"]')).toHaveCount('gettogether'.length)
+  await page.keyboard.type(`${line} `)
+  const bold = page.locator('[data-testid="sentence"]').first().locator('[class*="_target_"]')
+  await expect.poll(async () => (await bold.allTextContents()).join('')).toBe('gettogether')
+})
+
 test('the text can be left for the next chapter at any time, and goes on where it was', async ({ page }) => {
   await finish(page)
   await startButton(page).click()

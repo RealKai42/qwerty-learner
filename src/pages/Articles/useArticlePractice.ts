@@ -1,4 +1,4 @@
-import type { LineDraft, LineResult, LineTyper } from '../Sentence/SentenceTyper'
+import type { Blank, LineDraft, LineResult, LineTyper } from '../Sentence/SentenceTyper'
 import { HIDDEN } from '../Sentence/SentenceTyper'
 import { getTroubleWords } from '../Sentence/session'
 import { getTotals } from '../Sentence/totals'
@@ -31,7 +31,7 @@ export type ArticlePracticeProps = {
   mode: SentenceMode
   round: string
   results: Results
-  getBlanks: (index: number) => string[]
+  getBlanks: (index: number) => Blank[]
   /** Set when only some sentences are typed. */
   label?: string
   readAloud: ReadAloud
