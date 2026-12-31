@@ -359,6 +359,8 @@ Object.entries(answers).forEach(([key, { en, zh, form }]) => {
   const position = `the example of ${key} in ${ANSWERS}`
   if (!answerWords.has(key)) errors.push(`${position} belongs to no answer`)
   if (!hasPhraseForm(en, form)) errors.push(`${position} does not contain ${form}`)
+  // As after "8 a.m.".
+  if (en.includes('..')) errors.push(`${position} ends with two points`)
   if (!/^[ -~]+$/.test(en) || !/[\u4e00-\u9fff]/.test(zh)) errors.push(`${position} is not a sentence with a translation`)
 })
 
