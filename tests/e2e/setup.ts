@@ -134,6 +134,13 @@ export async function openOldReview(page: Page, words: { name: string; trans: st
   await page.goto('/')
 }
 
+/** The practice of the mistakes shows the words from now on, for a test that reads there what to type. Usually, they are typed from memory. */
+export const showMistakes = (page: Page) =>
+  page.addInitScript(() => {
+    const config = { isDictation: false, isListening: false, isTransVisible: true }
+    if (!localStorage.getItem('mistakesConfig')) localStorage.setItem('mistakesConfig', JSON.stringify(config))
+  })
+
 export async function readWord(page: Page): Promise<string> {
   return page.evaluate(() => {
     return [...document.querySelectorAll('span.font-mono')]

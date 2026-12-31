@@ -78,7 +78,7 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
   const [isAutoReview, setIsAutoReview] = useAtom(isAutoReviewAtom)
   const canAutoReview = useAtomValue(canAutoReviewAtom)
   const isInReview = useAtomValue(chapterReviewAtom) !== null
-  const { total: reviewCount } = useReviewCount(`${currentDictId}/${status?.isFinished}`)
+  const reviewCount = useReviewCount(`${currentDictId}/${status?.isFinished}`)
   // English words come on cards, and the page has more to do than what is due. The words of the day are for English too.
   const { language } = useAtomValue(currentDictInfoAtom)
   const isEnglish = language === 'en'
@@ -97,7 +97,6 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
         <Item
           Icon={isEnglish ? IconMemorize : IconReview}
           text={t(isEnglish ? 'memorize.title' : 'phone.review')}
-          badge={reviewCount}
           onClick={() => {
             // Without a word that is due, the page says so, and has the way to the reviews of other languages.
             if (isEnglish || reviewCount === 0) return open('/memorize')()
@@ -223,12 +222,11 @@ function Row({ text, onClick }: Pick<ItemProps, 'text' | 'onClick'>) {
 type ItemProps = {
   Icon: ComponentType<{ className?: string }>
   text: string
-  badge?: number
   disabled?: boolean
   onClick: () => void
 }
 
-function Item({ Icon, text, badge, disabled, onClick }: ItemProps) {
+function Item({ Icon, text, disabled, onClick }: ItemProps) {
   return (
     <button
       type="button"
@@ -238,11 +236,6 @@ function Item({ Icon, text, badge, disabled, onClick }: ItemProps) {
     >
       <Icon className="h-6 w-6 text-muted-foreground" />
       <span className="max-w-full truncate px-0.5">{text}</span>
-      {!!badge && (
-        <span className="absolute top-1.5 left-1/2 ml-1.5 min-w-4.5 rounded-full bg-primary px-1 text-center text-[12px] leading-4.5 font-semibold text-white">
-          {badge > 99 ? '99+' : badge}
-        </span>
-      )}
     </button>
   )
 }

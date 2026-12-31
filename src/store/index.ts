@@ -4,7 +4,7 @@ import { customDictsVersionAtom } from './customDictsAtom'
 import { readStoredValue } from './readStoredValue'
 import { reviewInfoAtom } from './reviewInfoAtom'
 import type { PracticeWord } from './wordBookAtom'
-import { DAILY_REVIEW_ID, isPracticeListId, toPracticeListDictionary, wordBookPracticeAtom } from './wordBookAtom'
+import { DAILY_REVIEW_ID, ERROR_BOOK_ID, isPracticeListId, toPracticeListDictionary, wordBookPracticeAtom } from './wordBookAtom'
 import { defaultFontSizeConfig } from '@/constants'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { correctSoundResources, keySoundResources, wrongSoundResources } from '@/resources/soundResource'
@@ -22,6 +22,7 @@ import type {
 } from '@/typings'
 import type { ReviewRecord } from '@/utils/db/record'
 import { defaultsBeside } from '@/utils/hotkeys'
+import type { Getter, Setter } from 'jotai'
 import { atom } from 'jotai'
 
 // The first render needs the saved place. Otherwise the word of another chapter shows for a moment, and the words
@@ -179,6 +180,13 @@ export const dailyReviewConfigAtom = atomForConfig('dailyReviewConfig', {
   isDictation: true,
   isTransVisible: true,
 })
+/** The same for the practice of the mistakes, so that a change there leaves the review of today as it is. */
+export const mistakesConfigAtom = atomForConfig('mistakesConfig', {
+  isDictation: true,
+  /** Not the choice for the chapters: whoever listens there would never type the mistakes from memory. */
+  isListening: false,
+  isTransVisible: true,
+})
 
 /**
  * Set while the words that the user missed in a chapter are typed once more. They are typed from memory, and the switches
@@ -203,6 +211,14 @@ export const chapterReviewAtom = atom<{
 /** The languages whose words are read aloud as they are spelled, and typed with letters. */
 const LISTENING_LANGUAGES = ['en', 'de', 'fr', 'es', 'it', 'pt', 'ko', 'ru', 'id', 'romaji']
 
+/**
+ * The review of today and the practice of the mistakes are typed from memory, with switches of their own. Typed while they are
+ * in view, the words would not count as reviewed, and would come again on the same day.
+ */
+export const isReviewingListAtom = atom((get) => [DAILY_REVIEW_ID, ERROR_BOOK_ID].includes(get(currentDictIdAtom)) || get(isReviewModeAtom))
+
+const getReviewingConfigAtom = (get: Getter) => (get(currentDictIdAtom) === DAILY_REVIEW_ID ? dailyReviewConfigAtom : mistakesConfigAtom)
+
 /** The daily review asks for the meaning. A word that is only heard does not show that the user knows it. */
 export const canListenAtom = atom(
   (get) =>
@@ -217,6 +233,13 @@ export const canListenAtom = atom(
  */
 export const listeningChoiceAtom = atomWithSafeStorage('isListening', readStoredValue('isListening', false))
 
+const isPracticingMistakes = (get: Getter) => get(isReviewingListAtom) && get(currentDictIdAtom) !== DAILY_REVIEW_ID
+
+const changeReviewingConfig = (get: Getter, set: Setter, change: Partial<{ isDictation: boolean; isTransVisible: boolean }>) =>
+  isPracticingMistakes(get)
+    ? set(mistakesConfigAtom, (old) => ({ ...old, ...change }))
+    : set(dailyReviewConfigAtom, (old) => ({ ...old, ...change }))
+
 /** The dictation as it applies to the current practice. With `isListening`, the word comes from its sound and not from its meaning. */
 export const activeDictationConfigAtom = atom(
   (get) => {
@@ -225,13 +248,16 @@ export const activeDictationConfigAtom = atom(
     if (review) return { ...config, isOpen: review.isDictation, type: 'hideAll' as WordDictationType, isListening: false }
     const missedPractice = get(missedPracticeAtom)
     // The dictation from the results comes first. It is for one chapter only, and then the user listens again.
-    const isFromMemory = missedPractice ? missedPractice.isDictation : !(config.isOpen && config.openBy === 'auto')
-    if (get(listeningChoiceAtom) && get(canListenAtom) && isFromMemory) {
+    const isFromMemory = missedPractice
+      ? missedPractice.isDictation
+      : get(isReviewingListAtom) || !(config.isOpen && config.openBy === 'auto')
+    const isListeningChosen = isPracticingMistakes(get) ? get(mistakesConfigAtom).isListening : get(listeningChoiceAtom)
+    if (isListeningChosen && get(canListenAtom) && isFromMemory) {
       return { ...config, type: 'hideAll' as WordDictationType, isOpen: true, isListening: true }
     }
     const active = { ...config, isListening: false }
     if (missedPractice) return { ...active, isOpen: missedPractice.isDictation }
-    return get(currentDictIdAtom) === DAILY_REVIEW_ID ? { ...active, isOpen: get(dailyReviewConfigAtom).isDictation } : active
+    return get(isReviewingListAtom) ? { ...active, isOpen: get(getReviewingConfigAtom(get)).isDictation } : active
   },
   (get, set, isOpen: boolean) => {
     const review = get(chapterReviewAtom)
@@ -239,14 +265,15 @@ export const activeDictationConfigAtom = atom(
       set(chapterReviewAtom, { ...review, isDictation: isOpen })
       return
     }
-    // The review has a choice of its own.
-    if (get(currentDictIdAtom) !== DAILY_REVIEW_ID) set(listeningChoiceAtom, false)
+    // The reviews have a choice of their own.
+    if (isPracticingMistakes(get)) set(mistakesConfigAtom, (old) => ({ ...old, isListening: false }))
+    else if (!get(isReviewingListAtom)) set(listeningChoiceAtom, false)
     const missedPractice = get(missedPracticeAtom)
     if (missedPractice) {
       set(missedPracticeAtom, { ...missedPractice, isDictation: isOpen })
       return
     }
-    if (get(currentDictIdAtom) === DAILY_REVIEW_ID) set(dailyReviewConfigAtom, (old) => ({ ...old, isDictation: isOpen }))
+    if (get(isReviewingListAtom)) changeReviewingConfig(get, set, { isDictation: isOpen })
     else set(wordDictationConfigAtom, (old) => (isOpen ? { ...old, isOpen, openBy: 'user' } : { ...old, isOpen }))
   },
 )
@@ -255,9 +282,14 @@ export const activeDictationConfigAtom = atom(
 export const isListeningAtom = atom(
   (get) => get(activeDictationConfigAtom).isListening,
   (get, set, isListening: boolean) => {
-    // Without the other one, so that the words are on show once the user has enough of listening.
-    set(activeDictationConfigAtom, false)
-    set(listeningChoiceAtom, isListening)
+    if (isPracticingMistakes(get)) {
+      // The dictation is as it was before, once the user has enough of listening.
+      set(mistakesConfigAtom, (old) => ({ ...old, isListening }))
+    } else {
+      // Without the other one, so that the words are on show once the user has enough of listening.
+      set(activeDictationConfigAtom, false)
+      set(listeningChoiceAtom, isListening)
+    }
     const missedPractice = get(missedPracticeAtom)
     if (isListening && missedPractice) set(missedPracticeAtom, { ...missedPractice, isDictation: true })
   },
@@ -279,14 +311,14 @@ export const activeTransVisibleAtom = atom(
     if (review) return review.isTransVisible
     const missedPractice = get(missedPracticeAtom)
     if (missedPractice) return missedPractice.isTransVisible
-    return get(currentDictIdAtom) === DAILY_REVIEW_ID ? get(dailyReviewConfigAtom).isTransVisible : get(isTransVisibleAtom)
+    return get(isReviewingListAtom) ? get(getReviewingConfigAtom(get)).isTransVisible : get(isTransVisibleAtom)
   },
   (get, set, isTransVisible: boolean) => {
     const review = get(chapterReviewAtom)
     const missedPractice = get(missedPracticeAtom)
     if (review) set(chapterReviewAtom, { ...review, isTransVisible })
     else if (missedPractice) set(missedPracticeAtom, { ...missedPractice, isTransVisible })
-    else if (get(currentDictIdAtom) === DAILY_REVIEW_ID) set(dailyReviewConfigAtom, (old) => ({ ...old, isTransVisible }))
+    else if (get(isReviewingListAtom)) changeReviewingConfig(get, set, { isTransVisible })
     else set(isTransVisibleAtom, isTransVisible)
   },
 )

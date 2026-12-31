@@ -2,7 +2,7 @@ import { readGivenAnswers } from './answers'
 import type { LearnedWord } from './learned'
 import { listLearned } from './learned'
 import type { AskedAs, Plan, PlanWord, StudiedWord } from './plan'
-import { estimateDays, makePlan, pickReviews } from './plan'
+import { makePlan, pickReviews, sortMet } from './plan'
 import type { CardState, DayResult } from './schedule'
 import { getPracticeResults, replay, uniteResults } from './schedule'
 import { CHAPTER_LENGTH } from '@/constants'
@@ -178,27 +178,24 @@ export type PlanSettings = Pick<MemorizeConfig, 'newPerDay' | 'source'> & {
   hasFresh: boolean
 }
 
+/** Without new words, the words from the practice that were never asked come at the slowest pace, and so do the reviews. */
+const LEAST_NEW_WORDS = 5
+
 async function readPlan({ newPerDay, source, place, hasFresh }: PlanSettings, isMore = false): Promise<Plan & { today: number }> {
   const today = toDay(new Date())
   const [{ studied, names }, wanted] = await Promise.all([readStudied(today), readWanted({ source, place, hasFresh })])
   const isNew = ({ word }: { word: string }) => /[a-z]/i.test(word) && !names.has(word) && !isKnown(word)
-  const fresh = hasFresh ? wanted.words.filter(isNew) : []
+  const fresh = hasFresh && newPerDay > 0 ? wanted.words.filter(isNew) : []
   const marked = studied.map((word) => ({ ...word, isWanted: !word.state && wanted.has(word) }))
-  return { ...makePlan({ studied: marked, fresh, today, newPerDay, isMore }), today }
+  return { ...makePlan({ studied: marked, fresh, today, newPerDay: newPerDay || LEAST_NEW_WORDS, isMore }), today }
 }
 
-export type TodayCount = { total: number; freshCount: number }
-
-/** How many words are left to review today, with the new ones that come along. With new words only, there is nothing to review. */
-export async function countToday(settings: PlanSettings): Promise<TodayCount> {
-  const { words } = await readPlan(settings)
-  const freshCount = words.filter(({ kind }) => kind === 'fresh').length
-  return freshCount === words.length ? { total: 0, freshCount: 0 } : { total: words.length, freshCount }
-}
+/** How many words are left to review today. */
+export const countToday = async (settings: PlanSettings): Promise<number> => (await readPlan({ ...settings, hasFresh: false })).words.length
 
 /** How many English words are left to review, for a user of the cards who practices another language now. */
 export const countBesideLanguage = async (settings: PlanSettings): Promise<number> =>
-  (await readCards()).length > 0 ? (await countToday(settings)).total : 0
+  (await readCards()).length > 0 ? await countToday(settings) : 0
 
 export type CardWord = PracticeWord & Pick<PlanWord, 'kind' | 'state' | 'again'>
 export type Session = Omit<Plan, 'words'> & { words: CardWord[]; today: number; isMore: boolean }
@@ -268,48 +265,36 @@ export type DaySummary = {
   streak: number
   /** Words that are still due after the ones of today. */
   leftCount: number
+  /** Words from the practice that were never asked. */
+  metCount: number
   /** How far the user is in the dictionary, or in the word book. Missing when there are no new words to learn. */
   progress?: DictProgress
 }
 
 export type DictProgress = {
-  /** Words that were asked, on the cards or from memory in a chapter. */
-  learnedCount: number
-  /** The others that the user has marked as known. */
-  knownCount: number
+  /** Words that were typed in a chapter or asked on a card, also when the user has marked them as known since. */
+  practicedCount: number
+  practicedKnownCount: number
+  /** The others that are marked as known. */
+  otherKnownCount: number
   totalCount: number
-  /** In how many days the rest is learned. */
-  days: number
-  /** Whether that is the speed of the last days, and not only what the settings say. */
-  isMeasured: boolean
 }
 
 /** What the user has done today. */
 export async function readSummary(settings: PlanSettings): Promise<DaySummary> {
   const today = toDay(new Date())
-  const [{ studied, days }, { answers }, wanted] = await Promise.all([readStudied(today), readAnswers(), readWanted(settings)])
+  const [{ studied, names, days }, { answers }, wanted] = await Promise.all([readStudied(today), readAnswers(), readWanted(settings)])
   const asked = studied.filter((word) => word.today)
   const isRecalled = ({ word }: StudiedWord) => answers.get(word)?.results.find(({ day }) => day === today)?.isRecalled === true
 
   const learned = new Set(studied.flatMap(({ word, state }) => (state ? [word] : [])))
   const total = wanted.words.filter(({ word }) => /[a-z]/i.test(word))
-  const names = new Set(total.map(({ word }) => word))
-  const learnedCount = total.filter(({ word }) => learned.has(word)).length
-  const knownCount = total.filter(({ word }) => !learned.has(word) && isKnown(word)).length
+  const practiced = total.filter(({ word }) => names.has(word))
+  const practicedKnownCount = practiced.filter(({ word }) => isKnown(word)).length
+  const otherKnownCount = total.filter(({ word }) => !names.has(word) && isKnown(word)).length
   const hasProgress = settings.hasFresh && (settings.source === 'wordBook' || isEnglish(settings.place?.dictId))
   const progress = hasProgress
-    ? {
-        learnedCount,
-        knownCount,
-        totalCount: total.length,
-        // Other dictionaries say nothing about the speed in this one.
-        ...estimateDays(
-          studied.filter(({ word }) => names.has(word)),
-          total.length - learnedCount - knownCount,
-          settings.newPerDay,
-          today,
-        ),
-      }
+    ? { practicedCount: practiced.length, practicedKnownCount, otherKnownCount, totalCount: total.length }
     : undefined
   return {
     hasLearned: learned.size > 0,
@@ -320,6 +305,7 @@ export async function readSummary(settings: PlanSettings): Promise<DaySummary> {
     forgotten: asked.filter((word) => !isRecalled(word)).map(({ word, dict }) => ({ word, dict })),
     tomorrowCount: studied.filter(({ state }) => state?.dueDay === today + 1).length,
     streak: countStreak(days, today),
-    leftCount: makePlan({ studied, fresh: [], today, newPerDay: settings.newPerDay }).leftCount,
+    leftCount: makePlan({ studied, fresh: [], today, newPerDay: settings.newPerDay || LEAST_NEW_WORDS }).leftCount,
+    metCount: sortMet(studied, today).length,
   }
 }
