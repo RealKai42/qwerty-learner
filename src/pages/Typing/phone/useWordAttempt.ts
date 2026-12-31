@@ -139,6 +139,7 @@ export function useWordAttempts(later: AfterPaint) {
                 ? (input) => matchAnswerKeys(word, input)
                 : undefined,
             isAnswer,
+            isAnswer && dictation ? (text) => hideLetters(text, dictation) : undefined,
           ),
           dictation,
           isListening,

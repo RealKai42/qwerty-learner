@@ -10,7 +10,20 @@ export const isExamAnswer = (word: Pick<Word, 'notation'> | undefined, language:
 /** A break this long after "27 Bridge St" says that it does not become "Street", in milliseconds. */
 export const SHORT_ANSWER_BREAK = 1500
 
+/** The dictionary with them. Digits do not fit on the cards, which ask for letters, so its words do not come there. */
+export const EXAM_ANSWERS_DICT = 'ielts-listening-answers'
+
+/** The meaning of a word. The first line of an answer says only what it is, as the rest is what is read, and would give it away. */
+export const getMeaning = (word: Pick<Word, 'notation' | 'trans'>, language: LanguageType, isAnswerHidden: boolean) =>
+  (isAnswerHidden && isExamAnswer(word, language) ? word.trans.slice(0, 1) : word.trans).join('；')
+
 const MONTHS = 'January February March April May June July August September October November December'.split(' ')
+const SHORT_MONTHS: Record<string, string[]> = {
+  ...Object.fromEntries(MONTHS.filter((name) => name.length > 4).map((name) => [name, [name.slice(0, 3)]])),
+  June: ['Jun'],
+  July: ['Jul'],
+  September: ['Sept', 'Sep'],
+}
 /** What people write in place of the last word of a street. */
 const STREETS: Record<string, string[]> = {
   Road: ['Rd'],
@@ -35,10 +48,14 @@ function spellTime(time: string, reading: string): string[] {
   const [, hour, minute, half = ''] = time.match(/^(\d+):(\d\d)(?: ([ap])m)?$/) ?? []
   if (!hour) return []
   const clocks = [`${hour}:${minute}`, `${hour}.${minute}`, `${pad(Number(hour))}:${minute}`, `${pad(Number(hour))}.${minute}`]
-  if (minute === '00') clocks.push(hour)
-  if (half) return clocks.flatMap((clock) => [' ', ''].flatMap((space) => [`${half}m`, `${half}.m.`].map((end) => clock + space + end)))
+  if (half) {
+    if (minute === '00') clocks.push(hour, pad(Number(hour)))
+    return clocks.flatMap((clock) =>
+      [' ', ''].flatMap((space) => [`${half}m`, `${half}.m.`, `${half}.m`].map((end) => clock + space + end)),
+    )
+  }
   // "9" alone is not enough for nine o'clock.
-  return [...clocks.filter((clock) => clock !== hour), ...(minute === '00' ? [`${hour} o'clock`] : []), reading]
+  return [...clocks, ...(minute === '00' ? [`${hour} o'clock`] : []), reading]
 }
 
 function spellDate(date: string): string[] {
@@ -47,14 +64,16 @@ function spellDate(date: string): string[] {
   if (!month) return []
   const day = Number(number)
   const ordinal = toOrdinal(day)
-  const inWords = [
-    `${day} ${name}`,
-    `${ordinal} ${name}`,
-    `${ordinal} of ${name}`,
-    `the ${ordinal} of ${name}`,
-    `${name} ${day}`,
-    `${name} ${ordinal}`,
-  ]
+  const names = [name, ...(SHORT_MONTHS[name] ?? []).flatMap((short) => [short, `${short}.`])]
+  const inWords = names.flatMap((month) => [
+    `${day} ${month}`,
+    `${ordinal} ${month}`,
+    `${ordinal} of ${month}`,
+    `the ${ordinal} of ${month}`,
+    `${month} ${day}`,
+    `${month} ${ordinal}`,
+    `${month} the ${ordinal}`,
+  ])
   const inNumbers = [day, pad(day)].flatMap((d) => [month, pad(month)].flatMap((m) => [`${d}/${m}`, `${m}/${d}`]))
   if (!year) return [...inWords, ...inNumbers]
   return [
@@ -111,18 +130,31 @@ export function matchAnswer(word: Pick<Word, 'name' | 'notation'>, input: string
 
 const toKeys = (text: string) => text.replace(/[^a-z\d]/gi, '').toLowerCase()
 
-/** The same for a phone, whose keys have letters and digits only. The signs come by themselves. */
+/**
+ * What can be typed on a phone, whose keys have letters and digits only. The signs come by themselves. Without the sign, 2/1 would be
+ * the beginning of 21.
+ */
+const getKeySpellings = (word: Pick<Word, 'name' | 'notation'>) => getAnswerSpellings(word).filter((text) => !/^\d\/\d(?:\/|$)/.test(text))
+
+/** The same as `matchAnswer` for a phone. */
 export function matchAnswerKeys(word: Pick<Word, 'name' | 'notation'>, input: string): string | null {
-  return getAnswerSpellings(word).find((text) => startsWith(toKeys(text), toKeys(input))) ?? null
+  return getKeySpellings(word).find((text) => startsWith(toKeys(text), toKeys(input))) ?? null
 }
 
 /** The spelling that these keys give in full. */
 export const findAnswer = (word: Pick<Word, 'name' | 'notation'>, input: string) =>
-  getAnswerSpellings(word).find((text) => toKeys(text) === toKeys(input))
+  getKeySpellings(word).find((text) => toKeys(text) === toKeys(input))
 
 /** What may still be typed after a finished answer: the `th` of "April 24th", or the "pounds" of "£45 pounds". */
 export const getAnswerEndings = (word: Pick<Word, 'name' | 'notation'>, typed: string): string[] =>
   getAnswerSpellings(word).flatMap((text) => (text.length > typed.length && startsWith(text, typed) ? [text.slice(typed.length)] : []))
+
+/** The same for the keys of a phone. */
+export const getKeyEndings = (word: Pick<Word, 'name' | 'notation'>, typed: string): string[] =>
+  getAnswerEndings(word, typed).map(toKeys).filter(Boolean)
+
+/** How long after an answer they may begin, and may come one after the other, in milliseconds. */
+export const ENDING_TIME = 700
 
 /** The sign of the money. It is often printed on the answer sheet, and some keyboards do not have a £, so it may be left out. */
 export const getMoneySign = (text: string) => text.match(/^[£$](?=\d)/)?.[0] ?? ''

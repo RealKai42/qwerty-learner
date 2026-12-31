@@ -1,5 +1,5 @@
 import { readTable } from './backup-helpers'
-import { PHONE_OPTIONS, emulatePhone, getKey, readPhoneWord, setBefore, touchKeys } from './phone-helpers'
+import { PHONE_OPTIONS, emulatePhone, getKey, openWords, readPhoneWord, setBefore, touchKeys } from './phone-helpers'
 import { type Page, expect, readWord, test, typeMistake } from './setup'
 
 const ID = 'ielts-listening-answers'
@@ -10,21 +10,31 @@ const DATE: Answer = ['24 April', 'the twenty-fourth of April']
 const PRICE: Answer = ['£45.50', 'forty-five pounds fifty']
 const POUNDS: Answer = ['£1,200', 'twelve hundred pounds']
 const STREET: Answer = ['27 Bridge Street', 'twenty-seven Bridge Street']
+const MORNING: Answer = ['9:00 am', 'nine a.m.']
+const JUNE: Answer = ['21 June', 'the twenty-first of June']
+const SEPTEMBER: Answer = ['12 September', 'September the twelfth']
 const NAME: Answer = ['Marlowe', "Marlowe. That's M, A, R, L, O, W, E."]
 const CODE: Answer = ['SO16 4TL', 'S, O, one six, four, T, L']
 
 /** Opens a chapter with these answers. The sounds that the page asks for are in the list that comes back. */
-async function openAnswers(page: Page, answers: Answer[], isHidden = true) {
+async function openAnswers(page: Page, answers: Answer[], mode: 'listen' | 'recall' | 'copy' = 'listen') {
   const sounds: string[] = []
   page.on('request', (request) => {
     const file = /\/sounds\/en\/(.+)\.mp3$/.exec(request.url())
     if (file) sounds.push(decodeURIComponent(file[1]))
     if (request.url().includes('dictvoice')) sounds.push('dictvoice')
   })
-  await setBefore(page, isHidden ? { isListening: true } : {})
+  await setBefore(
+    page,
+    mode === 'listen'
+      ? { isListening: true }
+      : mode === 'recall'
+        ? { wordDictationConfig: { isOpen: true, type: 'hideAll', openBy: 'user' } }
+        : {},
+  )
   await page.addInitScript((id) => localStorage.setItem('currentDict', JSON.stringify(id)), ID)
   await page.route('**/dicts/IELTS_listening_answers.json', (route) =>
-    route.fulfill({ json: answers.map(([name, notation]) => ({ name, notation, trans: ['释义'], usphone: '', ukphone: '' })) }),
+    route.fulfill({ json: answers.map(([name, notation]) => ({ name, notation, trans: ['提示', notation], usphone: '', ukphone: '' })) }),
   )
   await page.goto('/')
   return sounds
@@ -60,10 +70,11 @@ test.describe('on a computer', () => {
 
   const WAYS: [Answer, string[]][] = [
     [TIME, ['9:30', '9.30', '09:30', 'Half past nine']],
-    [DATE, ['24 april', 'April 24th', '24th of April', '24/04', '4/24']],
+    [DATE, ['24 april', 'April 24th', '24th of April', '24/04', '4/24', '24 apr ', 'Apr. 24', 'April the 24th']],
     [PRICE, ['£45.50', '45.50', '45.50 pounds']],
     [POUNDS, ['1200', '£1,200.00']],
     [STREET, ['27 bridge st', '27 Bridge St ', '27 Bridge St.', '27 Bridge Street']],
+    [MORNING, ['9 am', '09 am', '9.00 a.m ']],
     [CODE, ['so164tl', 'SO16 4TL']],
   ]
   for (const [answer, ways] of WAYS)
@@ -91,8 +102,44 @@ test.describe('on a computer', () => {
     await expect.poll(() => readRecords(page)).toEqual([[DATE[0], 1]])
   })
 
+  test('what is read is no hint before the end', async ({ page }) => {
+    await openAnswers(page, [TIME, DATE])
+    await start(page)
+    await page.keyboard.type('8')
+    await expect(page.getByText('提示', { exact: true })).toBeVisible()
+    await expect(page.getByText(/half past nine/)).toBeHidden()
+    await page.waitForTimeout(500)
+    await page.keyboard.type('9:30', { delay: 25 })
+    await expect(page.getByText(/half past nine/)).toBeVisible()
+  })
+
+  for (const [answer, typed, next] of [
+    [STREET, '27 Bridge St', 'reet'],
+    [STREET, '27 Bridge St', '.'],
+    [PRICE, '45.50', ' pounds'],
+  ] as const)
+    test(`from memory, "${next}" after "${typed}" is no part of the next one`, async ({ page }) => {
+      await openAnswers(page, [answer, NAME, TIME], 'recall')
+      await start(page)
+      await page.keyboard.type(typed, { delay: 25 })
+      await expect.poll(() => readRecords(page)).toEqual([[answer[0], 0]])
+      await page.keyboard.type(next, { delay: 25 })
+      await page.waitForTimeout(100)
+      expect(await readWord(page)).toBe(hidden(NAME))
+      await page.keyboard.type('Marlowe', { delay: 25 })
+      await expect.poll(async () => (await readRecords(page)).at(-1)).toEqual([NAME[0], 0])
+    })
+
+  test('from memory, the first letters of the next one are not lost', async ({ page }) => {
+    await openAnswers(page, [JUNE, SEPTEMBER, NAME], 'recall')
+    await start(page)
+    // The S could be the one of "June 21st".
+    await page.keyboard.type('June 21September 12Marlowe', { delay: 25 })
+    await expect.poll(() => readRecords(page)).toEqual([JUNE, SEPTEMBER, NAME].map(([name]) => [name, 0]))
+  })
+
   test('an answer on show is typed as it is', async ({ page }) => {
-    await openAnswers(page, [TIME, NAME], false)
+    await openAnswers(page, [TIME, NAME], 'copy')
     await expect.poll(() => readWord(page)).toBe('9:30')
     await start(page)
     await page.keyboard.type('9', { delay: 25 })
@@ -127,6 +174,25 @@ test.describe('on a phone', () => {
     }
   })
 
+  test('from memory, the rest of a longer spelling is no part of the next one', async ({ page }) => {
+    await emulatePhone(page)
+    await setBefore(page, { hasStartedOnPhone: true })
+    await openAnswers(page, [DATE, PRICE, STREET, JUNE, SEPTEMBER, NAME], 'recall')
+    await expect(getKey(page, '9')).toBeVisible()
+    await touchKeys(page, 'april24th4550pounds27bridgest')
+    await expect.poll(() => readRecords(page)).toHaveLength(3)
+    await touchKeys(page, 'reet')
+    await touchKeys(page, 'june21september12marlowe')
+    await expect.poll(() => readRecords(page)).toEqual([DATE, PRICE, STREET, JUNE, SEPTEMBER, NAME].map(([name]) => [name, 0]))
+  })
+
+  test('a digit that a word shows by itself is no mistake on a keyboard', async ({ page }) => {
+    await openWords(page, ['MP3 player', 'cancel'])
+    await expect.poll(async () => (await readPhoneWord(page)).replaceAll('\u00a0', ' ')).toBe('MP3 player')
+    await page.keyboard.type('mp3player', { delay: 40 })
+    await expect.poll(() => readRecords(page)).toEqual([['MP3 player', 0]])
+  })
+
   test('the keys fit a small phone', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 480 })
     await emulatePhone(page)
@@ -136,6 +202,5 @@ test.describe('on a phone', () => {
       const box = await getKey(page, key).boundingBox()
       expect(box && box.x >= 0 && box.x + box.width <= 320 && box.y + box.height <= 480 && box.height >= 30).toBe(true)
     }
-    await page.screenshot({ path: '/tmp/small.png' })
   })
 })

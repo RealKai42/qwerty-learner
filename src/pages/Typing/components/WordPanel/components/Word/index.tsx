@@ -57,7 +57,15 @@ import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
-import { SHORT_ANSWER_BREAK, getAnswerEndings, getAnswerSpellings, getMoneySign, isExamAnswer, matchAnswer } from '@/utils/examAnswers'
+import {
+  ENDING_TIME,
+  SHORT_ANSWER_BREAK,
+  getAnswerEndings,
+  getAnswerSpellings,
+  getMoneySign,
+  isExamAnswer,
+  matchAnswer,
+} from '@/utils/examAnswers'
 import { getCharToPress } from '@/utils/fingers'
 import { keyOfHangul } from '@/utils/hangul'
 import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
@@ -93,9 +101,6 @@ const ACCENT_NOTE_TIME = 1200
 
 /** The e of `ue` can follow this late when the ü was the last letter of the word, in milliseconds. */
 const SPARE_KEY_TIME = 600
-
-/** After the end of an answer such as "April 24", the "th" can still follow this late, in milliseconds. */
-const ENDING_TIME = 700
 
 /** In the review after a chapter, a word with this many mistakes is not remembered. Seeing it helps more than guessing on. */
 const MAX_REVIEW_MISTAKES = 2
@@ -149,6 +154,8 @@ type WordComponentProps = {
   onMarkedKnown: (word: Word) => void
   /** While the user listens: the meaning may be on show now. Stays the same function. */
   onMeaningDue: (word: Word) => void
+  /** The answer of a listening test is known, or there is no other way to it. Stays the same function. */
+  onAnswerShown: (word: Word) => void
   keyboardPlace: HTMLElement | null
   /** The keyboard has the numbers and signs too. */
   isFullKeyboard: boolean
@@ -161,6 +168,7 @@ export default function WordComponent({
   typeLetterRef,
   onMarkedKnown,
   onMeaningDue,
+  onAnswerShown,
   keyboardPlace,
   isFullKeyboard,
 }: WordComponentProps) {
@@ -421,6 +429,11 @@ export default function WordComponent({
   }
   const canFollow = useStableCallback((text: string) => respellAnswer(wordState.inputWord + text) !== null)
 
+  const noteEndings = (typed: string, extraTime = 0) => {
+    const texts = getAnswerEndings(word, typed.replaceAll(EXPLICIT_SPACE, ' ')).map((text) => text.toLowerCase())
+    endingsRef.current = { texts, time: Date.now() + extraTime, held: '' }
+  }
+
   /** A space or a break after "27 Bridge St" says that nothing more comes. */
   const finishShortAnswer = useStableCallback(() => {
     const { inputWord, displayWord, isFinished, hasWrong } = wordState
@@ -433,6 +446,8 @@ export default function WordComponent({
       state.isFinished = true
       state.endTime = getUtcStringForMixpanel()
     })
+    // The break was long, and so is the way back to the rest of the word.
+    noteEndings(typed, SHORT_ANSWER_BREAK)
     playHintSound()
     return true
   })
@@ -474,8 +489,8 @@ export default function WordComponent({
   /** A key that can still belong to the word before: the e for an umlaut at its end, or the second n for ん. */
   const spareAtEndRef = useRef({ key: '', time: 0 })
 
-  /** What can still belong to the answer before. It outlives the word. */
-  const endingsRef = useRef<{ texts: string[]; time: number }>({ texts: [], time: 0 })
+  /** What can still belong to the answer before. It outlives the word. `held` has the letters that were taken for that. */
+  const endingsRef = useRef<{ texts: string[]; time: number; held: string }>({ texts: [], time: 0, held: '' })
 
   /** The keys of the letter that were right before the mistake on show: the ㅎ and ㅏ of 한, or the o of œ. */
   const rightKeysRef = useRef(0)
@@ -681,16 +696,23 @@ export default function WordComponent({
   const isFirstOfNext = (letter: string) =>
     isNotationHidden && canTypeOn && (willRepeat ? word : words[wordIndex + 1])?.name[0].toLowerCase() === letter.toLowerCase()
 
+  const startsWithInput = (input: string) => word.name.toLowerCase().startsWith(input.toLowerCase())
+
   /** The answer is right, and its writer goes on with the rest of a longer spelling. */
   const takeEnding = ({ value, event }: Extract<WordUpdateAction, { type: 'add' }>) => {
-    const { texts, time } = endingsRef.current
+    const { texts, time, held } = endingsRef.current
     const rest = texts.filter((text) => text[0] === value.toLowerCase()).map((text) => text.slice(1))
-    endingsRef.current = { texts: rest, time: Date.now() }
     if (rest.length === 0 || Date.now() - time > ENDING_TIME) {
-      endingsRef.current.texts = []
-      return false
+      endingsRef.current = { texts: [], time: 0, held: '' }
+      const isOfThisWord = isAnswer ? respellAnswer(held + value) !== null : startsWithInput(held + value)
+      if (held === '' || wordState.isFinished || !isOfThisWord) return false
+      // They were the first letters of this word.
+      for (const letter of held) flushSync(() => typeLetterRef.current?.({ type: 'add', value: letter, event }))
+      typeLetterRef.current?.({ type: 'add', value, event })
+      return true
     }
     // Space also goes on to the next word.
+    endingsRef.current = { texts: rest, time: Date.now(), held: value === ' ' ? held : held + value }
     if (value === ' ') return false
     event.preventDefault()
     return true
@@ -880,6 +902,10 @@ export default function WordComponent({
     wordState.isFinished ||
     (isShowAnswerOnHover && isHoveringWord) ||
     (isReviewing && wordState.wrongCount >= MAX_REVIEW_MISTAKES)
+  const isReadingDue = isAnswer && (isAnswerShown || hasNoSound)
+  useLayoutEffect(() => {
+    if (isReadingDue) onAnswerShown(word)
+  }, [isReadingDue, onAnswerShown, word])
   /** Whether the user may know the letter, also when it is not on show. */
   const isLetterGiven = useCallback(
     (index: number) => {
@@ -971,10 +997,8 @@ export default function WordComponent({
           state.isFinished = true
           state.endTime = getUtcStringForMixpanel()
         })
-        if (isAnswer) {
-          const endings = getAnswerEndings(word, displayWord.replaceAll(EXPLICIT_SPACE, ' '))
-          endingsRef.current = { texts: endings.map((text) => text.toLowerCase()), time: Date.now() }
-        } else if (matchedSpelling?.endsWith('n')) spareAtEndRef.current = { key: 'n', time: Date.now() }
+        if (isAnswer) noteEndings(displayWord)
+        else if (matchedSpelling?.endsWith('n')) spareAtEndRef.current = { key: 'n', time: Date.now() }
         playHintSound()
       } else {
         setWordState((state) => {

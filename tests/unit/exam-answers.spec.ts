@@ -16,6 +16,7 @@ test('a time can have a colon or a point, and am with or without points and a sp
   // The half of the day was said.
   expect(isRight('9:30')).toBe(false)
   expect(isRight('9:30 pm')).toBe(false)
+  expect(accepts('9:00 am')('09 am')).toBe(true)
   expect(accepts('2:00 pm')('2pm')).toBe(true)
   expect(accepts('8:00')("8 o'clock")).toBe(true)
   expect(accepts('8:00')('8')).toBe(false)
@@ -24,7 +25,11 @@ test('a time can have a colon or a point, and am with or without points and a sp
 
 test('a date can begin with the day or the month, in words or numbers', () => {
   const isRight = accepts('24 April')
-  expect(['24th April', '24th of April', 'April 24', 'April 24th', '24/4', '24/04', '04/24'].filter((text) => !isRight(text))).toEqual([])
+  expect(
+    ['24th April', '24th of April', 'April 24', 'April 24th', '24/4', '24/04', '04/24', '24 Apr', 'Apr. 24', 'April the 24th'].filter(
+      (text) => !isRight(text),
+    ),
+  ).toEqual([])
   expect(['24nd April', '4 April', '24.04', '25/04'].filter(isRight)).toEqual([])
   const ordinals = ['1st', '2nd', '3rd', '4th', '11th', '12th', '13th', '21st', '22nd', '23rd', '30th', '31st']
   expect(ordinals.filter((text) => !accepts(`${parseInt(text)} May`)(`${text} May`))).toEqual([])
@@ -93,7 +98,9 @@ test('a phone has a row of digits, and takes every spelling with its letters and
     return typing
   }
   const failed = words.flatMap((entry) => {
-    const keys = getAnswerSpellings(entry).map((text) => text.toLowerCase().replace(/[^a-z\d]/g, ''))
+    // Without its sign, 2/1 would be the beginning of 21.
+    const spellings = getAnswerSpellings(entry).filter((text) => !/^\d\/\d(\/|$)/.test(text))
+    const keys = spellings.map((text) => text.toLowerCase().replace(/[^a-z\d]/g, ''))
     // "St" can still become "Street".
     return keys.filter((text) => {
       const typing = type(entry, text)
@@ -102,4 +109,7 @@ test('a phone has a row of digits, and takes every spelling with its letters and
   })
   expect(failed).toEqual([])
   expect(type(words[0], '940').wrongCount).toBe(1)
+  const january = { ...word('2 January', 'the second of January'), trans: [] }
+  expect(type(january, '21').isDone).toBe(false)
+  expect(type(january, '0201').isDone).toBe(true)
 })

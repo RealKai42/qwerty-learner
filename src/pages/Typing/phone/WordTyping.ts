@@ -116,7 +116,9 @@ export class WordTyping {
     /** For a language with several spellings of a word: the one that begins with this, or null when there is none. */
     private readonly respell?: (input: string) => string | null,
     /** Whether the digits are typed too. Otherwise they come by themselves. */
-    private readonly hasDigits = false,
+    readonly hasDigits = false,
+    /** Hides the letters of another spelling. */
+    private readonly hide?: (text: string) => readonly boolean[],
   ) {
     this.text = text
     this.original = { text, hidden }
@@ -225,6 +227,11 @@ export class WordTyping {
     return this.respell !== undefined && this.respell(this.text.slice(0, this.at) + letter) !== null
   }
 
+  /** Whether the word can be typed with these letters first. */
+  canBeginWith(letters: string): boolean {
+    return this.respell ? this.respell(letters) !== null : this.letters.startsWith(letters.toLowerCase())
+  }
+
   /** Whether one key gives the whole of a letter that otherwise takes two. */
   private isPair(letter: string): boolean {
     return !/[a-z]/i.test(letter) && letter.toLowerCase() === this.text[this.at]?.toLowerCase() && toPlainKeys(letter).length > 1
@@ -242,7 +249,7 @@ export class WordTyping {
   }
 
   type(letter: string | null, now: number, { isFacing = false, isAccented = false }: TypeOptions = {}): TypeResult {
-    if (this.isDone || !letter) return { kind: 'none' }
+    if (this.isDone || !letter || (!this.hasDigits && /\d/.test(letter))) return { kind: 'none' }
     const { due, at, rhythm } = this
     // A word without any letter that has a key. One tap goes on.
     if (!due) {
@@ -346,7 +353,15 @@ export class WordTyping {
       if (text === null) continue
       const { hidden } = this
       const added = text.length - this.text.length
-      this.spell(text, hidden && Array.from(text, (_, i) => hidden[i < start.length ? i : Math.max(start.length, i - added)] ?? true))
+      const other = this.hide?.(text)
+      this.spell(
+        text,
+        hidden &&
+          Array.from(
+            text,
+            (_, i) => (i >= start.length && other ? other[i] : hidden[i < start.length ? i : Math.max(start.length, i - added)]) ?? true,
+          ),
+      )
       return true
     }
     return false

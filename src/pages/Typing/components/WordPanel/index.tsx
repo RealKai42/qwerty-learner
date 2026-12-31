@@ -31,8 +31,10 @@ import {
   isShowPrevAndNextWordAtom,
   isShowingFingersAtom,
   loopWordConfigAtom,
+  pronunciationIsOpenAtom,
 } from '@/store'
 import type { Word } from '@/typings'
+import { getMeaning } from '@/utils/examAnswers'
 import { needsAllRows } from '@/utils/fingers'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
@@ -179,6 +181,10 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   // While the user listens, the meaning comes with the end of the word, or as a help after a mistake.
   const [explainedWord, setExplainedWord] = useState<Word>()
   useLayoutEffect(() => setExplainedWord(undefined), [index, wordComponentKey, isListening])
+  const isSoundOpen = useAtomValue(pronunciationIsOpenAtom)
+  const [answeredWord, setAnsweredWord] = useState<Word>()
+  useLayoutEffect(() => setAnsweredWord(undefined), [index, wordComponentKey, isListening])
+  const isAnswerHidden = isDictation && answeredWord !== currentWord && isSoundOpen
   const shouldShowTranslation = isShowTranslation || (isListening ? explainedWord === currentWord : isTransVisible)
 
   return (
@@ -220,12 +226,13 @@ function WordPanel({ skippedCount }: WordPanelProps) {
                   typeLetterRef={typeLetterRef}
                   onMarkedKnown={onMarkedKnown}
                   onMeaningDue={setExplainedWord}
+                  onAnswerShown={setAnsweredWord}
                   keyboardPlace={keyboardPlace}
                   isFullKeyboard={isFullKeyboard}
                 />
                 <Translation
                   word={currentWord}
-                  trans={currentWord.trans.join('；')}
+                  trans={getMeaning(currentWord, currentLanguage, isAnswerHidden)}
                   showTrans={shouldShowTranslation}
                   onHoverChange={handleShowTranslation}
                 />

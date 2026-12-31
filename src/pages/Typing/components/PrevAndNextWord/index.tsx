@@ -1,6 +1,7 @@
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import Tooltip from '@/components/Tooltip'
 import { activeDictationConfigAtom, currentDictInfoAtom, hotkeyConfigAtom, isLetterCountHiddenAtom } from '@/store'
+import { getMeaning } from '@/utils/examAnswers'
 import { drawHidden, getPlainWord, getTextLang } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useMemo } from 'react'
@@ -62,7 +63,9 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
               </p>
               {/* What a typed word means gives nothing away any more, and it is what the user wants to know then. */}
               {(type === 'prev' || (isTransVisible && !wordDictationConfig.isListening)) && (
-                <p className="line-clamp-1 max-w-full text-sm font-normal">{word.trans.join('；')}</p>
+                <p className="line-clamp-1 max-w-full text-sm font-normal">
+                  {getMeaning(word, currentLanguage, type === 'next' && wordDictationConfig.isOpen)}
+                </p>
               )}
             </div>
             {type === 'next' && <IconNext className="ml-3 shrink-0 grow-0 text-xl" />}
