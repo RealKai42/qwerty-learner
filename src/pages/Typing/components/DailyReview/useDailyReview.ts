@@ -7,7 +7,8 @@ import { currentPlaceAtom } from '@/store/dictPlaceAtom'
 import { memorizeConfigAtom } from '@/store/memorizeAtom'
 import { showNotice } from '@/store/noticeAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
-import type { PlanSettings } from '@/utils/memorize'
+import type { LanguageType } from '@/typings'
+import type { PlanSettings, TodayCount } from '@/utils/memorize'
 import { countToday } from '@/utils/memorize'
 import { countTodaysReview, startTodaysReview } from '@/utils/review'
 import { useAtomValue } from 'jotai'
@@ -31,12 +32,16 @@ export function usePlanSettings(isOnPage = false): PlanSettings {
 /** The address of the cards that begins with the first one, without the page before it. */
 export const START_CARDS_PATH = '/memorize?review'
 
-/** How many words are left to review today. Pass something that changes when there may be new records. */
+/** English words are reviewed on cards. */
+const countReviews = async (language: LanguageType, settings: PlanSettings): Promise<TodayCount> =>
+  language === 'en' ? countToday(settings) : { total: await countTodaysReview(language), freshCount: 0 }
+
+/** How many words are left to review today, and how many new ones are among them. Pass something that changes when there may be new records. */
 export function useReviewCount(revision: unknown) {
   const { language } = useAtomValue(currentDictInfoAtom)
   // The user may have taken a word out of a dictionary of their own.
   const dictsVersion = useAtomValue(customDictsVersionAtom)
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState<TodayCount>({ total: 0, freshCount: 0 })
   const settings = usePlanSettings()
 
   useEffect(() => {
@@ -44,9 +49,7 @@ export function useReviewCount(revision: unknown) {
     const update = () => {
       // The page can stay open until the next day.
       if (document.visibilityState === 'hidden') return
-      // English words are reviewed on cards.
-      const counting = language === 'en' ? countToday(settings) : countTodaysReview(language)
-      counting
+      countReviews(language, settings)
         .then((newCount) => {
           if (!isStale) setCount(newCount)
         })
@@ -72,10 +75,9 @@ export function useLeftReviewCount(isReady: boolean): number | undefined {
   useEffect(() => {
     if (!isReady) return
     let isStale = false
-    const counting = language === 'en' ? countToday(settings) : countTodaysReview(language)
-    counting
-      .then((newCount) => {
-        if (!isStale) setCount(newCount)
+    countReviews(language, settings)
+      .then(({ total }) => {
+        if (!isStale) setCount(total)
       })
       .catch((error) => console.error('读取今日复习时出错：', error))
     return () => {

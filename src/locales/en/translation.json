@@ -606,6 +606,11 @@
       "continue": "Continue",
       "continueName": "Continue {{name}}"
     },
+    "startHere": {
+      "label": "Start here",
+      "start": "Start",
+      "startName": "Start {{name}}"
+    },
     "languages": "Language",
     "moreLanguages": "More",
     "fewerLanguages": "Less",
@@ -688,7 +693,7 @@
     "it": "Italian",
     "pt": "Portuguese",
     "pt-br": "Portuguese (Brazil)",
-    "romaji": "Romaji",
+    "romaji": "Japanese",
     "hapin": "Hapin",
     "zh": "Mandarin",
     "ja": "Japanese",
@@ -985,6 +990,7 @@
     },
     "start": "Start practicing",
     "slogan": "Words learning and English muscle memory training software designed for keyboard workers",
+    "otherLanguages": "Also for Japanese, Korean, German, French and 5 more languages",
     "freeFor": "Open source, non-profit, and free for {{days, number}} days."
   },
   "keyboard": {
@@ -1156,6 +1162,7 @@
     "start": "Review {{total}} words",
     "back": "Back",
     "tooltip": "Words you have practiced, due today: {{total}}",
+    "tooltipNew": "Words for today: {{total}}, {{news}} of them new",
     "note": "Type the word from its meaning. Hold {{key}} to see the answer, and the word comes back tomorrow",
     "noteWithoutHotkey": "Type the word from its meaning. Point at the word to see the answer, and it comes back tomorrow",
     "noteOnPhone": "Type the word from its meaning. Hold the line to look, and the word comes back tomorrow",

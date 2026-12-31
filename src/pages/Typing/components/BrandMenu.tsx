@@ -41,6 +41,7 @@ export default function BrandMenu({ className, children }: BrandMenuProps) {
           <p className="text-[15px] leading-snug font-semibold text-foreground">
             <Slogan />
           </p>
+          <p className="mt-1 text-sm leading-relaxed font-normal text-secondary-foreground">{t('about.otherLanguages')}</p>
           <p className="mt-0.5 text-sm leading-relaxed font-normal text-balance text-secondary-foreground">
             {t('about.freeFor', { days: dayjs().diff(PROJECT_START, 'day') })}
           </p>

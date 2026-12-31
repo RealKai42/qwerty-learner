@@ -17,6 +17,16 @@ export type DictionaryTab = {
   shelves: Shelf[]
   /** Shows the shelves below each other, for a few small ones. */
   isOnePage?: boolean
+  /** Where a beginner of this language starts, above the shelves. */
+  startWith?: StartingPoint[]
+}
+
+/** A dictionary to begin with. The note says for whom it is, or what comes after it. */
+export type StartingPoint = {
+  id: string
+  note: string
+  /** The others for the same exam, where a shelf has several exams. Without them, it is the whole shelf. */
+  sameExam?: string[]
 }
 
 export type DictionaryLanguage = {
@@ -51,6 +61,8 @@ export const dictionaryLanguages: DictionaryLanguage[] = [
 export type Shelf = {
   name: string
   hint?: string
+  /** What to begin with, for those who have not practiced anything of this shelf. The note is on the card of the dictionary. */
+  startWith?: StartingPoint[]
   items: (string | DictionarySet)[]
   accepts?: (dictionary: ShelfDictionary) => boolean
   /** Takes the dictionaries that no shelf accepts. */
@@ -751,6 +763,18 @@ export const dictionaryTabs: DictionaryTab[] = [
     shelves: [
       {
         name: '四六级',
+        startWith: [
+          {
+            id: 'cet4',
+            note: '四级从这本开始',
+            sameExam: ['cet4-outline', 'cet4-common', 'cet4-word-families', 'xinghuoqiaoji_4', 'cet4-sub'],
+          },
+          {
+            id: 'cet6',
+            note: '六级从这本开始',
+            sameExam: ['cet6-outline', 'cet6-common', 'cet6-high-freq', 'xinghuoqiaoji_6', 'cet6-sub'],
+          },
+        ],
         accepts: hasTag('大学英语'),
         items: [
           'cet4',
@@ -771,10 +795,11 @@ export const dictionaryTabs: DictionaryTab[] = [
       },
       {
         name: '考研',
+        startWith: [{ id: 'kaoyan', note: '从这本开始' }],
         accepts: hasTag('考研'),
         items: [
-          'kaoyan_2024',
           'kaoyan',
+          'kaoyan_2024',
           'kaoyan-outline',
           'kaoyan-common',
           'kaoyan-exam-words',
@@ -1005,6 +1030,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     shelves: [
       {
         name: '雅思',
+        startWith: [{ id: 'ielts', note: '从这本开始' }],
         accepts: hasTag('IELTS'),
         items: [
           'ielts',
@@ -1103,6 +1129,7 @@ export const dictionaryTabs: DictionaryTab[] = [
       },
       {
         name: '托福',
+        startWith: [{ id: 'toefl', note: '从这本开始' }],
         accepts: hasTag('TOEFL'),
         items: ['toefl', 'TOEFL_ZhangHongYan', 'toeflad', 'toefl-order', 'toefl-writing', 'Categorized_TOEFL_Vocabulary_by_Zhanghongyan'],
       },
@@ -1528,6 +1555,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     language: 'ja',
     name: '日语',
     isOnePage: true,
+    startWith: [{ id: 'japanese-hiragana', note: '先把平假名、片假名打熟，再练 N5' }],
     shelves: [
       {
         name: '入门',
@@ -1650,6 +1678,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     language: 'ko',
     name: '韩语',
     isOnePage: true,
+    startWith: [{ id: 'yonsei-korean-1', note: '零基础，从打招呼和自我介绍学起' }],
     shelves: [
       {
         name: '教材',
@@ -1679,6 +1708,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     language: 'de',
     name: '德语',
     isOnePage: true,
+    startWith: [{ id: 'goethe-a1', note: '零基础，从打招呼和自我介绍学起' }],
     shelves: [
       {
         name: '教材',
@@ -1727,6 +1757,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     language: 'fr',
     name: '法语',
     isOnePage: true,
+    startWith: [{ id: 'french-gaozhong', note: '零基础，从家人和常用动词学起' }],
     shelves: [
       { name: '教材', items: ['french-gaozhong'] },
       {
@@ -1771,6 +1802,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     language: 'es',
     name: '西班牙语',
     isOnePage: true,
+    startWith: [{ id: 'spanish-gaozhong', note: '零基础，从家人和身边的人学起' }],
     shelves: [
       { name: '教材', items: ['spanish-gaozhong'] },
       {
@@ -1815,6 +1847,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     language: 'ru',
     name: '俄语',
     isOnePage: true,
+    startWith: [{ id: 'russian-chuzhong', note: '零基础，初中课本的词' }],
     shelves: [
       {
         name: '教材',
@@ -1843,6 +1876,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     language: 'pt',
     name: '葡萄牙语',
     isOnePage: true,
+    startWith: [{ id: 'portuguese-basic', note: '零基础，最常用的词' }],
     shelves: [
       { name: '入门', accepts: (dict) => dict.languageCategory === 'pt', items: ['portuguese-basic'] },
       { name: '考试', items: ['portuguese-a2', 'portuguese-b1', 'portuguese-b2', 'portuguese-c1'] },
@@ -1877,6 +1911,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     language: 'it',
     name: '意大利语',
     isOnePage: true,
+    startWith: [{ id: 'italian-basic', note: '零基础，最常用的词' }],
     shelves: [
       { name: '入门', accepts: (dict) => dict.languageCategory === 'it', items: ['italian-basic'] },
       { name: '考试', items: ['italian-a2', 'italian-b1', 'italian-b2', 'italian-driving'] },
@@ -1904,6 +1939,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     language: 'id',
     name: '印尼语',
     isOnePage: true,
+    startWith: [{ id: 'indonesian-basic', note: '零基础，最常用的词' }],
     shelves: [
       { name: '入门', items: ['indonesian-basic'] },
       {
