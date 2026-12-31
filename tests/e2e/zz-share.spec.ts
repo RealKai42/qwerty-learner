@@ -141,36 +141,15 @@ const readBoth = (page: Page) =>
     return { url: image.src, now, later, bitmap, file }
   })
 
-const press = (page: Page, name: string) => button(page, name).evaluate((element: HTMLElement) => element.click())
-
-for (const kind of ['paper', 'still']) {
-  test(`PROBE black ${kind}`, async ({ page }) => {
-    test.setTimeout(300_000)
-    if (kind === 'still') await page.emulateMedia({ reducedMotion: 'reduce' })
-    await finishChapter(page)
-    let count = 0
-    const bad: string[] = []
-    const check = async (what: string) => {
-      const { now, later, bitmap, file } = await readBoth(page)
-      const corner = readCorner(Buffer.from(file, 'base64'))
-      count += 1
-      if ([now, later, bitmap, corner].some((text) => text.startsWith('0,0,0')))
-        bad.push(`BLACK ${what} now=${now} later=${later} bitmap=${bitmap} file=${corner}`)
-      if (count === 1) console.log(`BLACKFIRST ${kind} now=${now} later=${later} bitmap=${bitmap} file=${corner}`)
-    }
-    const begin = Date.now()
-    for (let round = 0; Date.now() - begin < 200_000; round++) {
-      await openShare(page, '分享你的成绩给朋友')
-      await check(`round ${round} open`)
-      for (const name of ['换一张插画', '换一张插画', '换一张插画']) {
-        const before = await picture(page).getAttribute('src')
-        await press(page, name)
-        await expect(picture(page)).not.toHaveAttribute('src', before as string, { timeout: 30_000 })
-        await check(`round ${round} next`)
-      }
-      await page.keyboard.press('Escape')
-      await expect(dialog(page)).toHaveCount(0)
-    }
-    console.log(`BLACKSUM ${kind} read=${count} bad=${bad.length}\n${bad.join('\n')}`)
-  })
-}
+test('PROBE first picture', async ({ page }) => {
+  await page.route('**/dicts/CET4_T.json*', (route) =>
+    route.fulfill({ json: [{ name: 'cancel', trans: ['取消'], usphone: '', ukphone: '' }] }),
+  )
+  await finishChapter(page)
+  await openShare(page, '分享你的成绩给朋友')
+  const { now, later, bitmap, file } = await readBoth(page)
+  const corner = readCorner(Buffer.from(file, 'base64'))
+  const line = `now=${now} later=${later} bitmap=${bitmap} file=${corner}`
+  console.log(`FIRSTPIC ${line}`)
+  expect([now, later, bitmap, corner].filter((text) => !/^2\d\d,2\d\d,2\d\d,255/.test(text))).toEqual([])
+})
