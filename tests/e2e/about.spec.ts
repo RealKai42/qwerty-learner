@@ -1,4 +1,4 @@
-import { listDictionaries } from '../../scripts/dictionaries'
+import { listDictionaries, readJson } from '../../scripts/dictionaries'
 import { PHONE_OPTIONS, emulateFinger, emulatePhone, openMenu, readPhoneWord } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
 import type { Locator } from '@playwright/test'
@@ -168,6 +168,100 @@ test('the cards and the puzzle go on with the keys alone', async ({ page }) => {
   await expect(daily.getByText('猜中了')).toBeVisible()
   await expect.poll(() => options.allInnerTexts(), { timeout: 10_000 }).not.toEqual(names)
   await expect(daily.locator(':focus')).toHaveCount(1)
+})
+
+const languages = (page: Page) => page.getByRole('group', { name: /^其他语言的小练习/ })
+/** The word of the language, and how much of it is typed. */
+const readLetters = (page: Page) =>
+  languages(page)
+    .locator('p[aria-label] > span')
+    .evaluateAll((letters) => letters.map((letter) => [(letter as HTMLElement).innerText.trim(), letter.className.includes('#86efac')]))
+
+test('a language of the introduction changes the keys, and the visitor types with them', async ({ page }) => {
+  await page.goto('/about/')
+  await languages(page).scrollIntoViewIfNeeded()
+  const switches = languages(page).getByRole('radio')
+  await expect(switches).toHaveCount(9)
+
+  await switches.filter({ hasText: '韩语' }).click()
+  await expect(languages(page).locator('button', { hasText: /^ㅅ$/ })).toBeVisible()
+  // The keys of a Latin keyboard, by their places. The demo gives way with the first one.
+  await page.keyboard.type('tkf')
+  await expect
+    .poll(() => readLetters(page))
+    .toEqual([
+      ['사', true],
+      // The letter on the way stands in the place of the one that it will be.
+      ['ㄹ', false],
+    ])
+  await page.keyboard.type('kd')
+  await expect
+    .poll(() => readLetters(page))
+    .toEqual([
+      ['사', true],
+      ['랑', true],
+    ])
+
+  await switches.filter({ hasText: '俄语' }).first().click()
+  await languages(page).locator('button', { hasText: /^П$/i }).click()
+  await expect.poll(async () => (await readLetters(page))[0]).toEqual(['п', true])
+  await expect(languages(page).getByRole('link', { name: /20 本词典/ })).toHaveAttribute('href', /gallery\?language=ru$/)
+})
+
+test('the arrows go through the languages of the introduction, and round at the end', async ({ page }) => {
+  await page.goto('/about/')
+  const switches = languages(page).getByRole('radio')
+  await switches.first().focus()
+  await page.keyboard.press('ArrowLeft')
+  await expect(switches.last()).toBeFocused()
+  await expect(switches.last()).toHaveAttribute('aria-checked', 'true')
+  await page.keyboard.press('ArrowRight')
+  await expect(switches.first()).toBeFocused()
+})
+
+test('the languages of the introduction have as many dictionaries as they say', async ({ page }) => {
+  await page.goto('/about/')
+  const switches = languages(page).getByRole('radio')
+  const dictionaries = listDictionaries()
+  for (const button of await switches.all()) {
+    await button.click()
+    const link = languages(page).getByRole('link')
+    const id = new URL((await link.getAttribute('href')) ?? '', page.url()).searchParams.get('language')
+    const count = dictionaries.filter(({ languageCategory }) => languageCategory === id).length
+    expect(count).toBeGreaterThanOrEqual(20)
+    await expect(link).toContainText(`${count} 本词典`)
+  }
+})
+
+test('the short texts of the introduction are the ones of the practice', async ({ page }) => {
+  await page.goto('/about/')
+  const books = page.getByRole('group', { name: '选一本词典' })
+  const stage = page.locator('.stage').filter({ has: books })
+  await books.scrollIntoViewIfNeeded()
+  const simplify = (text: string) => text.replace(/[“”]/g, '"').replace(/’/g, "'").replace(/\s+/g, ' ').trim()
+  for (const [name, file] of [
+    ['四级', 'cet4'],
+    ['七年级课本', 'pep-2024-qi1'],
+    ['法语', 'french-common'],
+  ]) {
+    await books.getByRole('button', { name, exact: true }).click()
+    const text = readJson(`chapter-texts/${file}.json`)[0]
+    await expect(stage).toContainText(text.title)
+    const shown = simplify((await stage.locator('p:has(b[data-word])').allInnerTexts()).join(' ').replace('…', ''))
+    expect(
+      simplify(
+        text.text
+          .flat()
+          .map(({ en }: { en: string }) => en)
+          .join(' '),
+      ),
+    ).toContain(shown)
+    // Each word of the list has its place in the text.
+    for (const word of await stage.locator('li').allInnerTexts()) {
+      expect(Object.keys(text.words)).toContain(word)
+      await expect(stage.locator(`b[data-word="${word}"]`)).toHaveCount(1)
+    }
+  }
 })
 
 test('nothing moves for people who ask for less motion', async ({ page }) => {
