@@ -115,6 +115,8 @@ export class WordTyping {
     private readonly maxForgotten = 2,
     /** For a language with several spellings of a word: the one that begins with this, or null when there is none. */
     private readonly respell?: (input: string) => string | null,
+    /** Whether the digits are typed too. Otherwise they come by themselves. */
+    private readonly hasDigits = false,
   ) {
     this.text = text
     this.original = { text, hidden }
@@ -131,7 +133,13 @@ export class WordTyping {
     this.hidden = hidden
     const keys = text
       .split('')
-      .map((char) => ((this.isHangul || this.isRussian) && isLatin(char) ? [] : toPlainKeys(char).map(toKeyLetter)))
+      .map((char) =>
+        this.hasDigits && /\d/.test(char)
+          ? [char]
+          : (this.isHangul || this.isRussian) && isLatin(char)
+            ? []
+            : toPlainKeys(char).map(toKeyLetter),
+      )
     this.places = keys.flatMap((letters, index) => letters.map(() => index))
     this.letters = keys.flat().join('')
     this.firstPlace = this.places[0] ?? text.length
@@ -183,6 +191,11 @@ export class WordTyping {
       left -= keys.length
     }
     return drawTyped(typed)
+  }
+
+  /** Whether a letter or digit is typed, and does not come by itself. */
+  isTypedByKey(char: string): boolean {
+    return isKeyLetter(char) || (this.hasDigits && /\d/.test(char))
   }
 
   isLetterShown(index: number): boolean {
@@ -380,6 +393,13 @@ export class WordTyping {
   private startOver() {
     if (this.text !== this.original.text) this.spell(this.original.text, this.original.hidden)
     this.goTo([])
+  }
+
+  /** The word ends here, in a shorter spelling. */
+  finishAs(text: string) {
+    this.spell(text, this.hidden?.slice(0, text.length))
+    this.goTo(this.typedAt)
+    this.isDone = true
   }
 
   /** Another try from the first letter, for a word that was left. Its mistakes stay. */

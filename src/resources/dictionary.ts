@@ -2370,6 +2370,17 @@ const internationalExam: DictionaryResource[] = [
     languageCategory: 'en',
   },
   {
+    id: 'ielts-listening-answers',
+    name: '雅思听力填空',
+    description: '时间、日期、金额、电话、邮编、人名和地址，打开「听写」听着填',
+    category: '国际考试',
+    tags: ['IELTS'],
+    url: '/dicts/IELTS_listening_answers.json',
+    length: 240,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
     id: 'IELTS9988wangyong',
     name: '雅思 9988 wangyong',
     description: '听力里要听写的电话号码、编号、单词和短语',

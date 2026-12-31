@@ -1014,6 +1014,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'ielts-reading-words',
           'ielts-writing-topics',
           'ielts-speaking-topics',
+          'ielts-listening-answers',
           'IELTS_tinglichangjing',
           'liuxialai-ielts-listening-highfreq',
           'ielts_disorder',

@@ -11,6 +11,7 @@ import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
+import { isExamAnswer, matchAnswerKeys } from '@/utils/examAnswers'
 import { matchRomajiInput } from '@/utils/kana'
 import { getThinkingTime } from '@/utils/review/slowRecall'
 import { useContext, useEffect, useMemo, useRef } from 'react'
@@ -122,6 +123,7 @@ export function useWordAttempts(later: AfterPaint) {
         },
       ): WordAttempt {
         const { practiceId, language, dictation, isListening, isTyping, rhythm } = options
+        const isAnswer = isExamAnswer(word, language)
         currentRef.current = {
           word,
           practiceId,
@@ -131,7 +133,12 @@ export function useWordAttempts(later: AfterPaint) {
             rhythm,
             dictation && hideLetters(word.name, dictation),
             isListening ? MISTAKES_TO_ANSWER : undefined,
-            language === 'romaji' ? (input) => matchRomajiInput(word.name, input, true, word.notation) : undefined,
+            language === 'romaji'
+              ? (input) => matchRomajiInput(word.name, input, true, word.notation)
+              : isAnswer && dictation
+                ? (input) => matchAnswerKeys(word, input)
+                : undefined,
+            isAnswer,
           ),
           dictation,
           isListening,

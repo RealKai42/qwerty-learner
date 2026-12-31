@@ -57,6 +57,7 @@ import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
+import { SHORT_ANSWER_BREAK, getAnswerEndings, getAnswerSpellings, getMoneySign, isExamAnswer, matchAnswer } from '@/utils/examAnswers'
 import { getCharToPress } from '@/utils/fingers'
 import { keyOfHangul } from '@/utils/hangul'
 import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
@@ -92,6 +93,9 @@ const ACCENT_NOTE_TIME = 1200
 
 /** The e of `ue` can follow this late when the ü was the last letter of the word, in milliseconds. */
 const SPARE_KEY_TIME = 600
+
+/** After the end of an answer such as "April 24", the "th" can still follow this late, in milliseconds. */
+const ENDING_TIME = 700
 
 /** In the review after a chapter, a word with this many mistakes is not remembered. Seeing it helps more than guessing on. */
 const MAX_REVIEW_MISTAKES = 2
@@ -172,10 +176,12 @@ export default function WordComponent({
   const isReviewing = useAtomValue(chapterReviewAtom) !== null
   const { isListening } = wordDictationConfig
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
-  const isIgnoreCase = useAtomValue(isIgnoreCaseAtom)
+  const currentLanguage = useAtomValue(currentDictInfoAtom).language
+  const isAnswer = isExamAnswer(word, currentLanguage)
+  // The test takes both cases.
+  const isIgnoreCase = useAtomValue(isIgnoreCaseAtom) || isAnswer
   const canCorrectInput = useAtomValue(errorHandleConfigAtom).type === 'continue'
   const ownPauseConfig = useAtomValue(wordCompletionPauseConfigAtom)
-  const currentLanguage = useAtomValue(currentDictInfoAtom).language
   const hasKeys = hasLetterKeys(currentLanguage)
   // A word that was on show at first was not typed from memory, even when dictation is on at its end.
   const wasShownRef = useRef(false)
@@ -407,12 +413,49 @@ export default function WordComponent({
     return keysToPass > 0 ? readRestKey(displayWord[inputWord.length - 1], text, keysToPass) : 'other'
   })
 
+  /** Another right way to write a hidden answer, with this input. One that is on show is typed as it is. */
+  const respellAnswer = (input: string): string | null => {
+    if (!isAnswer || !wordDictationConfig.isOpen || (canCorrectInput && wordState.letterStates.includes('wrong'))) return null
+    const toText = (text: string) => text.replaceAll(EXPLICIT_SPACE, ' ')
+    return matchAnswer(word, toText(input), toText(wordState.displayWord))?.replace(/ /g, EXPLICIT_SPACE) ?? null
+  }
+  const canFollow = useStableCallback((text: string) => respellAnswer(wordState.inputWord + text) !== null)
+
+  /** A space or a break after "27 Bridge St" says that nothing more comes. */
+  const finishShortAnswer = useStableCallback(() => {
+    const { inputWord, displayWord, isFinished, hasWrong } = wordState
+    if (isFinished || hasWrong || displayWord[inputWord.length] === EXPLICIT_SPACE || respellAnswer(inputWord) === null) return false
+    const typed = displayWord.slice(0, inputWord.length)
+    if (!getAnswerSpellings(word).includes(typed.replaceAll(EXPLICIT_SPACE, ' '))) return false
+    setWordState((state) => {
+      state.displayWord = typed
+      state.letterStates = state.letterStates.slice(0, typed.length)
+      state.isFinished = true
+      state.endTime = getUtcStringForMixpanel()
+    })
+    playHintSound()
+    return true
+  })
+
+  useEffect(() => {
+    if (!isAnswer || !isTyping || wordState.inputWord === '') return
+    const timer = window.setTimeout(finishShortAnswer, SHORT_ANSWER_BREAK)
+    return () => window.clearTimeout(timer)
+  }, [finishShortAnswer, isAnswer, isTyping, wordState.inputWord])
+
+  /** The £ of a price that begins with its first digit. */
+  const getLeftOutSign = (text: string) => {
+    const sign = isAnswer && wordState.inputWord === '' ? getMoneySign(wordState.displayWord) : ''
+    return sign && text === wordState.displayWord[1] ? sign : ''
+  }
+
   /** Whether the text is right as the next letter, by the same rules as a typed letter. */
   const isNextLetter = (text: string) => {
     const { displayWord, inputWord, isFinished, hasWrong, letterStates } = wordState
     const expected = displayWord[inputWord.length]
     if (readRestOfWrong(text) !== 'other') return true
     if (isFinished || hasWrong || expected === undefined) return false
+    if (getLeftOutSign(text) || respellAnswer(inputWord + text) !== null) return true
     if (currentLanguage === 'romaji' && !letterStates.includes('wrong')) {
       return matchRomajiInput(getHeadword(word, isKunreiShikiEnabled), inputWord + text, isIgnoreCase, word.notation) !== null
     }
@@ -430,6 +473,9 @@ export default function WordComponent({
 
   /** A key that can still belong to the word before: the e for an umlaut at its end, or the second n for ん. */
   const spareAtEndRef = useRef({ key: '', time: 0 })
+
+  /** What can still belong to the answer before. It outlives the word. */
+  const endingsRef = useRef<{ texts: string[]; time: number }>({ texts: [], time: 0 })
 
   /** The keys of the letter that were right before the mistake on show: the ㅎ and ㅏ of 한, or the o of œ. */
   const rightKeysRef = useRef(0)
@@ -452,8 +498,12 @@ export default function WordComponent({
       return
     }
     if (!hasKeys) {
+      const sign = getLeftOutSign(text)
       setWordState((state) => {
-        state.inputWord = state.inputWord + text
+        state.inputWord = state.inputWord + sign + text
+        if (!sign) return
+        state.letterStates[0] = 'correct'
+        state.letterTimeArray.push(Date.now())
       })
       return
     }
@@ -509,7 +559,17 @@ export default function WordComponent({
             return
           }
 
-          if (isListening && updateAction.value === ' ' && wordState.displayWord[wordState.inputWord.length] !== EXPLICIT_SPACE) {
+          if (updateAction.value === ' ' && finishShortAnswer()) {
+            updateAction.event.preventDefault()
+            return
+          }
+
+          if (
+            isListening &&
+            updateAction.value === ' ' &&
+            wordState.displayWord[wordState.inputWord.length] !== EXPLICIT_SPACE &&
+            !canFollow(EXPLICIT_SPACE)
+          ) {
             updateAction.event.preventDefault()
             hearAgain()
             return
@@ -565,6 +625,8 @@ export default function WordComponent({
     [
       addLetters,
       canCorrectInput,
+      canFollow,
+      finishShortAnswer,
       hearAgain,
       isListening,
       isWaitingForCorrection,
@@ -587,7 +649,8 @@ export default function WordComponent({
 
       // Curly quotes still complete don't / it's. Other IME text is not a mistake.
       const text = straightenQuotes(action.value)
-      const value = readImePunctuation(text, wordState.displayWord[wordState.inputWord.length]) ?? text
+      const marks = [wordState.displayWord[wordState.inputWord.length], ...Array.from(isAnswer ? ':./,$' : '').filter(canFollow)]
+      const value = marks.map((mark) => readImePunctuation(text, mark)).find(Boolean) ?? text
       if (isImeText(value)) {
         const start = wordState.inputWord.length
         const expected = wordState.displayWord.slice(start, start + value.length)
@@ -601,7 +664,7 @@ export default function WordComponent({
       setShowImeTip(false)
       updateInput(value === action.value ? action : { ...action, value })
     },
-    [guardImeNoise, isIgnoreCase, showImeTipForAWhile, updateInput, wordState.displayWord, wordState.inputWord.length],
+    [canFollow, guardImeNoise, isAnswer, isIgnoreCase, showImeTipForAWhile, updateInput, wordState.displayWord, wordState.inputWord.length],
   )
 
   const lastKeyTimeRef = useRef(0)
@@ -618,8 +681,24 @@ export default function WordComponent({
   const isFirstOfNext = (letter: string) =>
     isNotationHidden && canTypeOn && (willRepeat ? word : words[wordIndex + 1])?.name[0].toLowerCase() === letter.toLowerCase()
 
+  /** The answer is right, and its writer goes on with the rest of a longer spelling. */
+  const takeEnding = ({ value, event }: Extract<WordUpdateAction, { type: 'add' }>) => {
+    const { texts, time } = endingsRef.current
+    const rest = texts.filter((text) => text[0] === value.toLowerCase()).map((text) => text.slice(1))
+    endingsRef.current = { texts: rest, time: Date.now() }
+    if (rest.length === 0 || Date.now() - time > ENDING_TIME) {
+      endingsRef.current.texts = []
+      return false
+    }
+    // Space also goes on to the next word.
+    if (value === ' ') return false
+    event.preventDefault()
+    return true
+  }
+
   const typeLetter = useStableCallback((action: WordUpdateAction) => {
     if (action.type === 'add') {
+      if (endingsRef.current.texts.length > 0 && (wordState.isFinished || wordState.inputWord === '') && takeEnding(action)) return
       const now = Date.now()
       if (now - lastKeyTimeRef.current > MAX_RUN_ON_GAP) isRunningOnRef.current = false
       lastKeyTimeRef.current = now
@@ -866,8 +945,9 @@ export default function WordComponent({
     const matchedSpelling =
       currentLanguage === 'romaji' && !hasMistakeBefore
         ? matchRomajiInput(getHeadword(word, isKunreiShikiEnabled), wordState.inputWord, isIgnoreCase, word.notation)
-        : null
+        : respellAnswer(wordState.inputWord)
     if (currentLanguage === 'romaji' && !hasMistakeBefore) isEqual = matchedSpelling !== null
+    else if (matchedSpelling !== null) isEqual = true
     const displayWord = matchedSpelling ?? wordState.displayWord
 
     if (isEqual) {
@@ -891,7 +971,10 @@ export default function WordComponent({
           state.isFinished = true
           state.endTime = getUtcStringForMixpanel()
         })
-        if (matchedSpelling?.endsWith('n')) spareAtEndRef.current = { key: 'n', time: Date.now() }
+        if (isAnswer) {
+          const endings = getAnswerEndings(word, displayWord.replaceAll(EXPLICIT_SPACE, ' '))
+          endingsRef.current = { texts: endings.map((text) => text.toLowerCase()), time: Date.now() }
+        } else if (matchedSpelling?.endsWith('n')) spareAtEndRef.current = { key: 'n', time: Date.now() }
         playHintSound()
       } else {
         setWordState((state) => {
@@ -910,7 +993,10 @@ export default function WordComponent({
       // the letters that were on their way are wrong from its first letter on.
       // Romaji can be longer or shorter than in the dictionary up to here, and is the same from here on.
       const wrongLetter =
-        hasMistakeBefore || isRunningOnRef.current || (wordState.hasMadeInputWrong && !canCorrectInput && inputLength === 1)
+        hasMistakeBefore ||
+        isRunningOnRef.current ||
+        (isAnswer && wordState.displayWord.replaceAll(EXPLICIT_SPACE, ' ') !== word.name) ||
+        (wordState.hasMadeInputWrong && !canCorrectInput && inputLength === 1)
           ? undefined
           : inputLength - 1 + getHeadword(word, currentLanguage === 'romaji' && isKunreiShikiEnabled).length - wordState.displayWord.length
       isRunningOnRef.current = !canCorrectInput
@@ -953,7 +1039,9 @@ export default function WordComponent({
           state.openKeys = NO_OPEN_KEYS
           state.keysToPass = 0
           state.plainLetters = []
-          state.letterStates = new Array(state.letterStates.length).fill('normal')
+          // An answer goes back to its own spelling.
+          if (isAnswer) state.displayWord = getHeadword(word, false)
+          state.letterStates = new Array(state.displayWord.length).fill('normal')
           state.hasWrong = false
         })
         readAfterMistake()
@@ -963,7 +1051,7 @@ export default function WordComponent({
         clearTimeout(timer)
       }
     }
-  }, [wordState.hasWrong, setWordState, readAfterMistake])
+  }, [wordState.hasWrong, setWordState, readAfterMistake, isAnswer, word])
 
   useLayoutEffect(() => {
     if (!wordState.isFinished) return

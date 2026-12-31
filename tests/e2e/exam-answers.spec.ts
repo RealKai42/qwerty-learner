@@ -1,0 +1,141 @@
+import { readTable } from './backup-helpers'
+import { PHONE_OPTIONS, emulatePhone, getKey, readPhoneWord, setBefore, touchKeys } from './phone-helpers'
+import { type Page, expect, readWord, test, typeMistake } from './setup'
+
+const ID = 'ielts-listening-answers'
+
+type Answer = [name: string, notation: string]
+const TIME: Answer = ['9:30', 'half past nine']
+const DATE: Answer = ['24 April', 'the twenty-fourth of April']
+const PRICE: Answer = ['£45.50', 'forty-five pounds fifty']
+const POUNDS: Answer = ['£1,200', 'twelve hundred pounds']
+const STREET: Answer = ['27 Bridge Street', 'twenty-seven Bridge Street']
+const NAME: Answer = ['Marlowe', "Marlowe. That's M, A, R, L, O, W, E."]
+const CODE: Answer = ['SO16 4TL', 'S, O, one six, four, T, L']
+
+/** Opens a chapter with these answers. The sounds that the page asks for are in the list that comes back. */
+async function openAnswers(page: Page, answers: Answer[], isHidden = true) {
+  const sounds: string[] = []
+  page.on('request', (request) => {
+    const file = /\/sounds\/en\/(.+)\.mp3$/.exec(request.url())
+    if (file) sounds.push(decodeURIComponent(file[1]))
+    if (request.url().includes('dictvoice')) sounds.push('dictvoice')
+  })
+  await setBefore(page, isHidden ? { isListening: true } : {})
+  await page.addInitScript((id) => localStorage.setItem('currentDict', JSON.stringify(id)), ID)
+  await page.route('**/dicts/IELTS_listening_answers.json', (route) =>
+    route.fulfill({ json: answers.map(([name, notation]) => ({ name, notation, trans: ['释义'], usphone: '', ukphone: '' })) }),
+  )
+  await page.goto('/')
+  return sounds
+}
+
+const hidden = ([name]: Answer) => '_'.repeat(name.length)
+const readRecords = async (page: Page) => (await readTable(page, 'wordRecords')).map(({ word, wrongCount }) => [word, wrongCount])
+
+test.describe('on a computer', () => {
+  async function start(page: Page) {
+    await expect.poll(() => readWord(page)).not.toBe('')
+    await page.keyboard.press('Enter')
+    // A key right after it could be another one to start.
+    await page.waitForTimeout(700)
+  }
+
+  /** Types the first answer of a chapter in this way, and reads what is on show after it. */
+  async function type(page: Page, answer: Answer, text: string) {
+    await openAnswers(page, [answer, NAME])
+    await start(page)
+    await page.keyboard.type(text, { delay: 25 })
+    await expect.poll(() => readRecords(page)).toEqual([[answer[0], 0]])
+    // What was typed after the end is no mistake in the next one.
+    await expect.poll(() => readWord(page)).toBe(hidden(NAME))
+    await page.keyboard.type('marlowe', { delay: 25 })
+    await expect
+      .poll(() => readRecords(page))
+      .toEqual([
+        [answer[0], 0],
+        [NAME[0], 0],
+      ])
+  }
+
+  const WAYS: [Answer, string[]][] = [
+    [TIME, ['9:30', '9.30', '09:30', 'Half past nine']],
+    [DATE, ['24 april', 'April 24th', '24th of April', '24/04', '4/24']],
+    [PRICE, ['£45.50', '45.50', '45.50 pounds']],
+    [POUNDS, ['1200', '£1,200.00']],
+    [STREET, ['27 bridge st', '27 Bridge St ', '27 Bridge St.', '27 Bridge Street']],
+    [CODE, ['so164tl', 'SO16 4TL']],
+  ]
+  for (const [answer, ways] of WAYS)
+    for (const way of ways) test(`"${way}" is right for ${answer[0]}`, async ({ page }) => type(page, answer, way))
+
+  test('the sound is one of this site, and the finished answer is seen as it was typed', async ({ page }) => {
+    const sounds = await openAnswers(page, [DATE, PRICE])
+    await start(page)
+    expect(sounds.length).toBeGreaterThan(0)
+    expect(sounds).not.toContain('dictvoice')
+    await page.keyboard.type('April 24', { delay: 25 })
+    expect(await readWord(page)).toBe('April 24')
+    await expect.poll(() => readWord(page)).toBe(hidden(PRICE))
+    await page.keyboard.type('45.5', { delay: 25 })
+    expect(await readWord(page)).toBe('£45.5_')
+  })
+
+  test('a wrong answer is a mistake, and the word goes back to its own spelling', async ({ page }) => {
+    await openAnswers(page, [DATE, NAME])
+    await start(page)
+    await page.keyboard.type('April 2', { delay: 25 })
+    await typeMistake(page, '5')
+    await expect.poll(() => readWord(page)).toBe(hidden(DATE))
+    await page.keyboard.type('24 April', { delay: 25 })
+    await expect.poll(() => readRecords(page)).toEqual([[DATE[0], 1]])
+  })
+
+  test('an answer on show is typed as it is', async ({ page }) => {
+    await openAnswers(page, [TIME, NAME], false)
+    await expect.poll(() => readWord(page)).toBe('9:30')
+    await start(page)
+    await page.keyboard.type('9', { delay: 25 })
+    await typeMistake(page, '.')
+    await page.keyboard.type('9:30', { delay: 25 })
+    await expect.poll(() => readRecords(page)).toEqual([[TIME[0], 1]])
+  })
+})
+
+test.describe('on a phone', () => {
+  test.use(PHONE_OPTIONS)
+
+  test('there are keys for digits, and each way to write an answer is right', async ({ page }) => {
+    await emulatePhone(page)
+    await setBefore(page, { hasStartedOnPhone: true })
+    await openAnswers(page, [TIME, DATE, PRICE, STREET, NAME])
+    await expect(getKey(page, '9')).toBeVisible()
+    await touchKeys(page, '9')
+    await page.waitForTimeout(1200)
+    if ((await readPhoneWord(page)).startsWith('_')) await touchKeys(page, '9')
+    await touchKeys(page, '30')
+    await expect.poll(() => readRecords(page)).toEqual([[TIME[0], 0]])
+    for (const [answer, keys] of [
+      [DATE, 'april24'],
+      [PRICE, '4550'],
+      [STREET, '27bridgest'],
+      [NAME, 'marlowe'],
+    ] as const) {
+      await expect.poll(async () => (await readPhoneWord(page)).replaceAll('\u00a0', ' ')).not.toMatch(/[a-z\d]/i)
+      await touchKeys(page, keys)
+      await expect.poll(async () => (await readRecords(page)).at(-1)).toEqual([answer[0], 0])
+    }
+  })
+
+  test('the keys fit a small phone', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 480 })
+    await emulatePhone(page)
+    await setBefore(page, { hasStartedOnPhone: true })
+    await openAnswers(page, [STREET, NAME])
+    for (const key of ['1', '0', 'q', 'p', 'm']) {
+      const box = await getKey(page, key).boundingBox()
+      expect(box && box.x >= 0 && box.x + box.width <= 320 && box.y + box.height <= 480 && box.height >= 30).toBe(true)
+    }
+    await page.screenshot({ path: '/tmp/small.png' })
+  })
+})
