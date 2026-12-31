@@ -481,6 +481,21 @@ test('a Japanese word is read as it is written, and by its romaji when the servi
   await expect.poll(readPlayed).toEqual(['きんようび', 'テープ', 'てえぷ'])
 })
 
+test('a word that the service does not have is read with the sound of this site', async ({ page }) => {
+  const own: string[] = []
+  await page.route(
+    (url) => url.searchParams.get('audio') === 'olá',
+    (route) => route.fulfill({ status: 500 }),
+  )
+  await page.route('**/sounds/pt/*', (route) => {
+    own.push(route.request().url().split('/').pop() ?? '')
+    return route.fulfill({ path: 'public/sounds/correct.wav', contentType: 'audio/wav' })
+  })
+  await openErrorBook(page, [{ word: 'olá', dict: 'portuguese-basic', wrongCount: 1 }])
+  await page.getByRole('button', { name: '播放 olá 的发音' }).click()
+  await expect.poll(() => own).toContain('ol_69.mp3')
+})
+
 test.describe('words of Brazil and of Portugal together', () => {
   const BRAZIL = { word: 'o ônibus', dict: 'portuguese-brazil', wrongCount: 3 }
   const PORTUGAL = { word: 'olá', dict: 'portuguese-basic', wrongCount: 1 }

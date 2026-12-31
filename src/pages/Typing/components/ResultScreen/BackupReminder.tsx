@@ -153,7 +153,7 @@ function Reminder({ className }: { className: string }) {
           </Button>
           <button
             type="button"
-            className={TEXT_LINK}
+            className={`${TEXT_LINK} phone:-my-3 phone:min-h-11 phone:px-2`}
             onClick={() => {
               setBackupInfo({ remindAfter: dayjs().add(DAYS_AFTER_LATER, 'day').valueOf() })
               setCount(undefined)
