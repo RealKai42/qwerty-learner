@@ -2,6 +2,7 @@ import { CurrentWordContext } from '../store'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { activeDictationConfigAtom, currentDictInfoAtom, isLetterCountHiddenAtom, isShowPrevAndNextWordAtom } from '@/store'
 import type { Word } from '@/typings'
+import { getMeaning } from '@/utils/examAnswers'
 import { drawHidden, getPlainWord, getTextLang } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import { memo, useContext } from 'react'
@@ -71,7 +72,7 @@ function Neighbour({ direction, onStep, notedWord, noted }: NeighboursProps & { 
           </span>
           {/* Half of a phone has no room for a meaning, only for its first words. */}
           {(!isNext || (isTransVisible && !isListening)) && (
-            <span className="hidden truncate text-[13px] leading-4 wide:block">{word.trans.join('；')}</span>
+            <span className="hidden truncate text-[13px] leading-4 wide:block">{getMeaning(word, language, isNext && isDictation)}</span>
           )}
         </span>
       )}

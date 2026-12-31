@@ -1,5 +1,5 @@
 import type { Alphabet, Touch } from './keyLayout'
-import { ROW_COUNT, createLayout, learnShift, offset } from './keyLayout'
+import { createLayout, learnShift, offset } from './keyLayout'
 import { useIsLow } from '@/components/phone/useIsLow'
 import { isKeyboardSplitAtom, phoneThumbAtom } from '@/store/phoneAtom'
 import { useAtom, useAtomValue } from 'jotai'
@@ -38,11 +38,11 @@ export function usePhoneKeyboard(alphabet: Alphabet = 'latin') {
   const isPhoneWidth = width <= PHONE_WIDTH
   const isSplit = useAtomValue(isKeyboardSplitAtom) && width >= MIN_SPLIT_WIDTH
   const layout = useMemo(() => {
-    const { unit } = createLayout(width, 0, { isSplit, alphabet })
+    const { unit, rows } = createLayout(width, 0, { isSplit, alphabet })
     const max = isPhoneWidth ? ROW_HEIGHT.max : Math.min(ROW_HEIGHT.maxOnWide, ROW_HEIGHT.max + (unit - PHONE_WIDTH / 10) / 4)
     const [min, rest] = isLow ? [ROW_HEIGHT.minOnLow, REST_HEIGHT.low] : [ROW_HEIGHT.min, REST_HEIGHT.usual]
     // The rows are as high as the ones of the phone, unless the word would have no room above them.
-    const rowHeight = Math.floor(Math.max(min, Math.min(max, (height - rest) / ROW_COUNT)))
+    const rowHeight = Math.floor(Math.max(min, Math.min(max, (height - rest) / rows.length)))
     // It was learned from the thumb on the keys of a phone. On larger ones, the hand is another one.
     return createLayout(width, rowHeight, {
       isSplit,

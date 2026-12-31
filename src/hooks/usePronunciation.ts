@@ -135,8 +135,9 @@ const missingSounds = new Set<string>()
  */
 type Sounds = { src: string; fallback: string; replaced?: string; isTwin?: boolean }
 
-/** The sound of this site for a word whose letters can be read in two ways, or nothing for other words. */
-function getTwinSoundSrc(type: PronunciationType, notation?: string): string {
+/** The sound of this site for a word whose letters can be read in two ways, or for an exam answer. Nothing for other words. */
+function getTwinSoundSrc(word: string, type: PronunciationType, notation?: string): string {
+  if (notation && (type === 'us' || type === 'uk')) return getOwnSound(word, 'en')
   const twin = toTwin(type, notation)
   return twin ? getOwnSound(twin, 'ru') : ''
 }
@@ -144,7 +145,7 @@ function getTwinSoundSrc(type: PronunciationType, notation?: string): string {
 /** The sound to begin with, and the one to try when Youdao does not have it. */
 function chooseSounds(word: string, type: PronunciationType, notation?: string): Sounds {
   // There is no word while its sound is not wanted.
-  const twin = word && getTwinSoundSrc(type, notation)
+  const twin = word && getTwinSoundSrc(word, type, notation)
   if (twin) return { src: twin, fallback: '', isTwin: true }
   const src = generateWordSoundSrc(word, type, notation)
   if (type && SITE_SOUND_LANGUAGES.has(type) && src) {
@@ -454,7 +455,7 @@ export function usePreloadPronunciationSound(
 ) {
   const type = useWordAccent(source)
   const isOpen = useAtomValue(pronunciationIsOpenAtom)
-  const src = word && isOpen ? getTwinSoundSrc(type, notation) || generateWordSoundSrc(word, type, notation) : ''
+  const src = word && isOpen ? getTwinSoundSrc(word, type, notation) || generateWordSoundSrc(word, type, notation) : ''
   const getSounds = useStableCallback(() => {
     const sounds = chooseSounds(word ?? '', type, notation)
     // The romaji of a Japanese word is only seldom needed.

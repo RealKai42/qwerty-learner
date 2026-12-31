@@ -17,6 +17,10 @@
 </p>
 
 <p align="center">
+  也能练日、韩、德、法等 9 种外语
+</p>
+
+<p align="center">
   免费、开源、无需注册，电脑与手机打开即用
 </p>
 
@@ -50,27 +54,6 @@
 项目已发布 VS Code 插件版（安装量 5 万+），一键启动、随时开始练习：
 [VSCode Plugin Market](https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner) · [GitHub](https://github.com/RealKai42/qwerty-learner-vscode)
 
-## 🚀 快速部署
-
-### Vercel
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FRealKai42%2Fqwerty-learner)
-
-#### 部署步骤
-
-1. 更新 `Vercel Build & Development Settings` -> `Output Directory`：`build`
-2. 点击 Deploy Button
-
-### Docker
-
-```sh
-git clone https://github.com/RealKai42/qwerty-learner.git
-cd qwerty-learner
-docker compose up -d
-```
-
-启动后访问 `http://localhost:8990/`（容器内 Nginx 监听 `5173` 端口，可在 [docker-compose.yaml](./docker-compose.yaml) 中调整映射端口）。
-
 ## ✨ 设计思想
 
 软件设计的目标群体为以英语作为主要工作语言的键盘工作者。部分人会出现输入母语时的打字速度快于英语的情况，因为多年的母语输入练就了非常坚固的肌肉记忆 💪，而英语输入的肌肉记忆相对较弱，易出现输入英语时“提笔忘字”的现象。
@@ -91,39 +74,56 @@ docker compose up -d
 
 ## 🛠 功能列表
 
-选一本词典，一章一章打下去就行：打过的词到时候会自己回来复习，记住的词再放进句子和文章里用。其他功能都是可选的，不设置也能学。
+选一本词典，一章一章打下去就行：打完一章，可以接着打一篇用到这些词的短文；打过的词，到时候会自己回来复习。其他功能都是可选的，不设置也能学。
 
 ### 打单词
 
 **音标显示、发音与例句**：方便用户在记忆单词时，同时记忆读音与音标。支持美音、英音和语速调节，超过 90% 的英语词条配有双语例句，按住 `Tab` 可以看常用搭配和提示。
 
-**默写模式**：在用户完成一个章节的练习后，会弹出选项是否默写本章，方便用户巩固本章学习的单词。练习中也可以随时切换，隐藏全部、元音、辅音或随机几个字母。
+**默写模式**：在用户完成一个章节的练习后，会弹出选项是否默写本章，方便用户巩固本章学习的单词。练习中也可以随时切换，隐藏全部、元音、辅音或随机几个字母，还可以连字母个数也不显示。
 
 **听写**：只听读音，把单词拼出来，拼完再看释义。
+
+**键盘提示**：单词下面多一个键盘，标出下一个键在哪、该用哪根手指。默认关闭，需要时在「…」菜单里打开。
 
 ### 记住单词
 
 - **自动复习**：每章后面接着复习几个以前打过的词，看中文打出来。记得越牢，隔得越久再来；没想起来的，明天再来。第一次使用时默认打开，随时可以关掉。
-- **记单词**：像 Anki 一样翻卡片。先看英文想意思，再翻开对答案，熟了以后把词拼出来。每天学多少新词由你定，什么时候复习由 [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) 算法安排。有几个常用意思的词，每个意思配一句例句；背过的词排成一张表，能看到每个词下次什么时候复习。目前支持英语词典。
+- **记单词**：翻卡片背单词。先看英文想意思，再翻开对答案，熟了以后把词拼出来。每天学多少新词由你定，什么时候复习由 [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) 算法安排。有几个常用意思的词，每个意思配一句例句；背过的词排成一张表，能看到每个词下次什么时候复习。目前支持英语词典。
 - **错题本、生词本、熟词**：打错的词自动记下来，想记的词一键收藏，都可以单独练习和导出；认识的词标为熟词，所有词典都会跳过。
 
 <div align="center">
   <img src="docs/memorize.png" alt="Qwerty Learner 记单词页面" width="100%" />
 </div>
 
-### 用起来：句子、文章和每日五词
+### 用起来：短文、句子和文章
 
-- **句子**：练正在学的词典里的例句，第一遍看着打，第二遍挖空，第二天只看中文。
+- **每章短文**：打完一章，接着打一篇用到这些词的小故事或小介绍，刚学的词会加粗，也可以挖空再打一遍。共 **3,500+ 篇**，四级、六级、考研、高考、雅思、托福、GRE、PTE、专四、专八、KET、PET、剑桥少儿英语、新概念英语和多套初高中新课本都有，韩语、德语、法语、西班牙语也有一部分。短文和中文都由 AI 写，每篇都另外检查、修改过，仍可能有错。
+- **句子**：练正在学的词典里的例句，第一遍看着打，第二遍挖空，第二天只看中文。目前支持英语词典。
 - **文章**：内置 **300+ 篇**文章，有寓言、名著选段、演讲、诗歌，也有技术文章，都配有中文；也可以粘贴自己的英文文章来练。
 - **每日五词**：每天五个词，看搭配猜单词，有三档难度。
 
 <div align="center">
-  <img src="docs/articles.png" alt="Qwerty Learner 文章练习界面" width="100%" />
+  <img src="docs/chapter-text.png" alt="Qwerty Learner 每章短文" width="100%" />
+</div>
+
+### 其他语言
+
+日语、韩语、德语、法语、西班牙语、俄语、葡萄牙语、意大利语、印尼语，每种都有 **20 本以上**词典，大多配有中文释义、例句和读音。用现在的键盘就能打：
+
+- **韩语、俄语**：屏幕上有韩文、俄文键盘，照着亮起的键打，不用切换输入法，手机上也可以。俄语单词都标了重音。
+- **日语**：打罗马音，平文式和训令式都可以。
+- **德语、法语、西班牙语等**：é 打 e、ñ 打 n、ß 打 ss 就行，不用找特殊字母。
+
+这些语言的释义和例句多由 AI 写成，没有请母语者逐条审过。发现错误，请在 [Issues](https://github.com/RealKai42/qwerty-learner/issues) 告诉我们。
+
+<div align="center">
+  <img src="docs/languages.png" alt="Qwerty Learner 韩语练习界面" width="100%" />
 </div>
 
 ### 词库 & 导入自定义词库
 
-内置 **800+ 本词典、70 万+ 词条**，从中小学课本、四六级、考研到雅思、托福、GRE，也有程序员常用词、编程语言 API 和日语、德语、韩语、法语、西班牙语、俄语、意大利语、葡萄牙语、印尼语等其他语言，[完整范围见下方](#-词库概览与-api-词库)。搜「红宝书」「人教版三年级」这样的叫法也能找到。
+内置 **960+ 本词典、82 万+ 词条**，从中小学课本、四六级、考研到雅思、托福、GRE，也有各行各业的词汇、程序员常用词、编程语言 API 和 9 种其他外语，[完整范围见下方](#-词库概览与-api-词库)。搜「红宝书」「人教版三年级」这样的叫法也能找到。
 
 没有你要的词典，可以粘贴文字，或拖入 Excel、CSV、TXT、Markdown 文件，导入自己的词库，也非常欢迎社区贡献更多的词库。
 
@@ -145,7 +145,7 @@ docker compose up -d
 
 ### 手机版
 
-手机版自带键盘，打开网站就能练单词、句子和文章；平板外接键盘也可以用。
+手机版自带键盘，打开网站就能练单词、短文、句子和文章；平板外接键盘也可以用。
 
 <div align="center">
   <img src="docs/mobile.png" alt="Qwerty Learner 手机版界面" width="100%" />
@@ -153,8 +153,8 @@ docker compose up -d
 
 ### 练习记录与个性化
 
-- **记录在你手里**：练习记录存在你自己的浏览器里，不需要注册。可以自动存到电脑上的文件夹，清空浏览器也能找回；换设备时导入备份，两边的记录会合在一起。
-- **个性化**：深色模式、14 种键盘声、单词循环、乱序练习、指法图示、自定义快捷键、字号调节，界面有中文和英文。
+- **记录在你手里**：练习记录存在你自己的浏览器里，不需要注册。在电脑版 Chrome、Edge 里打开自动保存后，会存到你选的文件夹，清空浏览器也能找回；换设备时导入备份，两边的记录会合在一起。
+- **个性化**：深色模式、14 种键盘声、单词循环、乱序练习、自定义快捷键、字号调节，界面有中文和英文。
 
 ## 🤝 如何贡献
 
@@ -239,6 +239,27 @@ yarn build         # 生产环境构建（输出至 build/）
 
 > 备注：此脚本依赖于 `homebrew`，请确保自己电脑上可以执行 `brew` 命令。
 
+## 🚀 快速部署
+
+### Vercel
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FRealKai42%2Fqwerty-learner)
+
+#### 部署步骤
+
+1. 更新 `Vercel Build & Development Settings` -> `Output Directory`：`build`
+2. 点击 Deploy Button
+
+### Docker
+
+```sh
+git clone https://github.com/RealKai42/qwerty-learner.git
+cd qwerty-learner
+docker compose up -d
+```
+
+启动后访问 `http://localhost:8990/`（容器内 Nginx 监听 `5173` 端口，可在 [docker-compose.yaml](./docker-compose.yaml) 中调整映射端口）。
+
 ## 📜 更新日志
 
 从 2021 年 1 月的第一个提交到今天，每一年更新了什么、是谁做的，都在[更新日志](https://qwerty.kaiyi.cool/changelog/)里。
@@ -258,16 +279,30 @@ yarn build         # 生产环境构建（输出至 build/）
 
 ## 📕 词库概览与 API 词库
 
-目前内置 **800+ 本词典、70 万+ 词条**，完整列表可在网站「词库」页按分类浏览与搜索：
+目前内置 **960+ 本词典、82 万+ 词条**，完整列表可在网站「词库」页按分类浏览与搜索：
 
-| 分类              | 收录范围                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **中小学**        | 人教版、外研版、译林版、沪教版、北师大版、冀教版、仁爱版、湘少版、闽教版、北京版、教科版（广州）、五四学制等新旧课本成套词汇，中考 / 高考核心词与短语                                                                                                                                                                                                                                                                       |
-| **四六级 · 考研** | CET-4 / CET-6、考研大纲 / 红宝书 / 闪过、专四 / 专八、专升本 / 自考、PETS、写作和复试、教师资格证及主流大学英语教材                                                                                                                                                                                                                                                                                                         |
-| **雅思 · 托福**   | IELTS（真经、王陆听力语料库等）、TOEFL、GRE、GMAT、SAT / ACT、PTE、KET / PET / FCE、CEFR C1/C2、BEC / TOEIC、多邻国                                                                                                                                                                                                                                                                                                         |
-| **日常与专业**    | 常用高频词（COCA / Oxford / NGSL 等）、新概念英语（含青少版）、RAZ / EF 分级阅读、词根词缀、国际课程（数理化生、经济、商务、计算机、地理、AP 心理学）、做饭点餐、护肤网购、网络俚语、游戏英语、时政翻译、医学 / 护理 / 航空 / 航海 / 法律 / 外贸 / 会计 / 酒店 / 电气 / 施工 / IT 等专业词汇                                                                                                                                |
-| **编程与 API**    | 程序员常用词、Linux 命令、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL 常用 API 与关键字、AI 词汇                                                                                                                                                                                                                                                                                                           |
-| **其他语言**      | 日语（五十音、N1–N5、高频词、标准日本语初级和中级、大家的日语初级、高考日语、数字和量词、汉字特殊读法、外来语、四字熟语、中日同形词、自他动词、在日生活、打工接客、动漫轻小说、新闻、日语留考，支持平文式与训令式罗马音）、德语、韩语、法语、西班牙语、俄语、葡萄牙语、意大利语（入门到 B2、驾照理论、动词变化、新闻、口语、办事、餐馆、看病、租房、旅行、乐谱、歌剧等）、印尼语、哈萨克语（[哈拼](https://ha-pin.js.org)） |
+| 分类              | 收录范围                                                                                                                                                                                                                                                                                     |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **中小学**        | 人教版、外研版、译林版、沪教版、北师大版、冀教版、仁爱版、湘少版、闽教版、北京版、教科版（广州）、五四学制等新旧课本成套词汇，中考 / 高考核心词与短语                                                                                                                                        |
+| **四六级 · 考研** | CET-4 / CET-6、考研大纲 / 红宝书 / 闪过、专四 / 专八、专升本 / 自考、PETS、写作和复试、教师资格证及主流大学英语教材                                                                                                                                                                          |
+| **雅思 · 托福**   | IELTS（真经、王陆听力语料库等）、TOEFL、GRE、GMAT、SAT / ACT、PTE、KET / PET / FCE、CEFR C1/C2、BEC / TOEIC、多邻国                                                                                                                                                                          |
+| **日常与专业**    | 常用高频词（COCA / Oxford / NGSL 等）、新概念英语（含青少版）、RAZ / EF 分级阅读、词根词缀、国际课程（数理化生、经济、商务、计算机、地理、AP 心理学）、做饭点餐、护肤网购、网络俚语、游戏英语、时政翻译、医学 / 护理 / 航空 / 航海 / 法律 / 外贸 / 会计 / 酒店 / 电气 / 施工 / IT 等专业词汇 |
+| **编程与 API**    | 程序员常用词、Linux 命令、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL 常用 API 与关键字、AI 词汇                                                                                                                                                                            |
+
+其他语言（9 种外语各有 20 本以上，另有哈萨克语 2 本）：
+
+| 语言         | 词典 | 收录范围                                                                                                                   |
+| ------------ | ---- | -------------------------------------------------------------------------------------------------------------------------- |
+| **日语**     | 44   | 五十音、N1–N5 和高频词、标准日本语、大家的日语、高考日语、日本留考、外来语、四字熟语、自他动词、打工接客、动漫轻小说、新闻 |
+| **德语**     | 25   | 歌德 A1–B1、B2、德福和学术德语、高中德语、大学德语、不规则动词、介词搭配、惯用语、办事、看病、驾照、求职、护理、机械       |
+| **印尼语**   | 21   | 入门到 B2、词缀和词族、口语、新闻、旅行、点菜、租房、工厂、矿山、工地、安全生产、商务、人事税务、外贸                      |
+| **韩语**     | 20   | TOPIK 初级到高级、延世韩国语、留学租房、点餐、购物、看病、追剧、论文、职场、惯用语、外来语、汉字词                         |
+| **法语**     | 20   | 常用词和进阶词、高中法语、动词变位、介词搭配、阴阳性、口语、旅行、留学、看病、求职、加拿大法语                             |
+| **西班牙语** | 20   | 常用词和进阶词、高中西班牙语、动词变位、前置词搭配、口语、旅行、留学、看病、外贸、拉美西班牙语                             |
+| **俄语**     | 20   | 初高中课标、考级 A1–B1、大学俄语、动词的体和运动动词、接格、成语、旅行、留学、理工预科、商务、工程、国情                   |
+| **葡萄牙语** | 20   | 入门到 C1、动词变位、俗语、新闻、租房办事、看病、外贸、开店、工程和矿山、澳门法律行政、巴西葡萄牙语                        |
+| **意大利语** | 20   | 入门到 B2、动词变化、驾照理论、餐馆、看病、租房、旅行看展、美术设计、外贸、乐谱、歌剧                                      |
+| **哈萨克语** | 2    | 基础 3000 词，[哈拼](https://ha-pin.js.org)支持                                                                            |
 
 特别感谢早期及持续参与词库与 API 词库建设的社区贡献者（完整贡献记录见仓库提交历史）：
 
@@ -381,7 +416,7 @@ CEFR C1、C2 词汇选自 Octanove Learning Inc. 的 [Octanove Vocabulary Profil
 
   巴西人说「你」常用 você，动词用「他、她、您」那一种。
 
-部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。部分西班牙语、法语单词的读音（`public/sounds/es`、`public/sounds/fr`）也这样合成：西班牙语用 [davefx](https://github.com/OHF-Voice/voice-datasets) 音色（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)），法语用以 [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) 录音训练的音色（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。意大利语、葡萄牙语、印尼语里在线词典没有的单词（`public/sounds/it`、`public/sounds/pt`、`public/sounds/id`）用 [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) 合成，模型按 [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE) 发布。部分俄语单词的读音（`public/sounds/ru`）用 Piper 的 [dmitri](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/dmitri/medium) 和 [denis](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/denis/medium) 音色合成（CC0）。巴西那三本词典的读音（`public/sounds/pt-br`）用 Piper 的 [cadu](https://github.com/OHF-Voice/voice-datasets) 音色合成，录音按 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。
+部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。部分西班牙语、法语单词的读音（`public/sounds/es`、`public/sounds/fr`）也这样合成：西班牙语用 [davefx](https://github.com/OHF-Voice/voice-datasets) 音色（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)），法语用以 [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) 录音训练的音色（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。意大利语、葡萄牙语、印尼语里在线词典没有的单词（`public/sounds/it`、`public/sounds/pt`、`public/sounds/id`）用 [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) 合成，模型按 [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE) 发布。部分俄语单词的读音（`public/sounds/ru`）用 Piper 的 [dmitri](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/dmitri/medium) 和 [denis](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/denis/medium) 音色合成（CC0）。巴西那三本词典的读音（`public/sounds/pt-br`）用 Piper 的 [cadu](https://github.com/OHF-Voice/voice-datasets) 音色合成，录音按 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。雅思听力填空那本词典的读音（`public/sounds/en`）用 [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) 合成，模型按 [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) 发布。
 
 俄语单词的重音按[维基词典](https://en.wiktionary.org)的俄语词条标注（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
 
