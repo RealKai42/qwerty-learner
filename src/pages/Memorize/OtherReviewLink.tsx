@@ -19,7 +19,10 @@ export default function OtherReviewLink({ count, language, onClick }: OtherRevie
       <button
         type="button"
         onClick={onClick}
-        className={cn(TEXT_LINK, 'inline-flex items-center gap-0.5 text-muted-foreground hover:text-foreground phone:-my-2 phone:min-h-11 phone:pr-3')}
+        className={cn(
+          TEXT_LINK,
+          'inline-flex items-center gap-0.5 text-muted-foreground hover:text-foreground phone:-my-2 phone:min-h-11 phone:pr-3',
+        )}
       >
         {t('memorize.language.other', { total: count, name: getLanguageName(t, language) })}
         <IconChevronRight aria-hidden className="h-3.5 w-3.5" />
