@@ -10,12 +10,27 @@ const CODE_CALL = /^\s*[\w.:]+!?\([^)]*\);?\s*(\/\/.*)?$/
 /** No sentence has these. */
 const CODE_MARKS = /[{}]|\(\)|::|->|=>|[!=<>]==?\s|\w!\(|\w\[\w*\]/
 const PLAIN_WORD = /(?:^|\s)["'(]*[A-Za-z][a-z']*(?=["')]*(?:[\s,.!?;:]|$))/g
+/** Whole rows that only a program has, whatever words are in their strings. */
+const STATEMENTS = [
+  /^\s*(?:export\s+)?(?:async\s+)?(?:def|function)\s+[\w$]+\s*\(.*[){:,]\s*$/,
+  /^\s*class\s+[A-Z]\w*\s*(?:\(.*\))?:\s*$/,
+  /^\s*(?:export\s+)?(?:const|let|var)\s+(?:[\w$]+|[{[][^=]*[}\]])\s*(?::[^=]+)?=\s*\S/,
+  /^\s*(?:import|export)\s.*\bfrom\s+(['"])[^'"]+\1\s*;?\s*$/,
+  /^\s*import\s+(['"])[^'"]+\1\s*;?\s*$/,
+  /^\s*from\s+\.*[\w.]+\s+import\s+[\w*(][\w*,\s()]*$/,
+  /^\s*import\s+[\w.]+\s+as\s+\w+\s*$/,
+  /^\s*(?:return|await|yield|throw|raise)\s+(?:await\s+|new\s+)?[\w$.]+\(.*\)\s*;?\s*$/,
+  // "res.status(200).send(data);"
+  /^\s*[\w$]+(?:\??\.[\w$]+|\([^()]*\))*\??\.[\w$]+\(.*\)\s*;?\s*$/,
+  // "user = get_user(id)"
+  /^\s*[a-z_$][\w$.]*\s*=\s*(?:await\s+|new\s+)?[\w$.]+[([].*[)\]]\s*;?\s*$/,
+]
 /** With so many words, a row is a sentence, unless it has a sign that only a program has. */
 const MIN_PLAIN_WORDS = 5
 
 /** A row that is to be looked at, and not to be read as English. */
 function isCodeRow(row: string): boolean {
-  if (CODE_SIGNS.test(row) || CODE_CALL.test(row)) return true
+  if (CODE_SIGNS.test(row) || CODE_CALL.test(row) || STATEMENTS.some((pattern) => pattern.test(row))) return true
   if (!CODE_MARKS.test(row) && (row.match(PLAIN_WORD)?.length ?? 0) >= MIN_PLAIN_WORDS) return false
   return (
     (CODE_START.test(row) && (CODE_MARKS.test(row) || /=/.test(row))) ||
@@ -24,8 +39,12 @@ function isCodeRow(row: string): boolean {
   )
 }
 
+/** "if not user:", or a note that is inside of a block. */
+const BLOCK = /^\s*(?:if|elif|else|for|while|with|try|except|finally)\b.*:\s*$|^(?:\s{2,}|\t)#|^import\s+[\w.]+\s*$/
+
 /** A row that can be of a program, but also of a text: "use std;" or "return to me;". It is code only next to some. */
-const isLikeCode = (row: string) => (CODE_START.test(row) && /[(){}=;:]/.test(row)) || (/;\s*$/.test(row) && /^(\s{2,}|\t)|\(/.test(row))
+const isLikeCode = (row: string) =>
+  BLOCK.test(row) || (CODE_START.test(row) && /[(){}=;:]/.test(row)) || (/;\s*$/.test(row) && /^(\s{2,}|\t)|\(/.test(row))
 
 function findCodeRows(rows: string[]): boolean[] {
   const isCode = rows.map(isCodeRow)

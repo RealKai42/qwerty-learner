@@ -1,3 +1,4 @@
+import { hasDictionary } from '../dictionary'
 import { countLearnable, getResult, hasNext } from '../study'
 import type { Study } from '../useStudy'
 import { MainButton, OtherButton } from './StudyButtons'
@@ -16,6 +17,7 @@ export default function ResultPage({ page }: { page: Study }) {
   const words = study.extra
     ? study.words.filter(({ name }) => study.extra?.includes(name))
     : study.words.filter(({ name }) => page.unitOf.get(name) === study.unit)
+  const savedCount = hasDictionary(study.dict) ? words.filter(({ name }) => page.rows?.has(name)).length : 0
   const missed = words.filter(({ name }) => getResult(study, name) === 'missed')
   const isJustShown = useIsJustShown(MIN_TIME)
   const goOn = () => {
@@ -58,7 +60,7 @@ export default function ResultPage({ page }: { page: Study }) {
     >
       <p className="mt-2 text-[15px] leading-relaxed text-secondary-foreground tabular-nums">
         {detail}
-        {study.dict && t('study.result.tomorrow', { count: words.length })}
+        {savedCount > 0 && t('study.result.tomorrow', { count: savedCount })}
       </p>
       {missed.length > 0 && (
         <ul className="mt-5 divide-y divide-border border-y border-border">

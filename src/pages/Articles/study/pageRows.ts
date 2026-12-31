@@ -8,20 +8,37 @@ const MAX_WORDS = 12
 const BYLINE = /^(?:(?:written|words|story|text|photos?|photographs?|edited|reviewed|illustrations?)\s+)?by\s+(?=\S)/i
 const IN_BYLINE = /^(?:["'(]*[A-Z].*|and|&|de|van|von|der|of|for|the)$/
 const READING_TIME = /\b\d+\s*-?\s*min(?:ute)?s?\s+read\b/i
-const DATE =
-  /^(?:(?:published|updated|posted|last (?:updated|modified|edited))\b.{0,40}\d{4}\b|(?:(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*,? )?(?:[A-Z][a-z]+ \d{1,2}, |\d{1,2} [A-Z][a-z]+ )\d{4}\b)/i
-const CREDIT = /^(?:credits?|(?:photo(?:graph)?|image|picture|illustration)s?(?: (?:credits?|by|courtesy(?: of)?))?)\s*:/i
+const MONTH = '(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\.?'
+const DATE = new RegExp(
+  `(?:\\b(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\\.?,? )?\\b(?:${MONTH} \\d{1,2}(?:st|nd|rd|th)?,? |\\d{1,2}(?:st|nd|rd|th)? ${MONTH},? )\\d{4}\\b`,
+  'gi',
+)
+/** What can be beside a date: the hour, its zone, a sign. */
+const BESIDE_DATE =
+  /^(?:(?:first|last|published|updated|posted|modified|edited|on|at|and|[ap]\.?m\.?|gmt|utc|bst|[ecmp][sde]?t):?|\d{1,2}(?:[:.]\d{2})?(?:[ap]m)?,?|[^a-z0-9]+)$/i
+const CREDIT = /^(?:credits?|(?:photo(?:graph)?|image|picture|illustration)s?(?: (?:credits?|by|courtesy(?: of)?))?)\s*:\s*(?=\S)/i
+const IN_CREDIT = /^(?:via|by|courtesy|handout|photo|file|supplied|[^a-z0-9]+)$/
+/** "Jane Doe, 5 min read" */
+const MAX_NAME_WORDS = 3
 
-const isByline = (text: string) =>
-  BYLINE.test(text) &&
-  text
-    .replace(BYLINE, '')
+const isAll = (text: string, ...patterns: RegExp[]) => text.split(/\s+/).every((word) => patterns.some((pattern) => pattern.test(word)))
+const isByline = (text: string) => BYLINE.test(text) && isAll(text.replace(BYLINE, ''), IN_BYLINE)
+const isCredit = (text: string) => CREDIT.test(text) && isAll(text.replace(CREDIT, ''), IN_BYLINE, IN_CREDIT)
+
+function isDateRow(text: string): boolean {
+  const withoutTime = text.replace(READING_TIME, ' ')
+  const words = withoutTime
+    .replace(DATE, ' ')
     .split(/\s+/)
-    .every((word) => IN_BYLINE.test(word))
+    .filter((word) => word && !BESIDE_DATE.test(word))
+  const rest = words.join(' ')
+  const hasTime = withoutTime !== text
+  if (!hasTime && withoutTime.search(DATE) < 0) return false
+  return words.length === 0 || isByline(rest) || (hasTime && words.length <= MAX_NAME_WORDS && words.every((word) => /^[A-Z]/.test(word)))
+}
 
 /** Whether a row only says who made the text, when, or how long the reading takes. It has no word to learn. */
-export const isPageRow = (text: string) =>
-  text.split(/\s+/).length <= MAX_WORDS && (isByline(text) || READING_TIME.test(text) || DATE.test(text) || CREDIT.test(text))
+export const isPageRow = (text: string) => text.split(/\s+/).length <= MAX_WORDS && (isByline(text) || isCredit(text) || isDateRow(text))
 
 /** Buttons and notes with as many words as a title. */
 const ACTION =

@@ -22,7 +22,7 @@ test.describe.configure({ mode: 'serial' })
 function pick(text: string, level = CET4) {
   const { items } = analyse(index, parseText(text).lines)
   return Array.from(items.values())
-    .filter((item) => item.level > level)
+    .filter((item) => item.level > level && !item.isAside)
     .map(({ key }) => key)
 }
 
@@ -210,11 +210,22 @@ test.describe('a page that was pasted as a whole', () => {
     for (const word of ['min', 'handout', 'whitfield']) expect(picked).not.toContain(word)
   })
 
+  test('still has the words of these rows for whoever wants one', () => {
+    const { tokens, items } = analyse(index, parseText('Credit: Observatory handout\n\nWe saw a crag.').lines)
+    expect(tokens[0].length).toBe(3)
+    expect(items.get('handout')?.isAside).toBe(true)
+    expect(items.get('crag')?.isAside).toBe(false)
+  })
+
   test('keeps the sentences that only look like such a row', () => {
     for (const text of [
       'By the time we arrived, the torrent had subsided.',
       'Source code is plaintext.',
       'By moonlight the crag looked gaunt.',
+      'Published in 1984, the luxuriant novel shocked readers everywhere.',
+      'October 29, 1929 marked the sudden torrent of sales.',
+      'It was a 5-minute read about a crag.',
+      'Picture: the crag was gaunt.',
     ])
       expect(isPageRow(text), text).toBe(false)
     for (const text of [
@@ -222,6 +233,10 @@ test.describe('a page that was pasted as a whole', () => {
       'Written by Jane Doe and John Smith',
       'Photo: Jane Doe/AP',
       '12-minute read',
+      'January 28, 2026 5 min read',
+      'Jane Doe · 5 min read',
+      'By Jane Doe, October 3, 2020 at 9:30 am ET',
+      'Published on 3 October 2020',
       'Updated March 3, 2025',
       'Thu 15 Oct 2026 07.00 BST',
     ])
@@ -238,6 +253,27 @@ test('plain English is no code', () => {
   for (const text of texts) expect(parseText(text).lines.filter(({ code }) => code !== undefined)).toEqual([])
   const { lines } = parseText('It looks like this:\n\nuse std::io;\nlet x = 5;\nreturn x;\n\nThat is all.')
   expect(lines.flatMap(({ code }) => code ?? []).map((code) => code.trim())).toEqual(['use std::io;', 'let x = 5;', 'return x;'])
+})
+
+test('code is found without the signs that only some languages have', () => {
+  const codes = [
+    'def fetch_user(user_id, timeout):\n    return get_user(user_id)',
+    'def main():\n    # the first one\n    if not user:\n        raise ValueError("There is no user with this name")',
+    'import os\nfrom app.models import User, Group\nuser = get_user(3)',
+    'import React from \'react\';\nawait fetch(url);\nres.status(200).send(data);\nconst message = "Welcome to the new website";',
+  ]
+  for (const code of codes) {
+    const { lines } = parseText(`This is how it works here:\n\n${code}\n\nThat is all there is.`)
+    expect(lines.flatMap(({ code }) => (code === undefined ? [] : code.trim()))).toEqual(code.split('\n').map((row) => row.trim()))
+  }
+  const text =
+    'let it be known to all of them.\nfrom here to there (and back);\nreturn to me.\nfor the last time:\nIf you can, import cars from Japan.'
+  expect(parseText(text).lines.filter(({ code }) => code !== undefined)).toEqual([])
+})
+
+test('a plural whose word has only the meaning of its adjective', () => {
+  expect(resolve(index, 'currents')?.key).toBe('current')
+  expect(resolve(index, 'innocents')?.key).toBe('innocent')
 })
 
 test('words with an accent, in capital letters or beside an initial', () => {

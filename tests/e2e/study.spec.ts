@@ -411,6 +411,135 @@ test('another tab that has gone on is caught up with', async ({ page, context })
   await expect(text(page)).toBeVisible()
 })
 
+/** The page with the dictionary of the article, reached without a refresh. */
+async function openDictionary(page: Page) {
+  await page.getByRole('link', { name: '词库', exact: true }).click()
+  await page.getByRole('radio', { name: '我的词库' }).click()
+  await button(page, /^The valley was secluded and/)
+    .first()
+    .click()
+  await page.getByRole('link', { name: '编辑' }).click()
+}
+async function editText(page: Page, change: (text: string) => string) {
+  await button(page, /：更多$/).click()
+  await page.getByRole('menuitem', { name: '编辑' }).click()
+  const field = pasteDialog(page).getByRole('textbox', { name: '英文' })
+  await field.fill(change(await field.inputValue()))
+  await page.keyboard.press('Control+Enter')
+  await expect(pasteDialog(page)).toHaveCount(0)
+}
+const countOwnDictionaries = (page: Page) =>
+  page.evaluate(
+    () => JSON.parse(localStorage.getItem('customDictIndex') ?? '[]').filter((dict: { deletedAt?: number }) => !dict.deletedAt).length,
+  )
+
+test('new words that come late take nothing of what was learned since', async ({ page }) => {
+  await openText(page)
+  await startLearning(page)
+  await page.keyboard.press('Escape')
+  await expect(goOnCard(page)).toBeVisible()
+  await page.reload()
+  let release: () => void = () => undefined
+  const released = new Promise<void>((resolve) => (release = resolve))
+  await page.route(/\/study-words\//, async (route) => {
+    await released
+    await route.continue()
+  })
+  await editText(page, (text) => `${text}\n\nA hedgehog sat beside the cataract.`)
+  await goOnCard(page).getByRole('button').first().click()
+  await expect(heading(page, 'secluded')).toBeVisible()
+  await typeWord(page, 'secluded')
+  await typeWord(page, 'luxuriant')
+  release()
+  await expect(page.getByText('新句子里有 2 个生词，已经加上')).toBeVisible()
+  await expect(heading(page, 'torrent')).toBeVisible()
+  await copyWords(page, ['torrent', 'crag', 'hedgehog', 'cataract'])
+  await page.reload()
+  await expect(page.getByRole('status')).toContainText('1 / 6')
+})
+
+test('new words instead of all the old ones are learned before the reading', async ({ page }) => {
+  await openText(page)
+  await startLearning(page)
+  await page.keyboard.press('Escape')
+  await editText(page, () => 'A hedgehog sat beside the cataract.\n\nThe people of the valley were happy.')
+  await expect(page.getByText('新句子里有 2 个生词，已经加上')).toBeVisible()
+  await goOnCard(page).getByRole('button').first().click()
+  await expect(heading(page, 'hedgehog')).toBeVisible()
+})
+
+test('a dictionary that the user has deleted does not come back', async ({ page }) => {
+  await openText(page)
+  await startLearning(page)
+  await page.keyboard.press('Escape')
+  await openDictionary(page)
+  await button(page, '删除词库').click()
+  await button(page, '删除').last().click()
+  await expect.poll(() => countOwnDictionaries(page)).toBe(0)
+  await page.goto('/articles')
+  await editText(page, (text) => `${text}\n\nA hedgehog sat beside the cataract.`)
+  await expect(page.getByText('新句子里有 2 个生词，已经加上')).toBeVisible()
+  expect(await countOwnDictionaries(page)).toBe(0)
+  await goOnCard(page).getByRole('button').first().click()
+  await learn(page, [...WORDS, 'hedgehog', 'cataract'])
+  // They are not reviewed without it.
+  await expect(page.getByText('今日复习')).toHaveCount(0)
+})
+
+test('a look at the words of a text that is being read changes nothing', async ({ page }) => {
+  await openText(page)
+  await button(page, '直接读').click()
+  await expect(text(page)).toBeVisible()
+  await settle(page)
+  await page.keyboard.type('The valley was secluded and luxuriant. ')
+  await page.keyboard.press('Escape')
+  await button(page, /：更多$/).click()
+  await page.getByRole('menuitem', { name: '挑生词' }).click()
+  await expect(list(page)).toContainText('torrent')
+  await button(page, '不背 torrent').or(list(page).getByRole('button').last()).first().click()
+  await page.keyboard.press('Escape')
+  await expect(goOnCard(page)).toContainText('正在读')
+  await goOnCard(page).getByRole('button').first().click()
+  await expect(text(page).locator('[data-line="0"]')).toHaveClass(/text-success/)
+})
+
+test('a word that is deleted in the dictionary is gone from the choice at once', async ({ page }) => {
+  await openText(page)
+  await startLearning(page)
+  await page.keyboard.press('Escape')
+  await openDictionary(page)
+  await button(page, '删除 luxuriant').click()
+  await expect(page.getByRole('textbox', { name: '单词 luxuriant', exact: true })).toHaveCount(0)
+  await page.getByRole('link', { name: '文章', exact: true }).click()
+  await button(page, /：更多$/).click()
+  await page.getByRole('menuitem', { name: '改生词' }).click()
+  await expect(list(page)).toContainText('torrent')
+  await expect(list(page)).not.toContainText('luxuriant')
+})
+
+test('another tab does not undo a choice that is not saved yet', async ({ page, context }) => {
+  await openText(page)
+  await startLearning(page)
+  await page.keyboard.press('Escape')
+  await button(page, /：更多$/).click()
+  await page.getByRole('menuitem', { name: '改生词' }).click()
+  await choosePage(page).getByText('happy', { exact: true }).click()
+  await expect(list(page)).toContainText('happy')
+  const other = await context.newPage()
+  await other.goto('/articles')
+  await goOnCard(other).getByRole('button').first().click()
+  await expect(heading(other, 'secluded')).toBeVisible()
+  await typeWord(other, 'secluded')
+  await other.close()
+  await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')))
+  await page.waitForTimeout(300)
+  await expect(list(page)).toContainText('happy')
+  await page.keyboard.press('Enter')
+  await goOnCard(page).getByRole('button').first().click()
+  // The other one has copied the first word.
+  await expect(heading(page, 'luxuriant')).toBeVisible()
+})
+
 test('the menu of a page gives no name', async ({ page }) => {
   const menu = ['Skip to main content', 'Home', 'News', 'Science', 'Subscribe'].join('\n')
   const body = Array.from({ length: 4 }, (_, i) => `The torrent number ${i} is far away from the river and from the long road.`)

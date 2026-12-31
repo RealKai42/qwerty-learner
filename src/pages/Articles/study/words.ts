@@ -46,7 +46,7 @@ type PickOptions = {
 /** The words to learn, in the order of the text: those above the level of the user, with what the user has changed. */
 export function pickWords({ items }: Analysis, { level, isKnown, added, removed }: PickOptions): Item[] {
   return Array.from(items.values())
-    .filter(({ key, level: ownLevel }) => added.has(key) || (ownLevel > level && !removed.has(key) && !isKnown(key)))
+    .filter(({ key, level: ownLevel, isAside }) => added.has(key) || (ownLevel > level && !isAside && !removed.has(key) && !isKnown(key)))
     .sort((a, b) => a.places[0].line - b.places[0].line || a.places[0].at - b.places[0].at)
 }
 

@@ -55,6 +55,8 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
   // Another tab can have gone on with the article, or changed it.
   const readAgain = useStableCallback(async () => {
     if (document.visibilityState !== 'visible') return
+    // What the user has changed about the words is not saved yet.
+    if (isChanging) return (await page.catchUp()) ? undefined : onReload()
     const saved = await readSavedProgress(article.id)
     if (saved && saved.usedAt > page.getUsedAt()) onReload()
   })
@@ -77,7 +79,7 @@ export default function StudyPage({ loaded, isChanging, onReload, onLeave }: Stu
   if (study.step === 'typing') return <PageLoading />
 
   if (study.step === 'new' || isChanging) {
-    if (page.isIndexMissing || !words || rows === undefined)
+    if (page.isIndexMissing || !words || rows === undefined || page.isWaiting)
       return (
         <PageFrame title={article.text.name} tabTitle={t('sentence.switch.articles')} onClose={onLeave} closeText={t('article.back')}>
           {page.isIndexMissing ? (

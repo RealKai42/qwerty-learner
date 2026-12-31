@@ -1,8 +1,9 @@
 import type { Article, LineScoreInMode, Results } from '../article'
-import { findUntyped, placeAt, renameArticle, startOver, touch } from '../article'
+import { findUntyped, loadArticle, placeAt, renameArticle, startOver, toResults, touch } from '../article'
 import { finishRound, recordFinishedArticle } from '../rounds'
 import type { TypedLine } from '../useArticlePage'
 import { saveDictionary, useDictRows } from './dictionary'
+import { subscribeToEdits } from './edits'
 import { loadMeanings } from './loadWords'
 import {
   createStudy,
@@ -24,7 +25,7 @@ import { toFoundWord, toKey } from './words'
 import { useLatestState } from '@/hooks/useLatestState'
 import { getCorrectedName } from '@/resources/customDictionaryIndex'
 import type { IArticleProgress, IArticleText } from '@/utils/db/articles'
-import { saveArticleRecord, saveProgress } from '@/utils/db/articles'
+import { readRound, readSavedProgress, saveArticleRecord, saveProgress } from '@/utils/db/articles'
 import { updateCustomDict } from '@/utils/db/custom-dicts'
 import type { IStudy, StudyWord } from '@/utils/db/study'
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -57,6 +58,13 @@ export function useStudy(loaded: LoadedStudy) {
     const next = change(old)
     if (next !== old) save(next)
   }
+
+  // The new words of an edited text can come when the user has gone on already.
+  useEffect(
+    () => subscribeToEdits(article.id, (progress) => setState({ progress, results: getState().results })),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [article.id],
+  )
 
   const { index, hasFailed, retry } = useWordIndex()
   const words = useArticleWords(index, lines)
@@ -102,6 +110,19 @@ export function useStudy(loaded: LoadedStudy) {
     isWaiting: rows === undefined || (!!rows && !!dict && followed === undefined),
     retry,
     save,
+    /** Takes what another tab has saved. Returns whether the page can go on: not with another text or with other words. */
+    catchUp: async (): Promise<boolean> => {
+      const saved = await readSavedProgress(article.id)
+      const { progress } = getState()
+      if (!saved || saved.usedAt <= progress.usedAt) return true
+      const latest = await loadArticle(article.id)
+      const toText = (study: IStudy) => JSON.stringify([study.words, study.starts])
+      const isSameText = latest?.lines.length === lines.length && lines.every(({ id }, at) => latest.lines[at].id === id)
+      if (!isSameText || !saved.study || ['new', 'typing'].includes(saved.study.step)) return false
+      if (toText(saved.study) !== toText(getStudy())) return false
+      setState({ progress: saved, results: toResults(article, await readRound(article.id, saved.round)) })
+      return true
+    },
     getUsedAt: () => getState().progress.usedAt,
     getInfo,
     currentWords: getCurrentWords(study, lines),

@@ -290,7 +290,7 @@ export default function ChoosePage(props: ChoosePageProps) {
   const shownTip = toTip()
 
   const missing = Array.from(analysis.items.values())
-    .filter(({ key, level, places }) => level < 0 && key.length > 3 && !chosen.has(key) && places[0].text === key)
+    .filter(({ key, level, places, isAside }) => level < 0 && !isAside && key.length > 3 && !chosen.has(key) && places[0].text === key)
     .slice(0, MAX_MISSING)
     .map(({ key }) => key)
   const wordList = (

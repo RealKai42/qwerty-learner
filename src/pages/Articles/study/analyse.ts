@@ -15,7 +15,14 @@ export type Token = Place & {
   /** What the word is known by. A name or a sign has none. */
   key?: string
 }
-export type Item = { key: string; /** -1 for a word that no dictionary has. */ level: number; places: Place[] }
+export type Item = {
+  key: string
+  /** -1 for a word that no dictionary has. */
+  level: number
+  places: Place[]
+  /** Only in the rows about the author and the date, so it is no word to learn, unless the user wants it. */
+  isAside: boolean
+}
 export type Analysis = {
   /** For each sentence. */
   tokens: Token[][]
@@ -52,15 +59,19 @@ type Written = Place & {
   isLoud: boolean
   /** After the first letter of another name, as in "O. Henry". */
   isAfterInitial: boolean
+  /** In a row about the author or the date. */
+  isAside: boolean
 }
 
 function readWords(lines: TextLine[]): Written[] {
   return lines.flatMap(({ text: line, code }, number) => {
-    if (code !== undefined || isPageRow(line)) return []
+    if (code !== undefined) return []
+    const isAside = isPageRow(line)
     const matches = Array.from(line.matchAll(WORD))
     const capitalCount = matches.filter(([text]) => /^[A-Z]/.test(text)).length
     const isInTitle = matches.length > 1 && capitalCount / matches.length > 0.6
-    const isInNames = isInTitle && ((line.match(/,/g) ?? []).length >= 2 || (line.match(/(^|\s)\d(?=\s|$)/g) ?? []).length >= 3)
+    const isInNames =
+      isAside || (isInTitle && ((line.match(/,/g) ?? []).length >= 2 || (line.match(/(^|\s)\d(?=\s|$)/g) ?? []).length >= 3))
     const isLoud = line === line.toUpperCase() && matches.length > 2
     return matches.map((match, index) => {
       const at = match.index ?? 0
@@ -68,7 +79,7 @@ function readWords(lines: TextLine[]): Written[] {
       const before = line.slice(0, at).replace(/\b(Mr|Mrs|Ms|Dr|St|Prof|vs|etc|e\.g|i\.e)\./g, '$1')
       const isAfterEnd = /[.!?:]["')\]]*\s+["'([]*$/.test(before) || /["([]$/.test(before)
       return {
-        ...{ line: number, at, text, lower: text.toLowerCase(), isInTitle, isInNames, isLoud },
+        ...{ line: number, at, text, lower: text.toLowerCase(), isInTitle, isInNames, isLoud, isAside },
         isAfterInitial: /(^|[^A-Za-z'’])[A-HJ-Z]\. ?$/.test(line.slice(0, at)),
         isStart: index === 0 || isAfterEnd || isInTitle || isLoud,
       }
@@ -84,7 +95,8 @@ export function analyse(index: WordIndex, lines: TextLine[]): Analysis {
   const small = new Set<string>()
   const capitals = new Map<string, number>()
   const capitalsInside = new Set<string>()
-  words.forEach(({ text, lower, isStart, isInTitle }) => {
+  words.forEach(({ text, lower, isStart, isInTitle, isAside }) => {
+    if (isAside) return
     if (text === lower) return small.add(lower)
     if (!isInTitle) capitals.set(lower, (capitals.get(lower) ?? 0) + 1)
     if (!isStart) capitalsInside.add(lower)
@@ -93,13 +105,14 @@ export function analyse(index: WordIndex, lines: TextLine[]): Analysis {
   const tokens: Token[][] = lines.map(() => [])
   const items = new Map<string, Item>()
   words.forEach((word) => {
-    const { line, at, text } = word
+    const { line, at, text, isAside } = word
     const { kind, key, level = -1 } = classify(word)
     tokens[line].push({ line, at, text, kind, key })
     if (key === undefined) return
-    const item = items.get(key) ?? { key, level, places: [] }
+    const item = items.get(key) ?? { key, level, places: [], isAside }
     item.level = Math.min(item.level, level)
     item.places.push({ line, at, text })
+    item.isAside &&= isAside
     items.set(key, item)
   })
   return { tokens, items }

@@ -4,7 +4,7 @@ import type { ArticlePick } from './pickArticles'
 import { readArticlePicks } from './readArticlePicks'
 import { finishTypedArticle } from './rounds'
 import { isNameFound, searchLibrary } from './searchArticles'
-import { getUnlearned } from './study/study'
+import { getUnlearned, leaveChoice } from './study/study'
 import { useArticleSaving } from './useArticleSaving'
 import { usePageMemory } from '@/hooks/usePageMemory'
 import type { LibraryArticle } from '@/resources/articles'
@@ -74,7 +74,7 @@ export type ArticleItem = {
 /** For someone who learns the words of an article before it is read. */
 export function getActiveStudy(progress?: IArticleProgress) {
   if (!progress) return undefined
-  const { study } = progress
+  const study = progress.study && leaveChoice(progress.study)
   // A look at the words does not take the place of what was typed.
   const isOnlyTyped = study?.step === 'typing' || (study?.step === 'new' && isTypedBefore(progress))
   return isOnlyTyped ? undefined : study

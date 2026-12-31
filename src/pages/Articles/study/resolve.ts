@@ -24,7 +24,9 @@ export function findLemmas(index: WordIndex, word: string): string[] {
     if (!entry) return
     // The meanings of a word do not always list its verb.
     const isMissingVerb = isRight === isVerb && key.length > 3 && entry.isTaught && !key.endsWith('s')
-    if (isRight(entry) || isMissingVerb) found.push(key)
+    // "currents" can only be from the noun "current", which has just its adjective.
+    const isMissingNoun = isRight === takesS && entry.isTaught && entry.isAdjective && !entry.isParticle && !index.has(word)
+    if (isRight(entry) || isMissingVerb || isMissingNoun) found.push(key)
   }
   if (/ies$/.test(word)) add(`${word.slice(0, -3)}y`, takesS)
   if (/(s|x|z|ch|sh|o)es$/.test(word)) add(word.slice(0, -2), takesS)

@@ -17,6 +17,9 @@ import {
 import type { IStudy, StudyWord } from '@/utils/db/study'
 import { useEffect, useState, useSyncExternalStore } from 'react'
 
+/** Whether the user has not deleted it. */
+export const hasDictionary = (dict: string | undefined): dict is string => !!dict && !isDeletedDict(dict) && !!idDictionaryMap[dict]
+
 /**
  * Makes the dictionary have the words of the study, or creates it. Returns its id. `before` has the words until now: the
  * dictionary can have others, which the user has added there. Fails when the browser cannot save it.
@@ -34,7 +37,7 @@ export async function saveDictionary(
       : undefined
   const rows = toDictWords(study, lines, words)
   const { dict } = study
-  if (!dict || isDeletedDict(dict) || !idDictionaryMap[dict]) {
+  if (!hasDictionary(dict)) {
     if (rows.length === 0) return dict
     return createCustomDict({ name, description: i18n.t('study.dict'), language: 'en', languageCategory: 'en', chapterNames }, rows)
   }
@@ -51,6 +54,8 @@ export async function saveDictionary(
 /** After the text was edited: words can be gone or in another section, and the article can have another name. */
 export async function moveDictionary(study: IStudy, name: string, lines: ArticleLine[], before: StudyWord[], added: NewWord[] = []) {
   if (!study.dict && added.length === 0) return undefined
+  // The user has deleted it, and does not want another one.
+  if (study.dict && !hasDictionary(study.dict)) return study.dict
   const rows = new Map((study.dict ? await readCustomRows(study.dict) : []).map((row) => [row.name, row]))
   const addedByName = new Map(added.map((word) => [word.name, word]))
   const words = study.words.flatMap(({ name }) => rows.get(name) ?? addedByName.get(name) ?? [])
@@ -59,7 +64,7 @@ export async function moveDictionary(study: IStudy, name: string, lines: Article
 
 export type DictRows = ReadonlyMap<string, ICustomWord>
 
-/** The words of the dictionary by their names, as the user has them now. `undefined` until they are read, `null` without any. */
+/** The words of the dictionary by their names, as the user has them now. `undefined` until they are read, `null` without a dictionary. */
 export function useDictRows(dictId: string | undefined): DictRows | null | undefined {
   const version = useSyncExternalStore(subscribeToCustomDicts, getCustomDictsVersion)
   const [read, setRead] = useState<{ dictId: string; rows: DictRows | null }>()
@@ -67,7 +72,8 @@ export function useDictRows(dictId: string | undefined): DictRows | null | undef
     if (!dictId) return
     let isCurrent = true
     readCustomRows(dictId)
-      .then((rows) => new Map(rows.map((row) => [row.name, row])))
+      // A deleted one still has its rows, but words that come later are not among them.
+      .then((rows) => (isDeletedDict(dictId) ? null : new Map(rows.map((row) => [row.name, row]))))
       .catch((error) => {
         console.error('读取文章的生词时出错：', error)
         return null

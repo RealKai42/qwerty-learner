@@ -27,6 +27,8 @@ export type StudyChoice = {
 
 export interface IStudy {
   step: StudyStep
+  /** While the words are chosen: the step that comes back when the user leaves without a choice. */
+  before?: StudyStep
   /** The dictionary of the user with the words. Its chapters are the sections. */
   dict?: string
   /** The id of the first sentence of each section. `null` for a section at the end that has none any more. */
@@ -67,6 +69,7 @@ const isWords = (value: unknown) => Array.isArray(value) && value.every(isWord)
 export const isStudy = (value: unknown): value is IStudy =>
   isObject(value) &&
   STEPS.includes(value.step as StudyStep) &&
+  isOptional(value.before, (step) => STEPS.includes(step as StudyStep)) &&
   isOptional(value.dict, isText) &&
   Array.isArray(value.starts) &&
   value.starts.every((start) => start === null || isId(start)) &&

@@ -1,4 +1,6 @@
 import {
+  addWords,
+  beginChoice,
   changeWords,
   finishWords,
   followDictionary,
@@ -8,6 +10,7 @@ import {
   goBack,
   goOn,
   learnLooked,
+  leaveChoice,
   leaveResult,
   moveToText,
   restartStudy,
@@ -162,4 +165,28 @@ test.describe('in the middle of the practice', () => {
     expect(more.play).toEqual({ pass: 1, queue: ['riotous', 'man'], missed: [] })
     expect(changeWords(practice, lines, { words: [toWord('man', 0), ...words], starts: practice.starts }).play).toBeUndefined()
   })
+})
+
+test('the words of a section that are all replaced by new ones are still learned first', () => {
+  const edited = [{ id: 90, text: 'A gaunt man.' }, ...lines.slice(2)]
+  const moved = moveToText(start(), lines, edited)
+  expect(moved.step).toBe('text')
+  const added = [{ name: 'gaunt', line: 90, at: 2, form: 'gaunt' }]
+  const withIt = { ...moved, starts: [90, 2, 4] }
+  expect(addWords(withIt, edited, added, true)).toMatchObject({ step: 'words' })
+  // Whoever reads goes on with it.
+  expect(addWords(withIt, edited, added, false).step).toBe('text')
+  expect(addWords({ ...withIt, seen: 90 }, edited, added, true).step).toBe('text')
+  // The sentence is gone again.
+  expect(addWords(withIt, lines, added, true)).toBe(withIt)
+})
+
+test('a look at the words brings the step of before back', () => {
+  const study = startReading(lines, ['privy'])
+  const choosing = beginChoice(study)
+  expect(choosing.step).toBe('new')
+  expect(isStudy(choosing)).toBe(true)
+  expect(beginChoice(choosing)).toBe(choosing)
+  expect(leaveChoice(choosing)).toEqual(study)
+  expect(leaveChoice(beginChoice())).toMatchObject({ step: 'new' })
 })

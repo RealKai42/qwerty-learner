@@ -1,7 +1,7 @@
 import type { Article } from '../../article'
 import { createProgress, findLibraryArticle, isTypedBefore, loadArticle, toResults, touch } from '../../article'
 import type { ArticleLocationState } from '../../articleState'
-import { createStudy } from '../study'
+import { beginChoice, leaveChoice } from '../study'
 import type { LoadedStudy, OwnArticle } from '../useStudy'
 import StudyPage from './StudyPage'
 import { PageLoading } from '@/components/PageShell'
@@ -46,10 +46,12 @@ function OwnArticleEntry({ id, renderTyping, renderFrame }: ArticleEntryProps) {
     const load = async (): Promise<LoadedStudy | 'typing'> => {
       if (way === 'type') return 'typing'
       const [article, saved] = await Promise.all([loadArticle(id), readProgress(id)])
-      if (!isOwn(article) || !saved?.study || saved.study.step === 'typing') return 'typing'
+      if (!isOwn(article) || !saved?.study) return 'typing'
+      const study = way === 'pick' ? saved.study : leaveChoice(saved.study)
+      if (study.step === 'typing') return 'typing'
       // The user has only looked at the words, and goes on with the typing.
-      if (saved.study.step === 'new' && isTypedBefore(saved) && way !== 'pick') return 'typing'
-      const progress = { ...createProgress(article), ...saved }
+      if (study.step === 'new' && isTypedBefore(saved) && way !== 'pick') return 'typing'
+      const progress = { ...createProgress(article), ...saved, study }
       return { article, progress, results: toResults(article, await readRound(id, progress.round)) }
     }
     load()
@@ -65,7 +67,7 @@ function OwnArticleEntry({ id, renderTyping, renderFrame }: ArticleEntryProps) {
 
   const reload = useCallback(() => setVersion((version) => version + 1), [])
   const chooseWords = (progress: IArticleProgress) => {
-    saveProgress(touch({ ...progress, study: { ...(progress.study ?? createStudy()), step: 'new' } }))
+    saveProgress(touch({ ...progress, study: beginChoice(progress.study) }))
     navigate(getArticleUrl(id), { replace: true, state: { ...state, way: 'pick' } satisfies ArticleLocationState })
     // It can be the way that the user is on already.
     reload()

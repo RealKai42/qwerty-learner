@@ -1,7 +1,7 @@
 import { createProgress, loadArticle, startOver, touch } from '../article'
 import type { ArticleLocationState } from '../articleState'
 import type { ArticleItem } from '../useArticleList'
-import { createStudy, restartStudy } from './study'
+import { beginChoice, leaveChoice, restartStudy } from './study'
 import { deletePastedArticle, saveProgress } from '@/utils/db/articles'
 import { deleteCustomDict, restoreCustomDict } from '@/utils/db/custom-dicts'
 
@@ -12,7 +12,7 @@ export async function restartOwn({ id, progress }: ArticleItem) {
   const article = await loadArticle(id)
   if (!article || !progress) return
   const { study } = progress
-  await saveProgress({ ...startOver(article, progress), ...(study && { study: restartStudy(study, article.lines) }) })
+  await saveProgress({ ...startOver(article, progress), ...(study && { study: restartStudy(leaveChoice(study), article.lines) }) })
 }
 
 /** Without words so far, the user chooses them as after the paste, and otherwise changes them in the middle. Returns the way there. */
@@ -21,7 +21,7 @@ export async function chooseWordsOf({ id, progress }: ArticleItem): Promise<Arti
   if (study?.step === 'new') return 'pick'
   if (study && study.step !== 'typing' && study.words.length > 0) return 'choose'
   const article = await loadArticle(id)
-  if (article) await saveProgress(touch({ ...createProgress(article), ...progress, study: { ...(study ?? createStudy()), step: 'new' } }))
+  if (article) await saveProgress(touch({ ...createProgress(article), ...progress, study: beginChoice(study) }))
   return 'pick'
 }
 

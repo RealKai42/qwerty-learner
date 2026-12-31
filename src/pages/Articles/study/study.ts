@@ -9,6 +9,12 @@ export const MAX_AT_ONCE = 16
 
 export const createStudy = (): IStudy => ({ step: 'new', starts: [], unit: 0, words: [], results: {} })
 
+/** For a look at the words of an article that is read or typed already. */
+export const beginChoice = (study = createStudy()): IStudy => (study.step === 'new' ? study : { ...study, step: 'new', before: study.step })
+/** A look at the words alone changes nothing. */
+export const leaveChoice = (study: IStudy): IStudy =>
+  study.step === 'new' && study.before ? { ...study, step: study.before, before: undefined } : study
+
 /** The sentences of each section, from the first to the one after the last. One whose sentences are gone is empty. */
 export function getSections({ starts }: IStudy, lines: Line[]): [from: number, to: number][] {
   const places = new Map(lines.map(({ id }, index) => [id, index]))
@@ -174,6 +180,17 @@ export function changeWords(
   const isDone = next.extra ? isEmpty : getUnlearned(next, getSectionWords(next, lines)).length === 0
   if (isDone) return leaveResult(next, lines)
   return study.play ? keepPlay(next, lines, study.play, current, new Set(getCurrentWords(study, before).map(({ name }) => name))) : next
+}
+
+/** The new words of an edited text. `isLearning`: the words of this section were being learned before the edit. */
+export function addWords(study: IStudy, lines: Line[], words: StudyWord[], isLearning: boolean): IStudy {
+  const names = new Set(study.words.map(({ name }) => name))
+  const ids = new Set(lines.map(({ id }) => id))
+  const added = words.filter(({ name, line }) => !names.has(name) && ids.has(line))
+  if (added.length === 0) return study
+  const next = changeWords(study, lines, { words: sortWords([...study.words, ...added], lines), starts: study.starts })
+  // The edit can have taken all of them, which led to the text.
+  return isLearning && next.step === 'text' && next.seen === undefined ? enter(next, lines) : next
 }
 
 /** The practice goes on where it was. New words come at the end, but they have to be copied first. */

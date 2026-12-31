@@ -369,12 +369,16 @@ export async function setCustomWords(
       if (!isSame) changed.push({ ...old, ...next, deleted: undefined, updatedAt: timeAfter(old, now) })
     })
     const lastChapter = Math.max(0, ...words.map(({ chapter }) => chapter))
-    rows.forEach((row) => {
-      if (row.deleted || kept.has(row.id)) return
-      if (removed.has(row.name)) changed.push({ ...row, deleted: true, updatedAt: timeAfter(row, now) })
-      // The user has added it.
-      else if (row.chapter > lastChapter) changed.push({ ...row, chapter: lastChapter, updatedAt: timeAfter(row, now) })
-    })
+    let order = words.length
+    rows
+      .sort((a, b) => a.order - b.order)
+      .forEach((row) => {
+        if (row.deleted || kept.has(row.id)) return
+        if (removed.has(row.name)) return changed.push({ ...row, deleted: true, updatedAt: timeAfter(row, now) })
+        // The user has added it. It comes after the others, as before.
+        const next = { ...row, chapter: Math.min(row.chapter, lastChapter), order: order++ }
+        if (next.chapter !== row.chapter || next.order !== row.order) changed.push({ ...next, updatedAt: timeAfter(row, now) })
+      })
     await customDictDB.words.bulkPut(changed)
   })
   await showChange([dictId])
