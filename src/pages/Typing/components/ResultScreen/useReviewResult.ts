@@ -29,7 +29,7 @@ export function useReviewResult(): ReviewResult | undefined {
     // What is left goes on with the cards.
     Promise.all([getReviewResult(names, language), language === 'en' ? countToday(settings) : undefined])
       .then(([newResult, cardCount]) => {
-        if (!isStale) setResult({ ...newResult, moreCount: cardCount ?? newResult.moreCount })
+        if (!isStale) setResult({ ...newResult, moreCount: cardCount?.total ?? newResult.moreCount })
       })
       .catch((error) => console.error('读取复习结果时出错：', error))
     return () => {
