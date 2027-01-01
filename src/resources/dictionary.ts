@@ -3415,7 +3415,7 @@ const childrenEnglish: DictionaryResource[] = [
     category: '青少年英语',
     tags: ['通用'],
     url: '/dicts/GaoKao_3500.json',
-    length: 3894,
+    length: 3890,
     language: 'en',
     languageCategory: 'en',
   },
